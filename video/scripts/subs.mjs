@@ -5,9 +5,7 @@
 import fs from "node:fs";
 
 const FPS = 30;
-const TAIL = { "s01-hook": 1.4, "s02-legacy": 2.4, "s03-trophy": 2.2, "s04-assists": 1.6,
-  "s05-chances": 1.4, "s06-season": 1.8, "s07-peak": 1.8, "s08-record": 2.6,
-  "s09-awards": 1.6, "s10-premise": 1.6, "s11-model": 2.2 };
+const TAIL = JSON.parse(fs.readFileSync("src/tails.json", "utf8"));
 const lines = JSON.parse(fs.readFileSync("narration.json", "utf8"));
 const dur = JSON.parse(fs.readFileSync("src/durations.json", "utf8"));
 

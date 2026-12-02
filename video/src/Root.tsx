@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Composition, Sequence, staticFile } from "remotion";
 import durations from "./durations.json";
+import tails from "./tails.json";
 import T from "./timings.json";
 import { S01Hook, S02Legacy, S03Trophies, S04Assists, S05Chances } from "./scenes/Opening";
 import { S06Season, S07Peak, S08Record, S09Awards } from "./scenes/Peak";
@@ -8,12 +9,10 @@ import { S10Premise, S11Model } from "./scenes/Premise";
 import { S12ListProof } from "./scenes/ListProof";
 
 const FPS = 30;
-/** Each scene runs for its narration plus a tail, so the last beat lands before the cut. */
-const TAIL: Record<string, number> = {
-  "s01-hook": 0.5, "s02-legacy": 0.7, "s03-trophy": 0.7, "s04-assists": 0.6,
-  "s05-chances": 0.6, "s06-season": 0.5, "s07-peak": 0.8, "s08-record": 1.1,
-  "s09-awards": 0.6, "s10-premise": 0.6, "s11-model": 0.9,
-};
+/** Each scene runs for its narration plus a tail, so the last beat lands before
+ *  the cut. Shared with scripts/subs.mjs via tails.json — keeping two copies
+ *  drifted once and threw the subtitles 13 seconds out. */
+const TAIL = tails as Record<string, number>;
 
 /** SFX cues, in frames from the start of their scene. A hit lands 2-3 frames
  *  BEFORE the visual it belongs to — early reads as synced, late reads broken. */
