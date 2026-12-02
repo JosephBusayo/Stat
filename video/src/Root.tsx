@@ -13,6 +13,31 @@ const TAIL: Record<string, number> = {
   "s09-awards": 1.6, "s10-premise": 1.6, "s11-model": 2.2,
 };
 
+/** SFX cues, in frames from the start of their scene. A hit lands 2-3 frames
+ *  BEFORE the visual it belongs to — early reads as synced, late reads broken. */
+const CUES: Record<string, { at: number; sfx: string; vol: number }[]> = {
+  "s01-hook":    [{ at: 0, sfx: "thump", vol: 0.5 }],
+  "s02-legacy":  [{ at: 0, sfx: "whoosh", vol: 0.3 },
+                  { at: 184, sfx: "pop", vol: 0.34 }, { at: 238, sfx: "pop", vol: 0.34 },
+                  { at: 292, sfx: "pop", vol: 0.4 }],
+  "s03-trophy":  [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 32, sfx: "shimmer", vol: 0.26 }],
+  "s04-assists": [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 124, sfx: "pop", vol: 0.3 }],
+  "s05-chances": [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 4, sfx: "riser", vol: 0.22 }],
+  "s06-season":  [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 76, sfx: "thump", vol: 0.45 }],
+  "s07-peak":    [{ at: 0, sfx: "thump", vol: 0.5 },
+                  { at: 33, sfx: "pop", vol: 0.34 }, { at: 51, sfx: "pop", vol: 0.4 },
+                  { at: 69, sfx: "pop", vol: 0.34 }],
+  "s08-record":  [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 110, sfx: "tick", vol: 0.5 },
+                  { at: 251, sfx: "thump", vol: 0.55 }],
+  "s09-awards":  [{ at: 8, sfx: "shimmer", vol: 0.24 }, { at: 128, sfx: "shimmer", vol: 0.24 },
+                  { at: 164, sfx: "shimmer", vol: 0.28 }],
+  "s10-premise": [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 140, sfx: "pop", vol: 0.3 },
+                  { at: 257, sfx: "pop", vol: 0.3 }],
+  "s11-model":   [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 50, sfx: "pop", vol: 0.3 },
+                  { at: 122, sfx: "pop", vol: 0.3 }, { at: 230, sfx: "pop", vol: 0.3 },
+                  { at: 320, sfx: "thump", vol: 0.4 }],
+};
+
 const SCENES = [
   { id: "s01-hook", Comp: S01Hook },
   { id: "s02-legacy", Comp: S02Legacy },
@@ -43,6 +68,11 @@ const Episode: React.FC<{ portrait?: boolean }> = ({ portrait = false }) => {
           <Sequence key={id} from={from} durationInFrames={frames} name={id}>
             <Comp portrait={portrait} />
             <Audio src={staticFile(`audio/${id}.wav`)} />
+            {(CUES[id] ?? []).map((c, i) => (
+              <Sequence key={i} from={Math.max(0, c.at - 3)}>
+                <Audio src={staticFile(`sfx/${c.sfx}.wav`)} volume={c.vol} />
+              </Sequence>
+            ))}
           </Sequence>
         );
       })}

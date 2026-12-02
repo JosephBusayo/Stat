@@ -24,7 +24,7 @@ const Stage: React.FC<{ children: React.ReactNode; portrait?: boolean }> = ({ ch
 export const S10Premise: React.FC<P> = ({ portrait }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const split = spring({ frame: frame - 40, fps, config: theme.spring.smooth });
+  const split = spring({ frame: frame - 118, fps, config: theme.spring.smooth });
 
   const Lane: React.FC<{ title: string; sub: string; delay: number; hero?: boolean }> =
   ({ title, sub, delay, hero }) => {
@@ -64,8 +64,8 @@ export const S10Premise: React.FC<P> = ({ portrait }) => {
         </svg>
         <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",
           gap: portrait ? 28 : 34 }}>
-          <Lane title="One season" sub="Who matched the 2019/20 output" delay={70} hero/>
-          <Lane title="A whole career" sub="Whose profile looks most like his" delay={150}/>
+          <Lane title="One season" sub="Who matched the 2019/20 output" delay={140} hero/>
+          <Lane title="A whole career" sub="Whose profile looks most like his" delay={257}/>
         </div>
       </Stage>
     </SceneExit></Frame>
@@ -78,8 +78,8 @@ export const S11Model: React.FC<P> = ({ portrait }) => {
   const { fps } = useVideoConfig();
 
   // Each rule holds the frame alone, then all three settle into a row.
-  const SOLO = [40, 180, 320];
-  const ROW = 430;
+  const SOLO = [50, 122, 230];
+  const ROW = 320;
   const rowP = spring({ frame: frame - ROW, fps, config: theme.spring.smooth });
 
   const rules = [
@@ -102,7 +102,7 @@ export const S11Model: React.FC<P> = ({ portrait }) => {
             // solo position: centred. row position: thirds.
             const soloX = 50, rowX = 16.67 + i * 33.33;
             const x = interpolate(rowP, [0, 1], [soloX, rowX]);
-            const scale = interpolate(rowP, [0, 1], [1, 0.58]);
+            const scale = interpolate(rowP, [0, 1], [1, 0.74]);
             const alpha = Math.max(solo * gone, rowP);
             return (
               <div key={i} style={{ position: "absolute", left: `${x}%`, top: "50%",

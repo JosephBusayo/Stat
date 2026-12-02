@@ -68,16 +68,16 @@ export const S02Legacy: React.FC<P> = ({ portrait }) => (
         <Eyebrow delay={6} portrait={portrait}>Manchester City · 2015 – 2025</Eyebrow>
         <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",
           gap: portrait ? 34 : 62, flexWrap: "wrap" }}>
-          <StatTile value={422} label="Appearances" delay={196} portrait={portrait}
-            glyph={<Shirt delay={190} size={portrait ? 52 : 46}/>}/>
-          <StatTile value={108} label="Goals" delay={290} portrait={portrait}
-            glyph={<Ball delay={284} size={portrait ? 52 : 46}/>}/>
-          <StatTile value={170} label="Assists" delay={374} portrait={portrait} hero
-            glyph={<PassArc delay={368} size={portrait ? 52 : 46}/>}/>
+          <StatTile value={422} label="Appearances" delay={184} portrait={portrait}
+            glyph={<Shirt delay={178} size={portrait ? 52 : 46}/>}/>
+          <StatTile value={108} label="Goals" delay={238} portrait={portrait}
+            glyph={<Ball delay={232} size={portrait ? 52 : 46}/>}/>
+          <StatTile value={170} label="Assists" delay={292} portrait={portrait} hero
+            glyph={<PassArc delay={286} size={portrait ? 52 : 46}/>}/>
         </div>
       </div>
       <Foot left="Opta · all competitions" right="Assists: Opta 170 · other sources 169–177"
-        delay={404} portrait={portrait}/>
+        delay={330} portrait={portrait}/>
     </AbsoluteFill>
   </SceneExit></Frame>
 );
@@ -97,7 +97,7 @@ export const S03Trophies: React.FC<P> = ({ portrait }) => {
               <Trophy key={i} delay={14 + i * 7} size={portrait ? 86 : 110}/>)}
           </div>
           <div style={{ width: portrait ? "100%" : 1, height: portrait ? 1 : 150, background: theme.colors.line }}/>
-          <BigCup delay={74} size={portrait ? 150 : 180} color={theme.colors.primary}/>
+          <BigCup delay={32} size={portrait ? 150 : 180} color={theme.colors.primary}/>
         </div>
         <div style={{ display: "flex", gap: portrait ? 40 : 70, flexWrap: "wrap" }}>
           <Entrance delay={28} y={14}>
@@ -107,7 +107,7 @@ export const S03Trophies: React.FC<P> = ({ portrait }) => {
                 fontSize: portrait ? 28 : 26 }}>Premier League</span>
             </div>
           </Entrance>
-          <Entrance delay={86} y={14}>
+          <Entrance delay={40} y={14}>
             <div style={{ fontFamily: theme.fonts.display, fontSize: portrait ? 40 : 38,
               fontWeight: 700, letterSpacing: "-.02em", color: theme.colors.primary }}>
               1 <span style={{ color: theme.colors.textDim, fontWeight: 600,
@@ -125,13 +125,13 @@ export const S04Assists: React.FC<P> = ({ portrait }) => (
   <Frame><SceneExit>
     <Stage portrait={portrait}>
       <Eyebrow delay={0} portrait={portrait}>Premier League · most assists, all time</Eyebrow>
-      <RankedBars delay={64} portrait={portrait} perDelay={13} bars={[
+      <RankedBars delay={40} portrait={portrait} perDelay={13} bars={[
         { label: "Ryan Giggs", value: 162 },
         { label: "Kevin De Bruyne", value: 119, hero: true },
         { label: "Cesc Fàbregas", value: 111, muted: true },
         { label: "Wayne Rooney", value: 103, muted: true },
       ]}/>
-      <Foot left="Premier League official records" delay={190} portrait={portrait}/>
+      <Foot left="Premier League official records" delay={150} portrait={portrait}/>
     </Stage>
   </SceneExit></Frame>
 );
@@ -147,7 +147,7 @@ export const S05Chances: React.FC<P> = ({ portrait }) => {
         <svg width="100%" height="100%" viewBox="0 0 1000 560" preserveAspectRatio="none"
           style={{ position: "absolute", inset: 0 }}>
           {Array.from({ length: lines }).map((_, i) => {
-            const p = spring({ frame: frame - 24 - i * 5, fps, config: theme.spring.smooth });
+            const p = spring({ frame: frame - 4 - i * 5, fps, config: theme.spring.smooth });
             const spread = (i - (lines - 1) / 2) / ((lines - 1) / 2);   // -1 .. 1
             const ey = 280 + spread * 230;
             return <path key={i} d={`M520 470 C 700 470, 760 ${ey}, 980 ${ey}`}
@@ -160,15 +160,15 @@ export const S05Chances: React.FC<P> = ({ portrait }) => {
       <Stage portrait={portrait}>
         <div style={{ maxWidth: portrait ? "100%" : "46%" }}>
         <Eyebrow delay={0} portrait={portrait}>Chances created · Premier League career</Eyebrow>
-        <StatTile value={830} label="Chances created" delay={30} hero portrait={portrait}
-          glyph={<PassArc delay={24} size={portrait ? 58 : 52} color={theme.colors.primary}/>}/>
-        <Entrance delay={150} y={16} style={{ marginTop: 26 }}>
+        <StatTile value={830} label="Chances created" delay={6} hero portrait={portrait}
+          glyph={<PassArc delay={2} size={portrait ? 58 : 52} color={theme.colors.primary}/>}/>
+        <Entrance delay={71} y={16} style={{ marginTop: 26 }}>
           <div style={{ fontSize: portrait ? 28 : 26, color: theme.colors.textDim }}>
             Only Cesc Fàbregas has created more — 846
           </div>
         </Entrance>
         </div>
-        <Foot left="Premier League · since Opta records began, 2003/04" delay={176} portrait={portrait}/>
+        <Foot left="Premier League · since Opta records began, 2003/04" delay={110} portrait={portrait}/>
       </Stage>
     </SceneExit></Frame>
   );
