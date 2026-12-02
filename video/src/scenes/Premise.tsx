@@ -33,17 +33,17 @@ export const S10Premise: React.FC<P> = ({ portrait }) => {
       <div style={{ flex: 1, opacity: p,
         transform: `translateY(${interpolate(p, [0, 1], [34, 0])}px)`,
         background: theme.colors.bgAlt, border: `1px solid ${theme.colors.line}`,
-        borderRadius: 6, padding: portrait ? "44px 40px" : "42px 38px",
+        borderRadius: 6, padding: portrait ? "56px 48px" : "42px 38px",
         display: "flex", flexDirection: "column", gap: 22 }}>
         <div style={{ height: 3, width: 54, borderRadius: 2,
           background: hero ? theme.colors.primary : theme.colors.textDim }}/>
-        <div style={{ fontFamily: theme.fonts.display, fontSize: portrait ? 50 : 46,
+        <div style={{ fontFamily: theme.fonts.display, fontSize: portrait ? 64 : 46,
           fontWeight: 800, letterSpacing: "-.025em", lineHeight: 1.05 }}>{title}</div>
-        <div style={{ fontSize: portrait ? 25 : 23, color: theme.colors.textDim }}>{sub}</div>
+        <div style={{ fontSize: portrait ? 30 : 23, color: theme.colors.textDim }}>{sub}</div>
         <div style={{ display: "flex", gap: 10, marginTop: 6 }}>
           {Array.from({ length: 5 }).map((_, i) => {
             const q = spring({ frame: frame - delay - 24 - i * 7, fps, config: theme.spring.snappy });
-            return <div key={i} style={{ flex: 1, height: portrait ? 58 : 52, borderRadius: 4,
+            return <div key={i} style={{ flex: 1, height: portrait ? 84 : 52, borderRadius: 4,
               border: `2px dashed ${theme.colors.line}`, opacity: q,
               transform: `scale(${interpolate(q, [0, 1], [0.86, 1])})` }}/>;
           })}

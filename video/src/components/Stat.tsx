@@ -43,22 +43,22 @@ export const RankedBars: React.FC<{
   const { fps } = useVideoConfig();
   const top = max ?? Math.max(...bars.map((b) => b.value));
   return (
-    <div style={{ display: "flex", flexDirection: "column", gap: portrait ? 20 : 16, width: "100%" }}>
+    <div style={{ display: "flex", flexDirection: "column", gap: portrait ? 26 : 16, width: "100%" }}>
       {bars.map((b, i) => {
         const p = spring({ frame: frame - delay - i * perDelay, fps, config: theme.spring.smooth });
         const col = b.hero ? theme.colors.primary : b.muted ? theme.colors.line : theme.colors.textDim;
         return (
           <div key={i} style={{ display: "flex", alignItems: "center", gap: 22, opacity: p }}>
-            <div style={{ width: portrait ? 260 : 300, textAlign: "right", flex: "none" }}>
-              <div style={{ fontSize: portrait ? 30 : 27, fontWeight: 700,
+            <div style={{ width: portrait ? 300 : 300, textAlign: "right", flex: "none" }}>
+              <div style={{ fontSize: portrait ? 36 : 27, fontWeight: 700,
                 color: b.hero ? theme.colors.text : theme.colors.textDim }}>{b.label}</div>
-              {b.sub && <div style={{ fontSize: portrait ? 20 : 18, color: theme.colors.textDim }}>{b.sub}</div>}
+              {b.sub && <div style={{ fontSize: portrait ? 24 : 18, color: theme.colors.textDim }}>{b.sub}</div>}
             </div>
-            <div style={{ flex: 1, height: portrait ? 50 : 44, position: "relative" }}>
+            <div style={{ flex: 1, height: portrait ? 72 : 44, position: "relative" }}>
               <div style={{ position: "absolute", left: 0, top: 0, bottom: 0, borderRadius: 3,
                 width: `${(b.value / top) * 100 * p}%`, background: col }}/>
               <div style={{ position: "absolute", left: `calc(${(b.value / top) * 100 * p}% + 18px)`,
-                top: "50%", transform: "translateY(-50%)", fontSize: portrait ? 32 : 29,
+                top: "50%", transform: "translateY(-50%)", fontSize: portrait ? 40 : 29,
                 fontWeight: 800, fontVariantNumeric: "tabular-nums",
                 color: b.hero ? theme.colors.primary : theme.colors.textDim,
                 opacity: interpolate(p, [0.6, 1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
