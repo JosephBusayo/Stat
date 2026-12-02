@@ -7,3 +7,7 @@ build/*/
 build/*.wav
 package-lock.json
 episodes/*/build/
+video/node_modules/
+video/out/
+video/public/audio/
+video/public/*.jpg

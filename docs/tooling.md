@@ -38,7 +38,20 @@ removed from `package.json` for exactly this reason.
 
 ## Rejected, with reasons
 
-**Remotion** — not installed, and not recommended.
+**Remotion** — **now installed and in use**, at your direction. The licence position below
+stands and is worth knowing; everything else in this entry has been superseded.
+
+The project is at `video/`, built with the `remotion-motion-graphics` skill
+(`haidrrrry/claude-remotion-skill`, MIT, vendored at `.claude/skills/`). It renders
+`Episode-Landscape` (1920×1080) and `Episode-Portrait` (1080×1920) from one component tree.
+The Playwright renderer at `render/` is superseded for episode work and kept only as a
+reference implementation.
+
+Render needs an explicit browser — Remotion's auto-download does not run here:
+`npx remotion render src/index.ts Episode-Landscape out/x.mp4 --codec h264 --crf 16
+--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`
+
+Original assessment, kept for the record:
 - **Licence:** source-available, not open source. Free for individuals, non-profits, and
   for-profit companies with **up to three people**; from four people it's a paid company
   licence (reported around $25/seat/month, or usage-based for automated rendering, with
