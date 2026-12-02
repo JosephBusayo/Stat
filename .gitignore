@@ -6,3 +6,4 @@ _port.html
 build/*/
 build/*.wav
 package-lock.json
+episodes/*/build/

@@ -1,0 +1,48 @@
+{
+  "episode": "001-de-bruyne",
+  "voice": "af_heart",
+  "scenes": [
+    {
+      "id": "s1-hook", "template": "hook.html",
+      "vo": "Kevin De Bruyne spent a decade making the hardest pass in football look like the obvious one. So here's the question. Could anyone else have done it?",
+      "data": {
+        "image": "../../assets/players/de-bruyne.jpg",
+        "imageCredit": "Erik Drost / CC BY 2.0",
+        "eyebrow": "Central midfield · The Replacement",
+        "title": "Who could replace <em>Kevin De Bruyne</em>?",
+        "sub": "Not who you would <em style=\"color:var(--ink);font-weight:600\">want</em>. Who could actually have done the job."
+      }
+    },
+    {
+      "id": "s2-case", "template": "hook.html",
+      "vo": "In twenty nineteen twenty, he scored thirteen Premier League goals and set up twenty more. Twenty assists equalled the competition record. He won back to back P F A Players' Player of the Year awards, and six league titles along the way.",
+      "data": {
+        "image": "../../assets/players/de-bruyne.jpg",
+        "imageCredit": "Erik Drost / CC BY 2.0",
+        "eyebrow": "Kevin De Bruyne · Manchester City",
+        "title": "The hard case",
+        "chips": [
+          { "text": "6 × Premier League" },
+          { "text": "PFA Player of the Year ×2", "gold": true },
+          { "text": "PL Player of the Season 2019/20", "gold": true }
+        ],
+        "big": { "n": "20", "t": "assists in 2019/20 —<br>equalling the Premier League record" }
+      }
+    },
+    {
+      "id": "s3-method", "template": "method.html",
+      "vo": "So I built a model to answer it. It only compares players who actually did the same job. It scores every season against the players in that same competition, that same year. And it weights the metrics that matter for the role, not one formula for everyone.",
+      "data": {
+        "eyebrow": "How the comparison works",
+        "title": "Three rules, before a single name",
+        "steps": [
+          { "h": "Same job, not just the same position", "p": "A deep-lying playmaker and a box-to-box midfielder can post the same numbers and still be useless as replacements for each other." },
+          { "h": "Judged against their own league and season", "p": "Every figure is scored against the players in that same competition that same year, so a Bundesliga season is never silently weighed against a Premier League one." },
+          { "h": "Weighted for the role", "p": "Strikers and defensive midfielders are scored on different metrics, with different weights. There is no single formula." }
+        ],
+        "source": "Model v0 — methodology published in the repository",
+        "note": "Episode 001"
+      }
+    }
+  ]
+}

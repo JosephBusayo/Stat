@@ -171,9 +171,11 @@ Because the video streams could not be downloaded:
 - On-screen graphic style in motion, transitions, and how statistics are animated.
 - Music: presence, genre, and how it is mixed under the narration (the transcript shows
   `[music]` markers scattered through video 2, so there is a continuous bed, but nothing more).
-- Narration voice and precise pacing, beyond what word counts imply
-  (~195 words in ~115 s ≈ **100 words per minute**, which is slow and deliberate — a useful
-  target for our own script length: a 6.5-minute video is roughly **650–750 words**).
+- Narration voice and delivery, beyond what the word rate implies. Measured from the caption
+  file: **414 words in 129.7 s = 191 words per minute.** That is brisk, not leisurely. It sets
+  our script length: a 6.5-minute episode is roughly **1,150–1,250 words**, not the ~700 a
+  slower read would need. Our Kokoro narration at `speed: 0.96` runs about **171 wpm**, a
+  little slower than the reference, which suits football terminology and unfamiliar names.
 
 To close these: a Gemini API key would let `/watch` send the videos to Google's video model,
 which does not need a local download and would not hit the bot check.
