@@ -5,6 +5,7 @@ import T from "./timings.json";
 import { S01Hook, S02Legacy, S03Trophies, S04Assists, S05Chances } from "./scenes/Opening";
 import { S06Season, S07Peak, S08Record, S09Awards } from "./scenes/Peak";
 import { S10Premise, S11Model } from "./scenes/Premise";
+import { S12ListProof } from "./scenes/ListProof";
 
 const FPS = 30;
 /** Each scene runs for its narration plus a tail, so the last beat lands before the cut. */
@@ -94,8 +95,18 @@ const Episode: React.FC<{ portrait?: boolean }> = ({ portrait = false }) => {
   );
 };
 
+/** Standalone composition for reviewing the part-two layout before the data
+ *  exists. Not part of the episode. */
+const ListProofComp: React.FC<{ portrait?: boolean }> = ({ portrait }) => (
+  <S12ListProof portrait={portrait} />
+);
+
 export const RemotionRoot: React.FC = () => (
   <>
+    <Composition id="ListProof-Landscape" component={ListProofComp} durationInFrames={420}
+      fps={FPS} width={1920} height={1080} defaultProps={{ portrait: false }} />
+    <Composition id="ListProof-Portrait" component={ListProofComp} durationInFrames={420}
+      fps={FPS} width={1080} height={1920} defaultProps={{ portrait: true }} />
     <Composition id="Episode-Landscape" component={Episode} durationInFrames={TOTAL}
       fps={FPS} width={1920} height={1080} defaultProps={{ portrait: false }} />
     <Composition id="Episode-Portrait" component={Episode} durationInFrames={TOTAL}
