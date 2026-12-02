@@ -10,10 +10,35 @@ League, 2015/16 → 2026/27), **22,327 pooled player-season entries**, all cache
 **33 big chances created** · **137 key passes** · 1,907 passes at 81.5% ·
 121 long balls at 72%
 
-## Most similar midfield seasons
+## Category A — the 2019/20 season itself
 
-Ranked on the creation profile — assists, big chances created, key passes —
-scored as distance from De Bruyne's season rather than against the population.
+Who else was doing this *at the same time*, across every competition in the pool
+(1,824 pooled entries for that season).
+
+| Sim | Player | Club | Competition | A | BC | KP | Apps |
+|---|---|---|---|---|---|---|---|
+| 77.6 | Thomas Müller | Bayern München | Bundesliga | 21 | 31 | 85 | 33 |
+| 71.6 | Luis Alberto | Lazio | Serie A | 15 | 21 | 107 | 36 |
+| 70.0 | Ángel Di María | Paris Saint-Germain | Ligue 1 | 14 | 32 | 79 | 26 |
+| 65.5 | Papu Gómez | Atalanta | Serie A | 16 | 16 | 106 | 36 |
+| 60.9 | Jadon Sancho | Borussia Dortmund | Bundesliga | 16 | 19 | 70 | 32 |
+
+Note how different these five jobs are: Müller operating off a striker, Luis Alberto
+creating from deep, Di María and Sancho from wide, Papu Gómez as a genuine number ten.
+That variety is the point — each needs its role stated and its mismatch named.
+
+Nobody in the Premier League makes this list. Mahrez, the next-best creator in
+De Bruyne's own league, scores 48.1.
+
+## Category B — any season, 2015/16 onward
+
+Who has produced a comparable season *at any point*. Ranked on the creation profile —
+assists, big chances created, key passes — scored as distance from De Bruyne's season
+rather than against the population.
+
+**This covers the comprehensive tier only (2015/16 onward).** The limited tier,
+1990 → 2014/15, is a separate ranking on goals and assists alone and is not yet
+collected — see the methodology.
 
 | Sim | Player | Club | Competition | Season | A | BC | KP |
 |---|---|---|---|---|---|---|---|
