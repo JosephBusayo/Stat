@@ -5,9 +5,14 @@
 import fs from "node:fs";
 import { execFileSync, execSync } from "node:child_process";
 
-const VOICE = "pFZP5JQG7iQjIQuC4Bku";            // Lily — British, measured
+// Simone — calm, warm narrator. A Voice Library voice: it has been added to the
+// account, but generating with it needs a paid ElevenLabs plan (free returns 402,
+// "Free users cannot use library voices via the API"). Override with VOICE_ID to
+// fall back to a built-in, e.g. EXAVITQu4vr4xnSDxMaL (Sarah).
+const VOICE = process.env.VOICE_ID ?? "UrHwYe995WqRWGlA4spv";
 const MODEL = "eleven_multilingual_v2";
-const TARGET_WPM = Number(process.env.TARGET_WPM ?? 200);
+// Empty TARGET_WPM means the voice keeps its own pace, no stretch at all.
+const TARGET_WPM = process.env.TARGET_WPM ? Number(process.env.TARGET_WPM) : null;
 const lines = JSON.parse(fs.readFileSync("narration.json", "utf8"));
 const outDir = "public/audio";
 fs.mkdirSync(outDir, { recursive: true });
@@ -21,8 +26,7 @@ for (const { id, vo } of lines) {
   // ElevenLabs' own pacing varies a lot line to line. Ask for 1.2x by default,
   // but for lines it tends to rush, ask for 1.0x — otherwise the correction
   // becomes a heavy stretch and the voice starts to smear.
-  const SLOW = new Set(["s02-legacy", "s06-season", "s09-awards"]);
-  const apiSpeed = SLOW.has(id) ? 1.0 : 1.2;
+  const apiSpeed = Number(process.env.API_SPEED ?? 1.0);
   const body = JSON.stringify({
     text: vo, model_id: MODEL,
     voice_settings: { stability: 0.45, similarity_boost: 0.75, style: 0.15,
@@ -43,9 +47,10 @@ for (const { id, vo } of lines) {
   // ElevenLabs caps its own speed at 1.2x, so the rest is pitch-preserving stretch.
   const words = vo.split(/\s+/).length;
   const wpm = (words / dur(raw)) * 60;
-  const tempo = Math.min(2, Math.max(0.5, TARGET_WPM / wpm));
+  const tempo = TARGET_WPM ? Math.min(2, Math.max(0.5, TARGET_WPM / wpm)) : 1;
   const wav = `${outDir}/${id}.wav`;
-  execSync(`ffmpeg -hide_banner -loglevel error -y -i "${raw}" -filter:a "atempo=${tempo.toFixed(4)}" -ar 44100 -ac 1 "${wav}"`);
+  const filter = tempo === 1 ? "" : `-filter:a "atempo=${tempo.toFixed(4)}"`;
+  execSync(`ffmpeg -hide_banner -loglevel error -y -i "${raw}" ${filter} -ar 44100 -ac 1 "${wav}"`);
   fs.rmSync(raw);
 
   const d = dur(wav);
