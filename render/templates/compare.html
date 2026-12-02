@@ -1,0 +1,94 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../theme.css">
+<style>
+.head{opacity:0}
+.names{display:grid;grid-template-columns:1fr var(--labelw) 1fr;gap:22px;align-items:end}
+body.portrait .names{grid-template-columns:1fr 1fr}
+body.portrait .score{display:none}
+.p{display:flex;flex-direction:column;gap:6px}
+.p.rt{align-items:flex-end;text-align:right}
+.swatch{width:46px;height:5px;border-radius:3px;transform-origin:left center}
+.p.rt .swatch{transform-origin:right center}
+.pn{font-family:'Inter Display',Inter;font-size:var(--fs-name);font-weight:700;letter-spacing:-.02em}
+.pm{font-size:20px;color:var(--muted)}
+.score{display:flex;flex-direction:column;align-items:center;gap:2px}
+.score .n{font-family:'Inter Display';font-size:54px;font-weight:800;color:var(--a1);font-variant-numeric:tabular-nums}
+.score .c{font-size:17px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.rows{display:flex;flex-direction:column;gap:var(--rowgap);flex:1;justify-content:center}
+.row{display:grid;grid-template-columns:1fr var(--labelw) 1fr;align-items:center;gap:22px}
+body.portrait .row{grid-template-areas:"lab lab" "l r";grid-template-columns:1fr 1fr;gap:12px 20px}
+body.portrait .label{grid-area:lab;text-align:left}
+body.portrait .bar.l{grid-area:l}body.portrait .bar.r{grid-area:r}
+.label{text-align:center;font-size:var(--fs-label);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.bar{height:var(--barh);background:var(--paper);border:1px solid var(--line);border-radius:3px;position:relative;overflow:hidden}
+.fill{position:absolute;top:0;bottom:0;width:calc(var(--p)*1%)}
+.bar.l .fill{right:0;transform-origin:right center}
+.bar.r .fill{left:0;transform-origin:left center}
+body.portrait .bar.l .fill{left:0;right:auto;transform-origin:left center}
+.val{position:absolute;top:50%;transform:translateY(-50%);font-size:var(--fs-val);font-weight:700;
+     font-variant-numeric:tabular-nums;color:var(--paper)}
+/* The value always sits inside the filled part, at the end the bar grows from,
+   so it is never dark-on-dark and never floats on the empty track. */
+.bar.l .val{right:18px}.bar.r .val{left:18px}
+body.portrait .bar.l .val{right:auto;left:18px}
+/* A row where one side has no data is never scaled against the other:
+   showing one full bar beside an empty one reads as a win it has not earned. */
+.row.nocmp .fill{display:none}
+.row.nocmp .val{color:var(--ink);left:18px;right:auto}
+body.portrait .row.nocmp .val{left:18px}
+.row.nocmp .label::after{content:' — not comparable';opacity:.7;letter-spacing:0;text-transform:none}
+.gap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+     font-size:var(--fs-label);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+</style></head><body>
+<div class="stage">
+  <div class="head">
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1 id="title"></h1>
+  </div>
+  <div class="names">
+    <div class="p lt"><div class="swatch anim" style="background:var(--a1)"></div><div class="pn" id="n1"></div><div class="pm" id="m1"></div></div>
+    <div class="score"><div class="n" id="score"></div><div class="c">similarity</div></div>
+    <div class="p rt"><div class="swatch anim" style="background:var(--a2)"></div><div class="pn" id="n2"></div><div class="pm" id="m2"></div></div>
+  </div>
+  <div class="rows" id="rows"></div>
+  <footer><span id="src"></span><span id="note"></span></footer>
+</div>
+<script>
+window.render = (d) => {
+  document.getElementById('eyebrow').textContent = d.eyebrow;
+  document.getElementById('title').innerHTML = d.title;
+  document.getElementById('n1').textContent = d.a.name;
+  document.getElementById('m1').textContent = d.a.meta;
+  document.getElementById('n2').textContent = d.b.name;
+  document.getElementById('m2').textContent = d.b.meta;
+  document.getElementById('score').textContent = d.score ?? '';
+  document.getElementById('src').textContent = d.source;
+  document.getElementById('note').textContent = d.note || '';
+
+  // Bars are scaled against the row's own max so no axis is ever misleading.
+  const rows = document.getElementById('rows');
+  d.metrics.forEach(m => {
+    const missing = (m.a === null || m.a === undefined) || (m.b === null || m.b === undefined);
+    const max = Math.max(m.a ?? 0, m.b ?? 0) || 1;
+    const cell = (v, side) => v === null || v === undefined
+      ? `<div class="bar ${side}"><div class="gap">not available</div></div>`
+      : `<div class="bar ${side}"><div class="fill anim" style="--p:${(v/max*100).toFixed(2)};background:var(--${side==='l'?'a1':'a2'})"></div><div class="val">${side==='l' ? (m.aText ?? v) : (m.bText ?? v)}</div></div>`;
+    rows.insertAdjacentHTML('beforeend',
+      `<div class="row${missing ? ' nocmp' : ''}">${cell(m.a,'l')}<div class="label">${m.label}</div>${cell(m.b,'r')}</div>`);
+  });
+
+  // Staged entrance. Everything is paused; capture.js seeks it frame by frame.
+  const A = (el, name, dur, delay) => el.style.animation = `${name} ${dur}ms cubic-bezier(.22,1,.36,1) ${delay}ms both paused`;
+  A(document.querySelector('.head'), 'riseIn', 700, 0);
+  document.querySelectorAll('.swatch').forEach((el,i) => A(el,'growX',450,420+i*90));
+  document.querySelectorAll('.p .pn, .p .pm').forEach((el,i) => A(el,'riseIn',560,470+Math.floor(i/2)*90));
+  A(document.getElementById('score'), 'fadeIn', 600, 760);
+  document.querySelectorAll('.row').forEach((row,i) => {
+    row.querySelectorAll('.bar').forEach(b => A(b,'fadeIn',300,900+i*130));
+    row.querySelector('.label') && A(row.querySelector('.label'),'fadeIn',300,900+i*130);
+    row.querySelectorAll('.fill').forEach(f => A(f,'growX',800,980+i*130));
+    row.querySelectorAll('.val').forEach(v => A(v,'fadeIn',380,1820+i*130));
+  });
+  A(document.querySelector('footer'), 'fadeIn', 500, 1900 + d.metrics.length*130 + 400);
+};
+</script></body></html>

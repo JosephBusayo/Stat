@@ -213,6 +213,41 @@ brief says to avoid.
 - Every graphic carries a competition label and season; mixed-competition totals are never
   shown without breaking them out.
 
+### UPDATE (2 Dec, after testing with a live token)
+
+A football-data.org token is now configured and I queried the API directly. The free tier
+**cannot support this project**, and the evidence is unambiguous:
+
+| Probe | Result |
+|---|---|
+| `GET /competitions/PL/scorers` (current season) | Works — but returns `goals` only. `assists: null`, `penalties: null`, `position: null` |
+| `GET /competitions/PL/scorers?season=2021` | **403** — "restricted and apparently not within your permissions" |
+| `GET /persons/38101` | Name, DOB, nationality, shirt number, `position: "Offence"` — not a real position |
+| `GET /matches/{id}` | **No lineups, no minutes, no events, no team statistics** — the keys simply are not there |
+| `GET /persons/{id}/matches` | Aggregations are "only available for paid subscriptions" |
+
+So the free tier gives: **current season only, goals only, no assists, no minutes, no
+positions, no history.** You cannot identify a best season with it, because there is no
+history. You cannot compute a per-90 of anything, because there are no minutes. You cannot
+filter by position, because positions are "Offence"/"Midfield" buckets.
+
+This also matches what the vendor comparisons say: football-data.org's player-level data sits
+behind a **paid add-on**, with tiers reported at roughly €29/mo and €69/mo.
+
+**This supersedes the plan to build on football-data.org's free tier.** Three real options:
+
+1. **API-Football (api-sports.io)** — free key, 100 requests/day. Its `players/statistics`
+   endpoint is built for exactly this: per player, per season, per competition, with minutes,
+   position, shots, passes, key passes, tackles, duels and a rating. 100/day is plenty to
+   verify coverage and build the pipeline against a cache; production needs a paid tier
+   (reported around $19–19€/mo entry). **This is my recommendation.**
+2. **football-data.org paid add-on** — keeps the token we already have, but it is the more
+   expensive route for less player detail.
+3. **Scrape FBref** — what you suggested as the fallback. I'd advise against it: it 403s from
+   this environment, its data is Opta's under licence to FBref for display, and secondary
+   readings of its terms restrict bulk collection, commercial reuse and AI use. For a channel
+   you intend to publish, that is an avoidable risk.
+
 ### What I need from you
 
 Pick a data provider and I'll request the key through the secure credential form (never pasted
@@ -451,12 +486,13 @@ environment and legally awkward anyway, so neither is in the plan.
 
 ## 13. Decisions I need from you
 
-1. **Data provider** — shall I request a free API-Football key through the secure form and run
-   the Phase 0 coverage evaluation?
-2. **Cup rule** — agree that domestic cups are achievement context, not per-90 statistical input?
+1. **Data provider** — football-data.org's free tier is proven unusable (see the update in §4).
+   Sign up for a free API-Football key at https://www.api-football.com and I'll request it
+   through the secure form, then run the Phase 0 coverage check against your 8 competitions.
+2. ~~**Cup rule**~~ — settled: cups are achievement context only.
 3. **Visual direction** — does `docs/proof-landscape.png` look right, or should it go softer /
    bolder / warmer?
-4. **Voice** — which of the three samples?
+4. ~~**Voice**~~ — settled: `af_heart`.
 5. **Reference videos** — Gemini key, attach your computer, or you summarise them?
 6. **Monetisation** — commercial from the start, or non-commercial pilot?
 

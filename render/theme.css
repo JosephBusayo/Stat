@@ -1,0 +1,41 @@
+/* Visual identity — see docs/research-report.md §6 */
+:root{
+  --chalk:#EDF1EC; --paper:#FAFBF9; --ink:#15201C; --muted:#6E7D75; --line:#DCE3DD;
+  --a1:#2F6F5E;   /* subject */
+  --a2:#C2673F;   /* comparison */
+  --gold:#D9A520; /* trophies, awards */
+  --pad:72px; --fs-h1:76px; --fs-name:42px; --fs-val:30px; --fs-label:19px;
+  --barh:52px; --labelw:230px; --rowgap:26px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;overflow:hidden}
+body{
+  font-family:'Inter','Inter Display',sans-serif;color:var(--ink);
+  font-feature-settings:"tnum" 1;
+  background:
+    repeating-linear-gradient(0deg, rgba(47,111,94,.035) 0 56px, rgba(47,111,94,0) 56px 112px),
+    var(--chalk);
+}
+/* Portrait is not a squeezed landscape: it gets its own type scale and bar
+   height so the comparison fills the frame at phone viewing distance. */
+body.portrait{--pad:64px;--fs-h1:78px;--fs-name:50px;--fs-val:42px;--fs-label:26px;
+              --labelw:0;--rowgap:30px;--barh:92px}
+.stage{width:100%;height:100%;padding:var(--pad);display:flex;flex-direction:column;gap:36px}
+.eyebrow{font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+h1{font-family:'Inter Display',Inter,sans-serif;font-size:var(--fs-h1);line-height:.98;letter-spacing:-.025em;font-weight:800}
+h1 em{font-style:normal;color:var(--a1)}
+footer{margin-top:auto;font-size:17px;color:var(--muted);display:flex;justify-content:space-between;
+       border-top:1px solid var(--line);padding-top:16px}
+/* animation primitives — every animated element carries .anim so the renderer can seek it */
+.anim{animation-fill-mode:both;animation-timing-function:cubic-bezier(.22,1,.36,1);animation-play-state:paused}
+@keyframes riseIn{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes growX{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes wipeUp{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+
+/* Portrait: the comparison block is centred as one group instead of
+   stretching, which left a dead band between the names and the first bar. */
+body.portrait .stage{gap:44px}
+body.portrait .eyebrow{font-size:24px}
+body.portrait .p .pm{font-size:25px}
+body.portrait footer{font-size:21px}

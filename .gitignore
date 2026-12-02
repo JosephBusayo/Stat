@@ -3,3 +3,6 @@ frames/
 *.wav
 _land.html
 _port.html
+build/*/
+build/*.wav
+package-lock.json

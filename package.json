@@ -1,0 +1,26 @@
+{
+  "name": "stat",
+  "version": "1.0.0",
+  "description": "A repeatable pipeline for producing original, data-driven football player-comparison videos (6–7 min landscape for YouTube, adapted vertical cuts for TikTok and Shorts).",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JosephBusayo/Stat.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JosephBusayo/Stat/issues"
+  },
+  "homepage": "https://github.com/JosephBusayo/Stat#readme",
+  "dependencies": {
+    "d3": "^7.9.2"
+  }
+}
