@@ -83,6 +83,40 @@ const commands = {
     }
   },
 
+  /** Pull top-players for every competition-season in a range, stopping
+   *  cleanly before the daily limit. Re-run after the reset to continue —
+   *  everything already fetched is cached. */
+  sweep: ([from = "2015", to = "2026"]) => {
+    const lo = Number(from), hi = Number(to);
+    let fetched = 0, cached = 0, stopped = null;
+    const got = [];
+    outer:
+    for (const [comp, t] of Object.entries(api.COMPETITIONS)) {
+      let list;
+      try { list = api.seasons(t).data.seasons ?? []; }
+      catch (e) { stopped = e.message; break; }
+      for (const s of list) {
+        const m = /^(\d{2})\/(\d{2})$/.exec(s.year ?? "");
+        if (!m) continue;
+        const start = 2000 + Number(m[1]);
+        if (start < lo || start > hi) continue;
+        try {
+          const rec = api.topPlayers(t, s.id);
+          rec.cached ? cached++ : fetched++;
+          const pool = poolFromTopPlayers(rec, {
+            competition: comp, competition_id: t, season: s.year, season_id: s.id });
+          const detailed = pool.some((p) => p.ranked_in.keyPasses !== undefined);
+          got.push({ comp, season: s.year, players: pool.length, detailed });
+        } catch (e) { stopped = e.message; break outer; }
+      }
+    }
+    for (const g of got)
+      console.log(`${g.comp.padEnd(24)}${g.season}  ${String(g.players).padStart(4)} players  ${g.detailed ? "detailed" : "basic only"}`);
+    console.log(`\n${got.length} competition-seasons (${cached} cached, ${fetched} fetched)`);
+    console.log("quota:", JSON.stringify(api.quota()));
+    if (stopped) console.log(`\nstopped early: ${stopped}\nRe-run after the reset; cached work is kept.`);
+  },
+
   /** Work a plan file of {player_id, player, competition, season} through the
    *  API, stopping cleanly before the daily limit is spent. Re-run after the
    *  reset and it picks up where it left off, because everything is cached. */
