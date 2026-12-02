@@ -11,3 +11,4 @@ video/node_modules/
 video/out/
 video/public/audio/
 video/public/*.jpg
+video/public/music/

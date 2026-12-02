@@ -6,7 +6,7 @@ that a vendor page claims it.
 | # | Option | Link | Result |
 |---|---|---|---|
 | 1 | **Pre-scraped FBref season stats** | [JaseZiv/worldfootballR_data](https://github.com/JaseZiv/worldfootballR_data) | ✅ **Works now, free, no key** |
-| 2 | **SportsAPIPro** | [sportsapipro.com](https://sportsapipro.com/football-stats-api) | ⬜ Untested — needs a free key |
+| 2 | **SportsAPIPro** | [sportsapipro.com](https://sportsapipro.com/football-stats-api) | ✅ **Tested with a key — this is the source** |
 | 3 | **soccerdata** (Python) | [probberechts/soccerdata](https://github.com/probberechts/soccerdata) | ⚠️ Installs, but cannot reach its sources from here |
 | 4 | **StatsBomb open data** | [statsbomb/open-data](https://github.com/statsbomb/open-data) | ❌ Reachable but wrong seasons, and non-commercial |
 | 5 | **API-Football** | [api-football.com](https://www.api-football.com/) | ❌ Sign-in fails; free tier is recent seasons only |
@@ -36,7 +36,33 @@ leagues only: no cups, no UCL/UEL, no Scotland.
 file. Same terms question as scraping FBref directly; someone else just did the
 scraping. For a monetised channel that is a knowing risk, not a loophole.
 
-## 2. SportsAPIPro — the best untested option
+## 2. SportsAPIPro — tested, and now the source
+
+A key was supplied and it works. Verified by querying it:
+
+- **Archive depth**, seasons available per competition:
+  Premier League 35 (back to 1992/93) · La Liga 58 (1969/70) · Serie A 62 (1965/66) ·
+  Bundesliga 57 (1970/71) · Ligue 1 57 (1970/71) · Champions League 35 (1992/93).
+  Current 2026/27 seasons are present too, so it covers both history and live.
+- **De Bruyne, Premier League 2019/20** returned in full: 13 goals, 20 assists,
+  2,798 minutes, 137 key passes, 33 big chances created, 99 shots, 45 tackles,
+  1,907 passes at 81.5%, plus duels, crosses, long balls and shot locations.
+  The goals and assists match the figures already verified against the Premier
+  League and Manchester City, which is a good sign for the rest.
+- **Rate limit: 100 requests/day** (`X-Ratelimit-Limit: 100`, resets midnight UTC).
+  Workable with a cache, which is the architecture anyway; a paid tier lifts it.
+
+**Provider note.** Its `keyPasses` for that season is **137**, where Opta via the
+Premier League says **136 chances created**. Same concept, different provider,
+one-event difference. The rule stands: one provider per comparison. All head-to-head
+figures come from SportsAPIPro so they are like-for-like; the career headline numbers
+(422 appearances, 108 goals, 119 assists, 830 chances) stay with their official
+sources and are labelled as such.
+
+It also settles one open item from the fact-check: **"33 big chances created" in
+2019/20, which the reference script claimed and I could not verify, is correct.**
+
+### Previously, before the key arrived
 
 Its own page advertises a free key, player season and per-match statistics, xG, and
 "20–60 seasons" of archive for top-flight leagues, with documented endpoints:
