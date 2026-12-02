@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { theme } from "../theme";
 import { Frame } from "../components/Layers";
 import { Counter, Entrance, PlayerCard, SceneExit, WordReveal } from "../components/Motion";
@@ -9,6 +9,7 @@ import T from "../timings.json";
 
 type P = { portrait?: boolean };
 const KDB = { src: "de-bruyne.jpg", credit: "joshjdss / CC BY 2.0", focus: "56% 10%" };
+const KDB_2016 = { src: "de-bruyne-city-2016-crop.jpg", credit: "dom fellowes / CC BY 2.0", focus: "50% 16%" };
 
 const Eyebrow: React.FC<{ children: React.ReactNode; delay?: number; portrait?: boolean }> =
 ({ children, delay = 0, portrait }) => (
@@ -63,8 +64,8 @@ export const S02Legacy: React.FC<P> = ({ portrait }) => (
     <AbsoluteFill style={{ display: "flex", flexDirection: portrait ? "column" : "row",
       alignItems: "center", justifyContent: "center", gap: portrait ? 56 : 80,
       padding: portrait ? "96px 76px 190px" : "96px" }}>
-      <PlayerCard {...KDB} delay={0} zoomTo={1.05}
-        style={{ flex: "none", width: portrait ? "58%" : 380, aspectRatio: "4 / 5" }}/>
+      <PlayerCard {...KDB_2016} delay={0} zoomTo={1.06}
+        style={{ flex: "none", width: portrait ? "60%" : 430, aspectRatio: "4 / 5" }}/>
       <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: portrait ? 40 : 46 }}>
         <Eyebrow delay={6} portrait={portrait}>Manchester City · 2015 – 2025</Eyebrow>
         <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",
@@ -92,7 +93,7 @@ export const S03Trophies: React.FC<P> = ({ portrait }) => {
       <Stage portrait={portrait}>
         <Eyebrow delay={0} portrait={portrait}>What he won at Manchester City</Eyebrow>
         <div style={{ display: "flex", alignItems: "center",
-          gap: portrait ? 40 : 70, flexWrap: "wrap" }}>
+          gap: portrait ? 40 : 70, flexWrap: "wrap", marginTop: portrait ? 10 : 24 }}>
           <div style={{ display: "flex", gap: portrait ? 6 : 14, flexWrap: "nowrap" }}>
             {Array.from({ length: 6 }).map((_, i) =>
               <Trophy key={i} delay={14 + i * 7} size={portrait ? 86 : 110}/>)}
@@ -145,6 +146,15 @@ export const S05Chances: React.FC<P> = ({ portrait }) => {
   return (
     <Frame><SceneExit>
       <AbsoluteFill>
+        <AbsoluteFill style={{ opacity: 0.22 }}>
+          <Img src={staticFile("de-bruyne-freekick-2017.jpg")}
+            style={{ width: "100%", height: "100%", objectFit: "cover",
+              objectPosition: "58% 46%",
+              transform: `scale(${1 + frame * 0.00022})`,
+              filter: "grayscale(1) contrast(0.9) brightness(1.18)",
+              mixBlendMode: "luminosity" }}/>
+        </AbsoluteFill>
+        <AbsoluteFill style={{ background: "linear-gradient(90deg, rgba(237,241,236,.97) 32%, rgba(237,241,236,.55) 62%, rgba(237,241,236,.3))" }}/>
         <svg width="100%" height="100%" viewBox="0 0 1000 560" preserveAspectRatio="none"
           style={{ position: "absolute", inset: 0 }}>
           {Array.from({ length: lines }).map((_, i) => {
@@ -169,7 +179,8 @@ export const S05Chances: React.FC<P> = ({ portrait }) => {
           </div>
         </Entrance>
         </div>
-        <Foot left="Premier League · since Opta records began, 2003/04" delay={T["s05-chances"].only + 40} portrait={portrait}/>
+        <Foot left="Premier League · since Opta records began, 2003/04"
+          right="Photo: Brad Tutterow / CC BY 2.0" delay={T["s05-chances"].only + 40} portrait={portrait}/>
       </Stage>
     </SceneExit></Frame>
   );

@@ -9,9 +9,9 @@ import { S10Premise, S11Model } from "./scenes/Premise";
 const FPS = 30;
 /** Each scene runs for its narration plus a tail, so the last beat lands before the cut. */
 const TAIL: Record<string, number> = {
-  "s01-hook": 1.4, "s02-legacy": 2.4, "s03-trophy": 2.2, "s04-assists": 1.6,
-  "s05-chances": 1.4, "s06-season": 1.8, "s07-peak": 1.8, "s08-record": 2.6,
-  "s09-awards": 1.6, "s10-premise": 1.6, "s11-model": 2.2,
+  "s01-hook": 0.5, "s02-legacy": 0.7, "s03-trophy": 0.7, "s04-assists": 0.6,
+  "s05-chances": 0.6, "s06-season": 0.5, "s07-peak": 0.8, "s08-record": 1.1,
+  "s09-awards": 0.6, "s10-premise": 0.6, "s11-model": 0.9,
 };
 
 /** SFX cues, in frames from the start of their scene. A hit lands 2-3 frames
@@ -73,6 +73,8 @@ const Episode: React.FC<{ portrait?: boolean }> = ({ portrait = false }) => {
   let at = 0;
   return (
     <AbsoluteFill>
+      {/* A very quiet bed so the gaps between lines are not dead silence. */}
+      <Audio src={staticFile("amb/room.wav")} volume={0.34} />
       {SCENES.map(({ id, Comp }) => {
         const frames = framesFor(id);
         const from = at; at += frames;

@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { theme } from "../theme";
 import { Frame } from "../components/Layers";
-import { Entrance, SceneExit, WordReveal } from "../components/Motion";
+import { Entrance, PlayerCard, SceneExit, WordReveal } from "../components/Motion";
 import { Ball, BigCup, Medal, PassArc, RoleMark, SeasonGrid, Shirt, Trophy, Weights } from "../components/Glyphs";
 import { RecordBars, StatTile } from "../components/Stat";
 import T from "../timings.json";
@@ -113,25 +113,33 @@ export const S08Record: React.FC<P> = ({ portrait }) => (
 /* 09 — the season's silverware and awards. */
 export const S09Awards: React.FC<P> = ({ portrait }) => (
   <Frame><SceneExit>
-    <Stage portrait={portrait}>
+    <AbsoluteFill style={{ display: "flex", flexDirection: portrait ? "column" : "row",
+      alignItems: "center", justifyContent: "center", gap: portrait ? 44 : 80,
+      padding: portrait ? "96px 76px 190px" : "96px" }}>
+    <div style={{ flex: 1, display: "flex", flexDirection: "column",
+      gap: portrait ? 40 : 46, minWidth: 0 }}>
       <Eyebrow delay={0} portrait={portrait}>2019/20</Eyebrow>
-      <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",
-        gap: portrait ? 44 : 84 }}>
+      <div style={{ display: "flex", flexDirection: portrait ? "column" : "column",
+        gap: portrait ? 34 : 40 }}>
         {[
-          { g: <Trophy delay={T["s09-awards"].cup} size={portrait ? 108 : 118}/>, t: "League Cup", d: T["s09-awards"].cup + 8 },
-          { g: <Medal delay={T["s09-awards"].pots} size={portrait ? 108 : 118}/>, t: "Player of the Season", d: T["s09-awards"].pots + 8 },
-          { g: <Medal delay={T["s09-awards"].ppoty} size={portrait ? 108 : 118} color={theme.colors.primary}/>,
+          { g: <Trophy delay={T["s09-awards"].cup} size={portrait ? 92 : 92}/>, t: "League Cup", d: T["s09-awards"].cup + 8 },
+          { g: <Medal delay={T["s09-awards"].pots} size={portrait ? 92 : 92}/>, t: "Player of the Season", d: T["s09-awards"].pots + 8 },
+          { g: <Medal delay={T["s09-awards"].ppoty} size={portrait ? 92 : 92} color={theme.colors.primary}/>,
             t: "Players' Player of the Year", d: T["s09-awards"].ppoty + 8 },
         ].map((x, i) => (
-          <div key={i} style={{ display: "flex", flexDirection: "column", gap: 16 }}>
-            {x.g}
+          <div key={i} style={{ display: "flex", alignItems: "center", gap: 24 }}>
+            <div style={{ flex: "none" }}>{x.g}</div>
             <Entrance delay={x.d} y={14}>
-              <div style={{ fontFamily: theme.fonts.display, fontSize: portrait ? 36 : 32,
-                fontWeight: 700, letterSpacing: "-.02em", maxWidth: "9em", lineHeight: 1.1 }}>{x.t}</div>
+              <div style={{ fontFamily: theme.fonts.display, fontSize: portrait ? 40 : 38,
+                fontWeight: 700, letterSpacing: "-.02em", lineHeight: 1.1 }}>{x.t}</div>
             </Entrance>
           </div>
         ))}
       </div>
-    </Stage>
+    </div>
+    <PlayerCard src="de-bruyne-city-2017-crop.jpg" credit="Brad Tutterow / CC BY 2.0"
+      focus="50% 18%" delay={10} zoomTo={1.08}
+      style={{ flex: "none", width: portrait ? "68%" : 460, aspectRatio: "4 / 5" }}/>
+    </AbsoluteFill>
   </SceneExit></Frame>
 );
