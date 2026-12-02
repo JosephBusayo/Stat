@@ -92,17 +92,52 @@ export const KenBurns: React.FC<{
   );
 };
 
-/** Duotone portrait card with a masked reveal and idle breathing. */
+/** Duotone portrait card with a masked reveal and idle breathing.
+ *
+ *  With no `src` it falls back to a monogram tile. That is not a placeholder —
+ *  it is the deliberate treatment for players who have no freely licensed
+ *  photograph. Using a share-alike image on a monetised channel raises an
+ *  unresolved question about the whole video's licence, and a tile that looks
+ *  designed is better than one that looks missing. */
 export const PlayerCard: React.FC<{
-  src: string; credit: string; focus?: string; delay?: number;
-  zoomTo?: number; style?: React.CSSProperties;
-}> = ({ src, credit, focus, delay = 0, zoomTo, style }) => {
+  src?: string; credit: string; focus?: string; delay?: number;
+  zoomTo?: number; monogram?: string; subtitle?: string; style?: React.CSSProperties;
+}> = ({ src, credit, focus, delay = 0, zoomTo, monogram, subtitle, style }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const p = spring({ frame: frame - delay, fps, config: theme.spring.smooth });
   const reveal = interpolate(p, [0, 1], [100, 0]);
   const breathe = 1 + Math.sin(frame / 26) * 0.006;   // idle motion, >2s on screen
   const float = Math.sin(frame / 34) * 3;
+
+  if (!src) {
+    return (
+      <div style={{
+        position: "relative", borderRadius: 5, overflow: "hidden",
+        background: theme.colors.primary,
+        clipPath: `inset(${reveal}% 0 0 0)`,
+        transform: `scale(${breathe}) translateY(${float}px)`,
+        boxShadow: "0 30px 70px -18px rgba(21,32,29,.26)",
+        display: "flex", flexDirection: "column",
+        alignItems: "center", justifyContent: "center", gap: 14,
+        ...style,
+      }}>
+        <div style={{
+          position: "absolute", inset: 0, opacity: 0.16,
+          background: "repeating-linear-gradient(135deg, rgba(250,251,249,.5) 0 2px, transparent 2px 16px)",
+        }}/>
+        <div style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+          fontSize: 140, letterSpacing: "-.04em", lineHeight: 1,
+          color: "rgba(250,251,249,.92)" }}>{monogram ?? "—"}</div>
+        {subtitle && <div style={{ fontSize: 20, letterSpacing: ".12em",
+          textTransform: "uppercase", color: "rgba(250,251,249,.72)", fontWeight: 600,
+          textAlign: "center", padding: "0 24px" }}>{subtitle}</div>}
+        <div style={{ position: "absolute", left: 0, right: 0, bottom: 0, padding: "14px 18px",
+          fontSize: 14, color: "rgba(250,251,249,.6)", textAlign: "center" }}>{credit}</div>
+      </div>
+    );
+  }
+
   return (
     <div style={{
       position: "relative", borderRadius: 5, overflow: "hidden",

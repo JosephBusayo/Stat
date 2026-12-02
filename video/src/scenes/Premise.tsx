@@ -54,7 +54,7 @@ export const S10Premise: React.FC<P> = ({ portrait }) => {
   };
 
   return (
-    <Frame><SceneExit>
+    <Frame portrait={portrait}><SceneExit>
       <Stage portrait={portrait}>
         <Eyebrow delay={0} portrait={portrait}>Two ways to answer it · every season since 1990</Eyebrow>
         {/* the split */}
@@ -90,7 +90,7 @@ export const S11Model: React.FC<P> = ({ portrait }) => {
   ];
 
   return (
-    <Frame><SceneExit>
+    <Frame portrait={portrait}><SceneExit>
       <Stage portrait={portrait}>
         <Eyebrow delay={0} portrait={portrait}>Three rules, before a single name</Eyebrow>
         <div style={{ position: "relative", height: portrait ? 560 : 440 }}>

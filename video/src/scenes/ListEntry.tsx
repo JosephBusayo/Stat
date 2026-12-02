@@ -10,7 +10,7 @@ export type Metric = { label: string; them: number; kdb: number; at: number; uni
 export type ListEntryData = {
   rank: number;
   name: string; club: string; season: string;
-  image: string; credit: string; focus?: string;
+  image?: string; credit: string; focus?: string; monogram?: string; subtitle?: string;
   metrics: Metric[];                 // revealed one at a time, as each is spoken
   axes: Axis[]; axesAt: number;
   verdictAt: number;                 // when the one-line "where it breaks" lands
@@ -53,12 +53,13 @@ export const ListEntry: React.FC<{ d: ListEntryData; portrait?: boolean }> =
   };
 
   return (
-    <Frame><SceneExit>
+    <Frame portrait={portrait}><SceneExit>
       <AbsoluteFill style={{ display: "flex", flexDirection: portrait ? "column" : "row",
         alignItems: "center", gap: portrait ? 38 : 64,
         padding: portrait ? "96px 76px 190px" : "88px 96px" }}>
 
-        <PlayerCard src={d.image} credit={d.credit} focus={d.focus} delay={0} zoomTo={1.07}
+        <PlayerCard src={d.image} credit={d.credit} focus={d.focus} monogram={d.monogram}
+          subtitle={d.subtitle} delay={0} zoomTo={1.07}
           style={{ flex: "none", width: portrait ? "56%" : 400, aspectRatio: "4 / 5" }}/>
 
         <div style={{ flex: 1, display: "flex", flexDirection: "column",

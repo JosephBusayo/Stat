@@ -34,7 +34,7 @@ export const S06Season: React.FC<P> = ({ portrait }) => {
     extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const ignite = spring({ frame: frame - T["s06-season"].ignite, fps, config: theme.spring.bouncy });
   return (
-    <Frame><SceneExit>
+    <Frame portrait={portrait}><SceneExit>
       <Stage portrait={portrait}>
         <Eyebrow delay={0} portrait={portrait}>Goal involvements by season</Eyebrow>
         <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "center",
@@ -70,7 +70,7 @@ export const S06Season: React.FC<P> = ({ portrait }) => {
 
 /* 07 — the hero stat scene. Three enormous numbers, nothing else. */
 export const S07Peak: React.FC<P> = ({ portrait }) => (
-  <Frame><SceneExit>
+  <Frame portrait={portrait}><SceneExit>
     <Stage portrait={portrait}>
       <Eyebrow delay={0} portrait={portrait}>Premier League · 2019/20</Eyebrow>
       <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",
@@ -96,7 +96,7 @@ export const S07Peak: React.FC<P> = ({ portrait }) => (
 
 /* 08 — the record stands, then breaks. */
 export const S08Record: React.FC<P> = ({ portrait }) => (
-  <Frame><SceneExit>
+  <Frame portrait={portrait}><SceneExit>
     <Stage portrait={portrait}>
       <Eyebrow delay={0} portrait={portrait}>Most assists in one Premier League season</Eyebrow>
       <div style={{ marginTop: portrait ? 40 : 56 }}>
@@ -112,7 +112,7 @@ export const S08Record: React.FC<P> = ({ portrait }) => (
 
 /* 09 — the season's silverware and awards. */
 export const S09Awards: React.FC<P> = ({ portrait }) => (
-  <Frame><SceneExit>
+  <Frame portrait={portrait}><SceneExit>
     <AbsoluteFill style={{ display: "flex", flexDirection: portrait ? "column" : "row",
       alignItems: "center", justifyContent: "center", gap: portrait ? 44 : 80,
       padding: portrait ? "96px 76px 190px" : "96px" }}>
@@ -147,7 +147,7 @@ export const S09Awards: React.FC<P> = ({ portrait }) => (
 /* 07b — the numbers behind the goals and assists. Same hero-stat treatment,
    three figures the narration explains in plain words. */
 export const S07bCreation: React.FC<P> = ({ portrait }) => (
-  <Frame><SceneExit>
+  <Frame portrait={portrait}><SceneExit>
     <Stage portrait={portrait}>
       <Eyebrow delay={0} portrait={portrait}>Creation · Premier League 2019/20</Eyebrow>
       <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",

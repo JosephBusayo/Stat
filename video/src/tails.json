@@ -10,5 +10,14 @@
   "s09-awards": 0.6,
   "s10-premise": 0.6,
   "s11-model": 0.9,
-  "s07b-creation": 0.8
+  "s07b-creation": 0.8,
+  "s20-list-intro": 0.7,
+  "s21-five": 0.7,
+  "s22-four": 0.7,
+  "s23-three": 0.7,
+  "s24-two": 0.7,
+  "s25-one": 1.2,
+  "s27-caveat": 0.7,
+  "s28-twist": 1.0,
+  "s29-close": 1.6
 }

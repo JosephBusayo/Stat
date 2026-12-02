@@ -49,7 +49,40 @@ export const Vignette: React.FC = () => (
     "radial-gradient(ellipse at center, transparent 58%, rgba(21,32,29,0.14) 100%)" }}/>
 );
 
-export const Frame: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+/** Channel watermark.
+ *
+ *  Placed inset from the edges rather than tucked into a corner. A corner mark
+ *  is removed by a few per cent of crop; this one sits far enough in that
+ *  cropping it away also takes visible content with it. Low opacity and a
+ *  position clear of the content column keep it off the viewer's reading path.
+ *  It breathes very slightly so a single frame-grab does not reproduce it
+ *  cleanly across the whole video. */
+export const Watermark: React.FC<{ portrait?: boolean }> = ({ portrait }) => {
+  const f = useCurrentFrame();
+  const drift = Math.sin(f / 90) * 0.6;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <div style={{
+        position: "absolute",
+        left: portrait ? "7%" : "5.5%",
+        bottom: portrait ? "9%" : "7.5%",
+        transform: `translateY(${drift}px)`,
+        display: "flex", alignItems: "center", gap: portrait ? 9 : 8,
+        opacity: 0.26,
+      }}>
+        <div style={{ width: portrait ? 4 : 3, height: portrait ? 22 : 19,
+          background: theme.colors.primary, borderRadius: 2 }}/>
+        <div style={{
+          fontFamily: theme.fonts.display, fontWeight: 800,
+          fontSize: portrait ? 19 : 17, letterSpacing: ".16em",
+          textTransform: "uppercase", color: theme.colors.text,
+        }}>Like for Like</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+export const Frame: React.FC<{ children: React.ReactNode; portrait?: boolean }> = ({ children, portrait }) => (
   <AbsoluteFill style={{ fontFamily: theme.fonts.body, color: theme.colors.text,
     fontFeatureSettings: '"tnum" 1' }}>
     <BgMesh />
@@ -57,5 +90,6 @@ export const Frame: React.FC<{ children: React.ReactNode }> = ({ children }) => 
     <Grade />
     <Grain />
     <Vignette />
+    <Watermark portrait={portrait} />
   </AbsoluteFill>
 );

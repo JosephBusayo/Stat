@@ -58,5 +58,50 @@
     "id": "s11-model",
     "vo": "Three rules before a single name. One. We compare what a player actually does, not where he lines up. And when the position is different, we'll say so. Two. Everyone is judged against their own league, in their own season. Three. Output is weighted for the job, because creating from deep is not the same as arriving in the box.",
     "sub": "Three rules before a single name. One. We compare what a player actually does, not where he lines up — and when the position is different, we'll say so. Two. Everyone is judged against their own league, in their own season. Three. Output is weighted for the job, because creating from deep is not the same as arriving in the box."
+  },
+  {
+    "id": "s20-list-intro",
+    "vo": "So. The five seasons that come closest to his. Ranked on raw totals — assists, big chances created, key passes — because twenty assists is twenty assists, whatever shirt you are wearing.",
+    "sub": "So. The five seasons that come closest to his. Ranked on raw totals — assists, big chances created, key passes — because 20 assists is 20 assists, whatever shirt you are wearing."
+  },
+  {
+    "id": "s21-five",
+    "vo": "Number five. Thomas Müller, Bayern Munich, the very same season. Twenty one assists, thirty one big chances. The output matches. The job does not. Müller created from the edge of the box, playing off Lewandowski. Eighty five key passes, to De Bruyne's hundred and thirty seven.",
+    "sub": "Number five. Thomas Müller, Bayern Munich, the very same season. 21 assists, 31 big chances. The output matches. The job does not. Müller created from the edge of the box, playing off Lewandowski. 85 key passes, to De Bruyne's 137."
+  },
+  {
+    "id": "s22-four",
+    "vo": "Number four, and the strangest name on this list. Federico Dimarco is a left wing back. A defender. And last season he created thirty three big chances — exactly as many as De Bruyne. He does it overlapping from the touchline, not conducting from the middle. Same output. Completely different job.",
+    "sub": "Number four, and the strangest name on this list. Federico Dimarco is a left wing-back. A defender. And last season he created 33 big chances — exactly as many as De Bruyne. He does it overlapping from the touchline, not conducting from the middle. Same output. Completely different job."
+  },
+  {
+    "id": "s23-three",
+    "vo": "Number three. Ángel Di María, for Paris, in twenty fifteen. Eighteen assists, thirty one big chances, a hundred and four key passes. A winger drifting inside rather than a midfielder running the game — and he did it for a team winning their league at a canter.",
+    "sub": "Number three. Ángel Di María, for Paris, in 2015/16. 18 assists, 31 big chances, 104 key passes. A winger drifting inside rather than a midfielder running the game — and he did it for a team winning their league at a canter."
+  },
+  {
+    "id": "s24-two",
+    "vo": "Number two. Mesut Özil, Arsenal, twenty fifteen. A hundred and forty seven key passes — ten more than De Bruyne managed. Nineteen assists. A pure number ten, and the closest thing here to a like for like role. Where it breaks is goals. Özil scored six. De Bruyne scored thirteen.",
+    "sub": "Number two. Mesut Özil, Arsenal, 2015/16. 147 key passes — 10 more than De Bruyne managed. 19 assists. A pure number ten, and the closest thing here to a like-for-like role. Where it breaks is goals. Özil scored 6. De Bruyne scored 13."
+  },
+  {
+    "id": "s25-one",
+    "vo": "And number one. Bruno Fernandes, Manchester United, last season. Thirty three big chances. A hundred and thirty seven key passes. Thirty five appearances. Every one of those numbers is identical to De Bruyne's. Twenty one assists, to twenty. The man who finally broke the record did not just pass it. He produced the same season.",
+    "sub": "And number one. Bruno Fernandes, Manchester United, last season. 33 big chances. 137 key passes. 35 appearances. Every one of those numbers is identical to De Bruyne's. 21 assists, to 20. The man who finally broke the record did not just pass it. He produced the same season."
+  },
+  {
+    "id": "s27-caveat",
+    "vo": "One honest caveat. Before twenty fifteen, nobody was counting key passes or big chances. So for the older seasons we only have goals and assists, and we have ranked them separately rather than pretend otherwise. And numbers can tell you who created as many chances. They cannot tell you how many of those passes nobody else on the pitch could see.",
+    "sub": "One honest caveat. Before 2015, nobody was counting key passes or big chances. So for the older seasons we only have goals and assists, and we have ranked them separately rather than pretend otherwise. And numbers can tell you who created as many chances. They cannot tell you how many of those passes nobody else on the pitch could see."
+  },
+  {
+    "id": "s28-twist",
+    "vo": "And here is the part the raw numbers hide. Fernandes got his twenty one assists in a season where the rest of the league's best were managing seven. De Bruyne's twenty came when they were managing ten. Identical output — but measured against his own peers, Fernandes stood further clear than De Bruyne ever did.",
+    "sub": "And here is the part the raw numbers hide. Fernandes got his 21 assists in a season where the rest of the league's best were managing 7. De Bruyne's 20 came when they were managing 10. Identical output — but measured against his own peers, Fernandes stood further clear than De Bruyne ever did."
+  },
+  {
+    "id": "s29-close",
+    "vo": "So is anyone actually Kevin De Bruyne? No. But one man produced the same season, in a different shirt, six years later. Tell me who you would have picked.",
+    "sub": "So is anyone actually Kevin De Bruyne? No. But one man produced the same season, in a different shirt, six years later. Tell me who you would have picked."
   }
 ]

@@ -42,7 +42,7 @@ const Stage: React.FC<{ children: React.ReactNode; portrait?: boolean; center?: 
 
 /* 01 — the question, and nothing else. */
 export const S01Hook: React.FC<P> = ({ portrait }) => (
-  <Frame><SceneExit>
+  <Frame portrait={portrait}><SceneExit>
     <AbsoluteFill style={{ display: "flex", flexDirection: portrait ? "column" : "row",
       alignItems: "center", justifyContent: "center", gap: portrait ? 60 : 90,
       padding: portrait ? "96px 76px 190px" : "96px" }}>
@@ -60,7 +60,7 @@ export const S01Hook: React.FC<P> = ({ portrait }) => (
 
 /* 02 — three counters, one per phrase of the narration. */
 export const S02Legacy: React.FC<P> = ({ portrait }) => (
-  <Frame><SceneExit>
+  <Frame portrait={portrait}><SceneExit>
     <AbsoluteFill style={{ display: "flex", flexDirection: portrait ? "column" : "row",
       alignItems: "center", justifyContent: "center", gap: portrait ? 56 : 80,
       padding: portrait ? "96px 76px 190px" : "96px" }}>
@@ -89,7 +89,7 @@ export const S03Trophies: React.FC<P> = ({ portrait }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   return (
-    <Frame><SceneExit>
+    <Frame portrait={portrait}><SceneExit>
       <Stage portrait={portrait}>
         <Eyebrow delay={0} portrait={portrait}>What he won at Manchester City</Eyebrow>
         <div style={{ display: "flex", alignItems: "center",
@@ -124,7 +124,7 @@ export const S03Trophies: React.FC<P> = ({ portrait }) => {
 
 /* 04 — the all-time assist list. One hero bar. */
 export const S04Assists: React.FC<P> = ({ portrait }) => (
-  <Frame><SceneExit>
+  <Frame portrait={portrait}><SceneExit>
     <Stage portrait={portrait}>
       <Eyebrow delay={0} portrait={portrait}>Premier League · most assists, all time</Eyebrow>
       <RankedBars delay={T["s04-assists"].bars} portrait={portrait} perDelay={13} bars={[
@@ -144,7 +144,7 @@ export const S05Chances: React.FC<P> = ({ portrait }) => {
   const { fps } = useVideoConfig();
   const lines = 11;
   return (
-    <Frame><SceneExit>
+    <Frame portrait={portrait}><SceneExit>
       <AbsoluteFill>
         <AbsoluteFill style={{ opacity: 0.22 }}>
           <Img src={staticFile("de-bruyne-freekick-2017.jpg")}
