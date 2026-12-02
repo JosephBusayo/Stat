@@ -41,8 +41,19 @@ Legend: ✅ verified · ⚠️ sourced once, confirm before publish · 🔲 bloc
 > what kind of season it was: that record then stood for another six years ✅. Nobody beat it
 > until Bruno Fernandes, last season ✅.
 >
+> Look past the goals and assists and it gets stranger. Thirty-three times that season, he
+> created what the data calls a big chance ✅ — a clear sight of goal. He completed eighty-one
+> per cent of nearly nineteen hundred passes ✅. And a hundred and twenty-one of them were long
+> balls, at seventy-two per cent accuracy ✅.
+>
 > City won the League Cup that year ✅. De Bruyne was voted the Premier League's Player of the
 > Season ✅ — and the Player of the Year by the other players ✅.
+
+**On the creation beat.** "Big chance" and "key pass" are provider-defined terms, so the
+narration defines the first one in six words the moment it is used — *a clear sight of goal* —
+and never uses the second, because 137 key passes sits one event away from the 136 chances
+created already on screen and two near-identical numbers would only confuse. Source for this
+beat is SportsAPIPro, named in the footer.
 
 ### [THE PREMISE] — 1:20–1:45
 

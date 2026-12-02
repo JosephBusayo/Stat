@@ -50,9 +50,11 @@ last updated roughly two years ago and inflated), with Sportpremi at 667/162. Th
 June 2026**; I could not confirm it against a second. The script says "more than a hundred
 caps for Belgium", which every source supports, and the graphic shows no number.
 
-**5. "33 big chances" in 2019/20 — removed.** No source found. "Big chances" is also a
-provider-defined metric that means different things at different providers, so it would need
-a named source on screen even if verified.
+**5. ~~"33 big chances" in 2019/20 — removed.~~ RESTORED — the reference script was right.**
+Originally cut as unsourced. SportsAPIPro returns `bigChancesCreated: 33` for De Bruyne's
+2019/20 Premier League season, so it is now in the script and on screen, credited to that
+provider. It remains a provider-defined metric, which is why the narration defines it in plain
+words — "a clear sight of goal" — the moment it is used.
 
 **6. "16 goals and 22 assists in 48 games" across all competitions — removed from the
 spoken script.** The only source found is a user-edited fan wiki. Your Part 3 example uses
@@ -61,6 +63,30 @@ League line — **13 goals, 20 assists, 136 chances, 35 appearances** — which 
 Manchester City and the Premier League, is a cleaner claim, and keeps every number on screen
 from one competition. If you want the all-competitions totals back, they need a source such
 as the club's own season review or Opta, and I'll restore them.
+
+## Added from SportsAPIPro (verified against the live API, 2 Dec 2026)
+
+De Bruyne, Premier League 2019/20, endpoint
+`/v2/football/api/players/70996/tournament/17/season/23776/statistics`:
+
+| Figure | Value | On screen |
+|---|---|---|
+| Big chances created | **33** | yes |
+| Passes completed | **81.5%** of **1,907** | yes, as 81% |
+| Accurate long balls | **121** at **72.0%** | yes |
+| Minutes played | 2,798 | footer |
+| Appearances / starts | 35 / 32 | footer |
+| Key passes | 137 | **deliberately not used** — see below |
+| Goals / assists | 13 / 20 | already verified independently |
+
+The goals and assists match the Premier League and Manchester City figures exactly, which is
+the best available check on the rest of the line.
+
+**Why 137 key passes is not in the episode.** It is one event away from the 136 chances created
+already on screen from Opta via the Premier League. They are the same concept from two
+providers. Showing both would imply a distinction that does not exist; showing 137 in place of
+136 would break the like-for-like comparison with Fernandes, which uses the Premier League's
+own figures. So 136 stays, and the creation beat uses metrics that add something new instead.
 
 ## Provider discrepancies, stated plainly
 

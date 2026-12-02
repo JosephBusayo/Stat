@@ -4,7 +4,7 @@ import durations from "./durations.json";
 import tails from "./tails.json";
 import T from "./timings.json";
 import { S01Hook, S02Legacy, S03Trophies, S04Assists, S05Chances } from "./scenes/Opening";
-import { S06Season, S07Peak, S08Record, S09Awards } from "./scenes/Peak";
+import { S06Season, S07Peak, S07bCreation, S08Record, S09Awards } from "./scenes/Peak";
 import { S10Premise, S11Model } from "./scenes/Premise";
 import { S12ListProof } from "./scenes/ListProof";
 
@@ -34,6 +34,10 @@ const CUES: Record<string, { at: number; sfx: string; vol: number }[]> = {
                   { at: T["s07-peak"].g13, sfx: "pop", vol: 0.34 },
                   { at: T["s07-peak"].a20, sfx: "pop", vol: 0.4 },
                   { at: T["s07-peak"].c136, sfx: "pop", vol: 0.34 }],
+  "s07b-creation": [{ at: 0, sfx: "whoosh", vol: 0.3 },
+                  { at: T["s07b-creation"].big, sfx: "pop", vol: 0.4 },
+                  { at: T["s07b-creation"].pct, sfx: "pop", vol: 0.34 },
+                  { at: T["s07b-creation"].longb, sfx: "pop", vol: 0.34 }],
   "s08-record":  [{ at: 0, sfx: "whoosh", vol: 0.3 },
                   { at: T["s08-record"].line, sfx: "tick", vol: 0.5 },
                   { at: T["s08-record"].breaks, sfx: "thump", vol: 0.55 }],
@@ -58,6 +62,7 @@ const SCENES = [
   { id: "s05-chances", Comp: S05Chances },
   { id: "s06-season", Comp: S06Season },
   { id: "s07-peak", Comp: S07Peak },
+  { id: "s07b-creation", Comp: S07bCreation },
   { id: "s08-record", Comp: S08Record },
   { id: "s09-awards", Comp: S09Awards },
   { id: "s10-premise", Comp: S10Premise },

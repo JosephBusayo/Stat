@@ -143,3 +143,34 @@ export const S09Awards: React.FC<P> = ({ portrait }) => (
     </AbsoluteFill>
   </SceneExit></Frame>
 );
+
+/* 07b — the numbers behind the goals and assists. Same hero-stat treatment,
+   three figures the narration explains in plain words. */
+export const S07bCreation: React.FC<P> = ({ portrait }) => (
+  <Frame><SceneExit>
+    <Stage portrait={portrait}>
+      <Eyebrow delay={0} portrait={portrait}>Creation · Premier League 2019/20</Eyebrow>
+      <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",
+        gap: portrait ? 46 : 92, alignItems: portrait ? "flex-start" : "flex-end" }}>
+        <StatTile value={33} label="Big chances created" delay={T["s07b-creation"].big}
+          portrait={portrait} hero
+          glyph={<PassArc delay={T["s07b-creation"].big - 6} size={portrait ? 58 : 52}
+            color={theme.colors.primary}/>}/>
+        <StatTile value={81} suffix="%" label="Passes completed" delay={T["s07b-creation"].pct}
+          portrait={portrait}
+          glyph={<Shirt delay={T["s07b-creation"].pct - 6} size={portrait ? 58 : 52}/>}/>
+        <StatTile value={121} label="Long balls, 72% accurate" delay={T["s07b-creation"].longb}
+          portrait={portrait}
+          glyph={<Ball delay={T["s07b-creation"].longb - 6} size={portrait ? 58 : 52}/>}/>
+      </div>
+      <Entrance delay={T["s07b-creation"].foot} y={14}>
+        <div style={{ display: "flex", justifyContent: "space-between",
+          borderTop: `1px solid ${theme.colors.line}`, paddingTop: 16,
+          fontSize: portrait ? 20 : 18, color: theme.colors.textDim }}>
+          <span>1,907 passes · 2,798 minutes · Premier League only</span>
+          <span>SportsAPIPro</span>
+        </div>
+      </Entrance>
+    </Stage>
+  </SceneExit></Frame>
+);

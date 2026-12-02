@@ -16,6 +16,7 @@ const ANCHORS = {
   "s05-chances": { n830: ["he created eight", -4], only: ["In more than", -4] },
   "s06-season":  { ignite: ["go back", 4] },
   "s07-peak":    { g13: ["Thirteen", -4], a20: ["Twenty assists", -4], c136: ["A hundred and thirty", -4], note: ["More than any", -4] },
+  "s07b-creation": { big: ["Thirty three", -6], pct: ["He completed", -4], longb: ["And a hundred", -4], foot: ["seventy two", 10] },
   "s08-record":  { bars: ["Those twenty", -4], line: ["That record", -10], breaks: ["Nobody beat", -6] },
   "s09-awards":  { cup: ["City won", -4], pots: ["Player of the Season", -14], ppoty: ["and Player of the Year", -10] },
   "s10-premise": { split: ["two ways", -6], lane1: ["First", -4], lane2: ["Then", -4] },
