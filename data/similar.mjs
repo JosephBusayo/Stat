@@ -11,7 +11,11 @@ import { poolFromTopPlayers } from "./pool.mjs";
 
 export const CREATION = ["assists", "bigChancesCreated", "keyPasses"];
 
-export function loadAllPools({ from = 2015, to = 2026 } = {}) {
+/** Seasons still being played. Their totals are partial, so comparing them to
+ *  a completed season on raw counts rewards nothing but the calendar. */
+export const IN_PROGRESS = new Set(["26/27"]);
+
+export function loadAllPools({ from = 2015, to = 2026, includeInProgress = false } = {}) {
   const out = [];
   for (const [comp, t] of Object.entries(api.COMPETITIONS)) {
     let list;
@@ -21,6 +25,7 @@ export function loadAllPools({ from = 2015, to = 2026 } = {}) {
       if (!m) continue;
       const start = 2000 + Number(m[1]);
       if (start < from || start > to) continue;
+      if (!includeInProgress && IN_PROGRESS.has(s.year)) continue;
       let rec; try { rec = api.topPlayers(t, s.id); } catch { continue; }
       const pool = poolFromTopPlayers(rec, {
         competition: comp, competition_id: t, season: s.year, season_id: s.id });

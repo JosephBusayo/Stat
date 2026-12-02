@@ -20,7 +20,7 @@ const ANCHORS = {
   "s08-record":  { bars: ["Those twenty", -4], line: ["That record", -10], breaks: ["Nobody beat", -6] },
   "s09-awards":  { cup: ["City won", -4], pots: ["Player of the Season", -14], ppoty: ["and Player of the Year", -10] },
   "s10-premise": { split: ["two ways", -6], lane1: ["First", -4], lane2: ["Then", -4] },
-  "s11-model":   { r1: ["One.", -6], r2: ["Two.", -6], r3: ["Three.", -6], row: ["great number six", -20] },
+  "s11-model":   { r1: ["One.", -6], r2: ["Two.", -6], r3: ["Three.", -6], row: ["arriving in the box", -20] },
 };
 
 const out = {};

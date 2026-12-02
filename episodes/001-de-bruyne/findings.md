@@ -108,3 +108,71 @@ The archive reaches 1992/93, but **detailed statistics begin in 2015/16**:
 So comparisons on the creation profile can run **2015/16 → 2026/27, twelve
 seasons**. Going back to 2000 is possible only on goals, assists and appearances —
 a much cruder comparison, and not one that could tell these candidates apart.
+
+
+---
+
+# Normalisation changes the answer — and both answers are true
+
+Within-competition-and-season normalisation is now applied, as the method promises.
+Each figure is expressed as a **multiple of that competition-season's elite level**
+(its 90th-percentile value), so a Bundesliga season is measured against Bundesliga
+peers rather than directly against a Premier League one.
+
+De Bruyne's 2019/20, in those terms: **2.00× elite on assists, 2.54× on big chances
+created, 1.73× on key passes.**
+
+| Sim | Player | Competition | Season | Multiples (A / BC / KP) | A | BC | KP |
+|---|---|---|---|---|---|---|---|
+| **92.3** | **Ángel Di María** | Ligue 1 | 15/16 | 2.00 · 2.38 · 1.53 | 18 | 31 | 104 |
+| 86.0 | Mesut Özil | Premier League | 15/16 | 1.73 · 2.15 · 1.96 | 19 | 28 | 147 |
+| 84.8 | Henrikh Mkhitaryan | Bundesliga | 15/16 | 1.89 · 2.45 · 1.29 | 17 | 27 | 84 |
+| 83.5 | *Kevin De Bruyne* | Premier League | 16/17 | 2.00 · 2.40 · 1.25 | 18 | 24 | 106 |
+| 82.2 | Michael Olise | Bundesliga | 24/25 | 1.67 · 2.00 · 1.48 | 15 | 32 | 93 |
+| 81.7 | Ángel Di María | Ligue 1 | 19/20 | 2.33 · 3.20 · 1.61 | 14 | 32 | 79 |
+| 79.4 | Thomas Müller | Bundesliga | 19/20 | 2.10 · 2.07 · 1.21 | 21 | 31 | 85 |
+
+## The Fernandes result, properly understood
+
+On raw totals, **Bruno Fernandes 2025/26 scores 97.1 — a near-clone.** Normalised, he
+falls to **28th at 67.4**. That is not a contradiction and neither number is wrong.
+
+His multiples are **3.00 · 2.36 · 2.17** against De Bruyne's **2.00 · 2.54 · 1.73**.
+Identical raw output, but Fernandes was *three times* his league's elite assist level
+where De Bruyne was twice it. Relative to the players around him, **Fernandes's season
+was the more dominant of the two, and more skewed toward assists.**
+
+Two true statements, and the episode should carry both:
+
+- *The numbers are the same.* 33 big chances each, 137 key passes each, 35 games each.
+- *The seasons are not.* Against their own leagues, De Bruyne's was the more balanced;
+  Fernandes stood further clear of his peers on assists specifically.
+
+That is a better reveal than a flat "they match", and it only exists because the
+normalisation was done.
+
+## Two methods, two legitimate answers
+
+| Question | Measure | Top answer |
+|---|---|---|
+| Who produced the same numbers? | Raw totals | **Bruno Fernandes 25/26** (97.1) |
+| Who produced the same season *relative to their league*? | Elite multiples | **Ángel Di María 15/16** (92.3) |
+
+Both get stated. The distinction is explained in one line, not buried.
+
+## Fixes this exposed
+
+**Percentile normalisation was wrong and was replaced.** De Bruyne tops all three
+creation metrics in his season, so he sat at the 100th percentile on each — and so did
+every other league leader. Nine players tied on 100.0. The measure saturated exactly
+where it needed to discriminate. Multiples of the elite level keep the magnitude:
+leading your league by a nose and leading it by half again are no longer the same
+number.
+
+**In-progress seasons are now excluded.** 2026/27 is part-played, so its totals are
+partial. Arda Güler was ranking 7th on 15 appearances. Only completed seasons are
+compared; 2025/26 is complete and stays in.
+
+**Still outstanding:** the role check. Dimarco, a wing-back, still reaches these lists
+through the provider's single-letter position field, and must be removed by judging
+role from the full stat line.

@@ -84,9 +84,9 @@ export const S11Model: React.FC<P> = ({ portrait }) => {
   const rowP = spring({ frame: frame - ROW, fps, config: theme.spring.smooth });
 
   const rules = [
-    { glyph: (d: number, s: number) => <RoleMark delay={d} size={s}/>, label: "Same role" },
+    { glyph: (d: number, s: number) => <RoleMark delay={d} size={s}/>, label: "Role, not label" },
     { glyph: (d: number, s: number) => <SeasonGrid delay={d} size={s}/>, label: "Own league, own season" },
-    { glyph: (d: number, s: number) => <Weights delay={d} size={s}/>, label: "Weighted" },
+    { glyph: (d: number, s: number) => <Weights delay={d} size={s}/>, label: "Weighted for the job" },
   ];
 
   return (
