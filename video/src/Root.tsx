@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Composition, Sequence, staticFile } from "remotion";
 import durations from "./durations.json";
+import T from "./timings.json";
 import { S01Hook, S02Legacy, S03Trophies, S04Assists, S05Chances } from "./scenes/Opening";
 import { S06Season, S07Peak, S08Record, S09Awards } from "./scenes/Peak";
 import { S10Premise, S11Model } from "./scenes/Premise";
@@ -18,24 +19,35 @@ const TAIL: Record<string, number> = {
 const CUES: Record<string, { at: number; sfx: string; vol: number }[]> = {
   "s01-hook":    [{ at: 0, sfx: "thump", vol: 0.5 }],
   "s02-legacy":  [{ at: 0, sfx: "whoosh", vol: 0.3 },
-                  { at: 184, sfx: "pop", vol: 0.34 }, { at: 238, sfx: "pop", vol: 0.34 },
-                  { at: 292, sfx: "pop", vol: 0.4 }],
-  "s03-trophy":  [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 32, sfx: "shimmer", vol: 0.26 }],
-  "s04-assists": [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 124, sfx: "pop", vol: 0.3 }],
-  "s05-chances": [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 4, sfx: "riser", vol: 0.22 }],
-  "s06-season":  [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 76, sfx: "thump", vol: 0.45 }],
+                  { at: T["s02-legacy"].a422, sfx: "pop", vol: 0.34 },
+                  { at: T["s02-legacy"].a108, sfx: "pop", vol: 0.34 },
+                  { at: T["s02-legacy"].a170, sfx: "pop", vol: 0.4 }],
+  "s03-trophy":  [{ at: 0, sfx: "whoosh", vol: 0.3 },
+                  { at: T["s03-trophy"].ucl, sfx: "shimmer", vol: 0.26 }],
+  "s04-assists": [{ at: 0, sfx: "whoosh", vol: 0.3 },
+                  { at: T["s04-assists"].bars + 70, sfx: "pop", vol: 0.3 }],
+  "s05-chances": [{ at: 0, sfx: "whoosh", vol: 0.3 },
+                  { at: T["s05-chances"].n830, sfx: "riser", vol: 0.22 }],
+  "s06-season":  [{ at: 0, sfx: "whoosh", vol: 0.3 },
+                  { at: T["s06-season"].ignite, sfx: "thump", vol: 0.45 }],
   "s07-peak":    [{ at: 0, sfx: "thump", vol: 0.5 },
-                  { at: 33, sfx: "pop", vol: 0.34 }, { at: 51, sfx: "pop", vol: 0.4 },
-                  { at: 69, sfx: "pop", vol: 0.34 }],
-  "s08-record":  [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 110, sfx: "tick", vol: 0.5 },
-                  { at: 251, sfx: "thump", vol: 0.55 }],
-  "s09-awards":  [{ at: 8, sfx: "shimmer", vol: 0.24 }, { at: 128, sfx: "shimmer", vol: 0.24 },
-                  { at: 164, sfx: "shimmer", vol: 0.28 }],
-  "s10-premise": [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 140, sfx: "pop", vol: 0.3 },
-                  { at: 257, sfx: "pop", vol: 0.3 }],
-  "s11-model":   [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: 50, sfx: "pop", vol: 0.3 },
-                  { at: 122, sfx: "pop", vol: 0.3 }, { at: 230, sfx: "pop", vol: 0.3 },
-                  { at: 320, sfx: "thump", vol: 0.4 }],
+                  { at: T["s07-peak"].g13, sfx: "pop", vol: 0.34 },
+                  { at: T["s07-peak"].a20, sfx: "pop", vol: 0.4 },
+                  { at: T["s07-peak"].c136, sfx: "pop", vol: 0.34 }],
+  "s08-record":  [{ at: 0, sfx: "whoosh", vol: 0.3 },
+                  { at: T["s08-record"].line, sfx: "tick", vol: 0.5 },
+                  { at: T["s08-record"].breaks, sfx: "thump", vol: 0.55 }],
+  "s09-awards":  [{ at: T["s09-awards"].cup, sfx: "shimmer", vol: 0.24 },
+                  { at: T["s09-awards"].pots, sfx: "shimmer", vol: 0.24 },
+                  { at: T["s09-awards"].ppoty, sfx: "shimmer", vol: 0.28 }],
+  "s10-premise": [{ at: 0, sfx: "whoosh", vol: 0.3 },
+                  { at: T["s10-premise"].lane1, sfx: "pop", vol: 0.3 },
+                  { at: T["s10-premise"].lane2, sfx: "pop", vol: 0.3 }],
+  "s11-model":   [{ at: 0, sfx: "whoosh", vol: 0.3 },
+                  { at: T["s11-model"].r1, sfx: "pop", vol: 0.3 },
+                  { at: T["s11-model"].r2, sfx: "pop", vol: 0.3 },
+                  { at: T["s11-model"].r3, sfx: "pop", vol: 0.3 },
+                  { at: T["s11-model"].row, sfx: "thump", vol: 0.4 }],
 };
 
 const SCENES = [

@@ -4,6 +4,7 @@ import { theme } from "../theme";
 import { Frame } from "../components/Layers";
 import { Entrance, SceneExit } from "../components/Motion";
 import { RoleMark, SeasonGrid, Weights } from "../components/Glyphs";
+import T from "../timings.json";
 
 type P = { portrait?: boolean };
 
@@ -24,7 +25,7 @@ const Stage: React.FC<{ children: React.ReactNode; portrait?: boolean }> = ({ ch
 export const S10Premise: React.FC<P> = ({ portrait }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const split = spring({ frame: frame - 118, fps, config: theme.spring.smooth });
+  const split = spring({ frame: frame - T["s10-premise"].split, fps, config: theme.spring.smooth });
 
   const Lane: React.FC<{ title: string; sub: string; delay: number; hero?: boolean }> =
   ({ title, sub, delay, hero }) => {
@@ -64,8 +65,8 @@ export const S10Premise: React.FC<P> = ({ portrait }) => {
         </svg>
         <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",
           gap: portrait ? 28 : 34 }}>
-          <Lane title="One season" sub="Who matched the 2019/20 output" delay={140} hero/>
-          <Lane title="A whole career" sub="Whose profile looks most like his" delay={257}/>
+          <Lane title="One season" sub="Who matched the 2019/20 output" delay={T["s10-premise"].lane1} hero/>
+          <Lane title="A whole career" sub="Whose profile looks most like his" delay={T["s10-premise"].lane2}/>
         </div>
       </Stage>
     </SceneExit></Frame>
@@ -78,8 +79,8 @@ export const S11Model: React.FC<P> = ({ portrait }) => {
   const { fps } = useVideoConfig();
 
   // Each rule holds the frame alone, then all three settle into a row.
-  const SOLO = [50, 122, 230];
-  const ROW = 320;
+  const SOLO = [T["s11-model"].r1, T["s11-model"].r2, T["s11-model"].r3];
+  const ROW = T["s11-model"].row;
   const rowP = spring({ frame: frame - ROW, fps, config: theme.spring.smooth });
 
   const rules = [

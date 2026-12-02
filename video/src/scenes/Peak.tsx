@@ -5,6 +5,7 @@ import { Frame } from "../components/Layers";
 import { Entrance, SceneExit, WordReveal } from "../components/Motion";
 import { Ball, BigCup, Medal, PassArc, RoleMark, SeasonGrid, Shirt, Trophy, Weights } from "../components/Glyphs";
 import { RecordBars, StatTile } from "../components/Stat";
+import T from "../timings.json";
 
 type P = { portrait?: boolean };
 
@@ -27,11 +28,11 @@ export const S06Season: React.FC<P> = ({ portrait }) => {
   const { fps } = useVideoConfig();
   const seasons = [3, 5, 8, 12, 16, 33, 19, 21, 24, 14, 9];   // goal involvements, shape only
   const peak = 5;
-  const push = interpolate(frame, [14, 92], [1, 1.18], { easing: theme.ease.inOut,
+  const push = interpolate(frame, [10, T["s06-season"].ignite + 6], [1, 1.18], { easing: theme.ease.inOut,
     extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const shift = interpolate(frame, [14, 92], [0, -6], { easing: theme.ease.inOut,
+  const shift = interpolate(frame, [10, T["s06-season"].ignite + 6], [0, -6], { easing: theme.ease.inOut,
     extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const ignite = spring({ frame: frame - 76, fps, config: theme.spring.bouncy });
+  const ignite = spring({ frame: frame - T["s06-season"].ignite, fps, config: theme.spring.bouncy });
   return (
     <Frame><SceneExit>
       <Stage portrait={portrait}>
@@ -55,7 +56,7 @@ export const S06Season: React.FC<P> = ({ portrait }) => {
           })}
         </div>
         <div style={{ display: "flex", justifyContent: "center" }}>
-          <Entrance delay={76} y={20}>
+          <Entrance delay={T["s06-season"].ignite} y={20}>
             <div style={{ fontFamily: theme.fonts.display, fontWeight: 800,
               fontSize: portrait ? 86 : 96, letterSpacing: "-.03em", color: theme.colors.primary }}>
               2019 / 20
@@ -74,14 +75,14 @@ export const S07Peak: React.FC<P> = ({ portrait }) => (
       <Eyebrow delay={0} portrait={portrait}>Premier League · 2019/20</Eyebrow>
       <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",
         gap: portrait ? 46 : 92, alignItems: portrait ? "flex-start" : "flex-end" }}>
-        <StatTile value={13} label="Goals" delay={33} portrait={portrait}
-          glyph={<Ball delay={27} size={portrait ? 58 : 52}/>}/>
-        <StatTile value={20} label="Assists" delay={51} portrait={portrait} hero
-          glyph={<PassArc delay={45} size={portrait ? 58 : 52} color={theme.colors.primary}/>}/>
-        <StatTile value={136} label="Chances created" delay={69} portrait={portrait}
-          glyph={<Shirt delay={63} size={portrait ? 58 : 52}/>}/>
+        <StatTile value={13} label="Goals" delay={T["s07-peak"].g13} portrait={portrait}
+          glyph={<Ball delay={T["s07-peak"].g13 - 6} size={portrait ? 58 : 52}/>}/>
+        <StatTile value={20} label="Assists" delay={T["s07-peak"].a20} portrait={portrait} hero
+          glyph={<PassArc delay={T["s07-peak"].a20 - 6} size={portrait ? 58 : 52} color={theme.colors.primary}/>}/>
+        <StatTile value={136} label="Chances created" delay={T["s07-peak"].c136} portrait={portrait}
+          glyph={<Shirt delay={T["s07-peak"].c136 - 6} size={portrait ? 58 : 52}/>}/>
       </div>
-      <Entrance delay={134} y={14}>
+      <Entrance delay={T["s07-peak"].note} y={14}>
         <div style={{ display: "flex", justifyContent: "space-between",
           borderTop: `1px solid ${theme.colors.line}`, paddingTop: 16,
           fontSize: portrait ? 20 : 18, color: theme.colors.textDim }}>
@@ -99,7 +100,7 @@ export const S08Record: React.FC<P> = ({ portrait }) => (
     <Stage portrait={portrait}>
       <Eyebrow delay={0} portrait={portrait}>Most assists in one Premier League season</Eyebrow>
       <div style={{ marginTop: portrait ? 40 : 56 }}>
-      <RecordBars delay={20} lineAt={20} lineDelay={110} portrait={portrait} bars={[
+      <RecordBars delay={T["s08-record"].bars} lineAt={20} lineDelay={T["s08-record"].line} portrait={portrait} bars={[
         { name: "Thierry Henry", season: "2002/03", value: 20 },
         { name: "Kevin De Bruyne", season: "2019/20", value: 20, hero: true },
         { name: "Bruno Fernandes", season: "2025/26", value: 21, breaks: true },
@@ -117,10 +118,10 @@ export const S09Awards: React.FC<P> = ({ portrait }) => (
       <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",
         gap: portrait ? 44 : 84 }}>
         {[
-          { g: <Trophy delay={8} size={portrait ? 108 : 118}/>, t: "League Cup", d: 16 },
-          { g: <Medal delay={128} size={portrait ? 108 : 118}/>, t: "Player of the Season", d: 136 },
-          { g: <Medal delay={164} size={portrait ? 108 : 118} color={theme.colors.primary}/>,
-            t: "Players' Player of the Year", d: 172 },
+          { g: <Trophy delay={T["s09-awards"].cup} size={portrait ? 108 : 118}/>, t: "League Cup", d: T["s09-awards"].cup + 8 },
+          { g: <Medal delay={T["s09-awards"].pots} size={portrait ? 108 : 118}/>, t: "Player of the Season", d: T["s09-awards"].pots + 8 },
+          { g: <Medal delay={T["s09-awards"].ppoty} size={portrait ? 108 : 118} color={theme.colors.primary}/>,
+            t: "Players' Player of the Year", d: T["s09-awards"].ppoty + 8 },
         ].map((x, i) => (
           <div key={i} style={{ display: "flex", flexDirection: "column", gap: 16 }}>
             {x.g}

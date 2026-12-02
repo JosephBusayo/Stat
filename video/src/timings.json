@@ -1,0 +1,49 @@
+{
+  "s02-legacy": {
+    "a422": 197,
+    "a108": 257,
+    "a170": 316,
+    "foot": 352
+  },
+  "s03-trophy": {
+    "ucl": 45
+  },
+  "s04-assists": {
+    "bars": 50,
+    "foot": 177
+  },
+  "s05-chances": {
+    "n830": 7,
+    "only": 86
+  },
+  "s06-season": {
+    "ignite": 77
+  },
+  "s07-peak": {
+    "g13": 44,
+    "a20": 67,
+    "c136": 91,
+    "note": 174
+  },
+  "s08-record": {
+    "bars": 0,
+    "line": 211,
+    "breaks": 304
+  },
+  "s09-awards": {
+    "cup": 0,
+    "pots": 112,
+    "ppoty": 150
+  },
+  "s10-premise": {
+    "split": 147,
+    "lane1": 171,
+    "lane2": 313
+  },
+  "s11-model": {
+    "r1": 60,
+    "r2": 147,
+    "r3": 278,
+    "row": 450
+  }
+}

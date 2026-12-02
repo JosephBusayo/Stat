@@ -74,14 +74,14 @@ export const RankedBars: React.FC<{
 /** Vertical columns with a record line that is finally broken by the last bar. */
 export const RecordBars: React.FC<{
   bars: { name: string; season: string; value: number; hero?: boolean; breaks?: boolean }[];
-  delay: number; lineAt: number; lineDelay: number; portrait?: boolean;
-}> = ({ bars, delay, lineAt, lineDelay, portrait }) => {
+  delay: number; lineAt: number; lineDelay: number; breaksAt?: number; portrait?: boolean;
+}> = ({ bars, delay, lineAt, lineDelay, breaksAt, portrait }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const top = Math.max(...bars.map((b) => b.value)) * 1.14;
   const H = portrait ? 560 : 460;
   const lineP = spring({ frame: frame - lineDelay, fps, config: theme.spring.smooth });
-  const snap = spring({ frame: frame - lineDelay - 70, fps, config: theme.spring.bouncy });
+  const snap = spring({ frame: frame - (breaksAt ?? lineDelay + 100), fps, config: theme.spring.bouncy });
   return (
     <div style={{ position: "relative", height: H, display: "flex",
       alignItems: "flex-end", gap: portrait ? 36 : 64, justifyContent: "center" }}>
@@ -95,7 +95,7 @@ export const RecordBars: React.FC<{
         Record
       </div>
       {bars.map((b, i) => {
-        const p = spring({ frame: frame - delay - i * 26, fps, config: theme.spring.smooth });
+        const p = spring({ frame: frame - (b.breaks ? (breaksAt ?? delay + 52) : delay + i * 26), fps, config: theme.spring.smooth });
         const h = (b.value / top) * H * p;
         const col = b.breaks ? theme.colors.primary : b.hero ? theme.colors.text : theme.colors.textDim;
         return (
