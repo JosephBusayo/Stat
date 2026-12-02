@@ -1,0 +1,65 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+:root{
+  --chalk:#EDF1EC; --paper:#FAFBF9; --ink:#15201C; --muted:#6E7D75; --line:#DCE3DD;
+  --a1:#2F6F5E; --a2:#C2673F; --gold:#D9A520;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%}
+body{
+  font-family:'Inter','Inter Display',sans-serif; color:var(--ink);
+  background:
+    repeating-linear-gradient(0deg, rgba(47,111,94,.035) 0 56px, rgba(47,111,94,0) 56px 112px),
+    var(--chalk);
+  font-feature-settings:"tnum" 1,"cv05" 1;
+  display:flex; align-items:center; justify-content:center;
+}
+.stage{width:100%;height:100%;padding:var(--pad,72px);display:flex;flex-direction:column;gap:var(--gap,40px)}
+.eyebrow{font-size:var(--fs-eyebrow,20px);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+h1{font-family:'Inter Display',Inter,sans-serif;font-size:var(--fs-h1,76px);line-height:.98;letter-spacing:-.025em;font-weight:800}
+h1 em{font-style:normal;color:var(--a1)}
+.rows{display:flex;flex-direction:column;gap:var(--row-gap,26px);flex:1;justify-content:center}
+.row{display:grid;grid-template-columns:1fr var(--labelw,230px) 1fr;align-items:center;gap:22px}
+.label{text-align:center;font-size:var(--fs-label,19px);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.bar{height:var(--barh,52px);background:var(--paper);border:1px solid var(--line);border-radius:3px;position:relative;overflow:hidden}
+.fill{position:absolute;top:0;bottom:0;background:var(--c);width:calc(var(--p)*1%)}
+.l .fill{right:0}.r .fill{left:0}
+.val{position:absolute;top:50%;transform:translateY(-50%);font-size:var(--fs-val,30px);font-weight:700;font-variant-numeric:tabular-nums}
+.l .val{left:18px}.r .val{right:18px}
+.l .val{color:var(--ink)}
+.names{display:grid;grid-template-columns:1fr var(--labelw,230px) 1fr;gap:22px;align-items:end}
+.p{display:flex;flex-direction:column;gap:6px}
+.p.r{align-items:flex-end;text-align:right}
+.pn{font-family:'Inter Display',Inter;font-size:var(--fs-name,42px);font-weight:700;letter-spacing:-.02em}
+.pm{font-size:var(--fs-meta,20px);color:var(--muted)}
+.swatch{width:46px;height:5px;border-radius:3px}
+.score{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.score .n{font-family:'Inter Display';font-size:var(--fs-score,54px);font-weight:800;color:var(--a1);font-variant-numeric:tabular-nums}
+.score .c{font-size:var(--fs-label,17px);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+footer{font-size:var(--fs-foot,17px);color:var(--muted);display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:16px}
+.portrait .stage{--pad:64px;--gap:30px;--fs-h1:64px;--labelw:0px;--row-gap:18px}
+.portrait .row,.portrait .names{grid-template-columns:1fr 1fr;gap:18px}
+.portrait .label{grid-column:1/3;text-align:left;margin-bottom:-8px}
+.portrait .row{grid-template-areas:"lab lab" "l r";grid-template-columns:1fr 1fr}
+.portrait .label{grid-area:lab}.portrait .l{grid-area:l}.portrait .r{grid-area:r}
+.portrait .l .fill{left:0;right:auto}
+.portrait .l .val{left:auto;right:18px}
+</style></head><body class="BODYCLASS">
+<div class="stage">
+  <div>
+    <div class="eyebrow">Peak season · central midfield</div>
+    <h1>Who matched <em>De Bruyne</em>&rsquo;s best?</h1>
+  </div>
+  <div class="names">
+    <div class="p l"><div class="swatch" style="background:var(--a1)"></div><div class="pn">K. De Bruyne</div><div class="pm">Man City · 2019/20 · Premier League</div></div>
+    <div class="score"><div class="n">94</div><div class="c">similarity</div></div>
+    <div class="p r"><div class="swatch" style="background:var(--a2)"></div><div class="pn">T. Müller</div><div class="pm">Bayern · 2019/20 · Bundesliga</div></div>
+  </div>
+  <div class="rows">
+    <div class="row"><div class="bar l"><div class="fill" style="--p:62;--c:var(--a1)"></div><div class="val">13</div></div><div class="label">Goals</div><div class="bar r"><div class="fill" style="--p:38;--c:var(--a2)"></div><div class="val">8</div></div></div>
+    <div class="row"><div class="bar l"><div class="fill" style="--p:51;--c:var(--a1)"></div><div class="val">20</div></div><div class="label">Assists</div><div class="bar r"><div class="fill" style="--p:54;--c:var(--a2)"></div><div class="val">21</div></div></div>
+    <div class="row"><div class="bar l"><div class="fill" style="--p:68;--c:var(--a1)"></div><div class="val">0.87</div></div><div class="label">xA per 90</div><div class="bar r"><div class="fill" style="--p:63;--c:var(--a2)"></div><div class="val">0.79</div></div></div>
+    <div class="row"><div class="bar l"><div class="fill" style="--p:71;--c:var(--a1)"></div><div class="val">3.4</div></div><div class="label">Chances created / 90</div><div class="bar r"><div class="fill" style="--p:66;--c:var(--a2)"></div><div class="val">3.1</div></div></div>
+    <div class="row"><div class="bar l"><div class="fill" style="--p:58;--c:var(--a1)"></div><div class="val">2 765</div></div><div class="label">Minutes</div><div class="bar r"><div class="fill" style="--p:62;--c:var(--a2)"></div><div class="val">2 931</div></div></div>
+  </div>
+  <footer><span>Layout proof — numbers are placeholders, not verified data</span><span>Peak-season model v0</span></footer>
+</div></body></html>
