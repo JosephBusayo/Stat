@@ -1,0 +1,13 @@
+{
+  "_note": "One entry per player. 'focus' is CSS object-position on a 4:5 frame, tuned by eye so the head sits in the upper third. Every entry must carry a credit; the credit is burned into the frame and belongs in the description too.",
+  "_treatment": "Head-and-shoulders, 4:5 frame, duotone. Chosen over full-body for consistency: freely-licensed full-body club-kit photos exist for some players but not all, and a mixed set would look incoherent.",
+  "de-bruyne": {
+    "name": "Kevin De Bruyne",
+    "file": "de-bruyne.jpg",
+    "focus": "56% 10%",
+    "kit": "Manchester City (away, 2016)",
+    "credit": "joshjdss / CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_(24640482031)_(cropped).jpg",
+    "licence": "CC BY 2.0"
+  }
+}

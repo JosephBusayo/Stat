@@ -2,22 +2,27 @@
 <link rel="stylesheet" href="../theme.css">
 <style>
 .stage{flex-direction:row;align-items:center;gap:76px}
-body.portrait .stage{flex-direction:column;align-items:stretch;gap:40px;justify-content:center}
+body.portrait .stage{flex-direction:column;align-items:stretch;gap:0;justify-content:space-evenly;padding-block:88px}
 
 /* Portrait frame. The duotone unifies photos from different sources and eras into
    one look, and mutes kit and crest detail at the same time. */
 .shot{position:relative;flex:0 0 620px;aspect-ratio:4/5;border-radius:4px;overflow:hidden;
       background:var(--a1);box-shadow:0 24px 60px rgba(21,32,29,.14)}
-body.portrait .shot{flex:none;width:100%;aspect-ratio:16/11}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;
+/* Portrait keeps the same 4:5 head-and-shoulders frame rather than a wide
+   crop, so the treatment reads identically on both platforms. */
+body.portrait .shot{flex:none;width:84%;align-self:center;aspect-ratio:4/5}
+.shot img{width:100%;height:100%;object-fit:cover;
           filter:grayscale(1) contrast(1.12) brightness(1.04);mix-blend-mode:luminosity}
 .shot::after{content:'';position:absolute;inset:0;
-             background:linear-gradient(170deg,rgba(47,111,94,.12),rgba(21,32,29,.46));
+             background:linear-gradient(170deg,rgba(47,111,94,.10),rgba(21,32,29,.34));
              mix-blend-mode:multiply}
 .credit{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:14px 18px;
         font-size:15px;color:rgba(250,251,249,.82);letter-spacing:.02em;
         background:linear-gradient(transparent,rgba(21,32,29,.55))}
 .copy{flex:1;display:flex;flex-direction:column;gap:30px;min-width:0}
+/* In portrait .copy must not absorb the leftover height, or space-evenly on the
+   stage has nothing to distribute and the frame bottoms out empty. */
+body.portrait .copy{flex:0 0 auto;gap:26px}
 h1{font-size:92px}
 body.portrait h1{font-size:76px}
 .sub{font-size:28px;color:var(--muted);line-height:1.45;max-width:24em}
@@ -46,6 +51,7 @@ body.portrait .big .n{font-size:112px}
 <script>
 window.render = (d) => {
   document.getElementById('img').src = d.image;
+  document.getElementById('img').style.objectPosition = d.imageFocus || '50% 15%';
   document.getElementById('credit').textContent = d.imageCredit;
   document.getElementById('eyebrow').textContent = d.eyebrow;
   document.getElementById('title').innerHTML = d.title;

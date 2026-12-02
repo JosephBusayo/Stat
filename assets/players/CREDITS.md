@@ -1,18 +1,38 @@
-# Image credits
+# Player image credits
 
-Every player image used on screen must appear here, and the credit must also be shown
-in the video (corner credit on the frame) and in the description.
+Every player image used on screen must appear here. The credit is burned into the image
+frame in the video and must also go in the video description.
 
-| File | Subject | Source | Author | Licence | Required credit |
-|---|---|---|---|---|---|
-| `de-bruyne.jpg` | Kevin De Bruyne (Belgium, 2013) | [Wikimedia Commons — "Kevin De Bruyne vs USA.jpg"](https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_vs_USA.jpg) | Erik Drost | CC BY 2.0 | "Erik Drost / CC BY 2.0" |
+| File | Player | Kit shown | Source | Author | Licence | Burned-in credit |
+|---|---|---|---|---|---|---|
+| `de-bruyne.jpg` | Kevin De Bruyne | Manchester City away, Jan 2016 | [Commons](https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_(24640482031)_(cropped).jpg) | joshjdss | CC BY 2.0 | `joshjdss / CC BY 2.0` |
 
-**Why CC BY and not CC BY-SA.** CC BY needs attribution only. CC BY-SA adds share-alike, which
-raises an unresolved question about whether a video that composites the image must itself be
-released under CC BY-SA. Until that is settled, prefer CC BY or public domain.
+Machine-readable version, including the crop focus used for each player:
+[`registry.json`](registry.json).
 
-**Open issue.** Freely-licensed photographs of De Bruyne in current Manchester City kit are
-scarce; the best-matching one found (a 2021 Champions League shot by Steffen Prößdorf) is
-CC BY-SA 4.0. The image in use is from 2013 in Belgium kit. The duotone treatment in
-`render/templates/hook.html` mutes kit and crest detail, which helps both visually and on
-trademark exposure, but a better long-term answer is commissioned illustration.
+## The treatment: head-and-shoulders, 4:5, duotone
+
+One frame shape and one colour treatment for every player, in both aspect ratios.
+
+**Why not full-body.** Full-body club-kit shots under a free licence do exist for some
+players — a Commons scan found good ones for Toni Kroos (Real Madrid, CC BY 3.0), David Silva
+(Manchester City, CC BY 2.0), Bruno Fernandes (Manchester United, CC BY-SA 4.0) and James
+Maddison (Tottenham, **CC0**) — but not for all, and not for De Bruyne, whose only usable
+club-kit image is a head-and-shoulders crop. A set that is full-body for some players and
+cropped for others looks accidental. Head-and-shoulders is available for everyone, so it is
+the standard. The full-body candidates are recorded here in case the decision is revisited.
+
+**Why duotone.** It makes photographs from different photographers, years and lighting
+conditions read as one set, and it mutes kit and sponsor detail, which lowers trademark
+prominence without hiding who the player is.
+
+## Licence rules
+
+- Prefer **CC0 / public domain**, then **CC BY**. Take **CC BY-SA** only when nothing else
+  exists for that player, because share-alike raises an unresolved question about whether a
+  video compositing the image must itself be released under CC BY-SA.
+- Record the kit and the year. If a card names a club, the photo must show that club's kit —
+  Episode 001's first cut had De Bruyne in a 2013 Belgium shirt on a card headed
+  "Manchester City", which is exactly the sort of mismatch a viewer notices.
+- No club crest is ever added as a graphic. Crests visible in a photograph are incidental;
+  reproducing one as an asset is not.
