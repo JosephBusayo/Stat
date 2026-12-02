@@ -1,0 +1,123 @@
+import React from "react";
+import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { theme } from "../theme";
+import { Frame } from "../components/Layers";
+import { Entrance, SceneExit } from "../components/Motion";
+import { RoleMark, SeasonGrid, Weights } from "../components/Glyphs";
+
+type P = { portrait?: boolean };
+
+const Eyebrow: React.FC<{ children: React.ReactNode; delay?: number; portrait?: boolean }> =
+({ children, delay = 0, portrait }) => (
+  <Entrance delay={delay} y={14}>
+    <div style={{ fontSize: portrait ? 24 : 21, letterSpacing: ".14em", textTransform: "uppercase",
+      color: theme.colors.textDim, fontWeight: 600 }}>{children}</div>
+  </Entrance>
+);
+
+const Stage: React.FC<{ children: React.ReactNode; portrait?: boolean }> = ({ children, portrait }) => (
+  <AbsoluteFill style={{ display: "flex", flexDirection: "column", justifyContent: "center",
+    padding: portrait ? "110px 76px 190px" : "96px", gap: portrait ? 46 : 46 }}>{children}</AbsoluteFill>
+);
+
+/* 10 — one question splits into two routes, each with five empty slots. */
+export const S10Premise: React.FC<P> = ({ portrait }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const split = spring({ frame: frame - 40, fps, config: theme.spring.smooth });
+
+  const Lane: React.FC<{ title: string; sub: string; delay: number; hero?: boolean }> =
+  ({ title, sub, delay, hero }) => {
+    const p = spring({ frame: frame - delay, fps, config: theme.spring.smooth });
+    return (
+      <div style={{ flex: 1, opacity: p,
+        transform: `translateY(${interpolate(p, [0, 1], [34, 0])}px)`,
+        background: theme.colors.bgAlt, border: `1px solid ${theme.colors.line}`,
+        borderRadius: 6, padding: portrait ? "44px 40px" : "42px 38px",
+        display: "flex", flexDirection: "column", gap: 22 }}>
+        <div style={{ height: 3, width: 54, borderRadius: 2,
+          background: hero ? theme.colors.primary : theme.colors.textDim }}/>
+        <div style={{ fontFamily: theme.fonts.display, fontSize: portrait ? 50 : 46,
+          fontWeight: 800, letterSpacing: "-.025em", lineHeight: 1.05 }}>{title}</div>
+        <div style={{ fontSize: portrait ? 25 : 23, color: theme.colors.textDim }}>{sub}</div>
+        <div style={{ display: "flex", gap: 10, marginTop: 6 }}>
+          {Array.from({ length: 5 }).map((_, i) => {
+            const q = spring({ frame: frame - delay - 24 - i * 7, fps, config: theme.spring.snappy });
+            return <div key={i} style={{ flex: 1, height: portrait ? 58 : 52, borderRadius: 4,
+              border: `2px dashed ${theme.colors.line}`, opacity: q,
+              transform: `scale(${interpolate(q, [0, 1], [0.86, 1])})` }}/>;
+          })}
+        </div>
+      </div>
+    );
+  };
+
+  return (
+    <Frame><SceneExit>
+      <Stage portrait={portrait}>
+        <Eyebrow delay={0} portrait={portrait}>Two ways to answer it</Eyebrow>
+        {/* the split */}
+        <svg width="100%" height={portrait ? 90 : 76} viewBox="0 0 1000 90" preserveAspectRatio="none">
+          <path d="M500 0 L500 30" stroke={theme.colors.line} strokeWidth="3"/>
+          <path d={`M500 30 L${500 - 420 * split} 60 M500 30 L${500 + 420 * split} 60`}
+            stroke={theme.colors.line} strokeWidth="3" fill="none"/>
+        </svg>
+        <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",
+          gap: portrait ? 28 : 34 }}>
+          <Lane title="One season" sub="Who matched the 2019/20 output" delay={70} hero/>
+          <Lane title="A whole career" sub="Whose profile looks most like his" delay={150}/>
+        </div>
+      </Stage>
+    </SceneExit></Frame>
+  );
+};
+
+/* 11 — the model, one idea at a time. Nine words of text in total. */
+export const S11Model: React.FC<P> = ({ portrait }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+
+  // Each rule holds the frame alone, then all three settle into a row.
+  const SOLO = [40, 180, 320];
+  const ROW = 430;
+  const rowP = spring({ frame: frame - ROW, fps, config: theme.spring.smooth });
+
+  const rules = [
+    { glyph: (d: number, s: number) => <RoleMark delay={d} size={s}/>, label: "Same role" },
+    { glyph: (d: number, s: number) => <SeasonGrid delay={d} size={s}/>, label: "Own league, own season" },
+    { glyph: (d: number, s: number) => <Weights delay={d} size={s}/>, label: "Weighted" },
+  ];
+
+  return (
+    <Frame><SceneExit>
+      <Stage portrait={portrait}>
+        <Eyebrow delay={0} portrait={portrait}>Three rules, before a single name</Eyebrow>
+        <div style={{ position: "relative", height: portrait ? 560 : 440 }}>
+          {rules.map((r, i) => {
+            const inAt = SOLO[i];
+            const outAt = i < 2 ? SOLO[i + 1] - 24 : ROW;
+            const solo = spring({ frame: frame - inAt, fps, config: theme.spring.smooth });
+            const gone = interpolate(frame, [outAt, outAt + 20], [1, 0],
+              { easing: theme.ease.inOut, extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+            // solo position: centred. row position: thirds.
+            const soloX = 50, rowX = 16.67 + i * 33.33;
+            const x = interpolate(rowP, [0, 1], [soloX, rowX]);
+            const scale = interpolate(rowP, [0, 1], [1, 0.58]);
+            const alpha = Math.max(solo * gone, rowP);
+            return (
+              <div key={i} style={{ position: "absolute", left: `${x}%`, top: "50%",
+                transform: `translate(-50%, -50%) scale(${scale * interpolate(solo, [0, 1], [0.9, 1])})`,
+                opacity: alpha, display: "flex", flexDirection: "column",
+                alignItems: "center", gap: 26, width: portrait ? 460 : 420 }}>
+                {r.glyph(inAt + 8, portrait ? 240 : 230)}
+                <div style={{ fontFamily: theme.fonts.display, fontSize: portrait ? 54 : 50,
+                  fontWeight: 800, letterSpacing: "-.025em", textAlign: "center",
+                  lineHeight: 1.05 }}>{r.label}</div>
+              </div>
+            );
+          })}
+        </div>
+      </Stage>
+    </SceneExit></Frame>
+  );
+};

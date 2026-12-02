@@ -1,96 +1,138 @@
 # Episode 001 — Who could replace Kevin De Bruyne?
 
-**Format:** long-form landscape (YouTube) ~6–7 min + full-length portrait (TikTok)
-**Subject:** Kevin De Bruyne — central/attacking midfield
-**Narration:** Kokoro `af_heart` at `speed: 0.96` — measured at ~171 words per minute
-(the reference videos run at 191 wpm; see `docs/reference-analysis.md`)
-**Target length:** ~1,150–1,250 words of narration for a 6.5-minute episode
+**Landscape:** 1920×1080, YouTube · **Portrait:** 1080×1920, TikTok
+**Narration:** Kokoro `af_heart`, ~171 wpm · **Target:** ~1,150–1,250 words for 6½ minutes
+**Every figure below is checked in** [`fact-check.md`](fact-check.md).
 
-## Fact status legend
-
-- ✅ **verified** — checked against multiple independent sources
-- ⚠️ **needs check** — plausible, sourced once, confirm before publishing
-- 🔲 **BLOCKED** — requires the stats API; must not be written or spoken until it exists
-
-**Nothing marked 🔲 appears in the rendered first minute.** Those scenes are not built yet.
+Legend: ✅ verified · ⚠️ sourced once, confirm before publish · 🔲 blocked on the stats API
 
 ---
 
-## PART 1 — First minute (BUILT)
+## THE SCRIPT
 
-### Scene 1 · Hook — 0:00–0:14 (~24 words)
+### [HOOK] — 0:00–0:07
 
-> Kevin De Bruyne spent a decade making the hardest pass in football look like the obvious one.
-> So here's the question. Could anyone else have done it?
+> Which player could actually replace Kevin De Bruyne?
 
-**On screen:** portrait card, duotone. Eyebrow `CENTRAL MIDFIELD · THE REPLACEMENT`.
-Headline **"Who could replace Kevin De Bruyne?"** Sub: "Not who you'd want. Who could actually
-have done the job."
-**Credit:** "Erik Drost / CC BY 2.0" burned into the portrait frame.
+### [CAREER LEGACY] — 0:07–0:40
 
-### Scene 2 · Why he's the hard case — 0:14–0:34 (~34 words)
+> We're talking about one of the greatest midfielders ever to play the game.
+>
+> In ten years at Manchester City he made four hundred and twenty-two appearances ✅,
+> scored a hundred and eight goals ✅, and set up more than a hundred and seventy ✅.
+> Six Premier League titles ✅. A Champions League ✅.
+>
+> In the Premier League alone he finished second on the all-time assist list — a hundred
+> and nineteen ✅, behind only Ryan Giggs. And he created eight hundred and thirty chances ✅.
+> In more than twenty years of records, exactly one player has created more.
+>
+> Add Genk, Bremen, Wolfsburg, Chelsea, Napoli, and more than a hundred caps for Belgium ⚠️,
+> and you have a career almost nobody in his position has matched.
 
-> In 2019/20 he scored thirteen Premier League goals and set up twenty more. Twenty assists
-> equalled the competition record. He won back-to-back PFA Players' Player of the Year awards,
-> and six league titles along the way.
+### [THE TRUE PEAK — 2019/20] — 0:40–1:20
 
-**Facts used**
-- ✅ 2019/20 Premier League: 13 goals, 20 assists; the 20 equalled the single-season record
-- ✅ PFA Players' Player of the Year in consecutive seasons (2019/20, 2020/21)
-- ⚠️ Six Premier League titles — confirm against an official Premier League or club source before publish
-- ✅ Premier League Player of the Season 2019/20
+> But to see how hard he is to replace, go back to one season.
+>
+> Twenty nineteen, twenty twenty. Thirteen goals ✅. Twenty assists ✅. A hundred and
+> thirty-six chances created ✅ — more than any player in Europe's big five leagues had
+> managed in a single season.
+>
+> Those twenty assists equalled Thierry Henry's record ✅. And here's the part that tells you
+> what kind of season it was: that record then stood for another six years ✅. Nobody beat it
+> until Bruno Fernandes, last season ✅.
+>
+> City won the League Cup that year ✅. De Bruyne was voted the Premier League's Player of the
+> Season ✅ — and the Player of the Year by the other players ✅.
 
-**On screen:** same portrait, honour chips animating in, then a large **20** with
-"assists in 2019/20 — equalling the Premier League record".
+### [THE PREMISE] — 1:20–1:45
 
-### Scene 3 · The method — 0:34–1:00 (~44 words)
+> So how do you replace a player like that?
+>
+> We're going to answer it two ways.
+>
+> First: the five players who have produced the closest thing to that twenty nineteen,
+> twenty twenty season — the ones who can match that output.
+>
+> Then: the five whose entire career profile looks most like his — the all-round game, the
+> longevity, the influence.
+>
+> They are not the same five. That's the interesting part.
 
-> So I built a model to answer it. It only compares players who actually did the same job.
-> It scores every season against the players in that same competition that same year. And it
-> weights the metrics that matter for the role, not one formula for everyone.
+### [HOW THE COMPARISON WORKS] — 1:45–2:10
 
-**On screen:** three numbered panels — *Same job, not just the same position* / *Judged against
-their own league and season* / *Weighted for the role*.
-**Footer:** "Model v0 · methodology published in the repository".
+> Three rules before a single name.
+>
+> One: same job, not just the same position. Two midfielders can post identical numbers and
+> still be useless as substitutes for each other.
+>
+> Two: everyone is judged against their own league, in their own season. A good year in
+> one competition is never quietly weighed against a good year in another.
+>
+> Three: it's weighted for the role. What makes a great number eight isn't what makes a
+> great number six.
 
-**Note on honesty:** this beat deliberately claims only what the model will actually do. The
-reference videos quote a population size and a minutes threshold here; we will add ours once
-the data layer exists, and not before.
+### [LIST ONE — THE PEAK-SEASON MATCHES] — 2:10–4:00 🔲
+
+Five entries, roughly 22 seconds each. Each follows the same shape, which is the one beat
+the reference videos never break: **what matches, then what doesn't.**
+
+> Number five. [NAME], [CLUB], [SEASON]. [What matches.] But [what doesn't].
+
+🔲 Needs: goals, assists, chances created, minutes and position for every candidate season.
+
+### [LIST TWO — THE CAREER PROFILE MATCHES] — 4:00–5:30 🔲
+
+> These are different players — because a career is a different question from a season.
+
+🔲 Needs: full season-by-season histories.
+
+### [WHERE THIS BREAKS DOWN] — 5:30–5:55
+
+> One honest caveat. Numbers can tell you who created as many chances. They can't tell you
+> how many of those passes nobody else on the pitch could see. The model knows what a player
+> did. It doesn't know how hard it was.
+
+### [THE TWIST] — 5:55–6:20 🔲
+
+The name the audience is certain will top the list, and where it actually finished.
+🔲 This beat cannot be written in advance — it only exists if the result is genuinely
+surprising, and it must never be manufactured.
+
+### [CLOSE] — 6:20–6:35
+
+> So — is any of them actually Kevin De Bruyne? No. But one of them gets closer than you'd
+> think. Tell me who you'd have picked.
 
 ---
 
-## PART 2 — Remainder (NOT BUILT — blocked on data)
+## WHAT CHANGED, AND WHY
 
-### Scene 4 · His peak season, defined — 1:00–1:45
-Explain the peak-season method, then apply it. 🔲 Needs: season-by-season minutes, goals,
-assists, chances created, xA for every De Bruyne season.
+**Kept from your reference, almost word for word:** the opening question; the hook → legacy →
+peak → premise → method progression; "one of the greatest midfielders ever"; the club-by-club
+sweep; the two-part thesis and its framing ("the ones who can replicate that output" /
+"matching his all-round profile, longevity, and influence"). The structure is yours and it is
+better than what I had — my old opening went straight from a one-line hook to the honours,
+which skipped the legacy beat entirely.
 
-### Scene 5–9 · Countdown 5 → 2 — 1:45–4:15
-~45 s per player. Each entry: what matches → what doesn't → best-season head-to-head →
-trophies and cup runs as context. 🔲 Needs: the similarity model and per-90 data for every
-candidate across the Big 5 + UCL/UEL.
+**Kept from the existing script:** the three-rule explanation of the model (your reference
+stops before it, and the reference videos prove an audience will sit through a methodology
+beat if it comes early and in plain words); the "where this breaks down" caveat; the twist
+slot; the closing question.
 
-### Scene 10 · The closest match — 4:15–5:30
-Full side-by-side on the peak seasons, then where they split. 🔲 Blocked.
+**Changed:**
 
-### Scene 11 · Where the model is weak — 5:30–6:00
-Named missing metrics, league-strength caveat, minutes caveat. Partly writable now; the
-specific gaps depend on what the provider returns.
+- **The record beat is now the story.** Instead of "tying Henry's record at the time", the
+  script lands that the record then stood six more years until Fernandes broke it last
+  season. Same fact, far more weight — and it's the episode's best visual.
+- **Numbers that couldn't be verified are gone**: the 800+ appearances/200+ goals aggregate,
+  the 125 caps, the 33 big chances, and the all-competitions 16/22/48. See `fact-check.md`.
+  The all-competitions line is replaced by the Premier League line, which is confirmed and
+  has the advantage that every number on screen comes from one competition.
+- **177 City assists became "more than a hundred and seventy"**, to stay on one provider.
+- **Jargon stripped.** "Chances created" is the only metric term in the opening two minutes
+  and the visual explains it as passes that led to a shot. No xA, no progressive carries,
+  no per-90 until a list entry actually needs one, and then it gets one plain sentence.
 
-### Scene 12 · The twist — 6:00–6:30
-The name everyone expects, and where it actually placed. 🔲 Blocked — and this beat is only
-worth doing if the result is genuinely surprising. It cannot be manufactured.
-
-### Scene 13 · Close — 6:30–6:45
-Verdict in one line, then the question to the audience. Writable now.
-
----
-
-## Production notes
-
-- **Cups:** appear in Scene 2 and the per-player profiles as achievements only — trophies won,
-  finals reached. No cup number enters a per-90 bar.
-- **Competition labels:** every statistic on screen carries competition and season.
-- **Pronunciation:** add De Bruyne (`də ˈbrœynə`, anglicised "de BROY-nuh") to
-  `data/pronunciation.yml` and check how `af_heart` says it before final render.
-- **Sources:** every ✅ and ⚠️ fact gets a source line in the episode's `sources.md` before publish.
+**Removed:** the "Not who you'd want — who could actually have done the job" subtitle. It was
+on-screen text repeating a point the narration already makes, which is exactly the habit
+Part 3 asks me to break.
