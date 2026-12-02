@@ -91,9 +91,34 @@ flatter the comparison badly.
 totals and rates are both reported, because they can disagree — and when they do, that
 disagreement is usually the most interesting thing about the comparison.
 
-**Still to add:** normalisation within competition and season, so a Bundesliga season is
-scored against Bundesliga peers rather than directly against a Premier League one. This
-will move the tables and is the next piece of work.
+### League normalisation: built, then demoted on purpose
+
+Normalisation within competition and season was built and tested. It divides each
+figure by that competition-season's **elite level** — its 90th-percentile value:
+
+| Competition | Season | Elite assist level |
+|---|---|---|
+| Premier League | 2019/20 | 10 |
+| Premier League | 2025/26 | 7 |
+| Ligue 1 | 2015/16 | 9 |
+| Bundesliga | 2019/20 | 10 |
+| La Liga | 2019/20 | 8 |
+
+Which means it made **18 assists in Ligue 1 equal to 20 in the Premier League**, and
+rated 21 assists in 2025/26 above 20 in 2019/20 because that league-season produced
+fewer. It never judged one league "better" — it measured how much each league-season
+produced — but the effect is the same: a grading system, applied without the audience
+being able to see or check it.
+
+**So it is no longer the ranking.** The default is raw: twenty assists is twenty
+assists. That is what "similar statistics" means to a viewer, and it is what can be
+verified from a scoreline.
+
+Normalisation survives as **commentary, not arithmetic**. Where context genuinely
+changes the story, the narration says it in words — *"Fernandes's 21 came in a season
+where the league's best were managing seven; he stood further clear of his peers than
+De Bruyne did"* — rather than silently moving a player up or down a table. Both
+numbers are shown; the viewer decides.
 
 ## Comparison C — career
 

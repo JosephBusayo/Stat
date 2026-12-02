@@ -1,5 +1,14 @@
 // Normalise within competition AND season.
 //
+// NOT THE DEFAULT RANKING. Kept for commentary only.
+//
+// This divides by each competition-season's elite level, which has the effect of
+// making 18 assists in Ligue 1 equal to 20 in the Premier League. It never judges
+// a league "better", but it is still a grading system the audience cannot see or
+// check, and raw totals are what "similar statistics" means to a viewer.
+//
+// Use it to explain context in words, not to reorder a table.
+//
 // This is what the video promises. A raw count compares a Bundesliga season
 // directly against a Premier League one, which ignores that the leagues differ
 // in style, in how many chances exist, and in how generously a given provider
