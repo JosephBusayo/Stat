@@ -59,15 +59,28 @@ beat is SportsAPIPro, named in the footer.
 
 > So how do you replace a player like that?
 >
-> We're going to answer it two ways.
+> We're going to answer it two ways, and we've gone back through every season since
+> nineteen ninety to do it.
 >
-> First: the five players who have produced the closest thing to that twenty nineteen,
-> twenty twenty season — the ones who can match that output.
+> First: the five players who produced the closest thing to that one season.
 >
-> Then: the five whose entire career profile looks most like his — the all-round game, the
-> longevity, the influence.
+> Then: the five whose entire career looks most like his.
 >
 > They are not the same five. That's the interesting part.
+
+**The search window, stated once and honestly.** Every season from 1990 to the last
+completed one — 2025/26. The current 2026/27 season is excluded because it is
+part-played and its totals are partial.
+
+Within that window the data splits in two, and the video says so when it reaches the
+second list rather than front-loading the caveat:
+
+- **2015/16 → 2025/26** — the full creation profile: assists, big chances created, key
+  passes, passing volume and accuracy.
+- **1990 → 2014/15** — goals and assists only. Nobody was counting key passes then.
+
+Two separate rankings, never combined, and no player is scored on a metric that does
+not exist for their era.
 
 ### [HOW THE COMPARISON WORKS] — 1:45–2:10
 

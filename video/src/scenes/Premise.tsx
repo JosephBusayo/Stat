@@ -56,7 +56,7 @@ export const S10Premise: React.FC<P> = ({ portrait }) => {
   return (
     <Frame><SceneExit>
       <Stage portrait={portrait}>
-        <Eyebrow delay={0} portrait={portrait}>Two ways to answer it</Eyebrow>
+        <Eyebrow delay={0} portrait={portrait}>Two ways to answer it · every season since 1990</Eyebrow>
         {/* the split */}
         <svg width="100%" height={portrait ? 90 : 76} viewBox="0 0 1000 90" preserveAspectRatio="none">
           <path d="M500 0 L500 30" stroke={theme.colors.line} strokeWidth="3"/>

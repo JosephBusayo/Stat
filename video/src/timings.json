@@ -42,9 +42,9 @@
     "ppoty": 150
   },
   "s10-premise": {
-    "split": 147,
-    "lane1": 171,
-    "lane2": 313
+    "split": 131,
+    "lane1": 280,
+    "lane2": 407
   },
   "s11-model": {
     "r1": 58,
