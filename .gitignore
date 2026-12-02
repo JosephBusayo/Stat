@@ -12,3 +12,4 @@ video/out/
 video/public/audio/
 video/public/*.jpg
 video/public/music/
+data/cache/

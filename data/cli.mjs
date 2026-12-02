@@ -1,0 +1,117 @@
+#!/usr/bin/env node
+// Data layer CLI. Every command is cache-first; nothing hits the network twice.
+//
+//   node data/cli.mjs quota
+//   node data/cli.mjs seasons "ENG-Premier League"
+//   node data/cli.mjs pool    "ENG-Premier League" 2019/20
+//   node data/cli.mjs shortlist "ENG-Premier League" 2019/20 [limit]
+//   node data/cli.mjs player  <playerId> "ENG-Premier League" 2019/20
+//   node data/cli.mjs collect <plan.json>
+
+import fs from "node:fs";
+import path from "node:path";
+import * as api from "./providers/sportsapipro.mjs";
+import { playerSeasonRow, per90 } from "./normalise.mjs";
+import { poolFromTopPlayers, shortlistCreators } from "./pool.mjs";
+
+const OUT = path.join(import.meta.dirname, "rows");
+const [cmd, ...args] = process.argv.slice(2);
+
+const tid = (name) => {
+  const id = api.COMPETITIONS[name];
+  if (!id) throw new Error(`unknown competition "${name}". One of: ${Object.keys(api.COMPETITIONS).join(", ")}`);
+  return id;
+};
+
+/** "2019/20" -> that competition's season id, from the cached seasons list. */
+const sid = (compName, label) => {
+  const t = tid(compName);
+  const rec = api.seasons(t);
+  const hit = (rec.data.seasons ?? []).find((s) => s.year === label || s.name.endsWith(label));
+  if (!hit) throw new Error(`season "${label}" not found for ${compName}`);
+  return { tid: t, sid: hit.id, seasonName: hit.name };
+};
+
+const commands = {
+  quota: () => console.log(JSON.stringify(api.quota(), null, 2)),
+
+  seasons: ([comp]) => {
+    const r = api.seasons(tid(comp));
+    console.log(`${comp}: ${r.data.seasons.length} seasons${r.cached ? " (cached)" : ""}`);
+    console.log(r.data.seasons.map((s) => s.year).join("  "));
+  },
+
+  pool: ([comp, season]) => {
+    const { tid: t, sid: s, seasonName } = sid(comp, season);
+    const rec = api.topPlayers(t, s);
+    const pool = poolFromTopPlayers(rec, {
+      competition: comp, competition_id: t, season, season_id: s });
+    console.log(`${seasonName}: ${pool.length} distinct players${rec.cached ? " (cached)" : ""}`);
+    const byPos = pool.reduce((a, p) => ((a[p.position ?? "?"] = (a[p.position ?? "?"] ?? 0) + 1), a), {});
+    console.log("by position:", JSON.stringify(byPos));
+  },
+
+  shortlist: ([comp, season, limit = "20"]) => {
+    const { tid: t, sid: s } = sid(comp, season);
+    const rec = api.topPlayers(t, s);
+    const pool = poolFromTopPlayers(rec, {
+      competition: comp, competition_id: t, season, season_id: s });
+    const list = shortlistCreators(pool, { limit: Number(limit) });
+    console.log(`${comp} ${season} — top ${list.length} creators (no extra requests)\n`);
+    for (const r of list)
+      console.log(
+        `${String(r._creator_score).padStart(6)}  ${r.player.padEnd(26)}` +
+        `${String(r.club ?? "").padEnd(22)}` +
+        `A:${String(r.ranked_in.assists ?? "-").padStart(3)} ` +
+        `BC:${String(r.ranked_in.bigChancesCreated ?? "-").padStart(3)} ` +
+        `KP:${String(r.ranked_in.keyPasses ?? "-").padStart(4)}`);
+  },
+
+  player: ([pid, comp, season]) => {
+    const { tid: t, sid: s } = sid(comp, season);
+    const rec = api.playerSeason(Number(pid), t, s);
+    const row = playerSeasonRow(rec, {
+      player_id: Number(pid), player: "(id " + pid + ")",
+      competition: comp, competition_id: t, season, season_id: s });
+    console.log(JSON.stringify(row, null, 2));
+    if (row?.minutes) {
+      console.log("\nper 90:", JSON.stringify({
+        goals: per90(row, "goals"), assists: per90(row, "assists"),
+        key_passes: per90(row, "key_passes"),
+        big_chances_created: per90(row, "big_chances_created"),
+      }));
+    }
+  },
+
+  /** Work a plan file of {player_id, player, competition, season} through the
+   *  API, stopping cleanly before the daily limit is spent. Re-run after the
+   *  reset and it picks up where it left off, because everything is cached. */
+  collect: ([planFile]) => {
+    const plan = JSON.parse(fs.readFileSync(planFile, "utf8"));
+    fs.mkdirSync(OUT, { recursive: true });
+    const rows = []; let fetched = 0, cached = 0, stopped = null;
+    for (const item of plan) {
+      try {
+        const { tid: t, sid: s } = sid(item.competition, item.season);
+        const rec = api.playerSeason(item.player_id, t, s);
+        rec.cached ? cached++ : fetched++;
+        const row = playerSeasonRow(rec, { ...item, competition_id: t, season_id: s });
+        if (row) rows.push(row);
+      } catch (e) {
+        stopped = e.message; break;
+      }
+    }
+    const file = path.join(OUT, path.basename(planFile).replace(/\.json$/, "") + ".rows.json");
+    fs.writeFileSync(file, JSON.stringify(rows, null, 2) + "\n");
+    console.log(`${rows.length} rows (${cached} cached, ${fetched} fetched) -> ${file}`);
+    console.log("quota:", JSON.stringify(api.quota()));
+    if (stopped) console.log(`\nstopped early: ${stopped}`);
+  },
+};
+
+if (!commands[cmd]) {
+  console.log(fs.readFileSync(new URL(import.meta.url)).toString()
+    .split("\n").slice(1, 11).map((l) => l.replace(/^\/\/ ?/, "")).join("\n"));
+  process.exit(1);
+}
+commands[cmd](args);
