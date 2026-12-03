@@ -13,6 +13,70 @@ Ibrahimović a target man, Haaland a box finisher.
 That is the episode: *you think of these as the same player. They are three different
 jobs, and the numbers can tell them apart.*
 
+## Scope — decided
+
+**The ranking lives entirely inside the window where the data is complete.**
+
+| | |
+|---|---|
+| Ranking window | **2015/16 → 2025/26**, eleven complete seasons |
+| Framing | "the best striker of the last decade", stated on screen |
+| Competitions | Big 5 leagues + Champions League |
+| Excluded | 2026/27 — a third played, see below |
+
+Players whose peak sits before 2015/16 — Drogba, Rooney, prime Ibrahimović,
+Totti, Henry, Eto'o, Shevchenko, van Nistelrooy — are **not** ranked against
+them. They get their own segment, compared on what their era actually recorded,
+which is goals and assists. The eras are separated structurally rather than
+mixed with caveats bolted on.
+
+This supersedes the reputation-typing guard rail below. That guard rail existed
+to stop a frame where a reputation-typed player has fewer bars than a measured
+one. There is no such frame if the two are never in the same ranking, which is
+why this scope is the better answer: it removes the failure mode instead of
+policing it.
+
+It also means **the era test is no longer load-bearing.** It decides how rich
+the pre-2015 segment can be, not the shape of the episode.
+
+### What the earlier era actually carries
+
+Verified from cache, not assumed:
+
+| | 2015/16 onward | 2014/15 and earlier |
+|---|---|---|
+| Categories | 26–29 | **5** |
+| Fields | goals, assists, xG, xA, penalties, shots, big chances, key passes, … | goals, assists, scoringFrequency, yellow, red |
+| Champions League cached | 12 seasons | **none** |
+| `penaltyGoals` | yes | **no** |
+
+Two consequences the script has to carry:
+
+- **No non-penalty goals before 2015.** The modern ranking can strip penalties;
+  the older one cannot. Putting a modern non-penalty total beside an older raw
+  total is an apples-and-oranges comparison that looks like a like-for-like one.
+  Either both segments use raw goals when they appear together, or they never
+  appear together.
+- **No Champions League before 2015**, so the older segment is league-only as
+  cached. Since the modern segment *includes* the Champions League, the two are
+  not comparable even on goals until this is fixed. **Backfilling the 16 missing
+  pre-2015 Champions League seasons costs 16 requests** and is the recommended
+  fix; the fallback, if the provider will not serve them, is to recompute the
+  modern segment league-only for the cross-era moment and say so.
+
+### 2026/27 is excluded because it is still being played
+
+It sits in the cache at roughly a third complete — 13 appearances of 38 in the
+Premier League. Folding it into a career total adds partial goals to a complete
+figure and drags every per-season rate down.
+
+`strikerPool` detects this rather than hardcoding a year, because the year will
+age and the problem will recur every August. Only the most recent cached season
+is a candidate, and only when it is short against the season before it — a
+format change is a step that persists, while a season in progress is always the
+newest and grows. Ligue 1 2019/20, abandoned at 28 games, is deliberately kept:
+that was the season, and the table stood.
+
 ## What the data can actually do
 
 The decisive finding. The `top-players` lists carry 27 categories and **cannot** type a

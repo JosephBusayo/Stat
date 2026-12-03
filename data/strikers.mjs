@@ -20,28 +20,81 @@
 
 import * as api from "./providers/sportsapipro.mjs";
 import { poolFromTopPlayers } from "./pool.mjs";
+import { seasonStartYear, bySeasonDescending } from "./season.mjs";
 
 export const FIELDS = [
   "goals", "penaltyGoals", "expectedGoals", "assists",
   "bigChancesCreated", "keyPasses", "totalShots", "bigChancesMissed",
 ];
 
+/** The one competition-season that is still being played, if any.
+ *
+ *  A season in progress is indistinguishable from a finished one in the
+ *  response, and 2026/27 sat in the cache a third played (13 appearances of
+ *  38). Folding it into a career total adds partial goals to a complete figure
+ *  and drags every per-season rate down.
+ *
+ *  The first attempt compared every season against the fullest one that
+ *  competition had on record, and that was wrong, because competition formats
+ *  change: Ligue 1 went from 38 games to 34 in 2023/24 and the Champions
+ *  League league phase from 13 to 17 in 2024/25, so a max-based baseline
+ *  mislabelled nine finished seasons as in progress.
+ *
+ *  A format change is a step that persists; a season in progress is only ever
+ *  the newest one, and it grows. So only the most recent cached season is a
+ *  candidate, and only when it is short against the one before it. A season
+ *  cut short and then abandoned — Ligue 1 2019/20, stopped at 28 games — is
+ *  left in, because that was the season: the table stood.
+ */
+function inProgressSeason(api, poolFromTopPlayers, tid, comp, seasons) {
+  const ordered = bySeasonDescending(seasons);
+
+  const appsOf = (s) => {
+    let rec;
+    try { rec = api.topPlayers(tid, s.id, { cachedOnly: true }); } catch { return null; }
+    if (!rec?.cached) return null;
+    const pool = poolFromTopPlayers(rec, { competition: comp, season: s.year });
+    return Math.max(0, ...pool.map((p) => p.ranked_in.appearances ?? 0));
+  };
+
+  const cached = [];
+  for (const s of ordered) {
+    const a = appsOf(s);
+    if (a !== null) cached.push({ year: s.year, apps: a });
+    if (cached.length === 2) break;
+  }
+  if (cached.length < 2) return null;
+  const [latest, previous] = cached;
+  if (previous.apps > 0 && latest.apps < previous.apps * 0.9)
+    return { year: latest.year, apps: latest.apps, expected: previous.apps };
+  return null;
+}
+
 /** Every player who ranked in a goals top-50 in the window, with per-field
  *  coverage. Cache-only: a competition-season that is not cached is skipped
- *  rather than fetched, so this never spends a request. */
-export function strikerPool({ from = 2015, to = 2026, minGoals = 40 } = {}) {
+ *  rather than fetched, so this never spends a request.
+ *
+ *  `to` is inclusive and names a SEASON START, so 2025 means 2025/26. */
+export function strikerPool({
+  from = 2015, to = 2026, minGoals = 40,
+} = {}) {
   const agg = new Map();
   const skipped = [];
+  const partial = [];
   let comp_seasons = 0;
 
   for (const [comp, t] of Object.entries(api.COMPETITIONS)) {
     let list;
     try { list = api.seasons(t, { cachedOnly: true }).data.seasons ?? []; } catch { continue; }
+    const live = inProgressSeason(api, poolFromTopPlayers, t, comp, list);
     for (const s of list) {
-      const m = /^(\d{2})\/(\d{2})$/.exec(s.year ?? "");
-      if (!m) continue;
-      const start = 2000 + Number(m[1]);
-      if (start < from || start > to) continue;
+      const start = seasonStartYear(s.year);
+      if (start === null || start < from || start > to) continue;
+
+      if (live && s.year === live.year) {
+        partial.push(`${comp} ${s.year} — ${live.apps} appearances against ${live.expected} last season`);
+        continue;
+      }
 
       let rec;
       try { rec = api.topPlayers(t, s.id, { cachedOnly: true }); }
@@ -91,7 +144,11 @@ export function strikerPool({ from = 2015, to = 2026, minGoals = 40 } = {}) {
   .filter((r) => r.goals.sum >= minGoals)
   .sort((x, y) => y.goals.sum - x.goals.sum);
 
-  return { rows, comp_seasons, skipped: [...new Set(skipped)] };
+  return {
+    rows, comp_seasons,
+    skipped: [...new Set(skipped)],
+    partial: [...new Set(partial)],
+  };
 }
 
 /** Which player-seasons are worth spending a request on.

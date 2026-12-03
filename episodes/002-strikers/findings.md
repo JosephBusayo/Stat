@@ -164,3 +164,90 @@ node data/cli.mjs player 1222 "ENG-Premier League" 09/10   # Drogba, Chelsea
 ```
 
 Then, if it passes, `collect` the 45-line typing plan the same day.
+
+---
+
+# Second pass — the scope decision, and what it exposed
+
+Scope is now settled (see `plan.md`): rank only inside 2015/16 → 2025/26, and
+give the earlier greats their own segment on the fields their era recorded.
+Checking what that segment can stand on turned up three more things, all from
+cache, all zero requests.
+
+## 6. There is no Champions League data before 2015/16
+
+| Competition | pre-2015 cached | 2015/16+ cached |
+|---|---|---|
+| Premier League | 15 | 12 |
+| La Liga | 15 | 12 |
+| Serie A | 15 | 13 |
+| Bundesliga | 15 | 12 |
+| Ligue 1 | 14 | 12 |
+| **Champions League** | **0** | 12 |
+
+So the older segment is league-only, while the modern segment includes the
+Champions League. The two are then not comparable *even on goals* — and this
+bites hardest on exactly the player it should not: Drogba's league record is
+126 goals in 8 seasons, while the European nights his reputation actually rests
+on are absent entirely.
+
+**Recommendation: backfill the 16 missing pre-2015 Champions League seasons, 16
+requests.** It makes both segments league + Champions League and costs a sixth
+of one day. If the provider will not serve them, the fallback is to recompute
+the modern segment league-only for the cross-era comparison and say so on
+screen.
+
+## 7. `penaltyGoals` does not exist before 2015/16
+
+The older era returns `goals, assists, scoringFrequency, yellowCards,
+redCards`. So the modern ranking can use non-penalty goals and the older one
+cannot. A modern non-penalty total printed beside an older raw total reads as
+like-for-like and is not. Either both use raw goals when they share a frame, or
+they never share one.
+
+## 8. 2026/27 is a third played, and it was in the cache
+
+13 appearances of 38 in the Premier League, 5 of 17 in the Champions League.
+Detection is now measured per competition rather than hardcoded — see `plan.md`
+for why a year would have aged badly, and `strikers.mjs` for why a
+max-appearances baseline was wrong (Ligue 1 went 38 → 34 games in 2023/24 and
+the Champions League league phase 13 → 17 in 2024/25, so the first attempt
+mislabelled nine finished seasons as in progress).
+
+## 9. A season-label parsing bug, found by accident
+
+Five call sites each turned a two-digit label into a year with
+`2000 + Number(first)`, which makes `99/00` the year **2099**. It had been
+invisible because every window in use started at 2000, so a 2099 failed the
+upper bound and the season dropped out — the right outcome by the wrong
+mechanism.
+
+It surfaced when the in-progress check sorted seasons newest-first and picked
+**Serie A 95/96** as the most recent season on record, which silently stopped
+Serie A 2026/27 from being excluded. Now in `data/season.mjs`, pivoting at 90,
+with the two copies of `similar.mjs` fixed together — the drift between two
+copies of one source of truth has cost this project once already.
+
+## The pre-2015 segment is strong on its own
+
+Big 5 league goals, 2000/01 → 2014/15, cache only:
+
+| Goals | Assists | Seasons | Player |
+|---|---|---|---|
+| 300 | 105 | 10 | Cristiano Ronaldo |
+| 285 | 122 | 10 | Lionel Messi |
+| 212 | 82 | 11 | Zlatan Ibrahimović |
+| 201 | 86 | 15 | Francesco Totti |
+| 201 | 54* | 12 | Antonio Di Natale |
+| 198 | 44* | 12 | Samuel Eto'o |
+| 188 | 79 | 9 | Thierry Henry |
+| 179 | 71* | 12 | Wayne Rooney |
+| 126 | 57 | 8 | Didier Drogba |
+
+Assists coverage is complete for the top names, unlike the modern pool — the
+older era ranks only five categories, so a top-50 assists list covers a much
+larger share of a smaller field. Figures marked `*` are floors.
+
+Note Ibrahimović and Totti both land here comfortably, which is the scope
+decision doing its job: Ibrahimović is now measured on his prime rather than on
+eight seasons at age 35+, and Totti exists at all.

@@ -16,6 +16,7 @@ import * as api from "./providers/sportsapipro.mjs";
 import { playerSeasonRow, per90 } from "./normalise.mjs";
 import { poolFromTopPlayers, shortlistCreators } from "./pool.mjs";
 import { strikerPool, peakSeasons } from "./strikers.mjs";
+import { seasonStartYear } from "./season.mjs";
 
 const OUT = path.join(import.meta.dirname, "rows");
 const [cmd, ...args] = process.argv.slice(2);
@@ -93,7 +94,7 @@ const commands = {
    *  entries per category and a player outside one has no value rather than a
    *  zero. Those are floors, and nothing from this table goes on screen. */
   strikers: ([minGoals = "40", from = "2015", to = "2026"]) => {
-    const { rows, comp_seasons, skipped } = strikerPool({
+    const { rows, comp_seasons, skipped, partial } = strikerPool({
       from: Number(from), to: Number(to), minGoals: Number(minGoals) });
     // a bare number is complete; "346*10/20" is a floor from 10 ranked seasons of 20
     const f = (o) => (o.complete ? String(o.sum)
@@ -101,6 +102,7 @@ const commands = {
     console.log(`${rows.length} players with >=${minGoals} ranked goals, ` +
                 `from ${comp_seasons} cached competition-seasons (0 requests)`);
     if (skipped.length) console.log(`not cached, skipped: ${skipped.length}`);
+    for (const x of partial) console.log(`excluded, season in progress: ${x}`);
     console.log("\nsns = competition-seasons in which the player ranked in a goals top 50.");
     console.log("* = floor: the sum covers only the seasons that ranked for THAT field.");
     console.log("Goals prints bare, but is also a floor against a real career: a season");
@@ -141,10 +143,8 @@ const commands = {
       try { list = api.seasons(t).data.seasons ?? []; }
       catch (e) { stopped = e.message; break; }
       for (const s of list) {
-        const m = /^(\d{2})\/(\d{2})$/.exec(s.year ?? "");
-        if (!m) continue;
-        const start = 2000 + Number(m[1]);
-        if (start < lo || start > hi) continue;
+        const start = seasonStartYear(s.year);
+        if (start === null || start < lo || start > hi) continue;
         try {
           const rec = api.topPlayers(t, s.id);
           rec.cached ? cached++ : fetched++;

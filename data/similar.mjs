@@ -8,6 +8,7 @@
 
 import * as api from "./providers/sportsapipro.mjs";
 import { poolFromTopPlayers } from "./pool.mjs";
+import { seasonStartYear } from "./season.mjs";
 
 export const CREATION = ["assists", "bigChancesCreated", "keyPasses"];
 
@@ -23,7 +24,7 @@ export function loadAllPools({ from = 2015, to = 2026, includeInProgress = false
     for (const s of list) {
       const m = /^(\d{2})\/(\d{2})$/.exec(s.year ?? "");
       if (!m) continue;
-      const start = 2000 + Number(m[1]);
+      const start = seasonStartYear(s.year ?? "");
       if (start < from || start > to) continue;
       if (!includeInProgress && IN_PROGRESS.has(s.year)) continue;
       let rec; try { rec = api.topPlayers(t, s.id); } catch { continue; }
