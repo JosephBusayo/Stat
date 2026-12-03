@@ -37,19 +37,29 @@ they managed 10 — so measured against his own peers, Fernandes stood further
 clear. The question mark is load-bearing and honest, because the video argues it
 both ways and `s29-close` answers "is anyone Kevin De Bruyne? No."
 
-**On the silhouette.** It is a real silhouette — a flat fill with no interior
-detail — not a darkened photograph. Darkening leaves the kit, the badge and the
-sponsor legible, which is precisely what has to go: the shirt names the club and
-the club names the player.
+**On the silhouette.** It is flat art supplied by the owner — a true
+silhouette with no interior detail, not a darkened photograph. Darkening leaves
+the kit, the badge and the sponsor legible, and the shirt names the club which
+names the player.
 
-The mask is cut from the photograph by `scripts/silhouette.py` and filled solid,
-so the shape is genuinely this player's stance rather than a stock figure.
-Regenerate it with:
+Because it depicts nobody in particular, it also makes no claim about whose body
+it is, which a traced outline of a real photograph would.
 
 ```bash
-python3 scripts/silhouette.py assets/players/bruno-fernandes.jpg \
-    assets/players/_silhouette-mystery.png
+python3 scripts/key-silhouette.py    # keys the flat background to alpha
 ```
+
+That writes two files: `mystery-silhouette.png` keeps the supplied crimson, and
+`mystery-silhouette-brand.png` moves the question mark to the brand terracotta.
+
+**Use the crimson one.** The terracotta version is cleaner against the palette
+but it is the same colour as "PRIME KDB?" in the headline, so the question mark
+stops being the loudest thing on the left panel — and that is the one job it
+has. The variant `mystery-brand` renders it if you disagree.
+
+`scripts/silhouette.py` cuts a silhouette from a photograph instead, for an
+episode where no art is supplied. It is kept for that case; episode 001 does not
+use it.
 
 ### `versus` — the safe one
 

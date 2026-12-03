@@ -28,9 +28,15 @@ not three options — the title is half the click.
 
 A **real** silhouette: a flat fill, no interior detail. Darkening a photograph
 is not the same thing and does not work, because the kit stays legible, the
-shirt names the club and the club names the player. `scripts/silhouette.py`
-cuts the mask from the photo and fills it solid, so the shape is the player's
-own stance rather than a stock figure.
+shirt names the club and the club names the player.
+
+Prefer generic silhouette art over a traced outline of the actual player. It
+reads the same, and it claims nothing about whose body it is.
+`scripts/key-silhouette.py` keys supplied art onto the panel;
+`scripts/silhouette.py` cuts one from a photograph when no art exists.
+
+Whatever accent sits on the silhouette must not be the same colour as the
+headline accent, or it stops being the loudest thing on its side of the frame.
 
 Frame it so the figure reads as a person — head, shoulders, torso. A silhouette
 cropped so tight that it becomes an abstract dark mass has no mystery in it,

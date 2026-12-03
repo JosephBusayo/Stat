@@ -36,3 +36,16 @@ prominence without hiding who the player is.
   "Manchester City", which is exactly the sort of mismatch a viewer notices.
 - No club crest is ever added as a graphic. Crests visible in a photograph are incidental;
   reproducing one as an asset is not.
+
+## Silhouette art
+
+`mystery-silhouette-source.jpg` — anonymous head-and-shoulders silhouette with a
+question mark, **supplied by the channel owner**. Origin and licence not
+independently verified here; the owner confirmed it is cleared for use.
+
+`mystery-silhouette.png` and `mystery-silhouette-brand.png` are generated from it
+by `scripts/key-silhouette.py`, which keys off the flat background and, for the
+second file, moves the question mark to the brand terracotta.
+
+It depicts nobody in particular, which is the point — it stands in for an unnamed
+player and makes no claim about whose body it is.
