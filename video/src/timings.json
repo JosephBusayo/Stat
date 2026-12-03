@@ -1,97 +1,101 @@
 {
   "s02-legacy": {
-    "a422": 197,
-    "a108": 257,
-    "a170": 316,
-    "foot": 352
+    "a422": 198,
+    "a108": 259,
+    "a170": 318,
+    "foot": 354
   },
   "s03-trophy": {
-    "ucl": 45
+    "ucl": 48
   },
   "s04-assists": {
-    "bars": 50,
-    "foot": 177
+    "bars": 46,
+    "foot": 165
   },
   "s05-chances": {
-    "n830": 7,
-    "only": 86
+    "n830": 8,
+    "only": 94
   },
   "s06-season": {
-    "ignite": 77
+    "ignite": 93
   },
   "s07-peak": {
-    "g13": 44,
-    "a20": 67,
-    "c136": 91,
-    "note": 174
+    "g13": 50,
+    "a20": 77,
+    "c136": 104,
+    "note": 199
   },
   "s07b-creation": {
-    "big": 90,
-    "pct": 275,
-    "longb": 381,
-    "foot": 511
+    "big": 98,
+    "pct": 298,
+    "longb": 412,
+    "foot": 551
   },
   "s08-record": {
     "bars": 0,
-    "line": 211,
-    "breaks": 304
+    "line": 225,
+    "breaks": 323
   },
   "s09-awards": {
     "cup": 0,
-    "pots": 112,
-    "ppoty": 150
+    "pots": 119,
+    "ppoty": 158
+  },
+  "s09b-guess": {
+    "slots": 72,
+    "ask": 108
   },
   "s10-premise": {
-    "split": 139,
-    "lane1": 287,
-    "lane2": 422
+    "split": 138,
+    "lane1": 283,
+    "lane2": 417
   },
   "s20-list-intro": {
-    "basis": 103
+    "basis": 105
   },
   "s21-five": {
-    "bars": 111,
-    "verdict": 233
+    "bars": 123,
+    "verdict": 256
   },
   "s22-four": {
-    "bars": 222,
-    "verdict": 370
+    "bars": 267,
+    "verdict": 442
   },
   "s23-three": {
-    "bars": 99,
-    "verdict": 230
+    "bars": 113,
+    "verdict": 260
   },
   "s24-two": {
-    "bars": 75,
-    "verdict": 444
+    "bars": 82,
+    "verdict": 483
   },
   "s25-one": {
-    "bars": 102,
-    "verdict": 458
+    "bars": 109,
+    "verdict": 488
   },
   "s26-historical": {
-    "row": 263,
-    "self": 612
+    "row": 280,
+    "self": 648
   },
   "s30-career": {
-    "kdb": 118,
-    "rows": 402
+    "kdb": 131,
+    "rows": 445
   },
   "s27-caveat": {
-    "line": 340
+    "line": 268
   },
   "s28-twist": {
-    "bf": 85,
-    "kdb": 276
+    "bf": 94,
+    "kdb": 305
   },
   "s29-close": {
-    "one": 58,
-    "ask": 195
+    "one": 65,
+    "ask": 218
   },
   "s11-model": {
-    "r1": 58,
-    "r2": 292,
-    "r3": 420,
-    "row": 577
+    "r1": 60,
+    "r2": 300,
+    "r3": 431,
+    "row": 592
   }
 }
