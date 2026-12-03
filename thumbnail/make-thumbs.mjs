@@ -53,15 +53,19 @@ body{font-family:Archivo,Inter,sans-serif;color:var(--ink);position:relative;
 .v-left::before,.v-right::before{content:'';position:absolute;inset:0;mix-blend-mode:color;opacity:.46}
 /* hidden: the subject reads as a person but not as a face. The curiosity gap
    only works if you can tell somebody is standing there. */
-.v-face.hidden img{filter:grayscale(1) brightness(.52) contrast(1.9)}
-.v-face.hidden::before{background:var(--ink);mix-blend-mode:normal;opacity:.46}
-/* the wash would eat the silhouette's edge, so the hidden side keeps its own */
-.v-face.hidden::after{background:linear-gradient(90deg,transparent 52%,
-  rgba(21,32,28,.35) 80%, rgba(237,241,236,.25) 100%)}
+/* A darkened photograph is not a silhouette - the kit, the badge and the
+   sponsor stay legible, which is the whole thing that has to go. The mask is
+   cut from the photo by scripts/silhouette.py and filled flat. */
+.v-face.hidden{background:linear-gradient(160deg,#DDE5DF 0%,#C9D5CC 58%,#BCCBC0 100%)}
+.v-face.hidden img{filter:brightness(0) saturate(100%);opacity:.9;
+  position:absolute;left:50%;bottom:-7%;transform:translateX(-50%);
+  width:152%;height:auto;object-fit:unset}
+.v-face.hidden::before{display:none}
+.v-face.hidden::after{background:linear-gradient(90deg,transparent 56%,
+  rgba(237,241,236,.55) 84%, var(--chalk) 100%)}
 .v-qm{position:absolute;z-index:7;font-family:Satoshi;font-weight:900;
-  font-size:250px;line-height:1;color:var(--chalk);opacity:.3;
-  left:48%;top:44%;transform:translate(-50%,-50%);
-  text-shadow:0 10px 40px rgba(21,32,28,.6)}
+  font-size:172px;line-height:1;color:var(--chalk);opacity:.5;
+  left:52%;top:58%;transform:translate(-50%,-50%)}
 .v-left::before{background:var(--a2)}
 .v-right::before{background:var(--a1)}
 .v-left::after{content:'';position:absolute;inset:0;
@@ -159,7 +163,7 @@ const VARIANTS = {
   },
   mystery: {
     build: versus,
-    left:  { img: P('bruno-fernandes.jpg'), name: '? ? ?', hidden: true },
+    left:  { img: P('_silhouette-mystery.png'), name: '? ? ?', hidden: true },
     right: { img: P('de-bruyne-2022-crop.jpg'), name: 'De Bruyne 19/20' },
     headline: 'IS HE BETTER<br>THAN <em>PRIME KDB?</em>',
     h1: '82px',

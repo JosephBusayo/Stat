@@ -37,11 +37,19 @@ they managed 10 — so measured against his own peers, Fernandes stood further
 clear. The question mark is load-bearing and honest, because the video argues it
 both ways and `s29-close` answers "is anyone Kevin De Bruyne? No."
 
-**On the silhouette.** It is lifted enough to read as a player — shape, kit,
-posture — rather than a black rectangle, which reads as a rendering fault. The
-United shirt stays faintly legible, so a close looker narrows it to a club while
-a scrolling viewer sees only a question. That is deliberate; darken
-`.v-face.hidden img` further for full anonymity, or lighten it to name him.
+**On the silhouette.** It is a real silhouette — a flat fill with no interior
+detail — not a darkened photograph. Darkening leaves the kit, the badge and the
+sponsor legible, which is precisely what has to go: the shirt names the club and
+the club names the player.
+
+The mask is cut from the photograph by `scripts/silhouette.py` and filled solid,
+so the shape is genuinely this player's stance rather than a stock figure.
+Regenerate it with:
+
+```bash
+python3 scripts/silhouette.py assets/players/bruno-fernandes.jpg \
+    assets/players/_silhouette-mystery.png
+```
 
 ### `versus` — the safe one
 

@@ -23,10 +23,18 @@ not three options — the title is half the click.
 
 ### The three angles
 
-**Mystery.** Withhold the identity. Darken the subject to a silhouette that
-still reads as a person — a shape, a kit, a posture — and let the viewer wonder
-who it is. Too dark and it reads as a mistake; too light and there is no
-question. The headline carries a pronoun: *"Is **he** better than prime KDB?"*
+**Mystery.** Withhold the identity. The headline carries a pronoun — *"Is
+**he** better than prime KDB?"* — and the subject is a silhouette.
+
+A **real** silhouette: a flat fill, no interior detail. Darkening a photograph
+is not the same thing and does not work, because the kit stays legible, the
+shirt names the club and the club names the player. `scripts/silhouette.py`
+cuts the mask from the photo and fills it solid, so the shape is the player's
+own stance rather than a stock figure.
+
+Frame it so the figure reads as a person — head, shoulders, torso. A silhouette
+cropped so tight that it becomes an abstract dark mass has no mystery in it,
+only confusion.
 
 **Straight.** The finding itself, with the numbers. No withholding at all. This
 is the variant that performs when the finding is strong enough to sell itself,
