@@ -69,13 +69,24 @@ Three decisions that matter more than the maths:
 Read `references/script-and-voice.md`.
 
 Structure that works, borrowed from the short-form format and stretched:
-**hook → subject's legacy → the peak season → the premise → the method → the list,
-counting down → the caveat → the twist → close.**
+**hook → subject's legacy → the peak season → call for guesses → the premise → the
+method → the list, counting down → the caveat → the twist → close.**
 
-Two beats do disproportionate work. The **method**, stated early in plain words, makes
-everything after it land as a finding rather than an opinion. The **twist** — the name
-the audience expected, and where it actually placed — is the best engagement device in
-the format, and it only works if the result is genuinely surprising. Never manufacture it.
+Three beats do disproportionate work. The **method**, stated early in plain words, makes
+everything after it land as a finding rather than an opinion. The **call for guesses**,
+placed the moment the subject's numbers are on the table and before any candidate is
+named, asks for a comment at the only point where the viewer has an opinion and no
+answer yet. The **twist** — the name the audience expected, and where it actually placed
+— is the best engagement device in the format, and it only works if the result is
+genuinely surprising. Never manufacture it.
+
+Two things to check before recording, both of which went wrong in episode 001:
+
+- **Each caveat is stated once.** The data-availability limit tends to get written into
+  three separate beats because each was drafted alone. Grep for it and keep one.
+- **Any sentence comparing your two lists is a factual claim.** "They are not the same
+  five" has to be true of the ranking you actually produced. Where names recur across
+  the peak-season and career lists, that overlap is the better story — say it.
 
 Narration is the lead. Visuals confirm, they do not repeat.
 
