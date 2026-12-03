@@ -2,23 +2,27 @@
 
 | | |
 |---|---|
-| **Video** | `LikeForLike-Ep001-DeBruyne-1080p.mp4` — 1920×1080, 30 fps, **6m05s**, 161 MB |
-| **Subtitles** | `LikeForLike-Ep001-DeBruyne.en.srt` — 81 cues, written numerals |
+| **Channel** | **Stat for Stat** — watermark centred near the top at 17% opacity, over the picture so it cannot be cropped off |
+| **Video** | `StatForStat-Ep001-DeBruyne-1080p-upload.mp4` — 1920×1080, 30 fps CFR, BT.709, **6m34s**, 67 MB |
+| **Archive master** | `StatForStat-Ep001-DeBruyne-1080p.mp4` — CRF 16, 176 MB, VFR and BT.601-tagged |
+| **Subtitles** | `ep001.en.srt` — 82 cues, written numerals |
 | **Thumbnail** | `thumbnail/thumbnail.png` — 1280×720 |
-| **Skill** | `statvideo.skill` — installs as `/statvideo` |
-| **Channel** | **Like for Like** — watermark centred near the top at 17% opacity, over the picture so it cannot be cropped off |
+| **Narration** | ElevenLabs *Alice* (`Xb7hH8MSUJpSbSDYk0k2`), British, ~175 wpm |
+| **Type** | Satoshi (display) · Archivo (body) · Inter fallback |
+| **Drive** | [Stat for Stat folder](https://drive.google.com/drive/folders/14QbW79N0wlOxPh9mM9fyGv6uzZu7-KZq) — thumbnail and subtitles only; the connector caps uploads at 10 MB so video cannot be placed there from the pipeline |
 
-Audio normalised to −14.0 LUFS, true peak −1.1 dBTP. Passes 12 of 12 YouTube delivery
-checks with two warnings: subtitles ship as a sidecar rather than muxed, which is what
-YouTube wants anyway; and the H.264 stream carries a BT.601 matrix tag with primaries and
-transfer untagged, which can shift colour slightly between players that honour the tag and
-players that assume BT.709 on HD. Fixing the second needs a video re-encode.
+Audio normalised to −14.1 LUFS, true peak −0.9 dBTP. The upload encode passes 12 of 12
+YouTube delivery checks with one warning: subtitles ship as a sidecar rather than muxed,
+which is what YouTube wants anyway.
 
-**Background audio:** the supplied music track (`video/public/music/bed.mp3`) is the only
-bed — looped to cover the full duration, ducked under the narration. The synthesised
-room-tone layer was removed in `7632663`; it was filtered noise plus sustained 110 Hz and
-165 Hz tones and read as fan noise. Scene-change whooshes and the pops, thumps and risers
-that land on numbers are still present as one-shot hits.
+**Background audio:** the supplied music track is the only bed — looped, ducked under the
+narration. Scene-change whooshes and the pops, thumps and risers on numbers remain as
+one-shot hits.
+
+**Colour:** the master carries a BT.601 matrix because that is genuinely how Remotion's
+encoder wrote it — verified by sampling a flat background against the ground-truth still,
+which round-tripped to within one unit. The upload encode converts properly to BT.709
+rather than relabelling.
 
 ## Suggested title and description
 
