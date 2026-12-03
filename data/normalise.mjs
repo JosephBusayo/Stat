@@ -8,6 +8,17 @@ export const PLAYER_SEASON_FIELDS = [
   "season", "season_id", "club",
   "appearances", "starts", "minutes",
   "goals", "assists", "big_chances_created", "big_chances_missed",
+  // striker typology (episode 002). Every one of these is in the 108-field
+  // tier that holds steady across 2015/16 -> 2025/26. touchesInOppBox,
+  // expectedGoals and expectedAssists are deliberately NOT here: they appear
+  // only in recent seasons, so a metric built on them would be era-correlated
+  // and would systematically flatter whoever played most recently.
+  "penalty_goals", "non_penalty_goals",
+  "aerial_duels_won", "aerial_duels_pct", "aerial_lost", "headed_goals",
+  "goals_inside_box", "goals_outside_box",
+  "shots_inside_box", "shots_outside_box",
+  "goal_conversion_pct", "pass_to_assist",
+  "left_foot_goals", "right_foot_goals",
   "key_passes", "passes", "passes_accurate", "pass_pct",
   "final_third_passes", "long_balls", "long_balls_pct",
   "crosses", "crosses_pct", "shots", "shots_on_target", "dribbles",
@@ -17,6 +28,28 @@ export const PLAYER_SEASON_FIELDS = [
 ];
 
 const num = (v) => (typeof v === "number" && Number.isFinite(v) ? v : null);
+
+/** Shot-location fields, but only when they add up.
+ *
+ *  In 2015/16 the provider returns shotsFromInsideTheBox: 0 and
+ *  shotsFromOutsideTheBox: 0 alongside totalShots: 47 — present, populated,
+ *  and impossible. This is the nastiest shape the missing-data problem takes:
+ *  an absent field is catchable with a null check, but a field that is there
+ *  and says zero passes every check we had and then silently reads as "this
+ *  striker never shot from inside the box", which is precisely the signal the
+ *  typology keys on.
+ *
+ *  So they are trusted only when inside + outside equals the shot total, and
+ *  nulled together when they do not. Location data that cannot account for
+ *  every shot cannot describe where a striker shoots from. */
+function shotLocation(s) {
+  const inside = num(s.shotsFromInsideTheBox);
+  const outside = num(s.shotsFromOutsideTheBox);
+  const total = num(s.totalShots);
+  if (inside === null || outside === null || total === null) return { inside: null, outside: null };
+  if (inside + outside !== total) return { inside: null, outside: null };
+  return { inside, outside };
+}
 const pct = (v) => (typeof v === "number" && Number.isFinite(v) ? Math.round(v * 10) / 10 : null);
 
 /** One player's season statistics response -> a player_season row. */
@@ -30,6 +63,24 @@ export function playerSeasonRow(record, ctx) {
 
     appearances: num(s.appearances), starts: num(s.matchesStarted), minutes: num(s.minutesPlayed),
     goals: num(s.goals), assists: num(s.assists),
+
+    penalty_goals: num(s.penaltyGoals),
+    // null, not the raw goal count, when penalties are unknown: subtracting an
+    // unknown as if it were zero would print a non-penalty figure that is only
+    // a raw one wearing a better name.
+    non_penalty_goals: (num(s.goals) !== null && num(s.penaltyGoals) !== null)
+      ? num(s.goals) - num(s.penaltyGoals) : null,
+    aerial_duels_won: num(s.aerialDuelsWon),
+    aerial_duels_pct: pct(s.aerialDuelsWonPercentage),
+    aerial_lost: num(s.aerialLost),
+    headed_goals: num(s.headedGoals),
+    goals_inside_box: num(s.goalsFromInsideTheBox),
+    goals_outside_box: num(s.goalsFromOutsideTheBox),
+    shots_inside_box: shotLocation(s).inside,
+    shots_outside_box: shotLocation(s).outside,
+    goal_conversion_pct: pct(s.goalConversionPercentage),
+    pass_to_assist: num(s.passToAssist),
+    left_foot_goals: num(s.leftFootGoals), right_foot_goals: num(s.rightFootGoals),
     big_chances_created: num(s.bigChancesCreated), big_chances_missed: num(s.bigChancesMissed),
     key_passes: num(s.keyPasses),
     passes: num(s.totalPasses), passes_accurate: num(s.accuratePasses),

@@ -161,3 +161,191 @@ The reason must be precise and must never imply the player is worse:
 - insufficient comparable data to judge fairly
 
 If no such name exists, the section is cut.
+
+---
+
+# Striker typology (episode 002)
+
+Written **before** the per-player data was collected, and committed before it, so
+that the record shows the categories were not fitted to whoever we already
+wanted in them. That is the whole point of this section. A typology built after
+looking at the numbers is not a typology, it is a justification — and it fails
+in a way that is almost impossible to see from the outside, because every
+figure in it checks out.
+
+## What is pre-registered, and what is not
+
+**Not thresholds.** The distribution of aerial duels or box touches among elite
+strikers is not known yet, so any absolute cut-off written now would be a guess
+dressed as a method.
+
+**The discriminants and the assignment rule are.** For each type: which metrics
+define it, in which direction, and how a player who satisfies several is
+assigned one. Those are judgements about football, and they can and should be
+fixed in advance. Only the calibration waits for the data.
+
+## The population the scores are relative to
+
+Percentiles are computed **within the collected set** — the top strikers of the
+window, roughly fifteen players — not against all forwards.
+
+This is a constraint (per-player data exists only for the players we spend a
+request on) but it is also the better question. "Which of the best strikers of
+the decade does which job" is what the episode asks. Measuring Haaland's box
+presence against a relegation-battling forward's would answer something else.
+
+Stated on screen once: **these are relative to each other, not to all
+strikers.**
+
+## The four types
+
+Every metric is per 90 minutes unless it is a share or a percentage, and goals
+are **non-penalty** throughout — the modern era carries `penaltyGoals`, so there
+is no excuse for a penalty-inflated finishing rate.
+
+| Type | The job | Rises with | Falls with |
+|---|---|---|---|
+| **Target man** | Wins it in the air, holds it up, plays with his back to goal | aerial duels **won per 90**; aerial win %; headed-goal share | — |
+| **Box finisher** | Lives in the area and converts | inside-box goal share; goal conversion % | key passes; big chances created |
+| **Complete forward** | Scores *and* creates, both at elite level | non-penalty goals **and** (assists or big chances created) | — |
+| **False nine** | Drops in; creates more than he finishes | key passes; big chances created; passes to assist | shots per 90; inside-box goal share |
+
+Three deliberate choices in that table:
+
+**Aerial volume before aerial percentage.** A win rate rewards a player who
+contests three duels and wins two over one who contests fifteen and wins nine.
+The target man's job is to be the out-ball, which is a volume job. Percentage
+enters as a second term, never alone.
+
+**Box finisher falls with creation, false nine falls with shooting.** Both need
+a negative term or they collapse into "good forward". What separates a poacher
+from a complete forward is not that he scores more — it is that scoring is
+*all* he does, and the type has to encode that. And a false nine is identified
+as much by what he does not do: he shoots less than a striker of his standing
+and scores a smaller share of his goals from inside the area.
+
+**Complete forward is a conjunction, not a sum.** Scoring and creating are
+multiplied, not added, so a player cannot buy his way in on goals alone. This is
+the one type where being merely very good at both beats being outstanding at
+one, which is exactly what the category means.
+
+## Assignment, and the straddle
+
+1. Each metric is turned into a z-score across the collected set.
+2. Each type gets a composite score: the mean of its z-scores, with the
+   negative terms subtracted.
+3. A player's **primary type is the highest composite**. No ties, no judgement
+   call, no exceptions for a player we want somewhere else.
+4. If the top two are within **0.3 of a standard deviation**, the player is a
+   declared straddle: he is placed in his primary type and the narration
+   **names the second out loud**.
+
+5. A type is **not scored at all** when its defining metric is missing, or
+   when fewer than two terms survive. Renormalising over one remaining metric
+   yields a confident number from almost no evidence — and for the target man
+   specifically it would score him on win percentage alone, which is the thing
+   the note above says not to do.
+6. If a player's best composite is **at or below zero** — the set average on
+   his own strongest axis — he is flagged as having **no clear type** rather
+   than filed under whichever category came first. Every player in the set is
+   elite, so someone has to be last, and claiming a type for him would be the
+   method overreaching.
+
+Verified before any data was spent, on synthetic archetypes with known answers:
+a pure aerial forward, a pure poacher, a score-and-create forward and a
+pass-heavy withdrawn forward each land in their intended category; an
+unremarkable player is flagged no-clear-type; and nulling a metric drops its
+term instead of scoring it as average.
+
+That straddle rule is the same device episode 001 used for the wing-back entry: the
+awkward case is the interesting beat, and hiding it is both less honest and less
+watchable. A straddle is a finding, not a defect in the method.
+
+## Minutes, and which seasons are typed
+
+- A season is typed only with **≥ 900 minutes**. Below that, per-90 rates swing
+  on a handful of appearances.
+- A player is typed on the **mean of his three highest-scoring seasons** in the
+  window — his peak, which is what the categories are about. The overall ranking
+  is a different exercise and weighs what was sustained; the episode says so.
+
+## Absence is not zero — again
+
+If `headedGoals` is missing for a player-season, his headed-goal share does not
+become 0. The term is **dropped from his composite and the remaining terms are
+renormalised**, and the frame says which metric was unavailable.
+
+This is the same rule that caught "Haaland: 13 goals from 0 shots" in the pooled
+lists, restated here because the per-player endpoint will have its own holes and
+the failure will look different. An imputed zero on an aerial metric would push
+a player out of the target-man category *on evidence that does not exist*.
+
+## Why the obvious metrics are not in that table
+
+`touchesInOppBox` is the natural measure of box presence, and `expectedGoals`
+and `expectedAssists` are the natural measures of chance quality. **None of
+them is used**, and this was settled by inspecting three per-player responses
+already in the cache rather than by assuming.
+
+The per-player endpoint has **two field tiers of its own**, which nobody had
+noticed:
+
+| Premier League season | Fields |
+|---|---|
+| 2015/16 | 108 |
+| 2019/20 | 108 |
+| 2025/26 | **139** |
+
+The 31 extra fields are exactly the tempting ones — `touchesInOppBox`,
+`expectedGoals`, `expectedAssists`, `ballRecovery`, top speed, distance
+covered. They appear somewhere between 2020 and 2026.
+
+A typology built on them would be **era-correlated**: it would describe Haaland
+and Mbappé richly and Lewandowski's 2019-21 peak not at all, and would
+systematically flatter whoever played most recently. So the discriminants use
+only the 108-field tier, which holds steady across the whole window. This is
+the third era boundary in this source and the first one *inside* what the
+episode calls the modern era.
+
+### And one field that lies
+
+`shotsFromInsideTheBox` is in the 108-field tier, so it survived that filter.
+It is still unusable, because in 2015/16 it comes back as **0 alongside a shot
+total of 47**:
+
+| Season | totalShots | inside | outside | sums? |
+|---|---|---|---|---|
+| 2015/16 | 47 | 0 | 0 | **no** |
+| 2019/20 | 99 | 41 | 58 | yes |
+| 2025/26 | 85 | 39 | 46 | yes |
+
+This is the worst shape the missing-data problem takes. An absent field is
+caught by a null check. A field that is **present and says zero** passes every
+check and then reads as "this striker never shot from inside the box" — which
+is the exact signal the typology keys on, inverted.
+
+`normalise.mjs` therefore trusts the pair only when inside + outside equals the
+shot total, and nulls both when it does not. Goal location is checked the same
+way and does sum correctly in all three seasons, which is why **inside-box goal
+share is used and inside-box shot share is not**.
+
+The general rule, now stated three times in this project because it has
+appeared in three different disguises: **a number that is present is not
+therefore true.** Absence is catchable; a plausible wrong value is not, unless
+something it must agree with is checked against it.
+
+## Field names are verified before any of this runs
+
+The exact keys are confirmed against a collected row before the typology is
+computed — three were already in the cache, so this cost nothing. A silently
+renamed field reads as absent, absence drops the term, and a dropped term
+quietly changes a category: a failure with no error message anywhere in it.
+
+## The two eras never share a ranking
+
+The typology needs aerial, box-touch and heading data, which exists only from
+2015/16. So it is computed **only** for the 2015/16 → 2025/26 window, and
+players whose peak sits earlier are never assigned a type on this method. They
+appear in their own segment, compared on goals and assists, which is what their
+era recorded. See `episodes/002-strikers/plan.md` for the scope decision and
+`findings.md` for what the earlier era does and does not carry.

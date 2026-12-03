@@ -9,6 +9,7 @@
 //   node data/cli.mjs strikers [minGoals] [from] [to]
 //   node data/cli.mjs plan-strikers <n> <seasonsEach> > plan.json
 //   node data/cli.mjs collect <plan.json>
+//   node data/cli.mjs type-strikers <rows.json>
 
 import fs from "node:fs";
 import path from "node:path";
@@ -16,6 +17,7 @@ import * as api from "./providers/sportsapipro.mjs";
 import { playerSeasonRow, per90 } from "./normalise.mjs";
 import { poolFromTopPlayers, shortlistCreators } from "./pool.mjs";
 import { strikerPool, peakSeasons } from "./strikers.mjs";
+import { typeStrikers } from "./typology.mjs";
 import { seasonStartYear } from "./season.mjs";
 
 const OUT = path.join(import.meta.dirname, "rows");
@@ -162,6 +164,39 @@ const commands = {
     if (stopped) console.log(`\nstopped early: ${stopped}\nRe-run after the reset; cached work is kept.`);
   },
 
+  /** Apply the pre-registered typology to collected rows. The rule is in
+   *  model/methodology.md and nothing here tunes it. */
+  "type-strikers": ([rowsFile]) => {
+    const rows = JSON.parse(fs.readFileSync(rowsFile, "utf8"));
+    const byPlayer = new Map();
+    for (const r of rows) {
+      if (!byPlayer.has(r.player_id))
+        byPlayer.set(r.player_id, { player: r.player, player_id: r.player_id, rows: [] });
+      byPlayer.get(r.player_id).rows.push(r);
+    }
+    const typed = typeStrikers([...byPlayer.values()]);
+    console.log(`${typed.length} players typed, relative to each other\n`);
+    console.log(`${"player".padEnd(24)}${"primary".padEnd(19)}${"score".padStart(7)}` +
+                `   ${"second".padEnd(19)}${"margin".padStart(7)}  notes`);
+    for (const p of typed) {
+      const notes = [
+        p.straddle ? `STRADDLE (${p.second})` : "",
+        p.no_clear_type ? "NO CLEAR TYPE" : "",
+      ].filter(Boolean).join(" · ");
+      console.log(
+        p.player.padEnd(24) + (p.primary ?? "-").padEnd(19) +
+        String(p.primary_score).padStart(7) + "   " +
+        (p.second ?? "-").padEnd(19) + String(p.margin).padStart(7) + "  " + notes);
+    }
+    const holes = typed.flatMap((p) => Object.entries(p.types)
+      .filter(([, t]) => t.score === null)
+      .map(([n, t]) => `${p.player}: ${n} not scored (${
+        t.missing_required.length ? "missing " + t.missing_required.join(",") : "too few terms"})`));
+    if (holes.length) { console.log("\nunscored types:"); for (const h of holes) console.log("  " + h); }
+    console.log("\nseasons used per player:");
+    for (const p of typed) console.log(`  ${p.player.padEnd(24)}${p.seasons_used.join(", ")}`);
+  },
+
   /** Work a plan file of {player_id, player, competition, season} through the
    *  API, stopping cleanly before the daily limit is spent. Re-run after the
    *  reset and it picks up where it left off, because everything is cached. */
@@ -190,7 +225,7 @@ const commands = {
 
 if (!commands[cmd]) {
   console.log(fs.readFileSync(new URL(import.meta.url)).toString()
-    .split("\n").slice(1, 13).map((l) => l.replace(/^\/\/ ?/, "")).join("\n"));
+    .split("\n").slice(1, 14).map((l) => l.replace(/^\/\/ ?/, "")).join("\n"));
   process.exit(1);
 }
 commands[cmd](args);
