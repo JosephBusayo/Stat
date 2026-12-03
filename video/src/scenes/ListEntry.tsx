@@ -3,7 +3,6 @@ import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } fr
 import { theme } from "../theme";
 import { Frame } from "../components/Layers";
 import { Entrance, PlayerCard, SceneExit } from "../components/Motion";
-import { Axis, Radar } from "../components/Radar";
 
 export type Metric = { label: string; them: number; kdb: number; at: number; unit?: string };
 
@@ -12,7 +11,7 @@ export type ListEntryData = {
   name: string; club: string; season: string;
   image?: string; credit: string; focus?: string; monogram?: string; subtitle?: string;
   metrics: Metric[];                 // revealed one at a time, as each is spoken
-  axes: Axis[]; axesAt: number;
+  axes?: unknown[]; axesAt?: number;
   verdictAt: number;                 // when the one-line "where it breaks" lands
   verdict: string;
   placeholder?: boolean;
@@ -31,13 +30,13 @@ export const ListEntry: React.FC<{ d: ListEntryData; portrait?: boolean }> =
     const p = spring({ frame: frame - m.at, fps, config: theme.spring.smooth });
     const top = Math.max(m.them, m.kdb) || 1;
     const bar = (v: number, hero: boolean) => (
-      <div style={{ flex: 1, height: portrait ? 44 : 38, position: "relative",
+      <div style={{ flex: 1, height: portrait ? 56 : 52, position: "relative",
         background: theme.colors.bgAlt,
         border: `1px solid ${theme.colors.line}`, borderRadius: 3, overflow: "hidden" }}>
         <div style={{ position: "absolute", inset: 0, width: `${(v / top) * 100 * p}%`,
           background: hero ? theme.colors.primary : theme.colors.accent }}/>
         <div style={{ position: "absolute", left: 14, top: "50%", transform: "translateY(-50%)",
-          fontSize: portrait ? 24 : 21, fontWeight: 700, color: theme.colors.bgAlt,
+          fontSize: portrait ? 30 : 27, fontWeight: 700, color: theme.colors.bgAlt,
           fontVariantNumeric: "tabular-nums",
           opacity: interpolate(p, [0.55, 1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
         }}>{v}{m.unit ?? ""}</div>
@@ -45,7 +44,7 @@ export const ListEntry: React.FC<{ d: ListEntryData; portrait?: boolean }> =
     );
     return (
       <div style={{ opacity: p, display: "flex", flexDirection: "column", gap: 8 }}>
-        <div style={{ fontSize: portrait ? 21 : 18, letterSpacing: ".1em", textTransform: "uppercase",
+        <div style={{ fontSize: portrait ? 23 : 19, letterSpacing: ".1em", textTransform: "uppercase",
           color: theme.colors.textDim, fontWeight: 600 }}>{m.label}</div>
         <div style={{ display: "flex", gap: 12 }}>{bar(m.kdb, true)}{bar(m.them, false)}</div>
       </div>
@@ -79,29 +78,22 @@ export const ListEntry: React.FC<{ d: ListEntryData; portrait?: boolean }> =
             </Entrance>
           </div>
 
-          <div style={{ display: "flex", flexDirection: portrait ? "column" : "row",
-            gap: portrait ? 30 : 34, alignItems: portrait ? "stretch" : "flex-start" }}>
-            <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 18, minWidth: 0 }}>
-              {d.metrics.map((m, i) => <Row key={i} m={m} i={i}/>)}
-            </div>
-            <div style={{ flex: "none", display: "flex", flexDirection: "column",
-              alignItems: "center", gap: 4, alignSelf: portrait ? "center" : "auto" }}>
-              <Radar axes={d.axes} delay={d.axesAt} size={portrait ? 400 : 420} portrait={portrait}/>
-              <Entrance delay={d.axesAt + 30} y={8}>
-                <div style={{ display: "flex", gap: 20, fontSize: portrait ? 19 : 17,
-                  color: theme.colors.textDim }}>
-                  <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                    <span style={{ width: 22, height: 3, background: theme.colors.primary }}/>
-                    De Bruyne
-                  </span>
-                  <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                    <span style={{ width: 22, height: 0, borderTop: `3px dashed ${theme.colors.accent}` }}/>
-                    {d.name}
-                  </span>
-                </div>
-              </Entrance>
-            </div>
+          <div style={{ display: "flex", flexDirection: "column",
+            gap: portrait ? 26 : 22 }}>
+            {d.metrics.map((m, i) => <Row key={i} m={m} i={i}/>)}
           </div>
+
+          <Entrance delay={d.metrics[0].at + 8} y={10}>
+            <div style={{ display: "flex", gap: 24, fontSize: portrait ? 20 : 18,
+              color: theme.colors.textDim }}>
+              <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                <span style={{ width: 20, height: 4, background: theme.colors.primary }}/>De Bruyne 2019/20
+              </span>
+              <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                <span style={{ width: 20, height: 4, background: theme.colors.accent }}/>{d.name}
+              </span>
+            </div>
+          </Entrance>
 
           <Entrance delay={d.verdictAt} y={16}>
             <div style={{ borderLeft: `3px solid ${theme.colors.accent}`, paddingLeft: 18,

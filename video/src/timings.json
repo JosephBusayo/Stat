@@ -46,6 +46,40 @@
     "lane1": 280,
     "lane2": 407
   },
+  "s20-list-intro": {
+    "basis": 103
+  },
+  "s21-five": {
+    "bars": 111,
+    "verdict": 233
+  },
+  "s22-four": {
+    "bars": 222,
+    "verdict": 370
+  },
+  "s23-three": {
+    "bars": 99,
+    "verdict": 230
+  },
+  "s24-two": {
+    "bars": 75,
+    "verdict": 444
+  },
+  "s25-one": {
+    "bars": 102,
+    "verdict": 458
+  },
+  "s27-caveat": {
+    "line": 340
+  },
+  "s28-twist": {
+    "bf": 85,
+    "kdb": 276
+  },
+  "s29-close": {
+    "one": 75,
+    "ask": 216
+  },
   "s11-model": {
     "r1": 58,
     "r2": 292,

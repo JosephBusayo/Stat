@@ -7,6 +7,12 @@ import { S01Hook, S02Legacy, S03Trophies, S04Assists, S05Chances } from "./scene
 import { S06Season, S07Peak, S07bCreation, S08Record, S09Awards } from "./scenes/Peak";
 import { S10Premise, S11Model } from "./scenes/Premise";
 import { S12ListProof } from "./scenes/ListProof";
+import { S20ListIntro, S27Caveat, S28Twist, S29Close } from "./scenes/List";
+import { ListEntry } from "./scenes/ListEntry";
+import { ENTRIES } from "./scenes/entries";
+
+const entry = (id: string): React.FC<{ portrait?: boolean }> =>
+  ({ portrait }) => <ListEntry d={ENTRIES[id]} portrait={portrait} />;
 
 const FPS = 30;
 /** Each scene runs for its narration plus a tail, so the last beat lands before
@@ -47,6 +53,16 @@ const CUES: Record<string, { at: number; sfx: string; vol: number }[]> = {
   "s10-premise": [{ at: 0, sfx: "whoosh", vol: 0.3 },
                   { at: T["s10-premise"].lane1, sfx: "pop", vol: 0.3 },
                   { at: T["s10-premise"].lane2, sfx: "pop", vol: 0.3 }],
+  "s20-list-intro": [{ at: 0, sfx: "whoosh", vol: 0.34 }],
+  "s21-five":    [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: T["s21-five"].bars, sfx: "pop", vol: 0.3 }],
+  "s22-four":    [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: T["s22-four"].bars, sfx: "pop", vol: 0.3 }],
+  "s23-three":   [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: T["s23-three"].bars, sfx: "pop", vol: 0.3 }],
+  "s24-two":     [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: T["s24-two"].bars, sfx: "pop", vol: 0.3 }],
+  "s25-one":     [{ at: 0, sfx: "riser", vol: 0.26 }, { at: T["s25-one"].bars, sfx: "thump", vol: 0.5 }],
+  "s27-caveat":  [{ at: 0, sfx: "whoosh", vol: 0.24 }],
+  "s28-twist":   [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: T["s28-twist"].bf, sfx: "pop", vol: 0.34 },
+                  { at: T["s28-twist"].kdb, sfx: "pop", vol: 0.34 }],
+  "s29-close":   [{ at: 0, sfx: "thump", vol: 0.45 }],
   "s11-model":   [{ at: 0, sfx: "whoosh", vol: 0.3 },
                   { at: T["s11-model"].r1, sfx: "pop", vol: 0.3 },
                   { at: T["s11-model"].r2, sfx: "pop", vol: 0.3 },
@@ -67,6 +83,15 @@ const SCENES = [
   { id: "s09-awards", Comp: S09Awards },
   { id: "s10-premise", Comp: S10Premise },
   { id: "s11-model", Comp: S11Model },
+  { id: "s20-list-intro", Comp: S20ListIntro },
+  { id: "s21-five", Comp: entry("s21-five") },
+  { id: "s22-four", Comp: entry("s22-four") },
+  { id: "s23-three", Comp: entry("s23-three") },
+  { id: "s24-two", Comp: entry("s24-two") },
+  { id: "s25-one", Comp: entry("s25-one") },
+  { id: "s27-caveat", Comp: S27Caveat },
+  { id: "s28-twist", Comp: S28Twist },
+  { id: "s29-close", Comp: S29Close },
 ] as const;
 
 const framesFor = (id: string) =>

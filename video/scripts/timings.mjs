@@ -20,6 +20,15 @@ const ANCHORS = {
   "s08-record":  { bars: ["Those twenty", -4], line: ["That record", -10], breaks: ["Nobody beat", -6] },
   "s09-awards":  { cup: ["City won", -4], pots: ["Player of the Season", -14], ppoty: ["and Player of the Year", -10] },
   "s10-premise": { split: ["two ways", -6], lane1: ["First", -4], lane2: ["Then", -4] },
+  "s20-list-intro": { basis: ["Ranked on raw", -6] },
+  "s21-five":      { bars: ["Twenty one assists", -8], verdict: ["The job does not", -6] },
+  "s22-four":      { bars: ["he created thirty three", -10], verdict: ["He does it overlapping", -6] },
+  "s23-three":     { bars: ["Eighteen assists", -8], verdict: ["A winger drifting", -6] },
+  "s24-two":       { bars: ["A hundred and forty seven", -8], verdict: ["Where it breaks", -6] },
+  "s25-one":       { bars: ["Thirty three big chances", -8], verdict: ["The man who finally", -6] },
+  "s27-caveat":    { line: ["And numbers can tell", -14] },
+  "s28-twist":     { bf: ["Fernandes got his", -6], kdb: ["De Bruyne's twenty came", -6] },
+  "s29-close":     { one: ["But one man", -6], ask: ["Tell me who", -6] },
   "s11-model":   { r1: ["One.", -6], r2: ["Two.", -6], r3: ["Three.", -6], row: ["arriving in the box", -20] },
 };
 
