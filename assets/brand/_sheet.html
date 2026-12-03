@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1400px;background:#FAFBF9;font-family:system-ui,sans-serif;padding:40px;color:#15201C}
+h2{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#6E7D75;margin:0 0 12px}
+.row{display:flex;gap:30px;align-items:center;margin-bottom:34px;flex-wrap:wrap}
+.box{background:#fff;border:1px solid #DCE3DD;border-radius:10px;padding:22px;display:flex;align-items:center;justify-content:center}
+.dark{background:#15201C;border-color:#15201C}
+.cap{font-size:11px;color:#6E7D75;text-align:center;margin-top:7px}
+.cell{display:flex;flex-direction:column}
+img{display:block}
+</style></head><body>
+<h2>Horizontal lockup — primary</h2>
+<div class="row">
+ <div class="cell"><div class="box"><img src="logo-horizontal.svg" height="64"></div><div class="cap">64px tall</div></div>
+ <div class="cell"><div class="box"><img src="logo-horizontal.svg" height="30"></div><div class="cap">30px — video end card</div></div>
+</div>
+<h2>Stacked lockup</h2>
+<div class="row">
+ <div class="cell"><div class="box"><img src="logo-stacked.svg" height="120"></div><div class="cap">120px</div></div>
+ <div class="cell"><div class="box dark"><img src="logo-stacked.svg" height="120" style="filter:invert(1) hue-rotate(180deg)"></div><div class="cap">on ink (approx)</div></div>
+</div>
+<h2>Wordmark alone</h2>
+<div class="row">
+ <div class="cell"><div class="box"><img src="wordmark.svg" height="46"></div><div class="cap">46px</div></div>
+ <div class="cell"><div class="box dark"><img src="wordmark-reversed.svg" height="46"></div><div class="cap">reversed</div></div>
+ <div class="cell"><div class="box"><img src="wordmark.svg" height="18"></div><div class="cap">18px — watermark size</div></div>
+</div>
+<h2>Mark — scaling down to favicon</h2>
+<div class="row">
+ <div class="cell"><div class="box"><img src="mark.svg" width="96"></div><div class="cap">96</div></div>
+ <div class="cell"><div class="box"><img src="mark.svg" width="48"></div><div class="cap">48</div></div>
+ <div class="cell"><div class="box"><img src="mark.svg" width="24"></div><div class="cap">24</div></div>
+ <div class="cell"><div class="box"><img src="mark.svg" width="16"></div><div class="cap">16 — favicon</div></div>
+ <div class="cell"><div class="box"><img src="mark-mono-ink.svg" width="48"></div><div class="cap">mono</div></div>
+ <div class="cell"><div class="box dark"><img src="mark-mono-chalk.svg" width="48"></div><div class="cap">reversed</div></div>
+</div>
+<h2>Avatar — circle-cropped, as YouTube and TikTok show it</h2>
+<div class="row">
+ <div class="cell"><div class="box"><img src="avatar.svg" width="110" style="border-radius:50%"></div><div class="cap">light 110</div></div>
+ <div class="cell"><div class="box"><img src="avatar-dark.svg" width="110" style="border-radius:50%"></div><div class="cap">dark 110</div></div>
+ <div class="cell"><div class="box"><img src="avatar-dark.svg" width="48" style="border-radius:50%"></div><div class="cap">48 — comment row</div></div>
+ <div class="cell"><div class="box"><img src="avatar-dark.svg" width="28" style="border-radius:50%"></div><div class="cap">28 — mobile</div></div>
+</div>
+</body></html>
