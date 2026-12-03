@@ -8,9 +8,17 @@
 | **Skill** | `statvideo.skill` — installs as `/statvideo` |
 | **Channel** | **Like for Like** — watermark centred near the top at 17% opacity, over the picture so it cannot be cropped off |
 
-Audio normalised to −14.0 LUFS, true peak −1.0 dBTP. Passes 12 of 12 YouTube delivery
-checks; the only warning is that subtitles ship as a sidecar rather than muxed, which is
-what YouTube wants anyway.
+Audio normalised to −14.0 LUFS, true peak −1.1 dBTP. Passes 12 of 12 YouTube delivery
+checks with two warnings: subtitles ship as a sidecar rather than muxed, which is what
+YouTube wants anyway; and the H.264 stream carries a BT.601 matrix tag with primaries and
+transfer untagged, which can shift colour slightly between players that honour the tag and
+players that assume BT.709 on HD. Fixing the second needs a video re-encode.
+
+**Background audio:** the supplied music track (`video/public/music/bed.mp3`) is the only
+bed — looped to cover the full duration, ducked under the narration. The synthesised
+room-tone layer was removed in `7632663`; it was filtered noise plus sustained 110 Hz and
+165 Hz tones and read as fan noise. Scene-change whooshes and the pops, thumps and risers
+that land on numbers are still present as one-shot hits.
 
 ## Suggested title and description
 
