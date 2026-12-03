@@ -7,7 +7,7 @@ import { S01Hook, S02Legacy, S03Trophies, S04Assists, S05Chances } from "./scene
 import { S06Season, S07Peak, S07bCreation, S08Record, S09Awards } from "./scenes/Peak";
 import { S10Premise, S11Model } from "./scenes/Premise";
 import { S12ListProof } from "./scenes/ListProof";
-import { S20ListIntro, S26Historical, S27Caveat, S28Twist, S29Close } from "./scenes/List";
+import { S20ListIntro, S26Historical, S27Caveat, S28Twist, S29Close, S30Career } from "./scenes/List";
 import { ListEntry } from "./scenes/ListEntry";
 import { ENTRIES } from "./scenes/entries";
 
@@ -61,6 +61,8 @@ const CUES: Record<string, { at: number; sfx: string; vol: number }[]> = {
   "s25-one":     [{ at: 0, sfx: "riser", vol: 0.26 }, { at: T["s25-one"].bars, sfx: "thump", vol: 0.5 }],
   "s26-historical": [{ at: 0, sfx: "whoosh", vol: 0.3 },
                   { at: T["s26-historical"].row, sfx: "pop", vol: 0.3 }],
+  "s30-career":  [{ at: 0, sfx: "whoosh", vol: 0.3 },
+                  { at: T["s30-career"].rows, sfx: "pop", vol: 0.3 }],
   "s27-caveat":  [{ at: 0, sfx: "whoosh", vol: 0.24 }],
   "s28-twist":   [{ at: 0, sfx: "whoosh", vol: 0.3 }, { at: T["s28-twist"].bf, sfx: "pop", vol: 0.34 },
                   { at: T["s28-twist"].kdb, sfx: "pop", vol: 0.34 }],
@@ -92,6 +94,7 @@ const SCENES = [
   { id: "s24-two", Comp: entry("s24-two") },
   { id: "s25-one", Comp: entry("s25-one") },
   { id: "s26-historical", Comp: S26Historical },
+  { id: "s30-career", Comp: S30Career },
   { id: "s27-caveat", Comp: S27Caveat },
   { id: "s28-twist", Comp: S28Twist },
   { id: "s29-close", Comp: S29Close },

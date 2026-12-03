@@ -36,17 +36,17 @@ export const ENTRIES: Record<string, ListEntryData> = {
   "s21-five": mk("s21-five", 5, "Thomas Müller", "Bayern München", "2019/20",
     { a: 21, bc: 31, kp: 85 }, "Second striker",
     "Same output. Created from the edge of the box, not from deep.",
-    undefined, "TM"),
+    { image: "muller.png", credit: "supplied", focus: "50% 12%" }),
 
   "s22-four": mk("s22-four", 4, "Federico Dimarco", "Inter", "2025/26",
     { a: 17, bc: 33, kp: 96 }, "Left wing-back",
     "A defender. Exactly as many big chances — created overlapping, not conducting.",
-    undefined, "FD"),
+    { image: "dimarco.png", credit: "supplied", focus: "50% 14%" }),
 
   "s23-three": mk("s23-three", 3, "Ángel Di María", "Paris Saint-Germain", "2015/16",
     { a: 18, bc: 31, kp: 104 }, "Winger",
     "Drifting inside from wide, for a team winning its league at a canter.",
-    undefined, "ÁD"),
+    { image: "di-maria.jpg", credit: "supplied", focus: "50% 12%" }),
 
   "s24-two": mk("s24-two", 2, "Mesut Özil", "Arsenal", "2015/16",
     { a: 19, bc: 28, kp: 147 }, "Attacking midfielder",

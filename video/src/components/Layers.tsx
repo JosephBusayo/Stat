@@ -60,21 +60,22 @@ export const Vignette: React.FC = () => (
 export const Watermark: React.FC<{ portrait?: boolean }> = ({ portrait }) => {
   const f = useCurrentFrame();
   const drift = Math.sin(f / 90) * 0.6;
+  // Centred near the top and faded: readable if you look for it, ignorable if
+  // you don't, and impossible to crop away without cutting into the picture.
   return (
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <div style={{
         position: "absolute",
-        left: portrait ? "7%" : "5.5%",
-        bottom: portrait ? "9%" : "7.5%",
-        transform: `translateY(${drift}px)`,
-        display: "flex", alignItems: "center", gap: portrait ? 9 : 8,
-        opacity: 0.26,
+        left: "50%", top: portrait ? "7.5%" : "6.5%",
+        transform: `translate(-50%, ${drift}px)`,
+        display: "flex", alignItems: "center", gap: portrait ? 10 : 9,
+        opacity: 0.17,
       }}>
         <div style={{ width: portrait ? 4 : 3, height: portrait ? 22 : 19,
-          background: theme.colors.primary, borderRadius: 2 }}/>
+          background: theme.colors.primary, borderRadius: 2, opacity: .9 }}/>
         <div style={{
           fontFamily: theme.fonts.display, fontWeight: 800,
-          fontSize: portrait ? 19 : 17, letterSpacing: ".16em",
+          fontSize: portrait ? 20 : 18, letterSpacing: ".22em",
           textTransform: "uppercase", color: theme.colors.text,
         }}>Like for Like</div>
       </div>

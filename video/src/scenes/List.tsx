@@ -123,13 +123,13 @@ export const S29Close: React.FC<P> = ({ portrait }) => (
             fontSize: portrait ? 68 : 76, lineHeight: 1.02, letterSpacing: "-.03em" }}/>
         <Entrance delay={T["s29-close"].one} y={18}>
           <div style={{ fontSize: portrait ? 29 : 29, color: theme.colors.textDim, lineHeight: 1.4 }}>
-            But one man produced the same season, six years later.
+            One produced the same season. One built almost the same career.
           </div>
         </Entrance>
         <Entrance delay={T["s29-close"].ask} y={16}>
           <div style={{ borderLeft: `3px solid ${theme.colors.primary}`, paddingLeft: 20,
             fontSize: portrait ? 30 : 30, fontWeight: 600 }}>
-            Who would you have picked?
+            Who should I run next?
           </div>
         </Entrance>
       </div>
@@ -207,6 +207,87 @@ export const S26Historical: React.FC<P> = ({ portrait }) => {
             The closest season of that era was his own.
           </div>
         </Entrance>
+      </AbsoluteFill>
+    </SceneExit></Frame>
+  );
+};
+
+/* 30 — the career comparison. A different question from the peak season, so a
+   different shape: totals and length side by side, because a shorter career
+   reaching the same numbers is an achievement, not a deficit. */
+const CAREERS = [
+  { rank: 1, name: "Ángel Di María",   seasons: 15, apps: 440, g: 72,  a: 161, hero: true },
+  { rank: 2, name: "Bruno Fernandes",  seasons: 10, apps: 319, g: 77,  a: 85 },
+  { rank: 3, name: "Hakan Çalhanoğlu", seasons: 13, apps: 450, g: 79,  a: 90 },
+  { rank: 4, name: "Dimitri Payet",    seasons: 16, apps: 512, g: 89,  a: 103 },
+  { rank: 5, name: "Thomas Müller",    seasons: 16, apps: 586, g: 170, a: 171 },
+];
+
+export const S30Career: React.FC<P> = ({ portrait }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = (T as Record<string, Record<string, number>>)["s30-career"];
+  const Cell: React.FC<{ v: number | string; k: string; hero?: boolean }> = ({ v, k, hero }) => (
+    <div style={{ display: "flex", alignItems: "baseline", gap: 6 }}>
+      <span style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+        fontSize: portrait ? 32 : 34, fontVariantNumeric: "tabular-nums",
+        color: hero ? theme.colors.primary : theme.colors.text }}>{v}</span>
+      <span style={{ fontSize: portrait ? 16 : 15, letterSpacing: ".1em",
+        color: theme.colors.textDim, fontWeight: 600 }}>{k}</span>
+    </div>
+  );
+  return (
+    <Frame portrait={portrait}><SceneExit>
+      <AbsoluteFill style={{ display: "flex", flexDirection: "column", justifyContent: "center",
+        padding: portrait ? "110px 76px 190px" : "80px 96px", gap: portrait ? 26 : 22 }}>
+        <Entrance delay={0} y={14}>
+          <div style={{ display: "flex", justifyContent: "space-between",
+            alignItems: "baseline", flexWrap: "wrap", gap: 10 }}>
+            <div style={{ fontSize: portrait ? 24 : 21, letterSpacing: ".14em",
+              textTransform: "uppercase", color: theme.colors.textDim, fontWeight: 600 }}>
+              The whole career
+            </div>
+            <div style={{ fontSize: portrait ? 20 : 18, color: theme.colors.textDim }}>
+              Europe's major competitions · 2000/01 onward
+            </div>
+          </div>
+        </Entrance>
+
+        {/* the reference, so every row below has something to be measured against */}
+        <Entrance delay={t.kdb} y={16}>
+          <div style={{ display: "flex", alignItems: "center", gap: portrait ? 18 : 28,
+            flexWrap: "wrap", background: theme.colors.bgAlt,
+            border: `1px solid ${theme.colors.line}`, borderRadius: 6,
+            padding: portrait ? "22px 24px" : "20px 28px" }}>
+            <div style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+              fontSize: portrait ? 34 : 36, color: theme.colors.primary,
+              letterSpacing: "-.02em" }}>Kevin De Bruyne</div>
+            <div style={{ display: "flex", gap: portrait ? 18 : 30, flexWrap: "wrap" }}>
+              <Cell v={14} k="SEASONS" hero/><Cell v={458} k="APPS" hero/>
+              <Cell v={96} k="GOALS" hero/><Cell v={164} k="ASSISTS" hero/>
+            </div>
+          </div>
+        </Entrance>
+
+        {CAREERS.map((c, i) => {
+          const p = spring({ frame: frame - t.rows - i * 22, fps, config: theme.spring.smooth });
+          return (
+            <div key={i} style={{ opacity: p,
+              transform: `translateY(${interpolate(p, [0, 1], [22, 0])}px)`,
+              display: "flex", alignItems: "center", gap: portrait ? 14 : 24,
+              borderBottom: `1px solid ${theme.colors.line}`, paddingBottom: portrait ? 14 : 12 }}>
+              <div style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+                fontSize: portrait ? 34 : 38, width: portrait ? 42 : 52,
+                color: c.hero ? theme.colors.accent : theme.colors.textDim }}>{c.rank}</div>
+              <div style={{ flex: 1, fontFamily: theme.fonts.display, fontWeight: 700,
+                fontSize: portrait ? 32 : 34, letterSpacing: "-.02em", minWidth: 0 }}>{c.name}</div>
+              <div style={{ display: "flex", gap: portrait ? 16 : 30 }}>
+                <Cell v={c.seasons} k="S"/><Cell v={c.apps} k="APPS"/>
+                <Cell v={c.g} k="G"/><Cell v={c.a} k="A"/>
+              </div>
+            </div>
+          );
+        })}
       </AbsoluteFill>
     </SceneExit></Frame>
   );
