@@ -96,10 +96,49 @@ was weighted.
 
 Comfortably inside one or two days of allowance. The sweep is already paid for.
 
-## Open decisions for the owner
+## Decisions taken
 
-1. **Four categories × top 3 + overall 5** (recommended) or something larger, accepting
-   a longer episode.
-2. **If pre-2015 fields are missing:** modern-era-only, or keep Drogba and Rooney on
-   goals alone with the limitation stated.
-3. **Images** — the owner has said supplied images are fine to use.
+1. **Four categories × top 3, then an overall top 5.** Seventeen entries, ~6½ minutes.
+2. **If the pre-2015 fields are missing, Drogba and Rooney stay**, typed by reputation
+   rather than dropped. See the guard rail below — this is the one place the episode
+   departs from "every figure traceable", and it has to be visible rather than quiet.
+3. **Images** — supplied images are fine to use.
+
+## Guard rail for reputation-typed entries
+
+Assigning a *category* by consensus is not the same as inventing a *number*, and the
+episode only stays honest if it never slides from the first into the second.
+
+Permitted for a player whose era lacks the fields:
+
+- Place him in a category on the consensus of how he played. The category is an
+  editorial judgement and the narration says so in plain words — *"nobody measured
+  aerial duels in 2009, so Drogba is here on reputation, not on data."*
+- Compare him **on goals and assists only**, which do exist for his era.
+- Show the era limit on the frame beside his entry, not only in the voiceover.
+
+Never:
+
+- Print an aerial-duel figure, heading percentage, box-touch count or conversion rate
+  for a season that did not record it — not estimated, not inferred from a modern
+  season, not sourced from a site that itself back-filled it.
+- Rank him against modern players on a metric he has no value for. Within the target-man
+  three he can be ordered on goals; he cannot be scored on the aerial profile that
+  defines the category.
+- Let the overall top 5 weigh him on anything the older data does not contain.
+
+The tell that this has gone wrong is a frame where a reputation-typed player has the
+same number of bars as a data-typed one. If the layout wants a third bar, the answer
+is a different layout.
+
+## Next action
+
+Run the era test the moment the quota resets (2026-12-04T00:00Z):
+
+```bash
+node data/cli.mjs player 1222 "ENG-Premier League" "09/10"   # Drogba, Chelsea
+```
+
+If `aerialDuelsWon` and `headedGoals` come back populated, the cross-era episode runs
+on data throughout and the guard rail above is not needed. If they are absent or null,
+the guard rail governs Drogba, Rooney and pre-2016 Ibrahimović.
