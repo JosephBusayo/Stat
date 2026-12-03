@@ -68,3 +68,39 @@ node scripts/export-brand.mjs
 The video watermark is **not** one of these files — it is drawn live in
 `video/src/components/Layers.tsx` so it stays crisp at any composition size. If the
 wordmark changes, that component changes too.
+
+---
+
+## Banners
+
+```bash
+node scripts/make-banners.mjs
+```
+
+| File | Where |
+|---|---|
+| `banners/youtube-banner.png` | YouTube channel art — upload this one |
+| `banners/x-header.png` | X / Twitter header |
+| `banners/*-guide.png` | **Not for upload.** The same art with crop boundaries drawn on |
+
+**YouTube crops hard.** You upload 2560×1440, but only the centre **1546×423** is
+visible on every device — a phone sees nothing else. Desktop shows 2560×423, a tablet
+1855×423, and a television is the only thing that ever shows the full canvas. So all
+the type sits inside the 1546×423 box and the rest is background. `youtube-banner-guide.png`
+draws those three boundaries in gold, green and terracotta; check against it before
+moving anything.
+
+YouTube also puts the channel's social links over the **bottom right** of the desktop
+strip, which is why the lockup is centred rather than ranged right.
+
+**X** overlays the profile picture on the lower left, so the lockup is lifted above it.
+The dashed circle in `x-header-guide.png` is where that picture lands.
+
+Both are PNG and well inside the 6 MB upload limit (473 KB and 132 KB).
+
+### The background
+
+A quiet field of the mark's own geometry — paired bars at varying lengths, like a chart
+nobody has labelled — at 8.5% opacity, with a radial veil darkening the centre so the
+type never fights it. It is generated from a fixed seed, so a re-run produces the same
+banner rather than a new arrangement.
