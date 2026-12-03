@@ -39,7 +39,7 @@ So who could actually replace Kevin De Bruyne? I went back through every season 
 Every figure on screen is traceable to a source. Where the data runs out — nobody counted key passes before 2015/16 — the video says so and ranks those seasons separately instead of guessing.
 
 CHAPTERS
-<<paste the output of: cd video && node scripts/chapters.mjs>>
+<<the 16 lines below, or re-run: cd video && node scripts/chapters.mjs>>
 
 METHOD
 Players are ranked on raw totals, not on league-adjusted figures, because 20 assists is 20 assists whatever shirt you are wearing. League context is used in the commentary, never to reorder the table. Position is a starting point, not a filter — a wing-back who created as many big chances is in the comparison, with the difference named out loud.
@@ -50,6 +50,10 @@ Statistics: SportsAPIPro. Seasons 2000/01 to 2025/26.
 
 #KevinDeBruyne #BrunoFernandes #FootballStats
 ```
+
+**No terminal needed.** `description.txt`, `upload-defaults.txt` and
+`pinned-comment.txt` in this folder are the same copy, already assembled with
+the chapters inlined, ready to copy on a phone.
 
 > **Before the first upload**, put the standing links and outro text into
 > YouTube Studio → Settings → Upload defaults so they autofill from episode 002
