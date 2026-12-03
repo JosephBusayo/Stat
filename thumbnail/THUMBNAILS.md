@@ -23,7 +23,7 @@ Every variant below records the scene its claim comes from.
 
 ### `mystery` — the provocative one
 
-> **IS HE BETTER THAN PRIME KDB?** · 21 v 20 assists · "One player. Same numbers."
+> **IS HE BETTER THAN PRIME KDB?** · 21 v 20 assists · "The man who broke his record"
 > Left side darkened to a silhouette, labelled `? ? ?`
 
 **Title:**
@@ -109,6 +109,22 @@ on a new channel treat the result as a hint rather than a verdict.
 
 If you only run one: **`mystery`** for reach, **`defender`** if you would rather
 the channel's first impression be "that is surprising" than "that is a fight".
+
+## A kicker has to survive the numbers above it
+
+The first version of `mystery` read *"One player. Same numbers."* over a strip
+showing **21 v 20**. Two faults in six words: it says *one* player on an image
+of two, and 21 and 20 are not the same numbers. "Same numbers" is true of the
+other three figures — 33 big chances, 137 key passes, 35 appearances — not of
+assists.
+
+It now reads *"The man who broke his record"*, which explains why the strip
+says 21 against 20 rather than contradicting it, and comes straight from
+`s25-one`: "the man who finally broke the record did not just pass it."
+
+**Read every line on a thumbnail against the numbers printed next to it.** A
+caption can be false even when every figure beside it is true, and that is the
+easiest kind of error to ship, because the numbers check out.
 
 ## The standard
 

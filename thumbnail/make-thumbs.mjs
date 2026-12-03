@@ -161,7 +161,7 @@ const VARIANTS = {
     headline: 'IS HE BETTER<br>THAN <em>PRIME KDB?</em>',
     h1: '82px',
     stats: [['21', 'Assists'], ['v', ''], ['20', 'Assists']],
-    kicker: 'One player. Same numbers.',
+    kicker: 'The man who broke his record',
   },
   defender: {
     build: claim,
@@ -178,7 +178,7 @@ const VARIANTS = {
     headline: 'IS HE BETTER<br>THAN <em>PRIME KDB?</em>',
     h1: '82px',
     stats: [['21', 'Assists'], ['v', ''], ['20', 'Assists']],
-    kicker: 'One player. Same numbers.',
+    kicker: 'The man who broke his record',
   },
 };
 

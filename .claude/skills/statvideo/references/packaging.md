@@ -66,6 +66,12 @@ A question mark can do real work here, but only when the video genuinely argues
 both sides. If the answer is simply "no", the question mark is a lie with
 punctuation.
 
+**Read every caption against the numbers printed next to it.** A line can be
+false while every figure beside it is true, which is the easiest kind of error
+to ship because the figures check out. Episode 001 nearly went out with "One
+player. Same numbers." above a strip reading 21 v 20 — one player on an image
+of two, and two numbers that are not the same.
+
 ### Titles
 
 **A title must never repeat its thumbnail.** They share about 210 pixels of one
