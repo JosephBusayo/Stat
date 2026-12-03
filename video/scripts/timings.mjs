@@ -26,6 +26,7 @@ const ANCHORS = {
   "s23-three":     { bars: ["Eighteen assists", -8], verdict: ["A winger drifting", -6] },
   "s24-two":       { bars: ["A hundred and forty seven", -8], verdict: ["Where it breaks", -6] },
   "s25-one":       { bars: ["Thirty three big chances", -8], verdict: ["The man who finally", -6] },
+  "s26-historical": { row: ["Frank Lampard", -30], self: ["The closest thing", -8] },
   "s27-caveat":    { line: ["And numbers can tell", -14] },
   "s28-twist":     { bf: ["Fernandes got his", -6], kdb: ["De Bruyne's twenty came", -6] },
   "s29-close":     { one: ["But one man", -6], ask: ["Tell me who", -6] },

@@ -136,3 +136,78 @@ export const S29Close: React.FC<P> = ({ portrait }) => (
     </AbsoluteFill>
   </SceneExit></Frame>
 );
+
+/* 26 — the pre-2015 tier. Ranked on goals and assists alone, and the frame
+   says so, because these players were never measured on anything else. */
+const HIST = [
+  { rank: 1, name: "Frank Lampard",   club: "Chelsea",        season: "2004/05", g: 13, a: 18 },
+  { rank: 2, name: "Ronaldinho",      club: "AC Milan",       season: "2009/10", g: 12, a: 17 },
+  { rank: 3, name: "Miroslav Klose",  club: "Werder Bremen",  season: "2006/07", g: 13, a: 15 },
+  { rank: 4, name: "Franck Ribéry",   club: "Bayern München", season: "2011/12", g: 12, a: 15 },
+  { rank: 5, name: "Kevin De Bruyne", club: "VfL Wolfsburg",  season: "2014/15", g: 10, a: 17, self: true },
+];
+
+export const S26Historical: React.FC<P> = ({ portrait }) => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = (T as Record<string, Record<string, number>>)["s26-historical"];
+  return (
+    <Frame portrait={portrait}><SceneExit>
+      <AbsoluteFill style={{ display: "flex", flexDirection: "column", justifyContent: "center",
+        padding: portrait ? "110px 76px 190px" : "88px 96px", gap: portrait ? 34 : 30 }}>
+        <Entrance delay={0} y={14}>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline",
+            flexWrap: "wrap", gap: 12 }}>
+            <div style={{ fontSize: portrait ? 24 : 21, letterSpacing: ".14em",
+              textTransform: "uppercase", color: theme.colors.textDim, fontWeight: 600 }}>
+              2000/01 – 2014/15
+            </div>
+            <div style={{ fontSize: portrait ? 22 : 19, color: theme.colors.accent, fontWeight: 600 }}>
+              Goals and assists only — ranked separately
+            </div>
+          </div>
+        </Entrance>
+        {HIST.map((h, i) => {
+          const p = spring({ frame: frame - t.row - i * 26, fps, config: theme.spring.smooth });
+          return (
+            <div key={i} style={{ opacity: p,
+              transform: `translateY(${interpolate(p, [0, 1], [26, 0])}px)`,
+              display: "grid",
+              gridTemplateColumns: portrait ? "52px 1fr auto" : "68px 1fr 1fr auto",
+              alignItems: "center", gap: portrait ? 16 : 24,
+              borderBottom: `1px solid ${theme.colors.line}`, paddingBottom: portrait ? 16 : 14 }}>
+              <div style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+                fontSize: portrait ? 44 : 50, color: h.self ? theme.colors.primary : theme.colors.textDim,
+                lineHeight: 1 }}>{h.rank}</div>
+              <div>
+                <div style={{ fontFamily: theme.fonts.display, fontWeight: 700,
+                  fontSize: portrait ? 36 : 40, letterSpacing: "-.02em",
+                  color: h.self ? theme.colors.primary : theme.colors.text }}>{h.name}</div>
+                <div style={{ fontSize: portrait ? 21 : 20, color: theme.colors.textDim }}>
+                  {h.club} · {h.season}
+                </div>
+              </div>
+              {!portrait && <div/>}
+              <div style={{ display: "flex", gap: portrait ? 18 : 34, alignItems: "baseline" }}>
+                {[["G", h.g], ["A", h.a]].map(([k, v], j) => (
+                  <div key={j} style={{ display: "flex", alignItems: "baseline", gap: 7 }}>
+                    <span style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+                      fontSize: portrait ? 38 : 42, fontVariantNumeric: "tabular-nums",
+                      color: h.self ? theme.colors.primary : theme.colors.text }}>{v}</span>
+                    <span style={{ fontSize: portrait ? 18 : 17, letterSpacing: ".1em",
+                      color: theme.colors.textDim, fontWeight: 600 }}>{k}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          );
+        })}
+        <Entrance delay={t.self} y={12}>
+          <div style={{ fontSize: portrait ? 25 : 24, color: theme.colors.primary, fontWeight: 600 }}>
+            The closest season of that era was his own.
+          </div>
+        </Entrance>
+      </AbsoluteFill>
+    </SceneExit></Frame>
+  );
+};

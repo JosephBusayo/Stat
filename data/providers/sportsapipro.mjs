@@ -51,8 +51,11 @@ export function get(endpoint, { refresh = false } = {}) {
       `Nothing fetched. Run again after the reset, or work from cache.`);
   }
 
-  const headersFile = path.join(CACHE, ".h");
-  const bodyFile = path.join(CACHE, ".b");
+  // Unique per call: two runs sharing fixed temp names corrupt each other's
+  // responses, which showed up as a JSON parse error mid-sweep.
+  const tag = `${process.pid}-${crypto.randomBytes(4).toString("hex")}`;
+  const headersFile = path.join(CACHE, `.h-${tag}`);
+  const bodyFile = path.join(CACHE, `.b-${tag}`);
   execFileSync("curl", ["-s", "-m", "90", `${BASE}${endpoint}`,
     "-H", "x-api-key: proxy-injected", "-D", headersFile, "-o", bodyFile]);
 
@@ -67,9 +70,13 @@ export function get(endpoint, { refresh = false } = {}) {
   if (status !== 200)
     throw new Error(`${endpoint} -> HTTP ${status}: ${raw.slice(0, 200)}`);
 
+  let parsed;
+  try { parsed = JSON.parse(raw); }
+  catch { throw new Error(`${endpoint} -> response was not valid JSON (${raw.length} bytes). Not cached.`); }
+
   const record = {
     endpoint, retrieved_at: new Date().toISOString(),
-    source: "SportsAPIPro", data: JSON.parse(raw),
+    source: "SportsAPIPro", data: parsed,
   };
   fs.writeFileSync(file, JSON.stringify(record));
 

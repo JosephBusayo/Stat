@@ -176,3 +176,56 @@ compared; 2025/26 is complete and stays in.
 **Still outstanding:** the role check. Dimarco, a wing-back, still reaches these lists
 through the provider's single-letter position field, and must be removed by judging
 role from the full stat line.
+
+
+---
+
+# Final lists as published
+
+## Peak-season five — comprehensive tier (2015/16 → 2025/26)
+
+Raw totals. Assists, big chances created, key passes.
+
+| # | Player | Role | Club | Season | A | BC | KP |
+|---|---|---|---|---|---|---|---|
+| 1 | Bruno Fernandes | Attacking midfielder | Manchester United | 2025/26 | 21 | 33 | 137 |
+| 2 | Mesut Özil | Attacking midfielder | Arsenal | 2015/16 | 19 | 28 | 147 |
+| 3 | Ángel Di María | Winger | Paris Saint-Germain | 2015/16 | 18 | 31 | 104 |
+| 4 | **Federico Dimarco** | **Left wing-back** | Inter | 2025/26 | 17 | 33 | 96 |
+| 5 | Thomas Müller | Second striker | Bayern München | 2019/20 | 21 | 31 | 85 |
+
+De Bruyne's reference: 20 · 33 · 137.
+
+Three of the five play a different job from him. That is the policy working, not
+failing: Dimarco is a defender who created exactly as many big chances, and the
+narration says so out loud rather than quietly dropping him.
+
+## Peak-season five — limited tier (2000/01 → 2014/15)
+
+**Goals and assists only.** Nobody was counting key passes before 2015/16, so these
+are ranked separately and never scored on metrics that do not exist for them.
+
+| # | Player | Club | Season | G | A |
+|---|---|---|---|---|---|
+| 1 | Frank Lampard | Chelsea | 2004/05 | 13 | 18 |
+| 2 | Ronaldinho | AC Milan | 2009/10 | 12 | 17 |
+| 3 | Miroslav Klose | Werder Bremen | 2006/07 | 13 | 15 |
+| 4 | Franck Ribéry | Bayern München | 2011/12 | 12 | 15 |
+| 5 | **Kevin De Bruyne** | VfL Wolfsburg | 2014/15 | 10 | 17 |
+
+Lampard's 13 goals are an exact match. And the fifth name is De Bruyne himself: the
+closest season of that whole era to his best was his own, five years earlier at
+Wolfsburg. That was not planned — it fell out of the ranking.
+
+## Coverage, stated honestly
+
+| Tier | Seasons collected | Competition-seasons |
+|---|---|---|
+| Comprehensive | 2015/16 → 2025/26 | 72 (Big 5 + Champions League) |
+| Limited | 2000/01 → 2014/15 | 73 (Big 5) |
+
+**The search window is 2000/01 onward, not 1990.** The provider's archive reaches
+further back, but collecting it costs requests and the free tier allows 100 a day;
+2000/01 was where the budget landed. The opener says "every season this century",
+which is exactly what was searched — the earlier draft said "since 1990" and was
+corrected before recording.

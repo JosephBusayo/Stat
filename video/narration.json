@@ -51,8 +51,8 @@
   },
   {
     "id": "s10-premise",
-    "vo": "So how do you replace a player like that? We're going to answer it two ways, and we've gone back through every season since nineteen ninety to do it. First, the five players who produced the closest thing to that one season. Then, the five whose entire career looks most like his. They are not the same five. That's the interesting part.",
-    "sub": "So how do you replace a player like that? We're going to answer it two ways, and we've gone back through every season since 1990 to do it. First, the five players who produced the closest thing to that one season. Then, the five whose entire career looks most like his. They are not the same five. That's the interesting part."
+    "vo": "So how do you replace a player like that? We're going to answer it two ways, and we've gone back through every season this century to do it. First, the five players who produced the closest thing to that one season. Then, the five whose entire career looks most like his. They are not the same five. That's the interesting part.",
+    "sub": "So how do you replace a player like that? We're going to answer it two ways, and we've gone back through every season this century to do it. First, the five players who produced the closest thing to that one season. Then, the five whose entire career looks most like his. They are not the same five. That's the interesting part."
   },
   {
     "id": "s11-model",
@@ -88,6 +88,11 @@
     "id": "s25-one",
     "vo": "And number one. Bruno Fernandes, Manchester United, last season. Thirty three big chances. A hundred and thirty seven key passes. Thirty five appearances. Every one of those numbers is identical to De Bruyne's. Twenty one assists, to twenty. The man who finally broke the record did not just pass it. He produced the same season.",
     "sub": "And number one. Bruno Fernandes, Manchester United, last season. 33 big chances. 137 key passes. 35 appearances. Every one of those numbers is identical to De Bruyne's. 21 assists, to 20. The man who finally broke the record did not just pass it. He produced the same season."
+  },
+  {
+    "id": "s26-historical",
+    "vo": "But before twenty fifteen, nobody was counting key passes. For those seasons we only have goals and assists — so they are ranked on their own. Frank Lampard, two thousand and four. Thirteen goals, eighteen assists. Then Ronaldinho at Milan. Klose. Ribéry. And fifth on that list, one more name. Kevin De Bruyne, at Wolfsburg. The closest thing to his best season was himself, five years earlier.",
+    "sub": "But before 2015, nobody was counting key passes. For those seasons we only have goals and assists — so they are ranked on their own. Frank Lampard, 2004/05. 13 goals, 18 assists. Then Ronaldinho at Milan. Klose. Ribéry. And fifth on that list, one more name. Kevin De Bruyne, at Wolfsburg. The closest thing to his best season was himself, five years earlier."
   },
   {
     "id": "s27-caveat",

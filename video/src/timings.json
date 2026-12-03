@@ -42,9 +42,9 @@
     "ppoty": 150
   },
   "s10-premise": {
-    "split": 131,
-    "lane1": 280,
-    "lane2": 407
+    "split": 139,
+    "lane1": 287,
+    "lane2": 422
   },
   "s20-list-intro": {
     "basis": 103
@@ -68,6 +68,10 @@
   "s25-one": {
     "bars": 102,
     "verdict": 458
+  },
+  "s26-historical": {
+    "row": 263,
+    "self": 612
   },
   "s27-caveat": {
     "line": 340
