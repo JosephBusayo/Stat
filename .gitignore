@@ -21,3 +21,6 @@ data/cache/
 # Run scripts/fetch-fonts.sh to install them. Archivo is OFL and is committed.
 video/public/fonts/Satoshi-*.ttf
 thumbnail/fonts/Satoshi-*.ttf
+
+# thumbnail contact sheet: a working view, regenerated on demand
+thumbnail/out/_variants.png

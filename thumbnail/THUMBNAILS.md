@@ -24,7 +24,7 @@ Every variant below records the scene its claim comes from.
 ### `mystery` — the provocative one
 
 > **IS HE BETTER THAN PRIME KDB?** · 21 v 20 assists · "The man who broke his record"
-> Left side darkened to a silhouette, labelled `? ? ?`
+> Left side a silhouette behind a crimson question mark, labelled `? ? ?`
 
 **Title:**
 ```
@@ -49,66 +49,11 @@ it is, which a traced outline of a real photograph would.
 python3 scripts/key-silhouette.py    # keys the flat background to alpha
 ```
 
-That writes two files: `mystery-silhouette.png` keeps the supplied crimson, and
-`mystery-silhouette-brand.png` moves the question mark to the brand terracotta.
-
-**Use the crimson one.** The terracotta version is cleaner against the palette
-but it is the same colour as "PRIME KDB?" in the headline, so the question mark
-stops being the loudest thing on the left panel — and that is the one job it
-has. The variant `mystery-brand` renders it if you disagree.
-
-`scripts/silhouette.py` cuts a silhouette from a photograph instead, for an
-episode where no art is supplied. It is kept for that case; episode 001 does not
-use it.
-
-### `versus` — the safe one
-
-> **SAME SEASON** · 33 big chances · 137 key passes · 35 games · "Six years apart"
-
-**Title:**
-```
-Who Could Actually Replace Kevin De Bruyne? (Every Season Since 2000)
-```
-
-Straight from `s25-one`: "33 big chances. 137 key passes. 35 appearances. Every
-one of those numbers is identical to De Bruyne's." Six years apart is 2019/20 to
-2025/26. Nothing here needs defending.
-
-### `defender` — the surprising one
-
-> **A DEFENDER MATCHED DE BRUYNE** · 33 big chances, exactly the same
-
-**Title:**
-```
-A Left-Back Created as Many Big Chances as Kevin De Bruyne
-```
-
-From `s22-four`: Federico Dimarco is a left wing-back who created 33 big chances,
-exactly as many as De Bruyne. Completely true and the least expected, which is a
-different kind of click from the rivalry angle — curiosity rather than
-tribalism, and it tends to age better.
-
----
-
-## Pairing titles with thumbnails
-
-**The title must not repeat the thumbnail.** They share about 210 pixels of a
-viewer's attention; spending it twice on the same six words wastes half. The
-thumbnail poses, the title supplies — or the other way round, but never both the
-same.
-
-That is why `beat` pairs with a title that states the finding rather than
-re-asking the question, and `defender` pairs with a title that names the number
-the thumbnail only gestures at.
-
-## Testing them
-
-YouTube's own A/B test (Studio → the video → Test & compare) takes up to three
-thumbnails and splits traffic. It needs real volume before it means anything, so
-on a new channel treat the result as a hint rather than a verdict.
-
-If you only run one: **`mystery`** for reach, **`defender`** if you would rather
-the channel's first impression be "that is surprising" than "that is a fight".
+The question mark is drawn over the figure by the renderer rather than baked
+into the art, so it can be moved and recoloured without a new asset. It is
+crimson, deliberately **not** the brand terracotta: terracotta is the headline
+accent, and if the mark shares that colour it stops being the loudest thing on
+its side of the frame, which is its only job.
 
 ## A kicker has to survive the numbers above it
 

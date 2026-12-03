@@ -57,16 +57,16 @@ body{font-family:Archivo,Inter,sans-serif;color:var(--ink);position:relative;
    sponsor stay legible, and the shirt names the club which names the player.
    The hidden side takes flat silhouette art with alpha instead. */
 .v-face.hidden{background:linear-gradient(165deg,#E4EAE4 0%,#D2DCD4 60%,#C4D1C7 100%)}
-.v-face.hidden img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);
-  width:auto;height:88%;object-fit:contain;
+.v-face.hidden img{position:absolute;left:50%;transform:translateX(-50%);
+  width:auto;height:118%;bottom:-16%;object-fit:contain;
   /* flat art, not a photograph: the base greyscale would mute the accent */
   filter:none}
 .v-face.hidden::before{display:none}
-.v-face.hidden::after{background:linear-gradient(90deg,transparent 74%,
-  rgba(237,241,236,.4) 92%, var(--chalk) 100%)}
+.v-face.hidden::after{background:linear-gradient(90deg,transparent 86%,
+  rgba(237,241,236,.3) 96%, rgba(237,241,236,.75) 100%)}
 .v-qm{position:absolute;z-index:7;font-family:Satoshi;font-weight:900;
-  font-size:172px;line-height:1;color:var(--chalk);opacity:.5;
-  left:52%;top:58%;transform:translate(-50%,-50%)}
+  font-size:190px;line-height:1;color:#DC1638;opacity:1;
+  left:50%;top:34%;transform:translate(-50%,-50%)}
 .v-left::before{background:var(--a2)}
 .v-right::before{background:var(--a1)}
 .v-left::after{content:'';position:absolute;inset:0;
@@ -124,7 +124,7 @@ body{font-family:Archivo,Inter,sans-serif;color:var(--ink);position:relative;
 
 const versus = (v) => `
   <div class="v-face v-left${v.left.hidden ? ' hidden' : ''}"><img src="${v.left.img}">
-    ${v.left.hidden && !v.left.art ? '<div class="v-qm">?</div>' : ''}</div>
+    ${v.left.hidden ? '<div class="v-qm">?</div>' : ''}</div>
   <div class="v-wash"></div>
   <div class="v-face v-right${v.right.hidden ? ' hidden' : ''}"><img src="${v.right.img}">
     ${v.right.hidden ? '<div class="v-qm">?</div>' : ''}</div>
@@ -154,15 +154,6 @@ const VARIANTS = {
     stats: [['33', 'Big chances'], ['137', 'Key passes'], ['35', 'Games']],
     kicker: 'Six years apart',
   },
-  'mystery-brand': {
-    build: versus,
-    left:  { img: P('mystery-silhouette-brand.png'), name: '? ? ?', hidden: true, art: true },
-    right: { img: P('de-bruyne-2022-crop.jpg'), name: 'De Bruyne 19/20' },
-    headline: 'IS HE BETTER<br>THAN <em>PRIME KDB?</em>',
-    h1: '82px',
-    stats: [['21', 'Assists'], ['v', ''], ['20', 'Assists']],
-    kicker: 'The man who broke his record',
-  },
   defender: {
     build: claim,
     img: P('dimarco.png'),
@@ -173,7 +164,7 @@ const VARIANTS = {
   },
   mystery: {
     build: versus,
-    left:  { img: P('mystery-silhouette.png'), name: '? ? ?', hidden: true, art: true },
+    left:  { img: P('mystery-silhouette.png'), name: '? ? ?', hidden: true },
     right: { img: P('de-bruyne-2022-crop.jpg'), name: 'De Bruyne 19/20' },
     headline: 'IS HE BETTER<br>THAN <em>PRIME KDB?</em>',
     h1: '82px',

@@ -43,9 +43,9 @@ prominence without hiding who the player is.
 question mark, **supplied by the channel owner**. Origin and licence not
 independently verified here; the owner confirmed it is cleared for use.
 
-`mystery-silhouette.png` and `mystery-silhouette-brand.png` are generated from it
-by `scripts/key-silhouette.py`, which keys off the flat background and, for the
-second file, moves the question mark to the brand terracotta.
+`mystery-silhouette.png` is generated from it by `scripts/key-silhouette.py`,
+which keys the flat background to alpha. The question mark is drawn by the
+thumbnail renderer, not baked into the art.
 
 It depicts nobody in particular, which is the point — it stands in for an unnamed
 player and makes no claim about whose body it is.

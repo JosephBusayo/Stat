@@ -6,7 +6,7 @@
 | **Video** | `StatForStat-Ep001-DeBruyne-1080p-upload.mp4` — 1920×1080, 30 fps CFR, BT.709, **6m34s**, 67 MB |
 | **Archive master** | `StatForStat-Ep001-DeBruyne-1080p.mp4` — CRF 16, 176 MB, VFR and BT.601-tagged |
 | **Subtitles** | `ep001.en.srt` — 82 cues, written numerals |
-| **Thumbnail** | `thumbnail/thumbnail.png` — 1280×720 |
+| **Thumbnails** | `thumbnail/out/thumb-{mystery,versus,defender}.png` — 1280×720, three variants with matching titles |
 | **Narration** | ElevenLabs *Alice* (`Xb7hH8MSUJpSbSDYk0k2`), British, ~175 wpm |
 | **Type** | Satoshi (display) · Archivo (body) · Inter fallback |
 | **Drive** | [Stat for Stat folder](https://drive.google.com/drive/folders/14QbW79N0wlOxPh9mM9fyGv6uzZu7-KZq) — thumbnail and subtitles only; the connector caps uploads at 10 MB so video cannot be placed there from the pipeline |

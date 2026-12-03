@@ -32,8 +32,7 @@ shirt names the club and the club names the player.
 
 Prefer generic silhouette art over a traced outline of the actual player. It
 reads the same, and it claims nothing about whose body it is.
-`scripts/key-silhouette.py` keys supplied art onto the panel;
-`scripts/silhouette.py` cuts one from a photograph when no art exists.
+`scripts/key-silhouette.py` keys supplied art onto the panel.
 
 Whatever accent sits on the silhouette must not be the same colour as the
 headline accent, or it stops being the loudest thing on its side of the frame.
