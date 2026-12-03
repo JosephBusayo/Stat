@@ -18,7 +18,7 @@ export const S20ListIntro: React.FC<P> = ({ portrait }) => (
           color: theme.colors.textDim, fontWeight: 600 }}>The peak-season five</div>
       </Entrance>
       <WordReveal text="Five seasons that come closest" delay={8} per={3} heroWords={["Five"]}
-        style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+        style={{ fontFamily: theme.fonts.display, fontWeight: 700,
           fontSize: portrait ? 76 : 86, lineHeight: 1.02, letterSpacing: "-.03em" }}/>
       <Entrance delay={T["s20-list-intro"].basis} y={18}>
         <div style={{ display: "flex", gap: portrait ? 18 : 26, flexWrap: "wrap" }}>
@@ -52,12 +52,6 @@ export const S27Caveat: React.FC<P> = ({ portrait }) => (
         delay={T["s27-caveat"].line} per={3} heroWords={["Not"]}
         style={{ fontFamily: theme.fonts.display, fontWeight: 700,
           fontSize: portrait ? 60 : 64, lineHeight: 1.12, letterSpacing: "-.025em" }}/>
-      <Entrance delay={T["s27-caveat"].line + 70} y={14}>
-        <div style={{ borderTop: `1px solid ${theme.colors.line}`, paddingTop: 18,
-          fontSize: portrait ? 23 : 21, color: theme.colors.textDim }}>
-          Before 2015/16: goals and assists only · ranked separately
-        </div>
-      </Entrance>
     </AbsoluteFill>
   </SceneExit></Frame>
 );
@@ -83,7 +77,7 @@ export const S28Twist: React.FC<P> = ({ portrait }) => {
           <div style={{ position: "absolute", top: -8, bottom: -8, left: `${league * W}%`,
             width: 3, background: theme.colors.text, opacity: 0.55 * p }}/>
           <div style={{ position: "absolute", left: `calc(${theirs * W * p}% + 16px)`, top: "50%",
-            transform: "translateY(-50%)", fontSize: portrait ? 30 : 27, fontWeight: 800,
+            transform: "translateY(-50%)", fontSize: portrait ? 30 : 27, fontWeight: 700,
             fontVariantNumeric: "tabular-nums" }}>{Math.round(theirs * p)}</div>
           <div style={{ position: "absolute", left: `calc(${league * W}% + 8px)`, top: -36,
             fontSize: portrait ? 18 : 16, color: theme.colors.textDim, opacity: p,
@@ -119,7 +113,7 @@ export const S29Close: React.FC<P> = ({ portrait }) => (
       <div style={{ flex: portrait ? "none" : 1, minWidth: 0, display: "flex",
         flexDirection: "column", gap: 28 }}>
         <WordReveal text="Nobody is Kevin De Bruyne." delay={6} per={3} heroWords={["Nobody"]}
-          style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+          style={{ fontFamily: theme.fonts.display, fontWeight: 700,
             fontSize: portrait ? 68 : 76, lineHeight: 1.02, letterSpacing: "-.03em" }}/>
         <Entrance delay={T["s29-close"].one} y={18}>
           <div style={{ fontSize: portrait ? 29 : 29, color: theme.colors.textDim, lineHeight: 1.4 }}>
@@ -176,7 +170,7 @@ export const S26Historical: React.FC<P> = ({ portrait }) => {
               gridTemplateColumns: portrait ? "52px 1fr auto" : "68px 1fr 1fr auto",
               alignItems: "center", gap: portrait ? 16 : 24,
               borderBottom: `1px solid ${theme.colors.line}`, paddingBottom: portrait ? 16 : 14 }}>
-              <div style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+              <div style={{ fontFamily: theme.fonts.display, fontWeight: 700,
                 fontSize: portrait ? 44 : 50, color: h.self ? theme.colors.primary : theme.colors.textDim,
                 lineHeight: 1 }}>{h.rank}</div>
               <div>
@@ -191,7 +185,7 @@ export const S26Historical: React.FC<P> = ({ portrait }) => {
               <div style={{ display: "flex", gap: portrait ? 18 : 34, alignItems: "baseline" }}>
                 {[["G", h.g], ["A", h.a]].map(([k, v], j) => (
                   <div key={j} style={{ display: "flex", alignItems: "baseline", gap: 7 }}>
-                    <span style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+                    <span style={{ fontFamily: theme.fonts.display, fontWeight: 700,
                       fontSize: portrait ? 38 : 42, fontVariantNumeric: "tabular-nums",
                       color: h.self ? theme.colors.primary : theme.colors.text }}>{v}</span>
                     <span style={{ fontSize: portrait ? 18 : 17, letterSpacing: ".1em",
@@ -229,7 +223,7 @@ export const S30Career: React.FC<P> = ({ portrait }) => {
   const t = (T as Record<string, Record<string, number>>)["s30-career"];
   const Cell: React.FC<{ v: number | string; k: string; hero?: boolean }> = ({ v, k, hero }) => (
     <div style={{ display: "flex", alignItems: "baseline", gap: 6 }}>
-      <span style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+      <span style={{ fontFamily: theme.fonts.display, fontWeight: 700,
         fontSize: portrait ? 32 : 34, fontVariantNumeric: "tabular-nums",
         color: hero ? theme.colors.primary : theme.colors.text }}>{v}</span>
       <span style={{ fontSize: portrait ? 16 : 15, letterSpacing: ".1em",
@@ -259,7 +253,7 @@ export const S30Career: React.FC<P> = ({ portrait }) => {
             flexWrap: "wrap", background: theme.colors.bgAlt,
             border: `1px solid ${theme.colors.line}`, borderRadius: 6,
             padding: portrait ? "22px 24px" : "20px 28px" }}>
-            <div style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+            <div style={{ fontFamily: theme.fonts.display, fontWeight: 700,
               fontSize: portrait ? 34 : 36, color: theme.colors.primary,
               letterSpacing: "-.02em" }}>Kevin De Bruyne</div>
             <div style={{ display: "flex", gap: portrait ? 18 : 30, flexWrap: "wrap" }}>
@@ -276,7 +270,7 @@ export const S30Career: React.FC<P> = ({ portrait }) => {
               transform: `translateY(${interpolate(p, [0, 1], [22, 0])}px)`,
               display: "flex", alignItems: "center", gap: portrait ? 14 : 24,
               borderBottom: `1px solid ${theme.colors.line}`, paddingBottom: portrait ? 14 : 12 }}>
-              <div style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+              <div style={{ fontFamily: theme.fonts.display, fontWeight: 700,
                 fontSize: portrait ? 34 : 38, width: portrait ? 42 : 52,
                 color: c.hero ? theme.colors.accent : theme.colors.textDim }}>{c.rank}</div>
               <div style={{ flex: 1, fontFamily: theme.fonts.display, fontWeight: 700,

@@ -14,8 +14,8 @@ export const theme = {
     glow: "rgba(47, 111, 94, 0.28)",
   },
   fonts: {
-    display: "'Inter Display', Inter, sans-serif",
-    body: "Inter, sans-serif",
+    display: "Satoshi, Inter, sans-serif",
+    body: "Archivo, Inter, sans-serif",
   },
   ease: {
     out: Easing.bezier(0.16, 1, 0.3, 1),

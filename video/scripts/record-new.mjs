@@ -2,7 +2,7 @@
 // this only ever touches what is missing.
 import fs from "node:fs";
 import { execFileSync, execSync } from "node:child_process";
-const VOICE = "EXAVITQu4vr4xnSDxMaL";              // Sarah
+const VOICE = "Xb7hH8MSUJpSbSDYk0k2";              // Alice — British, series voice
 const lines = JSON.parse(fs.readFileSync("narration.json", "utf8"));
 const durations = JSON.parse(fs.readFileSync("src/durations.json", "utf8"));
 const dur = f => Number(execSync(`ffprobe -v error -show_entries format=duration -of default=nw=1:nk=1 "${f}"`).toString().trim());

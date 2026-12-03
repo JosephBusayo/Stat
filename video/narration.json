@@ -50,9 +50,14 @@
     "sub": "City won the League Cup that year. And De Bruyne was voted the Premier League's Player of the Season, and Player of the Year by the other players."
   },
   {
+    "id": "s09b-guess",
+    "vo": "Before I show you a single name — who are you expecting? Put your list in the comments now, then see how many you get right.",
+    "sub": "Before I show you a single name — who are you expecting? Put your list in the comments now, then see how many you get right."
+  },
+  {
     "id": "s10-premise",
-    "vo": "So how do you replace a player like that? We're going to answer it two ways, and we've gone back through every season this century to do it. First, the five players who produced the closest thing to that one season. Then, the five whose entire career looks most like his. They are not the same five. That's the interesting part.",
-    "sub": "So how do you replace a player like that? We're going to answer it two ways, and we've gone back through every season this century to do it. First, the five players who produced the closest thing to that one season. Then, the five whose entire career looks most like his. They are not the same five. That's the interesting part."
+    "vo": "So how do you replace a player like that? We're going to answer it two ways, and we've gone back through every season this century to do it. First, the five players who produced the closest thing to that one season. Then, the five whose entire career looks most like his. Two different questions. And three names turn up on both lists. That's the interesting part.",
+    "sub": "So how do you replace a player like that? We're going to answer it two ways, and we've gone back through every season this century to do it. First, the five players who produced the closest thing to that one season. Then, the five whose entire career looks most like his. Two different questions. And three names turn up on both lists. That's the interesting part."
   },
   {
     "id": "s11-model",
@@ -101,8 +106,8 @@
   },
   {
     "id": "s27-caveat",
-    "vo": "One honest caveat. Before twenty fifteen, nobody was counting key passes or big chances. So for the older seasons we only have goals and assists, and we have ranked them separately rather than pretend otherwise. And numbers can tell you who created as many chances. They cannot tell you how many of those passes nobody else on the pitch could see.",
-    "sub": "One honest caveat. Before 2015, nobody was counting key passes or big chances. So for the older seasons we only have goals and assists, and we have ranked them separately rather than pretend otherwise. And numbers can tell you who created as many chances. They cannot tell you how many of those passes nobody else on the pitch could see."
+    "vo": "One honest caveat. Numbers can tell you who created as many chances. They cannot tell you how many of those passes nobody else on the pitch could see. The model knows what a player did. It does not know how hard it was.",
+    "sub": "One honest caveat. Numbers can tell you who created as many chances. They cannot tell you how many of those passes nobody else on the pitch could see. The model knows what a player did. It does not know how hard it was."
   },
   {
     "id": "s28-twist",

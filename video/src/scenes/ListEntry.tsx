@@ -65,7 +65,7 @@ export const ListEntry: React.FC<{ d: ListEntryData; portrait?: boolean }> =
           gap: portrait ? 26 : 24, minWidth: 0 }}>
           <div style={{ display: "flex", alignItems: "baseline", gap: 20 }}>
             <div style={{ fontFamily: theme.fonts.display, fontSize: portrait ? 96 : 104,
-              fontWeight: 800, lineHeight: .85, color: theme.colors.primary,
+              fontWeight: 700, lineHeight: .85, color: theme.colors.primary,
               transform: `scale(${interpolate(rank, [0, 1], [.7, 1])})`,
               opacity: rank, fontVariantNumeric: "tabular-nums" }}>{d.rank}</div>
             <Entrance delay={8} y={18}>

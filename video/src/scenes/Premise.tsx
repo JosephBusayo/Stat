@@ -39,7 +39,7 @@ export const S10Premise: React.FC<P> = ({ portrait }) => {
         <div style={{ height: 3, width: 54, borderRadius: 2,
           background: hero ? theme.colors.primary : theme.colors.textDim }}/>
         <div style={{ fontFamily: theme.fonts.display, fontSize: portrait ? 64 : 46,
-          fontWeight: 800, letterSpacing: "-.025em", lineHeight: 1.05 }}>{title}</div>
+          fontWeight: 700, letterSpacing: "-.025em", lineHeight: 1.05 }}>{title}</div>
         <div style={{ fontSize: portrait ? 30 : 23, color: theme.colors.textDim }}>{sub}</div>
         <div style={{ display: "flex", gap: 10, marginTop: 6 }}>
           {Array.from({ length: 5 }).map((_, i) => {
@@ -112,13 +112,70 @@ export const S11Model: React.FC<P> = ({ portrait }) => {
                 alignItems: "center", gap: 26, width: portrait ? 460 : 420 }}>
                 {r.glyph(inAt + 8, portrait ? 240 : 230)}
                 <div style={{ fontFamily: theme.fonts.display, fontSize: portrait ? 54 : 50,
-                  fontWeight: 800, letterSpacing: "-.025em", textAlign: "center",
+                  fontWeight: 700, letterSpacing: "-.025em", textAlign: "center",
                   lineHeight: 1.05 }}>{r.label}</div>
               </div>
             );
           })}
         </div>
       </Stage>
+    </SceneExit></Frame>
+  );
+};
+
+/* 09b — the call for guesses. Placed after the subject's numbers and before
+   any candidate is named: the one point where the viewer has an opinion and
+   no answer yet. Deliberately almost bare — five empty slots and a cursor —
+   because the frame is an invitation to type, not something to read. */
+export const S09bGuess: React.FC<P> = ({ portrait }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const caret = Math.floor(f / 16) % 2 === 0 ? 1 : 0;
+  return (
+    <Frame portrait={portrait}><SceneExit>
+      <AbsoluteFill style={{ display: "flex", flexDirection: "column", justifyContent: "center",
+        alignItems: "center", padding: portrait ? "110px 76px 190px" : "96px 14%", gap: 44 }}>
+        <Entrance delay={0} y={14}>
+          <div style={{ fontSize: portrait ? 24 : 21, letterSpacing: ".14em",
+            textTransform: "uppercase", color: theme.colors.textDim, fontWeight: 600 }}>
+            Before the list
+          </div>
+        </Entrance>
+        <Entrance delay={4} y={20}>
+          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, textAlign: "center",
+            fontSize: portrait ? 64 : 72, lineHeight: 1.06, letterSpacing: "-.03em" }}>
+            Who are you<br/>expecting?
+          </div>
+        </Entrance>
+        <div style={{ display: "flex", flexDirection: "column", gap: portrait ? 14 : 12,
+          width: portrait ? "100%" : 560 }}>
+          {[0, 1, 2, 3, 4].map((i) => {
+            const s = spring({ frame: f - (T["s09b-guess"].slots + i * 5), fps,
+              config: { damping: 200 }, durationInFrames: 22 });
+            return (
+              <div key={i} style={{
+                display: "flex", alignItems: "center", gap: 16,
+                opacity: interpolate(s, [0, 1], [0, 1]),
+                transform: `translateY(${interpolate(s, [0, 1], [14, 0])}px)`,
+              }}>
+                <div style={{ fontSize: portrait ? 22 : 20, fontWeight: 700,
+                  color: theme.colors.primary, width: 26 }}>{i + 1}</div>
+                <div style={{ flex: 1, height: 2, background: theme.colors.line }}/>
+                {i === 0 && (
+                  <div style={{ width: 3, height: portrait ? 26 : 24, opacity: caret,
+                    background: theme.colors.primary, borderRadius: 2 }}/>
+                )}
+              </div>
+            );
+          })}
+        </div>
+        <Entrance delay={T["s09b-guess"].ask} y={14}>
+          <div style={{ borderLeft: `3px solid ${theme.colors.primary}`, paddingLeft: 20,
+            fontSize: portrait ? 30 : 29, fontWeight: 600 }}>
+            Put your five in the comments
+          </div>
+        </Entrance>
+      </AbsoluteFill>
     </SceneExit></Frame>
   );
 };

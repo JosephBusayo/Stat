@@ -5,7 +5,7 @@ import tails from "./tails.json";
 import T from "./timings.json";
 import { S01Hook, S02Legacy, S03Trophies, S04Assists, S05Chances } from "./scenes/Opening";
 import { S06Season, S07Peak, S07bCreation, S08Record, S09Awards } from "./scenes/Peak";
-import { S10Premise, S11Model } from "./scenes/Premise";
+import { S09bGuess, S10Premise, S11Model } from "./scenes/Premise";
 import { S12ListProof } from "./scenes/ListProof";
 import { S20ListIntro, S26Historical, S27Caveat, S28Twist, S29Close, S30Career } from "./scenes/List";
 import { ListEntry } from "./scenes/ListEntry";
@@ -85,6 +85,7 @@ const SCENES = [
   { id: "s07b-creation", Comp: S07bCreation },
   { id: "s08-record", Comp: S08Record },
   { id: "s09-awards", Comp: S09Awards },
+  { id: "s09b-guess", Comp: S09bGuess },
   { id: "s10-premise", Comp: S10Premise },
   { id: "s11-model", Comp: S11Model },
   { id: "s20-list-intro", Comp: S20ListIntro },

@@ -57,7 +57,7 @@ export const S06Season: React.FC<P> = ({ portrait }) => {
         </div>
         <div style={{ display: "flex", justifyContent: "center" }}>
           <Entrance delay={T["s06-season"].ignite} y={20}>
-            <div style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+            <div style={{ fontFamily: theme.fonts.display, fontWeight: 700,
               fontSize: portrait ? 86 : 96, letterSpacing: "-.03em", color: theme.colors.primary }}>
               2019 / 20
             </div>

@@ -19,7 +19,7 @@ export const StatTile: React.FC<{
     }}>
       <div style={{ opacity: 0.9 }}>{glyph}</div>
       <div style={{
-        fontFamily: theme.fonts.display, fontWeight: 800,
+        fontFamily: theme.fonts.display, fontWeight: 700,
         fontSize: portrait ? 128 : 150, lineHeight: 0.92, letterSpacing: "-.035em",
         fontVariantNumeric: "tabular-nums",
         color: hero ? theme.colors.primary : theme.colors.text,
@@ -59,7 +59,7 @@ export const RankedBars: React.FC<{
                 width: `${(b.value / top) * 100 * p}%`, background: col }}/>
               <div style={{ position: "absolute", left: `calc(${(b.value / top) * 100 * p}% + 18px)`,
                 top: "50%", transform: "translateY(-50%)", fontSize: portrait ? 40 : 29,
-                fontWeight: 800, fontVariantNumeric: "tabular-nums",
+                fontWeight: 700, fontVariantNumeric: "tabular-nums",
                 color: b.hero ? theme.colors.primary : theme.colors.textDim,
                 opacity: interpolate(p, [0.6, 1], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }),
               }}>{Math.round(b.value * p)}</div>
@@ -101,7 +101,7 @@ export const RecordBars: React.FC<{
         return (
           <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: "center",
             gap: 14, opacity: p }}>
-            <div style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+            <div style={{ fontFamily: theme.fonts.display, fontWeight: 700,
               fontSize: portrait ? 62 : 58, color: col, fontVariantNumeric: "tabular-nums" }}>
               {Math.round(b.value * p)}
             </div>

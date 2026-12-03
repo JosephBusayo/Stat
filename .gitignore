@@ -14,3 +14,10 @@ video/public/*.jpg
 video/public/music/
 data/cache/
 *.mp4
+
+# Satoshi is licensed under the ITF Free Font License, which permits commercial
+# use and self-hosting but forbids redistribution via "publicly accessible
+# servers". This repository is public, so the font files stay local.
+# Run scripts/fetch-fonts.sh to install them. Archivo is OFL and is committed.
+video/public/fonts/Satoshi-*.ttf
+thumbnail/fonts/Satoshi-*.ttf

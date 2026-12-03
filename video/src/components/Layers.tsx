@@ -1,4 +1,5 @@
 import React from "react";
+import { FontFaces } from "./Fonts";
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { theme } from "../theme";
 
@@ -66,18 +67,18 @@ export const Watermark: React.FC<{ portrait?: boolean }> = ({ portrait }) => {
     <AbsoluteFill style={{ pointerEvents: "none" }}>
       <div style={{
         position: "absolute",
-        left: "50%", top: portrait ? "7.5%" : "6.5%",
+        left: "50%", top: portrait ? "9.2%" : "8.2%",
         transform: `translate(-50%, ${drift}px)`,
         display: "flex", alignItems: "center", gap: portrait ? 10 : 9,
         opacity: 0.17,
       }}>
-        <div style={{ width: portrait ? 4 : 3, height: portrait ? 22 : 19,
+        <div style={{ width: portrait ? 4 : 3, height: portrait ? 24 : 21,
           background: theme.colors.primary, borderRadius: 2, opacity: .9 }}/>
         <div style={{
-          fontFamily: theme.fonts.display, fontWeight: 800,
-          fontSize: portrait ? 20 : 18, letterSpacing: ".22em",
+          fontFamily: theme.fonts.display, fontWeight: 700,
+          fontSize: portrait ? 22 : 20, letterSpacing: ".22em",
           textTransform: "uppercase", color: theme.colors.text,
-        }}>Like for Like</div>
+        }}>Stat for Stat</div>
       </div>
     </AbsoluteFill>
   );
@@ -86,6 +87,7 @@ export const Watermark: React.FC<{ portrait?: boolean }> = ({ portrait }) => {
 export const Frame: React.FC<{ children: React.ReactNode; portrait?: boolean }> = ({ children, portrait }) => (
   <AbsoluteFill style={{ fontFamily: theme.fonts.body, color: theme.colors.text,
     fontFeatureSettings: '"tnum" 1' }}>
+    <FontFaces />
     <BgMesh />
     {children}
     <Grade />

@@ -51,7 +51,7 @@ export const S01Hook: React.FC<P> = ({ portrait }) => (
       <div style={{ flex: portrait ? "none" : 1, minWidth: 0 }}>
         <WordReveal text="Which player could actually replace Kevin De Bruyne?"
           delay={10} per={3} heroWords={["Kevin", "De", "Bruyne"]}
-          style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+          style={{ fontFamily: theme.fonts.display, fontWeight: 700,
             fontSize: portrait ? 78 : 92, lineHeight: 1.0, letterSpacing: "-.03em" }}/>
       </div>
     </AbsoluteFill>

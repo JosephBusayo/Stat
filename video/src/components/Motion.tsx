@@ -126,7 +126,7 @@ export const PlayerCard: React.FC<{
           position: "absolute", inset: 0, opacity: 0.16,
           background: "repeating-linear-gradient(135deg, rgba(250,251,249,.5) 0 2px, transparent 2px 16px)",
         }}/>
-        <div style={{ fontFamily: theme.fonts.display, fontWeight: 800,
+        <div style={{ fontFamily: theme.fonts.display, fontWeight: 700,
           fontSize: 140, letterSpacing: "-.04em", lineHeight: 1,
           color: "rgba(250,251,249,.92)" }}>{monogram ?? "—"}</div>
         {subtitle && <div style={{ fontSize: 20, letterSpacing: ".12em",
