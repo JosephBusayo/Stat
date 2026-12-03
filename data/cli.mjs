@@ -6,6 +6,8 @@
 //   node data/cli.mjs pool    "ENG-Premier League" 2019/20
 //   node data/cli.mjs shortlist "ENG-Premier League" 2019/20 [limit]
 //   node data/cli.mjs player  <playerId> "ENG-Premier League" 2019/20
+//   node data/cli.mjs strikers [minGoals] [from] [to]
+//   node data/cli.mjs plan-strikers <n> <seasonsEach> > plan.json
 //   node data/cli.mjs collect <plan.json>
 
 import fs from "node:fs";
@@ -13,6 +15,7 @@ import path from "node:path";
 import * as api from "./providers/sportsapipro.mjs";
 import { playerSeasonRow, per90 } from "./normalise.mjs";
 import { poolFromTopPlayers, shortlistCreators } from "./pool.mjs";
+import { strikerPool, peakSeasons } from "./strikers.mjs";
 
 const OUT = path.join(import.meta.dirname, "rows");
 const [cmd, ...args] = process.argv.slice(2);
@@ -83,6 +86,48 @@ const commands = {
     }
   },
 
+  /** Candidate strikers from cache alone — no requests, ever.
+   *
+   *  A sum is printed bare only when every ranked season carried that field.
+   *  Otherwise it prints as sum/have-of-of, because the pooled lists hold 50
+   *  entries per category and a player outside one has no value rather than a
+   *  zero. Those are floors, and nothing from this table goes on screen. */
+  strikers: ([minGoals = "40", from = "2015", to = "2026"]) => {
+    const { rows, comp_seasons, skipped } = strikerPool({
+      from: Number(from), to: Number(to), minGoals: Number(minGoals) });
+    // a bare number is complete; "346*10/20" is a floor from 10 ranked seasons of 20
+    const f = (o) => (o.complete ? String(o.sum)
+                                 : `${o.sum}*${o.have}/${o.of}`).padStart(11);
+    console.log(`${rows.length} players with >=${minGoals} ranked goals, ` +
+                `from ${comp_seasons} cached competition-seasons (0 requests)`);
+    if (skipped.length) console.log(`not cached, skipped: ${skipped.length}`);
+    console.log("\nsns = competition-seasons in which the player ranked in a goals top 50.");
+    console.log("* = floor: the sum covers only the seasons that ranked for THAT field.");
+    console.log("Goals prints bare, but is also a floor against a real career: a season");
+    console.log("below the top-50 cut contributes nothing and is not counted in sns.\n");
+    console.log(`${"pos".padEnd(7)}${"sns".padStart(4)}${"goals".padStart(11)}` +
+                `${"pens".padStart(11)}${"assists".padStart(11)}${"bigCh".padStart(11)}` +
+                `${"keyPass".padStart(11)}  player`);
+    for (const r of rows) {
+      const pos = Object.entries(r.positions).sort((a,b)=>b[1]-a[1])
+        .map(([k,v])=>`${k}:${v}`).join(",");
+      console.log(
+        pos.padEnd(7) + String(r.ranked_seasons).padStart(4) +
+        f(r.goals) + f(r.penaltyGoals) + f(r.assists) +
+        f(r.bigChancesCreated) + f(r.keyPasses) + "  " + r.player);
+    }
+  },
+
+  /** A collect plan: the top n strikers by ranked goals, their best seasons
+   *  each. One request per line, so the line count IS the quota cost. */
+  "plan-strikers": ([n = "15", each = "3", minGoals = "40"]) => {
+    const { rows } = strikerPool({ minGoals: Number(minGoals) });
+    const plan = rows.slice(0, Number(n))
+      .flatMap((r) => peakSeasons(r, { count: Number(each) }));
+    console.error(`${plan.length} player-seasons = ${plan.length} requests`);
+    console.log(JSON.stringify(plan, null, 2));
+  },
+
   /** Pull top-players for every competition-season in a range, stopping
    *  cleanly before the daily limit. Re-run after the reset to continue —
    *  everything already fetched is cached. */
@@ -145,7 +190,7 @@ const commands = {
 
 if (!commands[cmd]) {
   console.log(fs.readFileSync(new URL(import.meta.url)).toString()
-    .split("\n").slice(1, 11).map((l) => l.replace(/^\/\/ ?/, "")).join("\n"));
+    .split("\n").slice(1, 13).map((l) => l.replace(/^\/\/ ?/, "")).join("\n"));
   process.exit(1);
 }
 commands[cmd](args);

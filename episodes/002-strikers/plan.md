@@ -87,14 +87,21 @@ was weighted.
 
 ## Request budget
 
+Measured, not estimated — see `findings.md` for how, and re-derive with
+`node data/cli.mjs plan-strikers 15 3 95`.
+
 | Stage | Requests |
 |---|---|
 | Era test (Drogba 09/10) | 1 |
-| Candidate pool | 0 — Big 5 + UCL 2015/16→2025/26 already cached |
-| Per-player statistics for the shortlist | 1 each; ~40 for a 30-name shortlist across chosen seasons |
-| Career totals for the overall five | 1 per player-season — the expensive part |
+| Candidate pool | **0** — 72 competition-seasons already cached |
+| Typing: top 15 strikers x 3 peak seasons | **45** |
+| Career totals for the overall five | **99** |
+| | **145 — two days of allowance** |
 
-Comfortably inside one or two days of allowance. The sweep is already paid for.
+This holds only because typing runs on **peak seasons, not careers**. Full
+careers for all fifteen would be 236 requests. The consequence belongs on
+screen: the categories describe players at their peak, while the overall five
+weighs what was sustained.
 
 ## Decisions taken
 
@@ -131,6 +138,20 @@ The tell that this has gone wrong is a frame where a reputation-typed player has
 same number of bars as a data-typed one. If the layout wants a third bar, the answer
 is a different layout.
 
+## What the cached data already settled
+
+`findings.md` records the zero-request pass over all 72 cached
+competition-seasons. Four things it changed:
+
+1. **Nothing from the pooled lists goes on screen.** The lists hold 50 entries
+   per category and absence reads as zero, which produced "Haaland: 13 goals
+   from 0 shots". Key passes are present for only 25% of player-seasons. The
+   pool shortlists; the per-player endpoint supplies every printed figure.
+2. **Position is never filtered on.** Firmino and Salah are both labelled "M".
+3. **Ibrahimović has only 8 in-era comp-seasons, all age 35+** — so the brief's
+   three-way premise needs a decision before any requests are spent.
+4. **The false nine is thin**: Messi and Firmino, with Totti effectively absent.
+
 ## Next action
 
 Run the era test the moment the quota resets (2026-12-04T00:00Z):
@@ -142,3 +163,7 @@ node data/cli.mjs player 1222 "ENG-Premier League" "09/10"   # Drogba, Chelsea
 If `aerialDuelsWon` and `headedGoals` come back populated, the cross-era episode runs
 on data throughout and the guard rail above is not needed. If they are absent or null,
 the guard rail governs Drogba, Rooney and pre-2016 Ibrahimović.
+
+**The title comes last, at packaging.** It has to be traceable to something the
+episode proved, which is not knowable yet — three titles and three thumbnails,
+per `references/packaging.md`.

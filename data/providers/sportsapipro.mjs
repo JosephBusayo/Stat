@@ -34,8 +34,14 @@ const writeLedger = (l) => fs.writeFileSync(LEDGER, JSON.stringify(l, null, 2) +
 const cachePath = (p) =>
   path.join(CACHE, crypto.createHash("sha1").update(p).digest("hex").slice(0, 16) + ".json");
 
-/** One GET. Returns { data, cached, retrieved_at, endpoint }. */
-export function get(endpoint, { refresh = false } = {}) {
+/** One GET. Returns { data, cached, retrieved_at, endpoint }.
+ *
+ *  `cachedOnly` makes a miss throw instead of fetching. Analysis that sweeps
+ *  every competition-season — pooling, shortlisting, typology — has no business
+ *  spending quota, and a loop over 72 seasons can empty a 100-request day
+ *  before anyone notices. Callers that only ever want cache pass it and handle
+ *  the throw by skipping that season. */
+export function get(endpoint, { refresh = false, cachedOnly = false } = {}) {
   fs.mkdirSync(CACHE, { recursive: true });
   const file = cachePath(endpoint);
 
@@ -43,6 +49,7 @@ export function get(endpoint, { refresh = false } = {}) {
     const hit = JSON.parse(fs.readFileSync(file, "utf8"));
     return { ...hit, cached: true };
   }
+  if (cachedOnly) throw new Error(`not cached, and cachedOnly was set: ${endpoint}`);
 
   const ledger = readLedger();
   if (ledger.remaining !== null && ledger.remaining <= 2 && !refresh) {
