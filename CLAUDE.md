@@ -1,0 +1,206 @@
+# Stat for Stat — working notes for whoever picks this up
+
+A repeatable pipeline that turns verified football statistics into narrated,
+animated comparison videos for YouTube. One episode is shipped; the system is built
+to make the next one cheap.
+
+**Read this file, then `.claude/skills/statvideo/SKILL.md`.** The skill holds the
+method — why the comparison works the way it does, what breaks, and what not to do.
+This file holds the mechanics of *this* repository.
+
+---
+
+## The one rule
+
+**Never put a number on screen that cannot be traced to a source.** No estimates, no
+rounding a gap away, no filling a third bar because the layout wants one. If a metric
+does not exist for a player or an era, say so on screen and rank them separately.
+
+An honest gap is a story beat. An invented figure ends the channel.
+
+---
+
+## Pipeline
+
+```
+data  →  model  →  script  →  voice  →  render  →  mix  →  deliver
+```
+
+Work in that order. Every stage has a failure mode that only shows up later, and the
+later it shows up the more expensive it is.
+
+### 1. Data — `data/`
+
+Cache-first. The SportsAPIPro free tier allows **100 requests a day**; historical
+figures never change, so every response is hashed by endpoint and kept forever in
+`data/cache/`. Re-running a command costs nothing. The adapter reads remaining quota
+from the API's own headers and **refuses to start when two requests remain**.
+
+```bash
+node data/cli.mjs quota
+node data/cli.mjs seasons <competition>
+node data/cli.mjs pool <competition> <season>
+node data/cli.mjs shortlist ...
+node data/cli.mjs sweep ...        # expensive: one request per competition-season
+```
+
+Already cached: Big 5 + Champions League **2015/16 → 2025/26**, and Big 5
+**2000/01 → 2014/15**. 157 responses, ~114 MB. A new subject usually needs only
+shortlist lookups, which is a few dozen requests.
+
+**The era boundary is real and shapes every script.** 2015/16 onward returns 26 stat
+categories; 2014/15 and earlier returns 5 — goals, assists, cards. Never score a
+player on a metric that did not exist in their era; rank the two tiers separately and
+say so once, on screen.
+
+### 2. Model — `model/methodology.md`, `data/similar.mjs`, `data/career.mjs`
+
+Similarity is **distance from the reference**, not rank in the population. Ranking is
+on **raw totals** — league normalisation exists (`normalise-season.mjs`) but is for
+spoken commentary only, never for reordering a table.
+
+Position is a starting point, not a filter. A wing-back who created as many big
+chances belongs in the comparison, with the difference named out loud.
+
+### 3. Script — `episodes/<id>/script.md`, `video/narration.json`
+
+`narration.json` is the source of truth. Each entry is `{id, vo, sub}`:
+`vo` is the spoken form ("four hundred and twenty two"), `sub` is the written form
+("422"). Both are needed; captions and speech are not the same text.
+
+Pace runs ~175 wpm. Budget ~5,500 characters for a 6½-minute episode.
+
+### 4. Voice — `video/scripts/record-new.mjs`
+
+ElevenLabs **Alice** (`Xb7hH8MSUJpSbSDYk0k2`), British. The script records **only
+lines with no audio yet**, which matters because characters are metered.
+
+To change voice or re-record everything: move `video/public/audio/*.wav` aside and
+reset `video/src/durations.json` to `{}`.
+
+Per-line pace varies a lot — the same voice can deliver one line at 140 wpm and the
+next at 240. Check the wpm column in the output and re-record outliers with a lower
+`speed` in `voice_settings` rather than time-stretching afterwards.
+
+### 5. Render — `video/`
+
+Remotion. Composition `Episode-Landscape` (there is a `-Portrait` too; it is not
+currently delivered).
+
+```bash
+cd video
+node scripts/timings.mjs            # cue frames from word positions — ALWAYS rerun after a script change
+TOTAL=<frames> bash scripts/render-chunked.sh
+node scripts/subs.mjs               # .srt from the same durations
+```
+
+**Cue timings are generated, never typed.** `timings.mjs` finds each cue's anchor
+phrase in the narration and converts its word position to a frame. It fails loudly
+when an anchor no longer exists — that is the behaviour you want. If you reword a
+line, update its anchor in `ANCHORS` at the top of that script.
+
+**Render in chunks.** A full render is ~25 minutes and the container can restart.
+`render-chunked.sh` keeps finished chunks and skips them on a re-run.
+
+**One source of truth for scene lengths.** `src/tails.json` is read by both the
+renderer and the subtitle generator. Two copies drifted once and threw the captions
+13 seconds out of sync.
+
+### 6. Mix and deliver
+
+```bash
+ffmpeg -f concat -safe 0 -i out/chunks/Episode-Landscape.txt -c copy out/joined.mp4
+python3 <ffmpeg-skill>/scripts/audio.py out/joined.mp4 \
+  --music public/music/bed.mp3 --music-loop --music-volume -19 --duck -o out/mix.mp4
+python3 <ffmpeg-skill>/scripts/loudness.py out/mix.mp4 --target -14 --tp -1.0 -o out/master.mp4
+```
+
+Then **re-encode for upload**. The master is CRF 16, VFR (an artefact of the chunk
+join) and carries a BT.601 matrix tag. The upload encode fixes all three:
+
+```bash
+ffmpeg -i out/master.mp4 -vf "colorspace=all=bt709:iall=bt470bg:fast=1,fps=30" -vsync cfr \
+  -c:v libx264 -crf 23 -preset medium -pix_fmt yuv420p \
+  -colorspace bt709 -color_primaries bt709 -color_trc bt709 \
+  -c:a copy -movflags +faststart out/upload.mp4
+```
+
+The BT.601 tag is **genuine, not a mislabel** — verified by sampling a flat background
+against the ground-truth still, which round-tripped to within one unit. So converting
+is correct; relabelling alone would not be.
+
+---
+
+## Brand
+
+| | |
+|---|---|
+| Channel | **Stat for Stat** |
+| Display type | **Satoshi** — weights 400/500/700/900. **There is no 800**; CSS resolves a requested 800 up to Black, so display text is pinned to 700. |
+| Body type | **Archivo** 400–800 |
+| Fallback | Inter |
+| Palette | `video/src/theme.ts` — chalk `#EDF1EC`, pitch green `#2F6F5E` (one hero element per frame), terracotta `#C2673F`, gold `#D9A520`, ink `#15201C` |
+| Watermark | centred, 8.2% from top, 17% opacity, over the picture so it cannot be cropped off |
+| Voice | ElevenLabs Alice, British |
+| Music | `video/public/music/bed.mp3`, supplied by the owner — **the only background bed.** A synthesised room tone was removed; do not reintroduce ambience. |
+
+### Fonts and licensing
+
+`scripts/fetch-fonts.sh` installs both families. **Archivo is OFL and is committed.**
+
+**Satoshi is ITF Free Font License.** Commercial use, video, broadcast and self-hosting
+are all permitted; redistribution through "publicly accessible servers" is not. While
+this repository is public the Satoshi files are gitignored. If the repository becomes
+private, the gitignore entries at the bottom of `.gitignore` can be removed and the
+fonts committed, which makes a fresh checkout self-contained.
+
+---
+
+## Environment gotchas
+
+- **Chromium for Remotion:**
+  `--browser-executable=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`
+  Never run `playwright install` — it fetches a version that will not match.
+- **API keys are injected by the network proxy, not held in env vars.** Node's `fetch`
+  bypasses the proxy and gets a 401. Use `curl` with a placeholder header:
+  `-H "xi-api-key: proxy-injected"`.
+- **Audio-only re-render** is far cheaper than a full one. If only the mix changes,
+  render the composition to `.wav`, remix, and remux onto the existing video with
+  `-c:v copy`.
+
+---
+
+## Layout
+
+| Path | What it is |
+|---|---|
+| `.claude/skills/statvideo/` | **The method.** Read `SKILL.md` and its `references/`. |
+| `data/` | Provider adapter, cache, pooling, similarity, career comparison |
+| `model/methodology.md` | How players are selected and compared |
+| `episodes/001-de-bruyne/` | Script, fact-check, storyboard, findings |
+| `video/` | Remotion project: scenes, components, narration, scripts |
+| `thumbnail/` | Standalone HTML → Playwright thumbnail renderer |
+| `assets/players/` | Player photographs |
+| `DELIVERY.md` | What shipped, and the known gaps |
+
+**Superseded, kept only for history — do not build on these:** `prototypes/`,
+`render/`, `build/`, `assets/voice-samples/`. The live renderer is `video/` (Remotion).
+They can be deleted.
+
+---
+
+## State
+
+Episode 001 — *Who could replace Kevin De Bruyne?* — is delivered: 6m34s, 1080p30,
+−14 LUFS, subtitles, thumbnail.
+
+Episode 002 is in planning: a typology of strikers — the recognised categories, the
+top five in each, then an overall top five.
+
+Open items:
+
+- Repository is still **public**; making it private is a settings change the owner
+  must make (the API proxy blocks repository-settings writes).
+- ElevenLabs quota resets 2 January; the owner supplies a second key when it runs out.
+- Google Drive delivery folder exists but the connector **caps uploads at 10 MB**, so
+  only thumbnails and subtitles can be placed there from here, not video.
