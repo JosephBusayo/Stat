@@ -2,11 +2,11 @@
 
 | | |
 |---|---|
-| **Video** | `LikeForLike-Ep001-DeBruyne-1080p.mp4` — 1920×1080, 30 fps, 5m34s, 148 MB |
-| **Subtitles** | `LikeForLike-Ep001-DeBruyne.en.srt` — 75 cues, written numerals |
+| **Video** | `LikeForLike-Ep001-DeBruyne-1080p.mp4` — 1920×1080, 30 fps, **6m05s**, 161 MB |
+| **Subtitles** | `LikeForLike-Ep001-DeBruyne.en.srt` — 81 cues, written numerals |
 | **Thumbnail** | `thumbnail/thumbnail.png` — 1280×720 |
 | **Skill** | `statvideo.skill` — installs as `/statvideo` |
-| **Channel** | **Like for Like** — watermark inset 5.5% from the edges on every frame |
+| **Channel** | **Like for Like** — watermark centred near the top at 17% opacity, over the picture so it cannot be cropped off |
 
 Audio normalised to −14.0 LUFS, true peak −1.0 dBTP. Passes 12 of 12 YouTube delivery
 checks; the only warning is that subtitles ship as a sidecar rather than muxed, which is
@@ -39,11 +39,29 @@ Mesut Özil 15/16 · Ángel Di María 15/16 · Federico Dimarco 25/26 · Thomas 
 **Pre-2015 five (goals and assists only, ranked separately):** Frank Lampard 04/05 ·
 Ronaldinho 09/10 · Miroslav Klose 06/07 · Franck Ribéry 11/12 · Kevin De Bruyne 14/15.
 
+**Career five** — De Bruyne has 14 seasons, 458 appearances, 96 goals and 164 assists
+in Europe's major competitions since 2000/01:
+
+| # | Player | Seasons | Apps | G | A |
+|---|---|---|---|---|---|
+| 1 | Ángel Di María | 15 | 440 | 72 | 161 |
+| 2 | Bruno Fernandes | 10 | 319 | 77 | 85 |
+| 3 | Hakan Çalhanoğlu | 13 | 450 | 79 | 90 |
+| 4 | Dimitri Payet | 16 | 512 | 89 | 103 |
+| 5 | Thomas Müller | 16 | 586 | 170 | 171 |
+
+Season count sits beside the comparison, never inside the score, so a shorter career
+reaching the same numbers reads as the achievement it is. Di María and Müller appear in
+both the peak-season and career lists.
+
 ## Known gaps
 
-- **Portrait cut not rendered.** The composition exists and is laid out; it needs a
-  render pass. Two container restarts ate two full renders and the landscape master
-  took priority.
+- **Portrait cut not rendered** — dropped at your request. The composition still exists
+  if it is ever wanted.
+- **Three player photographs were supplied rather than sourced** (Di María, Dimarco,
+  Müller). They appear to be agency or official federation press images, not freely
+  licensed ones. That is a different exposure from the CC BY photographs used elsewhere
+  in the video, and worth confirming before the video is monetised.
 - **ElevenLabs characters nearly spent** (~500 left this cycle). Any re-record needs the
   second key.
 - **SportsAPIPro quota spent** for the day; resets at midnight UTC.
