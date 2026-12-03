@@ -108,6 +108,43 @@ file the scenes import. Hand-set frame numbers break the moment the voice or pac
 changes — and they will change. The script fails loudly when an anchor phrase no longer
 exists, which is the behaviour you want.
 
+## Stage 5 — Packaging
+
+Read `references/packaging.md`.
+
+**Every episode ships three thumbnails and three titles.** Not one, and not three
+thumbnails sharing a title. Three complete pairs, each selling a different reason to
+click, because you cannot tell in advance which reason your audience holds and YouTube
+will A/B the images for you if you give it more than one.
+
+The three angles that have earned their place:
+
+| Angle | What it sells | Example |
+|---|---|---|
+| **Mystery** | A withheld identity. The subject is darkened to a readable silhouette; the viewer can tell a player is there but not which. | *IS HE BETTER THAN PRIME KDB?* |
+| **Straight** | The finding itself, stated plainly, with the numbers. | *SAME SEASON · 33 · 137 · 35* |
+| **Surprise** | The most counter-intuitive true fact in the episode. | *A DEFENDER MATCHED DE BRUYNE* |
+
+**A headline on a thumbnail is held to the same standard as a number on screen.** It
+must be traceable to something the episode actually says. Provocative is fine — untrue
+is not, and the test is not how strong the wording is but whether the video delivers
+what the image promised. A viewer who clicks angry and finds the argument honestly made
+is a subscriber; one who finds a bait-and-switch is gone for good. Record the scene
+behind each claim next to the variant.
+
+**A title must never repeat its thumbnail.** They share about 210 pixels of one
+person's attention and spending it twice on the same six words wastes half. One poses,
+the other supplies.
+
+**Check every variant at 168 pixels** — that is mobile search, and it is where most
+thumbnails die. Render a contact sheet at 360, 210 and 168 and look at it before
+deciding anything.
+
+Chapters are generated from the render's own timing data, never typed:
+`scripts/chapters.mjs` converts scene starts to timestamps and enforces YouTube's rules
+(first at 0:00, at least three, each at least ten seconds). Chapter titles are indexed
+by search, so they carry names and seasons — the things people type.
+
 ## Running an episode
 
 ```bash
@@ -116,6 +153,8 @@ node scripts/timings.mjs           # cue frames from word positions
 npx remotion render src/index.ts Episode-Landscape out/ep.mp4 \
   --codec h264 --crf 16 --browser-executable=<chromium>
 node scripts/subs.mjs              # .srt from the same durations
+node scripts/chapters.mjs          # YouTube chapters from the same durations
+node thumbnail/make-thumbs.mjs     # three thumbnail variants
 ```
 
 Then mix music under the voice at roughly −19 dB, normalise to −14 LUFS, and check the
@@ -137,6 +176,7 @@ description.
 
 ## What the audience should be able to tell
 
-That the comparison had rules, that the rules were applied the same way to everyone, and
-that where the data ran out somebody said so. A viewer who disagrees with the result but
+That the comparison had rules, that the rules were applied the same way to everyone,
+that where the data ran out somebody said so, and that the thumbnail which brought them
+in was telling the truth. A viewer who disagrees with the result but
 understands how it was reached is a better outcome than one who is merely impressed.

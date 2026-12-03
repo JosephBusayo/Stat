@@ -21,24 +21,27 @@ Every variant below records the scene its claim comes from.
 
 ## Variants
 
-### `beat` — the provocative one
+### `mystery` — the provocative one
 
-> **DID BRUNO BEAT PRIME KDB?** · 21 v 20 assists · "The numbers say maybe"
+> **IS HE BETTER THAN PRIME KDB?** · 21 v 20 assists · "One player. Same numbers."
+> Left side darkened to a silhouette, labelled `? ? ?`
 
 **Title:**
 ```
-Bruno Fernandes vs Prime De Bruyne: The Numbers Are Identical
+The One Player That Might Be Secretly Better Than KDB
 ```
 
 Backed by `s25-one` (21 assists to 20) and `s28-twist`: Fernandes got his 21 in a
 season where the rest of the league's best managed 7; De Bruyne's 20 came when
-they managed 10 — so against his own peers Fernandes stood further clear. The
-question mark is load-bearing and honest: the video argues it both ways and
-`s29-close` answers "is anyone Kevin De Bruyne? No."
+they managed 10 — so measured against his own peers, Fernandes stood further
+clear. The question mark is load-bearing and honest, because the video argues it
+both ways and `s29-close` answers "is anyone Kevin De Bruyne? No."
 
-The Manchester United / Manchester City split does the rest. This is the variant
-with the highest ceiling and the one most likely to draw argument in the
-comments, which is the point.
+**On the silhouette.** It is lifted enough to read as a player — shape, kit,
+posture — rather than a black rectangle, which reads as a rendering fault. The
+United shirt stays faintly legible, so a close looker narrows it to a club while
+a scrolling viewer sees only a question. That is deliberate; darken
+`.v-face.hidden img` further for full anonymity, or lighten it to name him.
 
 ### `versus` — the safe one
 
@@ -86,5 +89,12 @@ YouTube's own A/B test (Studio → the video → Test & compare) takes up to thr
 thumbnails and splits traffic. It needs real volume before it means anything, so
 on a new channel treat the result as a hint rather than a verdict.
 
-If you only run one: **`beat`** for reach, **`defender`** if you would rather the
-channel's first impression be "that is surprising" than "that is a fight".
+If you only run one: **`mystery`** for reach, **`defender`** if you would rather
+the channel's first impression be "that is surprising" than "that is a fight".
+
+## The standard
+
+Three thumbnails and three titles, every episode — mystery, straight, surprise.
+It is written into `.claude/skills/statvideo/SKILL.md` (Stage 5) and
+`references/packaging.md`, so it survives this repository being picked up by
+somebody else.

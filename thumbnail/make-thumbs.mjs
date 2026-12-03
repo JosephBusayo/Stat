@@ -46,11 +46,22 @@ body{font-family:Archivo,Inter,sans-serif;color:var(--ink);position:relative;
 .mark span{font-size:18px;font-weight:700;letter-spacing:.17em;text-transform:uppercase;opacity:.6}
 
 /* ---------- versus: two faces, one claim ---------- */
-.v-face{position:absolute;top:0;bottom:0;width:38%;overflow:hidden;z-index:1}
+.v-face{position:absolute;top:0;bottom:0;width:35%;overflow:hidden;z-index:1}
 .v-face img{width:100%;height:100%;object-fit:cover;filter:grayscale(.6) contrast(1.18) brightness(1.03)}
 .v-left{left:0}
 .v-right{right:0}
 .v-left::before,.v-right::before{content:'';position:absolute;inset:0;mix-blend-mode:color;opacity:.46}
+/* hidden: the subject reads as a person but not as a face. The curiosity gap
+   only works if you can tell somebody is standing there. */
+.v-face.hidden img{filter:grayscale(1) brightness(.52) contrast(1.9)}
+.v-face.hidden::before{background:var(--ink);mix-blend-mode:normal;opacity:.46}
+/* the wash would eat the silhouette's edge, so the hidden side keeps its own */
+.v-face.hidden::after{background:linear-gradient(90deg,transparent 52%,
+  rgba(21,32,28,.35) 80%, rgba(237,241,236,.25) 100%)}
+.v-qm{position:absolute;z-index:7;font-family:Satoshi;font-weight:900;
+  font-size:250px;line-height:1;color:var(--chalk);opacity:.3;
+  left:48%;top:44%;transform:translate(-50%,-50%);
+  text-shadow:0 10px 40px rgba(21,32,28,.6)}
 .v-left::before{background:var(--a2)}
 .v-right::before{background:var(--a1)}
 .v-left::after{content:'';position:absolute;inset:0;
@@ -62,13 +73,14 @@ body{font-family:Archivo,Inter,sans-serif;color:var(--ink);position:relative;
   padding:8px 17px;border-radius:7px;
   box-shadow:0 8px 20px -10px rgba(21,32,29,.6)}
 .v-nl{left:30px;background:var(--a2)}
+.hidden ~ .v-name.v-nl,.v-nl.anon{background:var(--ink);letter-spacing:.26em}
 .v-nr{right:30px;background:var(--a1)}
-.v-wash{position:absolute;left:50%;top:0;bottom:0;width:40%;transform:translateX(-50%);z-index:5;
+.v-wash{position:absolute;left:50%;top:0;bottom:0;width:46%;transform:translateX(-50%);z-index:5;
   background:radial-gradient(ellipse 62% 70% at 50% 46%,
     var(--chalk) 0%, rgba(237,241,236,.95) 42%, rgba(237,241,236,.55) 72%, transparent 100%)}
 .v-mid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:6;
-  width:46%;text-align:center;display:flex;flex-direction:column;align-items:center;gap:16px}
-.v-mid h1{font-family:Satoshi;font-weight:900;font-size:104px;line-height:.86;
+  width:52%;text-align:center;display:flex;flex-direction:column;align-items:center;gap:15px}
+.v-mid h1{font-family:Satoshi;font-weight:900;font-size:var(--h1,104px);line-height:.86;
   letter-spacing:-.04em;text-shadow:0 3px 0 rgba(250,251,249,.9)}
 .v-mid h1 em{font-style:normal;color:var(--a2)}
 .v-strip{display:flex;gap:10px}
@@ -106,13 +118,15 @@ body{font-family:Archivo,Inter,sans-serif;color:var(--ink);position:relative;
 `;
 
 const versus = (v) => `
-  <div class="v-face v-left"><img src="${v.left.img}"></div>
+  <div class="v-face v-left${v.left.hidden ? ' hidden' : ''}"><img src="${v.left.img}">
+    ${v.left.hidden ? '<div class="v-qm">?</div>' : ''}</div>
   <div class="v-wash"></div>
-  <div class="v-face v-right"><img src="${v.right.img}"></div>
-  <div class="v-name v-nl">${v.left.name}</div>
+  <div class="v-face v-right${v.right.hidden ? ' hidden' : ''}"><img src="${v.right.img}">
+    ${v.right.hidden ? '<div class="v-qm">?</div>' : ''}</div>
+  <div class="v-name v-nl${v.left.hidden ? ' anon' : ''}">${v.left.name}</div>
   <div class="v-name v-nr">${v.right.name}</div>
   <div class="v-mid">
-    <h1>${v.headline}</h1>
+    <h1${v.h1 ? ` style="--h1:${v.h1}"` : ''}>${v.headline}</h1>
     <div class="v-strip">${v.stats.map(s => `<div class="${s[1] ? '' : 'vs'}"><b>${s[0]}</b>${s[1] ? `<span>${s[1]}</span>` : ''}</div>`).join('')}</div>
     <div class="v-kicker">${v.kicker}</div>
   </div>`;
@@ -121,7 +135,7 @@ const claim = (v) => `
   <div class="c-shot"><img src="${v.img}"></div>
   <div class="c-copy">
     <div class="c-eyebrow">${v.eyebrow}</div>
-    <h1>${v.headline}</h1>
+    <h1${v.h1 ? ` style="--h1:${v.h1}"` : ''}>${v.headline}</h1>
     <div class="c-big"><b>${v.number}</b><span>${v.label}</span></div>
   </div>`;
 
@@ -143,13 +157,14 @@ const VARIANTS = {
     number: '33',
     label: 'Big chances. Exactly the same.',
   },
-  beat: {
+  mystery: {
     build: versus,
-    left:  { img: P('bruno-fernandes.jpg'), name: 'Fernandes' },
-    right: { img: P('de-bruyne-2022-crop.jpg'), name: 'De Bruyne' },
-    headline: 'DID BRUNO<br>BEAT <em>PRIME</em><br>KDB?',
+    left:  { img: P('bruno-fernandes.jpg'), name: '? ? ?', hidden: true },
+    right: { img: P('de-bruyne-2022-crop.jpg'), name: 'De Bruyne 19/20' },
+    headline: 'IS HE BETTER<br>THAN <em>PRIME KDB?</em>',
+    h1: '82px',
     stats: [['21', 'Assists'], ['v', ''], ['20', 'Assists']],
-    kicker: 'The numbers say maybe',
+    kicker: 'One player. Same numbers.',
   },
 };
 

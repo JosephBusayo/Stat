@@ -5,7 +5,7 @@ things must be done in.
 
 File to upload: `video/out/upload.mp4` · 6m34s · 1080p30 · −14 LUFS
 Subtitles: `video/out/Episode-Landscape.srt`
-Thumbnail: `thumbnail/out/thumb-beat.png` — see
+Thumbnail: `thumbnail/out/thumb-mystery.png` — see
 [`../../thumbnail/THUMBNAILS.md`](../../thumbnail/THUMBNAILS.md) for the three
 variants and the title that goes with each
 
@@ -24,7 +24,7 @@ Who Could Actually Replace Kevin De Bruyne? (Every Season Since 2000)
 each other, and the pairings are in
 [`../../thumbnail/THUMBNAILS.md`](../../thumbnail/THUMBNAILS.md):
 
-- `beat` → `Bruno Fernandes vs Prime De Bruyne: The Numbers Are Identical` — 60
+- `mystery` → `The One Player That Might Be Secretly Better Than KDB` — 52
 - `defender` → `A Left-Back Created as Many Big Chances as Kevin De Bruyne` — 57
 
 ---
