@@ -112,9 +112,29 @@ And tell me which player to run next.
 
 ## Playlist
 
-Create **Stat for Stat — Replacements** and select it at upload, before
-publishing. Episode 002 joins a second playlist for striker typology; both
-episodes stay in a catch-all **All episodes** playlist.
+**One playlist, not two.** With a single episode, themed playlists are
+structure for its own sake — and "Replacements" would not hold episode 002,
+which is a striker typology. Make the one that still makes sense at episode ten
+and split it later if a theme earns its own.
+
+Title (keep it under 150 characters):
+
+```
+Stat for Stat — Every Episode
+```
+
+Description — playlist descriptions are indexed, so this is not throwaway text:
+
+```
+Football players compared on the numbers, one question per episode. Every figure on screen is traceable to a source, and where the data runs out the video says so instead of guessing.
+```
+
+Visibility: **Public.** A private or unlisted playlist cannot help
+recommendations and viewers cannot open it.
+
+Create it from the Playlists field in the upload Details step — there is a
+"New playlist" option right there, so it gets created and selected in one move,
+before publishing, which is the whole point.
 
 ---
 
