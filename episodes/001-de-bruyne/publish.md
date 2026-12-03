@@ -5,7 +5,9 @@ things must be done in.
 
 File to upload: `video/out/upload.mp4` · 6m34s · 1080p30 · −14 LUFS
 Subtitles: `video/out/Episode-Landscape.srt`
-Thumbnail: `thumbnail/out/thumb.png`
+Thumbnail: `thumbnail/out/thumb-beat.png` — see
+[`../../thumbnail/THUMBNAILS.md`](../../thumbnail/THUMBNAILS.md) for the three
+variants and the title that goes with each
 
 **Rename both files before uploading**, to the title below.
 
@@ -17,11 +19,13 @@ Thumbnail: `thumbnail/out/thumb.png`
 Who Could Actually Replace Kevin De Bruyne? (Every Season Since 2000)
 ```
 
-69 characters, so it survives truncation on mobile. Alternatives if you want to
-test a different angle:
+69 characters, so it survives truncation on mobile. This one pairs with the
+`versus` thumbnail. **Each thumbnail has its own title** — they must not repeat
+each other, and the pairings are in
+[`../../thumbnail/THUMBNAILS.md`](../../thumbnail/THUMBNAILS.md):
 
-- `The Only Player Who Matched Kevin De Bruyne's Best Season` — 56
-- `I Checked Every Season Since 2000 to Replace Kevin De Bruyne` — 60
+- `beat` → `Bruno Fernandes vs Prime De Bruyne: The Numbers Are Identical` — 60
+- `defender` → `A Left-Back Created as Many Big Chances as Kevin De Bruyne` — 57
 
 ---
 
