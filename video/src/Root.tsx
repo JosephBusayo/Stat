@@ -109,8 +109,7 @@ const Episode: React.FC<{ portrait?: boolean }> = ({ portrait = false }) => {
   let at = 0;
   return (
     <AbsoluteFill>
-      {/* A very quiet bed so the gaps between lines are not dead silence. */}
-      <Audio src={staticFile("amb/room.wav")} volume={0.34} />
+      {/* No synthesised ambience: the supplied music track is the only bed. */}
       {SCENES.map(({ id, Comp }) => {
         const frames = framesFor(id);
         const from = at; at += frames;
