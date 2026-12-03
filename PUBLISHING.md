@@ -107,6 +107,66 @@ on auto-captions, for exactly the reason auto-chapters are rejected.
 
 ---
 
+## Visibility, and the three toggles next to it
+
+### Visibility: Private, then Schedule
+
+**Set Private while you build the upload. Then Schedule it public.** Not Unlisted.
+
+| | |
+|---|---|
+| **Private** | Only you can see it. YouTube still processes it, so the 1080p transcode is finished before anyone arrives. This is the state the video sits in for the day or two before launch. |
+| **Unlisted** | Anyone with the link can watch. There is no upside here — you are not sharing a preview link — and views can accrue before the real launch. Skip it. |
+| **Schedule** | A private video with a publish time attached. Goes public on its own, notifies subscribers normally, and gives you a fixed moment to be at your desk for. |
+
+Use Unlisted only if you want somebody to review the cut before launch, and
+switch it back to Private once they have.
+
+The reason Schedule is better than flipping Private → Public by hand is not that
+the mechanics differ much — it is that it forces you to name the hour in advance,
+which is the hour you have to be free to answer comments.
+
+### Audience: "No, it's not made for kids"
+
+Get this wrong and the engagement plan above is dead on arrival. Marking a video
+made for kids **disables comments entirely and you cannot re-enable them**, hides
+end screens even if you added them, and stops subscriber notifications. It also
+removes the channel watermark, playlists-save, and personalised ads.
+
+This is COPPA compliance, not a preference, so it is not something to set
+defensively "just in case". A statistical analysis of professional footballers is
+not children's content.
+
+### Age restriction: no
+
+Nothing here needs one, and it suppresses reach.
+
+### Altered content: almost certainly "No"
+
+YouTube asks whether the content is realistic and was generated or meaningfully
+altered with AI. Our narration is ElevenLabs, so the question deserves a real
+answer rather than a reflex.
+
+Disclosure is aimed at content that could **mislead a viewer about what actually
+happened** — a real person appearing to say something they did not, a realistic
+scene of an event that never occurred, altered footage of a real place. YouTube
+explicitly exempts synthetic voice used for voiceover and dubbing.
+
+Our episodes are motion graphics and charts with a clearly synthetic narrator who
+impersonates nobody, and every figure is a real statistic. That is not what the
+disclosure is for, so **No** is the honest answer.
+
+What would change that: putting a generated voice in a named player's or
+manager's mouth, or generating realistic footage of a match that did not happen.
+Neither is in the plan, and neither should be.
+
+If that judgement ever feels close, check YouTube's current guidance rather than
+this file — the policy has moved more than once, and from May 2026 YouTube
+applies a label automatically where it detects significant photorealistic AI use
+and the creator did not disclose it.
+
+---
+
 ## Timing
 
 - **Early on, weekly consistency beats a fixed slot.** A video every week matters
@@ -157,8 +217,11 @@ Before publish:
 - [ ] Chapters generated and validated (`node scripts/chapters.mjs --check`)
 - [ ] End screen pointing at the video that continues the journey
 - [ ] `.srt` uploaded
-- [ ] Uploaded 1–2 days early as private/unlisted, and re-checked
-- [ ] Publish time matches audience-active data, alarm set
+- [ ] Uploaded 1–2 days early as **Private**, and re-checked
+- [ ] Audience set to **not made for kids** (otherwise comments are off for good)
+- [ ] Altered content: **No** — synthetic narration that impersonates nobody
+- [ ] Age restriction: none
+- [ ] **Scheduled**, publish time matches audience-active data, alarm set
 
 First hour:
 
