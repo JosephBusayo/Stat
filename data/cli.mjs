@@ -507,6 +507,7 @@ const commands = {
     const plan = JSON.parse(fs.readFileSync(planFile, "utf8"));
     fs.mkdirSync(OUT, { recursive: true });
     const rows = []; let fetched = 0, cached = 0, stopped = null;
+    const failed = [];
     for (const item of plan) {
       try {
         const { tid: t, sid: s } = sid(item.competition, item.season);
@@ -515,14 +516,25 @@ const commands = {
         const row = playerSeasonRow(rec, { ...item, competition_id: t, season_id: s });
         if (row) rows.push(row);
       } catch (e) {
-        stopped = e.message; break;
+        // Running out of allowance is the end of the run; one bad item is not.
+        // A plan spanning several days of quota should not be stoppable by a
+        // single season the provider happens not to hold — that would silently
+        // truncate every later player and look like a finished collection.
+        if (/Rate limit|rate.?limit|429/i.test(e.message)) { stopped = e.message; break; }
+        failed.push({ item: `${item.player} ${item.season} ${item.competition}`, why: e.message });
       }
     }
     const file = path.join(OUT, path.basename(planFile).replace(/\.json$/, "") + ".rows.json");
     fs.writeFileSync(file, JSON.stringify(rows, null, 2) + "\n");
     console.log(`${rows.length} rows (${cached} cached, ${fetched} fetched) -> ${file}`);
+    console.log(`${plan.length - rows.length - failed.length} of ${plan.length} still to fetch`);
     console.log("quota:", JSON.stringify(api.quota()));
-    if (stopped) console.log(`\nstopped early: ${stopped}`);
+    if (failed.length) {
+      console.log(`\n${failed.length} item(s) the provider would not serve:`);
+      for (const f of failed.slice(0, 10)) console.log(`  ${f.item} — ${f.why}`);
+      if (failed.length > 10) console.log(`  ...and ${failed.length - 10} more`);
+    }
+    if (stopped) console.log(`\nallowance spent, run again after the reset or swap keys: ${stopped}`);
   },
 };
 

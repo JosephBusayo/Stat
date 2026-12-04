@@ -19,5 +19,262 @@
       "RW"
     ],
     "retrieved_at": "2026-12-04T10:09:17.342Z"
+  },
+  "Robert Lewandowski": {
+    "player": "Robert Lewandowski",
+    "player_id": 41789,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:16:59.268Z"
+  },
+  "Harry Kane": {
+    "player": "Harry Kane",
+    "player_id": 108579,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:16:59.802Z"
+  },
+  "Kylian Mbappé": {
+    "player": "Kylian Mbappé",
+    "player_id": 826643,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:01.353Z"
+  },
+  "Mohamed Salah": {
+    "player": "Mohamed Salah",
+    "player_id": 159665,
+    "position": "M",
+    "positionsDetailed": [
+      "RW"
+    ],
+    "retrieved_at": "2026-12-04T11:17:02.556Z"
+  },
+  "Cristiano Ronaldo": {
+    "player": "Cristiano Ronaldo",
+    "player_id": 750,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:03.225Z"
+  },
+  "Erling Haaland": {
+    "player": "Erling Haaland",
+    "player_id": 839956,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:03.798Z"
+  },
+  "Karim Benzema": {
+    "player": "Karim Benzema",
+    "player_id": 3306,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:04.319Z"
+  },
+  "Pierre-Emerick Aubameyang": {
+    "player": "Pierre-Emerick Aubameyang",
+    "player_id": 51498,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:04.967Z"
+  },
+  "Luis Suárez": {
+    "player": "Luis Suárez",
+    "player_id": 16943,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:05.522Z"
+  },
+  "Antoine Griezmann": {
+    "player": "Antoine Griezmann",
+    "player_id": 85859,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:06.075Z"
+  },
+  "Ciro Immobile": {
+    "player": "Ciro Immobile",
+    "player_id": 45923,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:06.638Z"
+  },
+  "Romelu Lukaku": {
+    "player": "Romelu Lukaku",
+    "player_id": 78893,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:07.712Z"
+  },
+  "Wissam Ben Yedder": {
+    "player": "Wissam Ben Yedder",
+    "player_id": 119192,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:08.234Z"
+  },
+  "Alexandre Lacazette": {
+    "player": "Alexandre Lacazette",
+    "player_id": 50070,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:09.006Z"
+  },
+  "Lautaro Martínez": {
+    "player": "Lautaro Martínez",
+    "player_id": 823984,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:09.576Z"
+  },
+  "Iago Aspas": {
+    "player": "Iago Aspas",
+    "player_id": 19356,
+    "position": "F",
+    "positionsDetailed": [
+      "ST",
+      "RW"
+    ],
+    "retrieved_at": "2026-12-04T11:17:10.106Z"
+  },
+  "Neymar": {
+    "player": "Neymar",
+    "player_id": 124712,
+    "position": "M",
+    "positionsDetailed": [
+      "AM",
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:10.653Z"
+  },
+  "Jamie Vardy": {
+    "player": "Jamie Vardy",
+    "player_id": 173827,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:11.224Z"
+  },
+  "Andrej Kramarić": {
+    "player": "Andrej Kramarić",
+    "player_id": 67647,
+    "position": "F",
+    "positionsDetailed": [
+      "AM"
+    ],
+    "retrieved_at": "2026-12-04T11:17:11.891Z"
+  },
+  "Son Heung-min": {
+    "player": "Son Heung-min",
+    "player_id": 111505,
+    "position": "F",
+    "positionsDetailed": [
+      "ST",
+      "LW"
+    ],
+    "retrieved_at": "2026-12-04T11:17:12.458Z"
+  },
+  "Sadio Mané": {
+    "player": "Sadio Mané",
+    "player_id": 217704,
+    "position": "M",
+    "positionsDetailed": [
+      "ML",
+      "LW"
+    ],
+    "retrieved_at": "2026-12-04T11:17:12.971Z"
+  },
+  "Edinson Cavani": {
+    "player": "Edinson Cavani",
+    "player_id": 21521,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:13.523Z"
+  },
+  "Edin Džeko": {
+    "player": "Edin Džeko",
+    "player_id": 14990,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:14.097Z"
+  },
+  "Gerard Moreno": {
+    "player": "Gerard Moreno",
+    "player_id": 146866,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:14.633Z"
+  },
+  "Serhou Guirassy": {
+    "player": "Serhou Guirassy",
+    "player_id": 328027,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:15.172Z"
+  },
+  "Paulo Dybala": {
+    "player": "Paulo Dybala",
+    "player_id": 256219,
+    "position": "F",
+    "positionsDetailed": [
+      "AM",
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:15.705Z"
+  },
+  "Álvaro Morata": {
+    "player": "Álvaro Morata",
+    "player_id": 125407,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:16.299Z"
+  },
+  "Sergio Agüero": {
+    "player": "Sergio Agüero",
+    "player_id": 17094,
+    "position": "F",
+    "positionsDetailed": [
+      "ST"
+    ],
+    "retrieved_at": "2026-12-04T11:17:16.850Z"
   }
 }
