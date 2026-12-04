@@ -52,7 +52,8 @@ export function get(endpoint, { refresh = false, cachedOnly = false } = {}) {
   if (cachedOnly) throw new Error(`not cached, and cachedOnly was set: ${endpoint}`);
 
   const ledger = readLedger();
-  if (ledger.remaining !== null && ledger.remaining <= 2 && !refresh) {
+  if (!refresh && !windowExpired(ledger) &&
+      ledger.remaining !== null && ledger.remaining <= 2) {
     throw new Error(
       `Rate limit nearly spent (${ledger.remaining} left, resets ${ledger.resets}). ` +
       `Nothing fetched. Run again after the reset, or work from cache.`);
@@ -95,9 +96,41 @@ export function get(endpoint, { refresh = false, cachedOnly = false } = {}) {
   return { ...record, cached: false };
 }
 
+/** Has the allowance window the ledger describes already rolled over?
+ *
+ *  `remaining` is only ever learned from a response header, so after the reset
+ *  time passes the stored value describes a window that no longer exists. With
+ *  the guard reading it literally, a day that ended on "1 left" could never
+ *  start again: the guard refused every call, and only a call could have
+ *  corrected the figure. A deadlock that re-armed itself every single day.
+ *
+ *  The reset timestamp comes from the API itself, so trusting it to expire its
+ *  own counter is not a guess. Past it, remaining is unknown rather than low,
+ *  and the first real response replaces it. */
+function windowExpired(ledger) {
+  if (!ledger.resets) return false;
+  const t = Date.parse(ledger.resets);
+  return Number.isFinite(t) && Date.now() >= t;
+}
+
 export const quota = () => {
   const l = readLedger();
-  return { remaining: l.remaining, resets: l.resets, calls_made: l.calls.length };
+  const expired = windowExpired(l);
+  // calls.length is every call ever made, which is not an allowance figure.
+  // What matters is how many fall inside the window now in force.
+  const since = expired ? Date.parse(l.resets)
+                        : Date.parse(l.resets ?? "") - 24 * 3600 * 1000;
+  const inWindow = Number.isFinite(since)
+    ? l.calls.filter((c) => Date.parse(c.at) >= since).length
+    : null;
+  return {
+    remaining: expired ? null : l.remaining,
+    resets: l.resets,
+    window_expired: expired,
+    calls_this_window: inWindow,
+    calls_all_time: l.calls.length,
+    ...(expired ? { note: "stored remaining describes a window that has ended; the next call will refresh it" } : {}),
+  };
 };
 
 export const seasons        = (tid, o)           => get(`/tournaments/${tid}/seasons`, o);

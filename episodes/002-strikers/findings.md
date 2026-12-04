@@ -251,3 +251,100 @@ larger share of a smaller field. Figures marked `*` are floors.
 Note Ibrahimović and Totti both land here comfortably, which is the scope
 decision doing its job: Ibrahimović is now measured on his prime rather than on
 eight seasons at age 35+, and Totti exists at all.
+
+---
+
+# Third pass — the era boundary is per competition, not global
+
+Run 2026-12-04 after the quota reset. 18 requests spent: 1 era test, 16
+Champions League backfill, 1 follow-up. This overturns a documented assumption.
+
+## 10. Pre-2015 domestic data is thinner than thought — 16 fields, not 5 categories
+
+Drogba, Premier League 2009/10, per-player endpoint:
+
+```
+appearances, assists, goals, id, matchesStarted, minutesPlayed, ownGoals,
+penaltiesTaken, penaltyConversion, penaltyGoals, redCards, scoringFrequency,
+statisticsType, type, yellowCards, yellowRedCards
+```
+
+Sixteen fields. No shots, no key passes, no aerials, no box location — so the
+typology cannot run on a pre-2015 domestic season, as the scope decision assumed.
+
+One thing is **better** than assumed: `penaltyGoals` and `minutesPlayed` are both
+there. The earlier finding that penalties do not exist pre-2015 was true of the
+*pooled lists* and not of this endpoint. So the pre-2015 segment can use
+**non-penalty goals and per-90 rates**, not merely raw goals.
+
+## 11. The Champions League carries deep data back to 2003/04
+
+The real finding. `CLAUDE.md` stated the boundary as global — 26 categories from
+2015/16, five before. It is per competition:
+
+| Competition | Deep data from |
+|---|---|
+| Big 5 domestic leagues | 2015/16 |
+| **Champions League** | **2003/04** |
+
+Verified on both endpoints. Pooled lists for Champions League 2003/04 return 23
+categories including `keyPasses` and `totalShots`; 2012/13 onward returns 26 with
+`bigChancesCreated`. And the per-player endpoint — Drogba, Champions League
+2009/10:
+
+| | |
+|---|---|
+| aerial duels won | 9 (81.8%) |
+| headed goals | 1 |
+| goals inside box | 3 |
+| shots inside / outside box | 13 / 13 |
+| conversion | 11.5% |
+| key passes | 7 |
+
+The full 108-field tier, in 2009/10. **A player unmeasurable in his league is
+measurable in Europe.** Champions League 2000/01–2002/03 exist as seasons but
+return no players, so 2003/04 is the floor.
+
+## 12. But a single European campaign is too small to type anyone
+
+Drogba's 2009/10 Champions League season is **446 minutes from 5 appearances**,
+against a 900-minute floor. Typing needs campaigns aggregated.
+
+Pooled Champions League 2003/04–2014/15, cached, zero further requests
+(minutes estimated at 75 per appearance):
+
+| Player | Campaigns | Goals | Apps | ~Minutes |
+|---|---|---|---|---|
+| Cristiano Ronaldo | 9 | 77 | 97 | 7,275 |
+| Messi | 8 | 75 | 87 | 6,525 |
+| **Drogba** | 9 | 40 | 76 | 5,700 |
+| Benzema | 7 | 38 | 64 | 4,800 |
+| **Ibrahimović** | 7 | 34 | 59 | 4,425 |
+| Raúl | 8 | 28 | 64 | 4,800 |
+| Eto'o | 6 | 27 | 60 | 4,500 |
+| **Rooney** | 7 | 26 | 67 | 5,025 |
+| **Henry** | 5 | 23 | 49 | 3,675 |
+| Shevchenko | 4 | 22 | 41 | 3,075 |
+| van Nistelrooy | 5 | 25 | 32 | 2,400 |
+| **Totti** | 3 | 8 | 23 | 1,725 |
+
+Workable for every name the segment needs. Totti is the thinnest at three
+campaigns and would carry a visible caveat.
+
+**Cost:** one request per player-campaign. Nine pre-2015 names — Drogba, Rooney,
+Ibrahimović, Henry, Eto'o, Shevchenko, van Nistelrooy, Raúl, Totti — is **54
+requests**.
+
+## The decision this forces
+
+Typing pre-2015 players on aggregated European football, while typing modern
+players on three peak *league* seasons, compares two different things: different
+competition, different opposition, different sample structure. A target man may
+genuinely play differently in Europe.
+
+The consistent alternative is to type **everyone** on Champions League data,
+which is one competition with uniform depth from 2003/04 to 2025/26 — but it
+biases toward elite clubs and would leave Vardy and Immobile with almost nothing.
+
+Three options, costed, in `plan.md`. Not taken unilaterally: it changes what the
+episode is.

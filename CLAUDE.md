@@ -44,14 +44,33 @@ node data/cli.mjs shortlist ...
 node data/cli.mjs sweep ...        # expensive: one request per competition-season
 ```
 
-Already cached: Big 5 + Champions League **2015/16 → 2025/26**, and Big 5
-**2000/01 → 2014/15**. 157 responses, ~114 MB. A new subject usually needs only
+Already cached: Big 5 + Champions League **2015/16 → 2026/27**, Big 5
+**2000/01 → 2014/15**, and Champions League **2003/04 → 2014/15**. 175 responses.
+Champions League 2000/01–2002/03 exist as seasons but return no players. A new subject usually needs only
 shortlist lookups, which is a few dozen requests.
 
-**The era boundary is real and shapes every script.** 2015/16 onward returns 26 stat
-categories; 2014/15 and earlier returns 5 — goals, assists, cards. Never score a
-player on a metric that did not exist in their era; rank the two tiers separately and
-say so once, on screen.
+**The era boundary is real and shapes every script — but it is per competition,
+not global.** Measured 2026-12-04, correcting what this file said before:
+
+| Source | Deep data from |
+|---|---|
+| Big 5 domestic leagues, pooled lists | **2015/16** (26 categories; 5 before) |
+| **Champions League, pooled lists** | **2003/04** (23–26 categories) |
+| Per-player endpoint, domestic | 2015/16 (108 fields; **16** before) |
+| **Per-player endpoint, Champions League** | **2003/04** (108 fields) |
+
+So Drogba's 2009/10 *league* season returns 16 fields and no aerial data, while his
+2009/10 *Champions League* season returns aerial duels, heading, box location and
+conversion. A player written off as unmeasurable in their era may be fully measurable
+in Europe.
+
+The per-player endpoint has a second boundary of its own: 108 fields through about
+2020, 139 from roughly 2025/26, the extra 31 being `touchesInOppBox`, `expectedGoals`,
+`expectedAssists` and physical data. **Never build a comparison on those**: it would be
+era-correlated and would flatter whoever played most recently.
+
+Never score a player on a metric that did not exist in their era; rank separately
+across tiers and say so once, on screen.
 
 ### 2. Model — `model/methodology.md`, `data/similar.mjs`, `data/career.mjs`
 
