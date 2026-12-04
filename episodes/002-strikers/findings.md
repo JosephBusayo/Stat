@@ -586,3 +586,72 @@ mentions land properly rather than reading as omissions.
 Everything is relative to the collected set — the z-scores, and therefore every
 score on every leaderboard. Adding players changes the numbers for everyone, so
 the pool must be final before any figure is committed to a frame.
+
+## 20. Six per category leaves nobody to honourably mention
+
+Six per category across four roles is twenty-four slots. The pool is fifteen
+players. Every one of them lands in at least one list:
+
+| list length | slots | players outside every list |
+|---|---|---|
+| top 3 | 12 | 5 — Mbappé, Ronaldo, Benzema, Aubameyang, Immobile |
+| top 4 | 16 | 2 — Mbappé, Immobile |
+| top 5 | 20 | 2 — Mbappé, Immobile |
+| **top 6** | **24** | **0** |
+
+So the honourable mentions cannot come from inside the ranked set at the
+requested list length. They have to come from players the set does not contain.
+
+The second half of the same table is worth keeping in view, because it says what
+a sixth place is worth:
+
+```
+ pos      target     poacher       false    pressing
+  #1       0.997       0.869       2.373       0.997
+  #5       0.413       0.415       0.244       0.186
+  #6         (0)       0.047       0.239       0.055
+  #7    (-0.052)       0.035    (-0.096)       0.044
+```
+
+A score of zero is the set average. Three of the four sixth places sit within
+0.06 of it — Aubameyang's target-man score is 0.000 to three decimals. Sixth
+place in this pool is not a claim to the role; it is "about average among
+high-scoring strikers". The lists run to six because six was asked for, and the
+score is shown beside every name, so a viewer can see that the sixth man is not
+the sixth-best in the way the first is the best.
+
+## 21. Measuring a mention without reordering the lists
+
+An honourable mention has to be *true*: "he did not make the top six on these
+metrics" is a claim about measurements, so the mentions must be measured. But a
+z-score is relative to the population it was computed over, so adding three
+players to the pool moves all fifteen scores and can reorder the lists that have
+already been designed around them.
+
+`roles.baseline()` now separates the scale from the ranking. The fifteen-player
+pool fixes mean and sd per metric; mentions are scored against that frozen
+baseline via `rankRoles(extra, { against: base })`. Same scale, no reordering.
+
+`node data/cli.mjs mentions <pool.rows.json> <mentions.rows.json> 6` prints where
+each mention would have placed and **exits non-zero if one of them belongs
+inside a list** — which would not be a nuisance but a finding: the pool left out
+someone who should have been ranked.
+
+## 22. Which three, and by what rule
+
+Picked by rule rather than by taste: **the three highest-scoring players in the
+cached candidate pool that the ranked fifteen does not contain.**
+
+| player | ranked goals | position label |
+|---|---|---|
+| Lautaro Martínez | 155 | F |
+| Iago Aspas | 152 | F |
+| Neymar | 148 | M |
+
+No position filter, consistent with the standing rule that position is reported
+and never filtered on — the same rule that keeps Salah and Messi, both labelled
+M, inside the ranked set.
+
+Collection plan is `data/rows/plan-mentions.json`: fifteen requests, three peak
+seasons each, league and Champions League pooled. Four requests remained on
+2026-12-04, so this runs after the window resets.

@@ -11,6 +11,8 @@
 //   node data/cli.mjs collect <plan.json>
 //   node data/cli.mjs type-strikers <rows.json>
 //   node data/cli.mjs roles <rows.json> [topN]
+//   node data/cli.mjs plan-named <seasonsEach> "Player Name" ... > plan.json
+//   node data/cli.mjs mentions <pool.rows.json> <mentions.rows.json> [topN]
 
 import fs from "node:fs";
 import path from "node:path";
@@ -19,7 +21,7 @@ import { playerSeasonRow, per90 } from "./normalise.mjs";
 import { poolFromTopPlayers, shortlistCreators } from "./pool.mjs";
 import { strikerPool, peakSeasonPlan } from "./strikers.mjs";
 import { typeStrikers, metrics as roleMetrics, combineSeasons } from "./typology.mjs";
-import { rankRoles, ROLES } from "./roles.mjs";
+import { rankRoles, ROLES, baseline as roleBaseline } from "./roles.mjs";
 import { MIN_MINUTES_FOR_RATES } from "./normalise.mjs";
 import { seasonStartYear } from "./season.mjs";
 
@@ -39,6 +41,53 @@ const sid = (compName, label) => {
   const hit = (rec.data.seasons ?? []).find((s) => s.year === label || s.name.endsWith(label));
   if (!hit) throw new Error(`season "${label}" not found for ${compName}`);
   return { tid: t, sid: hit.id, seasonName: hit.name };
+};
+
+/** Peak-season role profiles from a collected rows file: pool league+UCL per
+ *  season, keep seasons over the minutes floor, take the three highest-scoring,
+ *  and average each metric across them. */
+const profilesFrom = (rowsFile) => {
+  const rows = JSON.parse(fs.readFileSync(rowsFile, "utf8"));
+  const byPlayer = new Map();
+  for (const r of rows) {
+    if (!byPlayer.has(r.player_id)) byPlayer.set(r.player_id, []);
+    byPlayer.get(r.player_id).push(r);
+  }
+  const profiles = [];
+  for (const [id, rs] of byPlayer) {
+    const seasons = combineSeasons(rs)
+      .filter((r) => typeof r.minutes === "number" && r.minutes >= MIN_MINUTES_FOR_RATES)
+      .sort((a, b) => (b.goals ?? 0) - (a.goals ?? 0))
+      .slice(0, 3);
+    if (!seasons.length) continue;
+    const ms = seasons.map(roleMetrics);
+    const avg = {};
+    for (const k of Object.keys(ms[0])) {
+      const v = ms.map((x) => x[k]).filter((x) => typeof x === "number");
+      avg[k] = v.length ? v.reduce((a, b) => a + b, 0) / v.length : null;
+    }
+    profiles.push({
+      player: rs[0].player, player_id: id, metrics: avg,
+      goals: seasons.reduce((a, r) => a + (r.goals ?? 0), 0),
+      assists: seasons.reduce((a, r) => a + (r.assists ?? 0), 0),
+      seasons: seasons.map((r) => r.season),
+    });
+  }
+  return profiles;
+};
+
+const printRole = (role, list, topN) => {
+  const def = ROLES[role];
+  console.log(`${role.toUpperCase()} — ${def.job}`);
+  console.log(`  metrics, most important first:`);
+  def.metrics.forEach((m, i) =>
+    console.log(`    ${i + 1}. ${m.m.replace(/_per90$/, "/90").padEnd(32)}` +
+                `${m.dir < 0 ? "lower" : "higher"}  ${m.why}`));
+  console.log("");
+  list.slice(0, Number(topN)).forEach((p, i) =>
+    console.log(`    ${String(i + 1).padStart(2)}. ${p.player.padEnd(24)}${String(p.score).padStart(7)}` +
+                (p.missing.length ? `   (missing: ${p.missing.join(",")})` : "")));
+  console.log("");
 };
 
 const commands = {
@@ -127,6 +176,31 @@ const commands = {
 
   /** A collect plan: the top n strikers by ranked goals, their best seasons
    *  each. One request per line, so the line count IS the quota cost. */
+  // Collection plan for named players only — honourable mentions, or any late
+  // addition. Separate from plan-strikers because these players are NOT joining
+  // the ranking pool: they are scored against its frozen baseline, so the
+  // published lists cannot be reordered by collecting them.
+  "plan-named": ([each = "3", ...names]) => {
+    if (!names.length) throw new Error('usage: plan-named <seasonsEach> "Player Name" ...');
+    const { rows } = strikerPool({ minGoals: 0 });
+    const plan = [];
+    for (const name of names) {
+      const hits = rows.filter((r) => r.player === name);
+      if (hits.length !== 1) {
+        const near = rows.filter((r) => r.player.toLowerCase().includes(name.toLowerCase().split(" ").pop()));
+        throw new Error(`"${name}" matched ${hits.length} players in the cached pool.` +
+          (near.length ? ` Did you mean: ${near.map((r) => r.player).join(", ")}?` : ""));
+      }
+      const mine = peakSeasonPlan(hits[0], { count: Number(each) });
+      const seasons = [...new Set(mine.map((x) => x.season))];
+      console.error(`  ${name.padEnd(24)}${String(mine.length).padStart(3)} requests  ` +
+        seasons.map((sn) => `${sn}:${mine.filter((x) => x.season === sn).length}`).join(" "));
+      plan.push(...mine);
+    }
+    console.error(`\n${plan.length} player-season-competitions = ${plan.length} requests`);
+    console.log(JSON.stringify(plan, null, 2));
+  },
+
   "plan-strikers": ([n = "15", each = "3", minGoals = "40"]) => {
     const { rows } = strikerPool({ minGoals: Number(minGoals) });
     const picked = rows.slice(0, Number(n));
@@ -177,41 +251,50 @@ const commands = {
    *  role and place well in another, which is a fact about him rather than a
    *  filing error. */
   roles: ([rowsFile, topN = "5"]) => {
-    const rows = JSON.parse(fs.readFileSync(rowsFile, "utf8"));
-    const byPlayer = new Map();
-    for (const r of rows) {
-      if (!byPlayer.has(r.player_id)) byPlayer.set(r.player_id, []);
-      byPlayer.get(r.player_id).push(r);
-    }
-    const profiles = [];
-    for (const [id, rs] of byPlayer) {
-      const seasons = combineSeasons(rs)
-        .filter((r) => typeof r.minutes === "number" && r.minutes >= MIN_MINUTES_FOR_RATES)
-        .sort((a, b) => (b.goals ?? 0) - (a.goals ?? 0))
-        .slice(0, 3);
-      if (!seasons.length) continue;
-      const ms = seasons.map(roleMetrics);
-      const avg = {};
-      for (const k of Object.keys(ms[0])) {
-        const v = ms.map((x) => x[k]).filter((x) => typeof x === "number");
-        avg[k] = v.length ? v.reduce((a, b) => a + b, 0) / v.length : null;
-      }
-      profiles.push({ player: rs[0].player, player_id: id, metrics: avg });
-    }
+    const profiles = profilesFrom(rowsFile);
     const ranked = rankRoles(profiles);
     console.log(`${profiles.length} forwards, ranked separately for each role\n`);
-    for (const [role, list] of Object.entries(ranked)) {
-      const def = ROLES[role];
-      console.log(`${role.toUpperCase()} — ${def.job}`);
-      console.log(`  metrics, most important first:`);
-      def.metrics.forEach((m, i) =>
-        console.log(`    ${i + 1}. ${m.m.replace(/_per90$/, "/90").padEnd(32)}` +
-                    `${m.dir < 0 ? "lower" : "higher"}  ${m.why}`));
+    for (const [role, list] of Object.entries(ranked)) printRole(role, list, topN);
+  },
+
+  // Honourable mentions: players scored against the ranking pool's FROZEN
+  // baseline, so collecting them cannot reorder the published lists. Prints
+  // where each would have placed, and fails loudly if one of them actually
+  // belongs inside a list — which would be a finding, not a nuisance.
+  mentions: ([poolFile, mentionsFile, topN = "6"]) => {
+    const pool = profilesFrom(poolFile);
+    const extra = profilesFrom(mentionsFile);
+    const base = roleBaseline(pool);
+    const ranked = rankRoles(pool);
+    const scored = rankRoles(extra, { against: base });
+    const n = Number(topN);
+
+    console.log(`${pool.length} ranked, ${extra.length} honourable mentions scored on the ranked set's scale`);
+    console.log(`(z-scores use the ${pool.length}-player baseline, so these lists are unchanged)\n`);
+
+    const breaches = [];
+    for (const [role, list] of Object.entries(scored)) {
+      const cut = ranked[role][n - 1];
+      console.log(`${role.toUpperCase()}  (#${n} of the ranked set = ${cut ? cut.player + " " + cut.score : "—"})`);
+      for (const p of list) {
+        const inside = cut && p.score > cut.score;
+        const place = ranked[role].filter((q) => q.score > p.score).length + 1;
+        console.log(`    ${p.player.padEnd(22)}${String(p.score).padStart(7)}   would place #${place}` +
+                    (inside ? "   <-- INSIDE THE TOP " + n : ""));
+        if (inside) breaches.push(`${p.player} would be #${place} ${role}`);
+      }
       console.log("");
-      list.slice(0, Number(topN)).forEach((p, i) =>
-        console.log(`    ${String(i + 1).padStart(2)}. ${p.player.padEnd(24)}${String(p.score).padStart(7)}` +
-                    (p.missing.length ? `   (missing: ${p.missing.join(",")})` : "")));
-      console.log("");
+    }
+    for (const p of extra) {
+      console.log(`  ${p.player.padEnd(22)}${String(p.goals).padStart(4)}G ${String(p.assists).padStart(3)}A` +
+                  `   peak seasons ${p.seasons.join(", ")}`);
+    }
+    if (breaches.length) {
+      console.log(`\nNOT honourable mentions:\n  ${breaches.join("\n  ")}`);
+      console.log(`A mention has to be outside every list. Pick again, or widen the lists.`);
+      process.exitCode = 1;
+    } else {
+      console.log(`\nAll ${extra.length} fall outside every top ${n}: usable as honourable mentions.`);
     }
   },
 

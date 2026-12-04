@@ -97,20 +97,44 @@ export const ROLES = {
     ],
   },
 };
-
 const mean = (v) => v.reduce((a, b) => a + b, 0) / v.length;
 
-/** z-scores per metric across the profiles given, then a weighted score per
- *  role. Profiles are [{ player, metrics }] from typology.metrics(). */
-export function rankRoles(profiles) {
-  const z = {};
-  const needed = new Set(Object.values(ROLES).flatMap((r) => r.metrics.map((x) => x.m)));
-  for (const k of needed) {
-    const v = profiles.map((p) => p.metrics[k]).filter((x) => typeof x === "number" && Number.isFinite(x));
-    if (v.length < 2) { z[k] = () => null; continue; }
+export const METRICS_USED = [
+  ...new Set(Object.values(ROLES).flatMap((r) => r.metrics.map((x) => x.m))),
+];
+
+/** Mean and sd per metric over a set of profiles: the scale every score is
+ *  read against. Extracted so it can be FROZEN. A z-score is relative to the
+ *  population it was computed over, so adding a player to the pool moves
+ *  everybody's number. When a player is to be measured without disturbing a
+ *  published ranking — an honourable mention, a late addition — score him
+ *  against the ranking pool's baseline rather than recomputing one that
+ *  includes him. Same scale, no silent reordering of the names already shown. */
+export function baseline(profiles) {
+  const out = {};
+  for (const k of METRICS_USED) {
+    const v = profiles
+      .map((p) => p.metrics[k])
+      .filter((x) => typeof x === "number" && Number.isFinite(x));
+    if (v.length < 2) { out[k] = null; continue; }
     const mu = mean(v);
     const sd = Math.sqrt(mean(v.map((x) => (x - mu) ** 2)));
-    z[k] = sd > 0 ? (x) => (typeof x === "number" ? (x - mu) / sd : null) : () => null;
+    out[k] = sd > 0 ? { mu, sd, n: v.length } : null;
+  }
+  return out;
+}
+
+/** z-scores per metric, then a weighted score per role. Profiles are
+ *  [{ player, metrics }] from typology.metrics().
+ *  `against`: a baseline() to score on instead of these profiles' own. */
+export function rankRoles(profiles, { against = null } = {}) {
+  const base = against ?? baseline(profiles);
+  const z = {};
+  for (const k of METRICS_USED) {
+    const b = base[k];
+    z[k] = b
+      ? (x) => (typeof x === "number" && Number.isFinite(x) ? (x - b.mu) / b.sd : null)
+      : () => null;
   }
 
   const out = {};
