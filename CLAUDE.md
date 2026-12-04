@@ -218,6 +218,41 @@ is correct; relabelling alone would not be.
 
 ---
 
+## Working with the owner — standing rules
+
+These are process, not preference. Skipping one means redoing work.
+
+**Cadence: two comparison episodes a week, plus one side topic.** Comparisons
+are the spine. The side topic comes from the formats in `model/formats.md`.
+
+**Ask for the intro before building anything.** Every episode. The owner
+supplies a rough opener — the framing, and the specific things they want said —
+and the script is built around it rather than written first and adjusted. The
+one time a script was written without this it was rejected outright ("script is
+very terrible"), and the rewrite started from the owner's own opener. Ask, wait,
+then build.
+
+*To confirm when next relevant:* the owner has said they would "record it" for
+the intro. If that means their own voice on the opener rather than Alice, that
+is worth knowing early — it changes the scene structure and it does not spend
+ElevenLabs characters.
+
+**Audit player pictures before building, not during.** Work out which players
+the episode needs, check which have a usable freely-licensed image, and give
+the owner the list of the ones we cannot get so they can supply them. Doing
+this late means a scene is built and then has no face to put in it.
+
+As of 2026-12-04 `assets/players/` holds **De Bruyne-era images only** — De
+Bruyne, Bruno Fernandes, Özil, Di María, Dimarco, Müller. **No strikers at all,
+and nobody from the Ballon d'Or era.** Every image needs a free licence and a
+credit in `CREDITS.md` and `registry.json`; the credit is burned into the frame
+and goes in the description.
+
+**Three thumbnails and three titles is not the default.** It suited the
+striker episode, where the appeal was the controversy. It does not fit every
+topic. Ask what the thumbnail should be, and the owner will say when they have
+an idea of their own.
+
 ## Brand
 
 | | |
