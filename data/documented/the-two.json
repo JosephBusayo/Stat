@@ -1,0 +1,53 @@
+{
+  "_what": "Messi and Ronaldo career figures for the episode's opening. Every number below was read as verbatim page text, not from a summary.",
+  "_sources": [
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Lionel_Messi",
+    "https://en.wikipedia.org/wiki/List_of_career_achievements_by_Cristiano_Ronaldo",
+    "https://en.wikipedia.org/wiki/Lionel_Messi",
+    "https://en.wikipedia.org/wiki/Cristiano_Ronaldo"
+  ],
+  "_read_on": "2026-12-04",
+  "messi": {
+    "ballon_dor": 8,
+    "champions_league_titles": 4,
+    "champions_league_years": ["2005-06","2008-09","2010-11","2014-15"],
+    "league_titles": 12,
+    "league_breakdown": "La Liga 10, Ligue 1 2",
+    "career_goals": 937,
+    "international_goals": 126,
+    "champions_league_goals": 129,
+    "world_cup_goals": 21,
+    "best_fifa_mens_player": 3,
+    "world_cup": "won 2022; runner-up 2014 and 2026",
+    "assists": { "figure": 428, "status": "CONFLICTED — the honours page says 428 as an exact count, the main article says 'over 420' in one place and 405 in another. Do not put a single assists number on screen until resolved." }
+  },
+  "ronaldo": {
+    "ballon_dor": 5,
+    "ballon_dor_years": ["2008","2013","2014","2016","2017"],
+    "champions_league_titles": 5,
+    "champions_league_years": ["2007-08","2013-14","2015-16","2016-17","2017-18"],
+    "league_titles": 8,
+    "league_breakdown": "Premier League 3, La Liga 2, Serie A 2, Saudi Pro League 1",
+    "career_goals": 987,
+    "international_goals": 146,
+    "champions_league_goals": 140,
+    "caps": 234,
+    "best_fifa_mens_player": 2,
+    "fifa_world_player_of_the_year": 1,
+    "world_cup": "never won; fourth place 2006",
+    "assists": { "figure": null, "status": "UNRESOLVED — no career assists total found in the parts of either page read, but the Records section where it would sit is unread. Absence is NOT established." }
+  },
+  "combined_safe_for_screen": {
+    "ballon_dor": 13,
+    "champions_league_titles": 9,
+    "league_titles": 20,
+    "career_goals": 1924,
+    "champions_league_goals": 269,
+    "international_goals": 272,
+    "world_cups": "one, Messi's, in 2022"
+  },
+  "_do_not_say": {
+    "combined_assists": "Cannot be stated. Messi's own figure conflicts across pages and Ronaldo's has not been found. The owner's brief asked for combined assists; this is the one requested number the sources will not support yet.",
+    "exact_goals_caveat": "937 and 987 are each verbatim, so 1,924 is exact arithmetic on sourced figures. But one Ronaldo section reportedly gives 985 rather than 987, so if a viewer checks they may find a different number. Prefer 'more than nineteen hundred' on screen, with the exact pair available if challenged."
+  }
+}
