@@ -79,3 +79,53 @@ both the peak-season and career lists.
 - **SportsAPIPro quota spent** for the day; resets at midnight UTC.
 - **The skill has not been evaluated as a skill** — it is written from a pipeline that
   works, but no one has tested whether a fresh Claude reading it cold produces good work.
+
+---
+
+# Episode 002 — "Four jobs, four lists"
+
+**Delivered 2026-12-04.** 10m40s · 1080p30 · −14.0 LUFS · BT.709 · constant
+frame rate · 106 MB · subtitles · three thumbnails with three titles.
+
+| | |
+|---|---|
+| Upload master | `video/out/ep2-upload.mp4` |
+| Subtitles | `video/out/ep002.en.srt` (111 cues) |
+| Description | `episodes/002-strikers/description.txt` |
+| Thumbnails | `thumbnail/out/ep2-{four-ways,mystery,ronaldo}.png` |
+| Titles + traceability | `thumbnail/THUMBNAILS-EP2.md` |
+| Drive | Stat for Stat → Episode 002 — Strikers (everything but the video; the connector caps uploads at 10 MB) |
+
+Fifteen strikers, ranked four times — target man, poacher, false nine,
+pressing forward — then once overall. Every figure pools league and Champions
+League across each player's three best seasons, 2015/16 onward.
+
+## Known gaps, stated here rather than discovered later
+
+**The pressing list runs to four, not six, and it is the weakest thing in the
+episode.** The pool was selected by goals, so no specialist presser is in it.
+The video says so in the segment rather than burying it.
+
+**The cross-era comparison is not in this episode.** Drogba, Ibrahimović,
+Henry, Eto'o, Totti and Rooney are named and deferred to episode 003. Two unit
+mismatches made the comparison dishonest without collection that the day's API
+quota could not cover: career spans against three-season peaks, and censored
+floors against true totals. Plans are built and total 61 requests
+(`data/rows/plan-{mentions,historic,bridge}.json`).
+
+**Honourable mentions came from inside the pool.** Six per category over four
+roles is 24 slots against 15 players, so nobody fell outside every list. The
+three named — Ronaldo, Mbappé, Benzema — are the biggest scorers whose best
+placing is outside any top three, which is the honest version of the segment.
+
+**The sixth place in three of the four lists sits within 0.06 of the group
+average.** The score is on screen beside every name so a viewer can see that
+sixth is not sixth-best the way first is best.
+
+## What this episode cost
+
+- 8,737 characters of narration, plus 1,194 on re-records: 9,931 of a
+  10,000-character ElevenLabs allowance. The first key had 4,765 left and the
+  owner supplied a second.
+- 96 of 100 SportsAPIPro requests, all spent before the script was written.
+- One hour of chunked rendering, 15 chunks.
