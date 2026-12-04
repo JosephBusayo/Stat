@@ -869,7 +869,70 @@ widening from fifteen to thirty moves every player's number and can reorder
 every list. Nothing currently rendered survives.
 
 **The pool stops being purely central strikers.** Four of the fifteen additions
-play wide. Position is reported and never filtered — the same rule that keeps
-Messi and Salah, both labelled midfielders, in the current set — but the
-episode has to say on screen that the population is "the thirty highest-scoring
-attackers of the decade", not "the thirty best centre-forwards".
+play wide.
+
+*Superseded — see §30.* This paragraph originally said position was reported and
+never filtered, citing Messi and Salah as labelled midfielders. Both halves are
+wrong now: the claim about the labels was false, and the stance has reversed.
+The lists do filter on position, using the declared editorial calls in
+`data/positions.mjs`, and the eight players who are not centre-forwards are held
+out with the reason named on screen.
+
+---
+
+## 30. The position label was never checked, and the claim about it was false
+
+The delivered cut says, at `s11-position`:
+
+> "And the data lists Messi and Salah as midfielders. We report that label but
+> never filter on it — filtering would have deleted the clearest false nine in
+> the set."
+
+The first sentence is wrong. Queried rather than remembered, the provider's
+letter over each player's ranked seasons is:
+
+| Player | Letter |
+|---|---|
+| Messi | **F**:16 |
+| Griezmann | F:19 |
+| Son | F:12 |
+| Dybala | F:12 |
+| Mbappé | F:20 |
+| Lewandowski | F:22 |
+| Salah | **M**:19 |
+| Neymar | **M**:15 |
+
+Messi is labelled a forward. Salah is the only one of the pair labelled a
+midfielder, and Neymar — not named in the line — is the other.
+
+A second error sits underneath it. The per-player endpoint returns **no position
+field at all**: it is null in all 78 collected rows. The label exists only on the
+pooled lists. So "the data lists" was describing a field the episode's own
+profiles never contained.
+
+The line is cut in the rewrite regardless, because the position stance has
+reversed — the lists now do filter on position. But it shipped, and it was false
+when it shipped.
+
+### This is the third time, and the cause is identical each time
+
+| Line | Claim | Truth |
+|---|---|---|
+| close | "one man in three of the four lists" | three men reach three lists |
+| Kane | "the only man in three of these four lists" | Lewandowski and Haaland also do |
+| position | "lists Messi and Salah as midfielders" | Messi is F; Neymar is the other M |
+
+Every one is prose written *about* the data from memory, while the data sat in a
+file one query away. None was a modelling mistake; the model was right each
+time. The failure is always the same gap between the table and the sentence
+describing it, and it is invisible on re-reading because the sentence is
+plausible and the surrounding numbers are all correct.
+
+### The guard
+
+A narration line that asserts something about the data is no longer allowed to
+be prose. Each one gets an entry in `video/claims.mjs` pairing the line id with
+a query that returns true, and the check runs before recording — recording is
+the expensive step and the one that makes an error permanent. A line with no
+entry is either plainly editorial ("he is the best in the air in this group" is
+backed by a rank) or it does not get recorded.

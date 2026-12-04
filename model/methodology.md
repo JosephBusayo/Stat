@@ -457,3 +457,105 @@ Two guards, fixed in advance:
 - The on-screen label says what the number measures. "Closest to doing all four
   jobs", not "best striker of the decade" — the second is a claim this method
   does not support and the data cannot settle.
+
+---
+
+# Revision, 2026-12-04 — the decade model
+
+Written **before** the data it applies to was collected. 215 of the 261
+player-seasons it needs were still unfetched when this section was finished, so
+nothing below could have been tuned to a result. That is the only reason it
+means anything; a method revised after seeing the lists is a justification.
+
+Four changes. Each one narrows what the episode claims.
+
+## 1. The profile is the whole decade, not the best three seasons
+
+A player's profile was the average of his three highest-scoring seasons. It is
+now his entire 2015/16 → 2025/26 record pooled into one aggregate: counting
+stats summed, every ratio recomputed from those totals, each rate divided by the
+minutes its own field was observed over.
+
+The old version answered *how good was his peak*. The episode asks *who were the
+best strikers of the decade*, and those are different questions. Ronaldo's
+measured three seasons were 2015/16–2017/18, ages 30 to 33 — his actual best
+three in the window were 2014/15, 2011/12 and 2015/16, two of which fall outside
+it. A best-three model therefore measured a 33-year-old Ronaldo and called the
+result his peak. Pooling the decade stops pretending to measure a peak at all.
+
+**Pooled totals, not an average of per-season rates.** Averaging rates weights a
+300-minute injury season as heavily as a 3,000-minute one, so a striker hurt in
+August who scored twice in four games would have that fortnight counted as a
+tenth of his decade. Summing counts and dividing once by total minutes weights
+each season by the minutes actually played, which is what "across the decade"
+means.
+
+**Per-field minute coverage.** A stat absent from some seasons sums over fewer
+minutes than the player's total, and dividing it by total minutes would
+understate the rate while looking entirely normal — the kind of error that
+reads as a finding. Every field now carries the minutes it was observed over and
+is divided by those. Checked on the rows already held: coverage is complete, so
+the correction changes nothing today. It is in place so that it changes something
+on the day it matters, rather than being noticed afterwards.
+
+## 2. Domestic league only
+
+Champions League rows are dropped. Pooling them in was defensible when the
+window reached back before 2015, because European data was the only deep data
+for those seasons. Within 2015/16 → 2025/26 the domestic Big 5 data is the full
+108-field tier on its own, and the Champions League adds a competition that the
+pool does not share: ten seasons of it for Mbappé, none for Kramarić, Aspas or
+Vardy. Keeping it would measure different players in different competitions and
+reward whoever's club went deepest, which is a fact about the club.
+
+Cost is not the reason, though it falls out: 261 player-seasons rather than 398.
+
+## 3. The lists are centre-forwards only
+
+Position was reported and never filtered. It is now filtered, because the
+episode asks which *striker* did each job, and a winger who scores is not an
+answer to that question however good his numbers are.
+
+The provider cannot supply this. Its per-player endpoint returns no position
+field at all — null in every row held — and its pooled lists give one letter
+that disagrees with the needed distinction in both directions: F for Messi,
+Griezmann, Son and Dybala, none of whom is a centre-forward, and M for Salah
+and Neymar, who outscore most of the strikers in the pool.
+
+Nor can it be derived from the metrics, and the attempt is circular: what marks
+a winger out in this data is a profile unlike a centre-forward's, which is
+precisely what the role scores measure. Deriving position from those metrics and
+then ranking on them would guarantee the answer.
+
+So the calls are **editorial, declared in advance, and reasoned one player at a
+time** in `data/positions.mjs` — the rule being whether leading the line was his
+main job across the window, not whether he can play there. Five are marked as
+genuinely close. On screen they appear as a judgement with the reason given,
+never as a statistic. This is the only editorial input anywhere in the pipeline
+and it is kept in one file so it can be argued with.
+
+Eight of the thirty are held out: Salah, Messi, Griezmann, Neymar, Son, Mané,
+Sterling, Dybala. Twenty-two centre-forwards remain for twenty list places.
+
+## 4. The cross-era segment is cut
+
+The 2003-onwards comparison is dropped, with `plan-historic.json` and
+`plan-bridge.json`. The episode ranks the strikers of one decade, and a
+cross-era strand invited exactly the all-time argument the decade framing exists
+to avoid. Episode 001's rule stands: never score a player on a metric that did
+not exist in his era. The simplest way to keep it is not to reach across eras.
+
+## What this costs the episode
+
+Honestly stated, because each of these is a place a viewer can object:
+
+- **Peaks are gone.** Messi and Ronaldo are measured on their thirties, and will
+  rank accordingly. That is correct for "of this decade" and wrong for "ever",
+  so the episode must never say "ever".
+- **European football is not counted.** A Champions League hat-trick is absent
+  from every number on screen. The scope line has to say so.
+- **Position is a judgement.** Eight players are held out on a call, not a
+  measurement, and five more are called centre-forwards on balance.
+- **Honourable mentions carry the weight.** Everyone excluded by position or by
+  placing has to appear there with a real number and a stated reason, or the
+  episode is hiding its exclusions rather than defending them.

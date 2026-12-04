@@ -20,8 +20,9 @@ import * as api from "./providers/sportsapipro.mjs";
 import { playerSeasonRow, per90 } from "./normalise.mjs";
 import { poolFromTopPlayers, shortlistCreators } from "./pool.mjs";
 import { strikerPool, peakSeasonPlan } from "./strikers.mjs";
-import { typeStrikers, metrics as roleMetrics, combineSeasons } from "./typology.mjs";
+import { typeStrikers, metrics as roleMetrics, combineSeasons, careerWindow } from "./typology.mjs";
 import { rankRoles, ROLES, baseline as roleBaseline, overall } from "./roles.mjs";
+import { isCentreForward, unclassified, POSITION_CALL } from "./positions.mjs";
 import { MIN_MINUTES_FOR_RATES } from "./normalise.mjs";
 import { seasonStartYear } from "./season.mjs";
 
@@ -43,9 +44,23 @@ const sid = (compName, label) => {
   return { tid: t, sid: hit.id, seasonName: hit.name };
 };
 
-/** Peak-season role profiles from a collected rows file: pool league+UCL per
- *  season, keep seasons over the minutes floor, take the three highest-scoring,
- *  and average each metric across them. */
+export const WINDOW = { from: 2015, to: 2026 };
+
+/** Decade role profiles from a collected rows file.
+ *
+ *  One profile per player, covering his whole 2015/16 -> 2025/26 domestic
+ *  league record pooled into a single aggregate: counting stats summed, every
+ *  ratio recomputed from those totals, each rate divided by the minutes its own
+ *  field was observed over.
+ *
+ *  This ranks strikers OF the decade rather than at their peak, which is the
+ *  question the episode actually asks. It also means a player is measured on
+ *  everything he did, so a run of thin seasons counts against him instead of
+ *  being discarded by a best-three filter.
+ *
+ *  Domestic league only. Champions League coverage across this pool runs from
+ *  ten seasons to none, so pooling it in would measure different players in
+ *  different competitions and quietly reward whoever's club went deepest. */
 const profilesFrom = (rowsFile) => {
   const rows = JSON.parse(fs.readFileSync(rowsFile, "utf8"));
   const byPlayer = new Map();
@@ -55,22 +70,15 @@ const profilesFrom = (rowsFile) => {
   }
   const profiles = [];
   for (const [id, rs] of byPlayer) {
-    const seasons = combineSeasons(rs)
-      .filter((r) => typeof r.minutes === "number" && r.minutes >= MIN_MINUTES_FOR_RATES)
-      .sort((a, b) => (b.goals ?? 0) - (a.goals ?? 0))
-      .slice(0, 3);
-    if (!seasons.length) continue;
-    const ms = seasons.map(roleMetrics);
-    const avg = {};
-    for (const k of Object.keys(ms[0])) {
-      const v = ms.map((x) => x[k]).filter((x) => typeof x === "number");
-      avg[k] = v.length ? v.reduce((a, b) => a + b, 0) / v.length : null;
-    }
+    const career = careerWindow(rs, { ...WINDOW, leagueOnly: true });
+    if (!career) continue;
     profiles.push({
-      player: rs[0].player, player_id: id, metrics: avg,
-      goals: seasons.reduce((a, r) => a + (r.goals ?? 0), 0),
-      assists: seasons.reduce((a, r) => a + (r.assists ?? 0), 0),
-      seasons: seasons.map((r) => r.season),
+      player: career.player, player_id: id,
+      metrics: roleMetrics(career),
+      goals: career.goals, assists: career.assists,
+      minutes: career.minutes,
+      seasons: career.seasons.slice().sort(),
+      coverage: career.coverage,
     });
   }
   return profiles;
@@ -210,6 +218,40 @@ const commands = {
     console.log(JSON.stringify(plan, null, 2));
   },
 
+  // Every domestic-league season in the window for the top n of the pool. This
+  // is the collection the decade model needs: no best-three filter, because the
+  // profile is the whole decade, and no Champions League, because its coverage
+  // across the pool runs from ten seasons to none.
+  //
+  // Writes the plan to a file rather than stdout so collection can resume in a
+  // later session — it spans more than one day of the provider's quota.
+  "plan-decade": ([n = "30", minGoals = "40", out = "data/rows/plan-decade.json"]) => {
+    const { rows } = strikerPool({ from: WINDOW.from, to: WINDOW.to, minGoals: Number(minGoals) });
+    const picked = rows.slice(0, Number(n));
+    const plan = picked
+      .flatMap((r) => peakSeasonPlan(r, { count: 99 }))
+      .filter((x) => !/Champions/.test(x.competition));
+
+    const done = new Set();
+    for (const f of fs.readdirSync("data/rows").filter((f) => f.endsWith(".rows.json")))
+      for (const r of JSON.parse(fs.readFileSync(`data/rows/${f}`, "utf8")))
+        done.add(`${r.player_id}|${r.season}|${r.competition}`);
+    const key = (x) => `${x.player_id}|${x.season}|${x.competition}`;
+    const todo = plan.filter((x) => !done.has(key(x)));
+
+    for (const r of picked) {
+      const mine = plan.filter((x) => x.player_id === r.player_id);
+      const left = mine.filter((x) => !done.has(key(x))).length;
+      console.error(`  ${r.player.padEnd(26)}${String(mine.length).padStart(3)} seasons  ` +
+        `${String(left).padStart(3)} still to fetch`);
+    }
+    console.error(`\n${plan.length} player-seasons in the window, ` +
+      `${plan.length - todo.length} already cached, ${todo.length} to fetch ` +
+      `= ${Math.ceil(todo.length / 100)} day(s) of quota`);
+    fs.writeFileSync(out, JSON.stringify(plan, null, 2) + "\n");
+    console.error(`plan written to ${out} (full plan; collect skips what is cached)`);
+  },
+
   "plan-strikers": ([n = "15", each = "3", minGoals = "40"]) => {
     const { rows } = strikerPool({ minGoals: Number(minGoals) });
     const picked = rows.slice(0, Number(n));
@@ -259,17 +301,48 @@ const commands = {
   /** Role leaderboards: five ranked metrics per role. A player can lead one
    *  role and place well in another, which is a fact about him rather than a
    *  filing error. */
+  // Scores EVERY player in the pool, then publishes centre-forwards only.
+  //
+  // The two steps are deliberately separate. Scoring everyone first is what
+  // makes the exclusions defensible: it is the difference between "a winger is
+  // not eligible" and "Salah would have placed second here, and here is why he
+  // is not on the list". The second is the episode's honourable-mentions
+  // segment, and it only exists if the held-out players are measured too.
   roles: ([rowsFile, topN = "5"]) => {
     const profiles = profilesFrom(rowsFile);
+
+    const missing = unclassified(profiles.map((p) => p.player));
+    if (missing.length)
+      throw new Error(`no position call for: ${missing.join(", ")} — add to data/positions.mjs`);
+
     const ranked = rankRoles(profiles);
-    console.log(`${profiles.length} forwards, ranked separately for each role\n`);
-    for (const [role, list] of Object.entries(ranked)) printRole(role, list, topN);
+    const cf = profiles.filter((p) => isCentreForward(p.player));
+    console.log(`${profiles.length} forwards scored, ${cf.length} centre-forwards listed\n`);
+
+    for (const [role, list] of Object.entries(ranked)) {
+      printRole(role, list.filter((p) => isCentreForward(p.player)), topN);
+
+      // Anyone held out who would have made this list, with where he'd have been.
+      const heldOut = list
+        .map((p, i) => ({ ...p, wouldBe: i + 1 }))
+        .filter((p) => !isCentreForward(p.player) && p.wouldBe <= Number(topN));
+      for (const p of heldOut)
+        console.log(`     -- ${p.player} would have been ${p.wouldBe} (${p.score}): ` +
+                    `${POSITION_CALL[p.player].reason}`);
+      if (heldOut.length) console.log("");
+    }
   },
 
   overall: ([rowsFile, topN = "5"]) => {
     const profiles = profilesFrom(rowsFile);
     const ranked = rankRoles(profiles);
-    const { ranked: list, unscored } = overall(ranked);
+    const { ranked: full, unscored } = overall(ranked);
+    // Same split as the role lists: everyone is scored, centre-forwards are
+    // listed, and anyone held out who would have placed is named underneath.
+    const list = full.filter((p) => isCentreForward(p.player));
+    const heldOut = full
+      .map((p, i) => ({ ...p, wouldBe: i + 1 }))
+      .filter((p) => !isCentreForward(p.player) && p.wouldBe <= Number(topN));
     const roles = Object.keys(ranked);
     const g = new Map(profiles.map((p) => [p.player, p]));
     console.log(`Closest to doing all four jobs — mean of the four role scores`);
@@ -282,6 +355,9 @@ const commands = {
         roles.map((r) => String(p.scores[r]).padStart(10)).join("") +
         `   ${String(prof.goals).padStart(4)}G ${String(prof.assists).padStart(3)}A`);
     });
+    for (const p of heldOut)
+      console.log(`     -- ${p.player} would have been ${p.wouldBe} (${p.score}): ` +
+                  `${POSITION_CALL[p.player].reason}`);
     if (unscored.length) {
       console.log(`\nnot scored overall (missing a role):`);
       for (const p of unscored) console.log(`    ${p.player.padEnd(24)}missing ${p.missing.join(", ")}`);

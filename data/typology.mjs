@@ -12,6 +12,7 @@
 // richly and Lewandowski's peak not at all.
 
 import { MIN_MINUTES_FOR_RATES } from "./normalise.mjs";
+import { seasonStartYear } from "./season.mjs";
 
 const r2 = (x) => (x === null ? null : Math.round(x * 1000) / 1000);
 
@@ -116,13 +117,21 @@ const share = (part, whole) =>
 /** The metrics the types are built from. Each is a rate, a share or a
  *  percentage, so a long season cannot buy a player into a category. */
 export function metrics(row) {
-  const m = row.minutes;
-  const per = (f) => r2(rate(row[f], m));
+  // Every rate is divided by the minutes its own field was observed over, which
+  // is the player's total minutes unless the field is missing from some of the
+  // pooled rows. On a single season the two are the same; on a pooled decade
+  // they come apart whenever a stat is absent from one season, and dividing by
+  // total minutes there would understate the rate without looking wrong.
+  const mins = (f) => row.coverage?.[f]?.minutes ?? row.minutes;
+  const per = (f) => r2(rate(row[f], mins(f)));
   const sum2 = (a, b) =>
     (typeof row[a] === "number" && typeof row[b] === "number") ? row[a] + row[b] : null;
+  // A pair is only as well covered as its worse-covered half.
+  const mins2 = (a, b) => Math.min(mins(a), mins(b));
   return {
     // hold-up and aerial
-    aerials_contested_per90: r2(rate(sum2("aerial_duels_won", "aerial_lost"), m)),
+    aerials_contested_per90: r2(rate(sum2("aerial_duels_won", "aerial_lost"),
+                                     mins2("aerial_duels_won", "aerial_lost"))),
     aerial_win_pct:          row.aerial_duels_pct ?? null,
     headed_goal_share:       r2(share(row.headed_goals, row.goals)),
     ground_duels_won_per90:  per("ground_duels_won"),
@@ -144,7 +153,8 @@ export function metrics(row) {
     conversion_pct:          row.goal_conversion_pct ?? null,
     // movement and pressing
     offsides_per90:          per("offsides"),
-    tackles_interceptions_per90: r2(rate(sum2("tackles", "interceptions"), m)),
+    tackles_interceptions_per90: r2(rate(sum2("tackles", "interceptions"),
+                                         mins2("tackles", "interceptions"))),
     possession_won_att_third_per90: per("possession_won_att_third"),
     fouls_per90:             per("fouls"),
   };
@@ -320,4 +330,84 @@ export function typeStrikers(players, {
   });
 
   return scored.sort((a, b) => (b.primary_score ?? -99) - (a.primary_score ?? -99));
+}
+
+// ---------------------------------------------------------------------------
+// Decade pooling
+//
+// The episode ranks the best strikers OF A DECADE, not at their peak, so a
+// player's profile is his whole 2015/16 -> 2025/26 body of work pooled into one
+// aggregate: counting stats summed, every ratio recomputed from those totals.
+//
+// This is deliberately not an average of per-season rates. Averaging rates
+// weights a 300-minute injury season as heavily as a 3,000-minute one, so a
+// striker who got hurt in August and scored twice in four games would have that
+// fortnight counted as a tenth of his decade. Summing counts and dividing once
+// by total minutes weights every season by the minutes actually played, which
+// is what "across the decade" means.
+//
+// Coverage is tracked per field. A stat absent from some seasons sums over
+// fewer minutes than the player's total, so dividing it by total minutes would
+// quietly understate the rate — the exact kind of error that looks like a
+// finding. Each field therefore carries the minutes it was actually observed
+// over, and its per-90 is computed against those.
+
+/** Pool any set of rows into one aggregate, recomputing ratios from the pooled
+ *  totals and recording the minutes each field was observed over. */
+export function poolRows(rows, meta = {}) {
+  const out = {
+    player_id: rows[0].player_id, player: rows[0].player,
+    position: rows[0].position ?? null,
+    club: rows[0].club ?? null,
+    competitions: [...new Set(rows.map((r) => r.competition))],
+    seasons: [...new Set(rows.map((r) => r.season))],
+    ...meta,
+  };
+
+  const coverage = {};
+  for (const f of SUMMABLE) {
+    out[f] = addUp(rows, f);
+    const seen = rows.filter((r) => typeof r[f] === "number");
+    coverage[f] = {
+      minutes: seen.reduce((a, r) => a + (typeof r.minutes === "number" ? r.minutes : 0), 0),
+      rows: seen.length,
+      of: rows.length,
+    };
+  }
+  out.coverage = coverage;
+
+  const ratio = (a, b) =>
+    (typeof a === "number" && typeof b === "number" && b > 0)
+      ? Math.round((a / b) * 1000) / 10 : null;
+  out.aerial_duels_pct = (out.aerial_duels_won !== null && out.aerial_lost !== null)
+    ? ratio(out.aerial_duels_won, out.aerial_duels_won + out.aerial_lost) : null;
+  out.goal_conversion_pct = ratio(out.goals, out.shots);
+  out.pass_pct = ratio(out.passes_accurate, out.passes);
+  out.ground_duels_pct = (out.ground_duels_won !== null && out.duels_lost !== null)
+    ? ratio(out.ground_duels_won, out.ground_duels_won + out.duels_lost) : null;
+  out.scoring_frequency = (out.minutes !== null && out.goals)
+    ? Math.round(out.minutes / out.goals) : null;
+  // no accurate/total pair exists in the row shape for these, so they cannot be
+  // pooled honestly and are dropped rather than approximated
+  out.long_balls_pct = null;
+  out.crosses_pct = null;
+  out.duels_pct = null;
+  out.rating = null;   // a mean of ratings is not a rating
+
+  out.source = rows[0].source;
+  out.retrieved_at = rows[0].retrieved_at;
+  return out;
+}
+
+/** One player's whole decade, pooled. `rows` are that player's rows only. */
+export function careerWindow(rows, { from, to, leagueOnly = true } = {}) {
+  const inWindow = rows.filter((r) => {
+    if (leagueOnly && /Champions/.test(r.competition)) return false;
+    const y = seasonStartYear(r.season);
+    return y !== null && y >= from && y <= to;
+  });
+  if (!inWindow.length) return null;
+  const pooled = poolRows(inWindow, { window: `${from}-${to}` });
+  if (typeof pooled.minutes !== "number" || pooled.minutes < MIN_MINUTES_FOR_RATES) return null;
+  return pooled;
 }
