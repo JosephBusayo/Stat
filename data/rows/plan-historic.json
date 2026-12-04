@@ -1,0 +1,308 @@
+[
+  {
+    "player_id": 2089,
+    "player": "Zlatan Ibrahimović",
+    "competition": "FRA-Ligue 1",
+    "season": "15/16",
+    "club": "Paris Saint-Germain",
+    "goals_ranked": 38,
+    "season_goals_combined": 43
+  },
+  {
+    "player_id": 2089,
+    "player": "Zlatan Ibrahimović",
+    "competition": "UEFA-Champions League",
+    "season": "15/16",
+    "club": "Paris Saint-Germain",
+    "goals_ranked": 5,
+    "season_goals_combined": 43
+  },
+  {
+    "player_id": 2089,
+    "player": "Zlatan Ibrahimović",
+    "competition": "FRA-Ligue 1",
+    "season": "13/14",
+    "club": "Paris Saint-Germain",
+    "goals_ranked": 26,
+    "season_goals_combined": 36
+  },
+  {
+    "player_id": 2089,
+    "player": "Zlatan Ibrahimović",
+    "competition": "UEFA-Champions League",
+    "season": "13/14",
+    "club": "Paris Saint-Germain",
+    "goals_ranked": 10,
+    "season_goals_combined": 36
+  },
+  {
+    "player_id": 2089,
+    "player": "Zlatan Ibrahimović",
+    "competition": "ITA-Serie A",
+    "season": "11/12",
+    "club": "AC Milan",
+    "goals_ranked": 28,
+    "season_goals_combined": 33
+  },
+  {
+    "player_id": 2089,
+    "player": "Zlatan Ibrahimović",
+    "competition": "UEFA-Champions League",
+    "season": "11/12",
+    "club": "AC Milan",
+    "goals_ranked": 5,
+    "season_goals_combined": 33
+  },
+  {
+    "player_id": 4732,
+    "player": "Mario Gómez",
+    "competition": "GER-Bundesliga",
+    "season": "11/12",
+    "club": "FC Bayern München",
+    "goals_ranked": 26,
+    "season_goals_combined": 38
+  },
+  {
+    "player_id": 4732,
+    "player": "Mario Gómez",
+    "competition": "UEFA-Champions League",
+    "season": "11/12",
+    "club": "FC Bayern München",
+    "goals_ranked": 12,
+    "season_goals_combined": 38
+  },
+  {
+    "player_id": 4732,
+    "player": "Mario Gómez",
+    "competition": "GER-Bundesliga",
+    "season": "10/11",
+    "club": "FC Bayern München",
+    "goals_ranked": 28,
+    "season_goals_combined": 36
+  },
+  {
+    "player_id": 4732,
+    "player": "Mario Gómez",
+    "competition": "UEFA-Champions League",
+    "season": "10/11",
+    "club": "FC Bayern München",
+    "goals_ranked": 8,
+    "season_goals_combined": 36
+  },
+  {
+    "player_id": 4732,
+    "player": "Mario Gómez",
+    "competition": "GER-Bundesliga",
+    "season": "08/09",
+    "club": "VfB Stuttgart",
+    "goals_ranked": 24,
+    "season_goals_combined": 24
+  },
+  {
+    "player_id": 11,
+    "player": "Thierry Henry",
+    "competition": "ENG-Premier League",
+    "season": "03/04",
+    "club": "Arsenal",
+    "goals_ranked": 30,
+    "season_goals_combined": 35
+  },
+  {
+    "player_id": 11,
+    "player": "Thierry Henry",
+    "competition": "UEFA-Champions League",
+    "season": "03/04",
+    "club": "Arsenal",
+    "goals_ranked": 5,
+    "season_goals_combined": 35
+  },
+  {
+    "player_id": 11,
+    "player": "Thierry Henry",
+    "competition": "ENG-Premier League",
+    "season": "05/06",
+    "club": "Arsenal",
+    "goals_ranked": 27,
+    "season_goals_combined": 32
+  },
+  {
+    "player_id": 11,
+    "player": "Thierry Henry",
+    "competition": "UEFA-Champions League",
+    "season": "05/06",
+    "club": "Arsenal",
+    "goals_ranked": 5,
+    "season_goals_combined": 32
+  },
+  {
+    "player_id": 11,
+    "player": "Thierry Henry",
+    "competition": "ENG-Premier League",
+    "season": "04/05",
+    "club": "Arsenal",
+    "goals_ranked": 25,
+    "season_goals_combined": 30
+  },
+  {
+    "player_id": 11,
+    "player": "Thierry Henry",
+    "competition": "UEFA-Champions League",
+    "season": "04/05",
+    "club": "Arsenal",
+    "goals_ranked": 5,
+    "season_goals_combined": 30
+  },
+  {
+    "player_id": 11688,
+    "player": "Samuel Eto'o",
+    "competition": "ESP-La Liga",
+    "season": "08/09",
+    "club": "FC Barcelona",
+    "goals_ranked": 30,
+    "season_goals_combined": 34
+  },
+  {
+    "player_id": 11688,
+    "player": "Samuel Eto'o",
+    "competition": "UEFA-Champions League",
+    "season": "08/09",
+    "club": "FC Barcelona",
+    "goals_ranked": 4,
+    "season_goals_combined": 34
+  },
+  {
+    "player_id": 11688,
+    "player": "Samuel Eto'o",
+    "competition": "ESP-La Liga",
+    "season": "05/06",
+    "club": "FC Barcelona",
+    "goals_ranked": 26,
+    "season_goals_combined": 32
+  },
+  {
+    "player_id": 11688,
+    "player": "Samuel Eto'o",
+    "competition": "UEFA-Champions League",
+    "season": "05/06",
+    "club": "FC Barcelona",
+    "goals_ranked": 6,
+    "season_goals_combined": 32
+  },
+  {
+    "player_id": 11688,
+    "player": "Samuel Eto'o",
+    "competition": "ESP-La Liga",
+    "season": "04/05",
+    "club": "FC Barcelona",
+    "goals_ranked": 25,
+    "season_goals_combined": 29
+  },
+  {
+    "player_id": 11688,
+    "player": "Samuel Eto'o",
+    "competition": "UEFA-Champions League",
+    "season": "04/05",
+    "club": "FC Barcelona",
+    "goals_ranked": 4,
+    "season_goals_combined": 29
+  },
+  {
+    "player_id": 330,
+    "player": "Roy Makaay",
+    "competition": "ESP-La Liga",
+    "season": "02/03",
+    "club": "Deportivo de A Coruña",
+    "goals_ranked": 29,
+    "season_goals_combined": 29
+  },
+  {
+    "player_id": 330,
+    "player": "Roy Makaay",
+    "competition": "GER-Bundesliga",
+    "season": "04/05",
+    "club": "FC Bayern München",
+    "goals_ranked": 22,
+    "season_goals_combined": 29
+  },
+  {
+    "player_id": 330,
+    "player": "Roy Makaay",
+    "competition": "UEFA-Champions League",
+    "season": "04/05",
+    "club": "FC Bayern München",
+    "goals_ranked": 7,
+    "season_goals_combined": 29
+  },
+  {
+    "player_id": 330,
+    "player": "Roy Makaay",
+    "competition": "GER-Bundesliga",
+    "season": "03/04",
+    "club": "FC Bayern München",
+    "goals_ranked": 23,
+    "season_goals_combined": 29
+  },
+  {
+    "player_id": 330,
+    "player": "Roy Makaay",
+    "competition": "UEFA-Champions League",
+    "season": "03/04",
+    "club": "FC Bayern München",
+    "goals_ranked": 6,
+    "season_goals_combined": 29
+  },
+  {
+    "player_id": 1222,
+    "player": "Didier Drogba",
+    "competition": "ENG-Premier League",
+    "season": "09/10",
+    "club": "Chelsea",
+    "goals_ranked": 29,
+    "season_goals_combined": 32
+  },
+  {
+    "player_id": 1222,
+    "player": "Didier Drogba",
+    "competition": "UEFA-Champions League",
+    "season": "09/10",
+    "club": "Chelsea",
+    "goals_ranked": 3,
+    "season_goals_combined": 32
+  },
+  {
+    "player_id": 1222,
+    "player": "Didier Drogba",
+    "competition": "ENG-Premier League",
+    "season": "06/07",
+    "club": "Chelsea",
+    "goals_ranked": 20,
+    "season_goals_combined": 26
+  },
+  {
+    "player_id": 1222,
+    "player": "Didier Drogba",
+    "competition": "UEFA-Champions League",
+    "season": "06/07",
+    "club": "Chelsea",
+    "goals_ranked": 6,
+    "season_goals_combined": 26
+  },
+  {
+    "player_id": 1222,
+    "player": "Didier Drogba",
+    "competition": "FRA-Ligue 1",
+    "season": "03/04",
+    "club": "Olympique de Marseille",
+    "goals_ranked": 19,
+    "season_goals_combined": 24
+  },
+  {
+    "player_id": 1222,
+    "player": "Didier Drogba",
+    "competition": "UEFA-Champions League",
+    "season": "03/04",
+    "club": "Olympique de Marseille",
+    "goals_ranked": 5,
+    "season_goals_combined": 24
+  }
+]

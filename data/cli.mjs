@@ -181,8 +181,17 @@ const commands = {
   // the ranking pool: they are scored against its frozen baseline, so the
   // published lists cannot be reordered by collecting them.
   "plan-named": ([each = "3", ...names]) => {
-    if (!names.length) throw new Error('usage: plan-named <seasonsEach> "Player Name" ...');
-    const { rows } = strikerPool({ minGoals: 0 });
+    // an optional YYYY-YYYY token widens the search window, which the historic
+    // players need: strikerPool defaults to the deep-data decade and Drogba's
+    // peak is not in it.
+    let from = 2015, to = 2026;
+    const win = names.findIndex((n) => /^\d{4}-\d{4}$/.test(n));
+    if (win !== -1) {
+      [from, to] = names[win].split("-").map(Number);
+      names = names.filter((_, i) => i !== win);
+    }
+    if (!names.length) throw new Error('usage: plan-named <seasonsEach> [from-to] "Player Name" ...');
+    const { rows } = strikerPool({ from, to, minGoals: 0 });
     const plan = [];
     for (const name of names) {
       const hits = rows.filter((r) => r.player === name);

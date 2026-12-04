@@ -706,3 +706,67 @@ being told, and the narration says it out loud for the one case where it matters
 cannot settle it. The on-screen label is "closest to doing all four jobs". The
 distinction is not pedantry: the two answers differ, and the first name on the
 list is the same either way only by luck.
+
+## 25. The cross-era segment has two unit traps, not one
+
+**Trap one: career span against peak.** The cached pre-2015 lists report Ronaldo
+on 428 ranked goals and Ibrahimović on 289 — twenty-odd competition-seasons
+each. The modern pool reports Lewandowski on 143 — three seasons. Both figures
+are true. Putting them side by side would be a lie assembled from facts.
+
+So the cross-era comparison uses the same unit as the ranking: **best three
+seasons, league and Champions League pooled, goals and assists only** — the two
+metrics every season back to 2000/01 carries. `data/crossera.mjs`, with era
+decided by the data rather than by hand: a player is historic when at least two
+of his best three seasons began before 2015.
+
+**Trap two, which the first one hides: floors against totals.** The modern
+figures come from the per-player endpoint and are true totals. The historic
+figures come from the censored pooled lists, where a season outside a category's
+top fifty contributes nothing — so they are floors. Drogba's 82 is "at least
+82"; Lewandowski's 143 is 143. Ranking one against the other understates every
+historic player by an unknown amount, and it understates them *unequally*.
+
+The fix is collection, not a caption: the historic six get the same per-player
+treatment the modern fifteen got. Goals and assists sit in the 16-field tier, so
+they are available for domestic seasons before 2015 even though nothing else is.
+
+Ranked on peak-three pooled goals, from cache (floors, pre-collection):
+
+| | player | peak 3 | peak seasons |
+|---|---|---|---|
+| 1 | Zlatan Ibrahimović | 112 | 15/16, 13/14, 11/12 |
+| 2 | Mario Gómez | 98 | 11/12, 10/11, 08/09 |
+| 3 | Thierry Henry | 97 | 03/04, 05/06, 04/05 |
+| 4 | Samuel Eto'o | 95 | 08/09, 05/06, 04/05 |
+| 5 | Roy Makaay | 87 | 02/03, 04/05, 03/04 |
+| 6 | Didier Drogba | 82 | 09/10, 06/07, 03/04 |
+
+Six, because the seventh place is a three-way tie on 81 and a tiebreak invented
+after seeing the names is the thing this project does not do. It also matches
+the episode's six-per-category rhythm.
+
+The rule costs two names the brief suggested: **Rooney is 15th on 77** and
+**Totti does not reach the top eighteen** — his best three pooled to less than
+Diego Forlán's. Both stay out. A list picked by rule produces a name a viewer
+did not expect roughly as often as it drops one they did, and taking the rule
+only when it agrees with us is not having a rule.
+
+## 26. The two who span both eras
+
+Messi and Ronaldo classify as historic under the rule — two of each man's best
+three seasons began before 2015 — while also sitting in the modern ranked
+fifteen. That is not a contradiction to paper over; it is the finding.
+
+| player | peak 3, all eras | peak 3, within 2015/16– |
+|---|---|---|
+| Lionel Messi | 171 (11/12, 12/13, 14/15) | 136 |
+| Cristiano Ronaldo | 165 (14/15, 11/12, 15/16) | 129 |
+
+Both were more productive before the window the episode ranks, and both peak
+above Lewandowski's 143 — the highest figure in the modern pool. They are shown
+as a bridge between the two segments rather than ranked in either, because a
+player cannot be in a list and a comparison against that list at once.
+
+Plans built, to run when the window resets: `plan-mentions.json` (15 requests),
+`plan-historic.json` (34), `plan-bridge.json` (12). Sixty-one of a hundred.
