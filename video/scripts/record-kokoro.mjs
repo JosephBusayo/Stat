@@ -2,6 +2,16 @@
 //
 //   node video/scripts/record-kokoro.mjs <narration.json> <durations.json> <audioDir> [voice]
 //
+// Environment:
+//   SPEED=0.9   global pace multiplier (default 1.0). Lower is slower.
+//
+// Each line is written with a tail of silence baked in, so the delivery has
+// room to breathe between one thought and the next. Without it the lines butt
+// straight up against each other and the read feels rushed even when the words
+// per minute are fine - which is exactly how it sounded on the first cut. The
+// gap is larger where the episode changes section than between neighbouring
+// entries, because those are different sizes of pause in speech.
+//
 // Records ONLY lines that have no audio yet, like the old script — not because
 // characters are metered any more (they are not; this is local and free) but
 // because a re-record changes the audio length, which moves every cue frame
@@ -16,6 +26,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 
 const [narrFile, durFile, audioDir, voice = "bf_lily"] = process.argv.slice(2);
+const SPEED = Number(process.env.SPEED ?? 1.0);
 if (!narrFile || !durFile || !audioDir) {
   console.error("usage: node video/scripts/record-kokoro.mjs <narration.json> <durations.json> <audioDir> [voice]");
   process.exit(2);
@@ -33,6 +44,17 @@ const lines = Array.isArray(narration) ? narration : narration.lines;
 const durations = fs.existsSync(durFile) ? JSON.parse(fs.readFileSync(durFile, "utf8")) : {};
 fs.mkdirSync(audioDir, { recursive: true });
 
+// Which block a line belongs to, so a section change gets a longer pause than
+// a step within a section.
+const blockOf = (id) => (/^y\d/.test(id) ? "years" : Number((id.match(/^s(\d+)/) || [])[1]) >= 30 ? "payoff" : "intro");
+const GAP = { within: { intro: 0.5, years: 0.75, payoff: 0.6 }, between: 1.1, last: 0.6 };
+const gapFor = (l, i) => {
+  if (typeof l.gap === "number") return l.gap;           // explicit override wins
+  const next = lines[i + 1];
+  if (!next) return GAP.last;
+  return blockOf(l.id) === blockOf(next.id) ? GAP.within[blockOf(l.id)] : GAP.between;
+};
+
 const todo = lines.filter((l) => !fs.existsSync(path.join(audioDir, `${l.id}.wav`)));
 console.log(`${lines.length} lines, ${todo.length} to record, voice ${voice}`);
 if (!todo.length) { console.log("nothing to do"); process.exit(0); }
@@ -41,9 +63,16 @@ if (!todo.length) { console.log("nothing to do"); process.exit(0); }
 // than synthesising a line, so per-line processes would dominate the runtime.
 // speed is optional per line: Kokoro paces some sentences faster than others,
 // and a line flagged above 210 wpm is slowed here rather than reworded.
-const job = todo.map((l) => ({ id: l.id, text: l.vo, speed: l.speed ?? 1.0, out: path.join(audioDir, `${l.id}.wav`) }));
+const idx = new Map(lines.map((l, i) => [l.id, i]));
+const job = todo.map((l) => ({
+  id: l.id, text: l.vo,
+  speed: (l.speed ?? 1.0) * SPEED,
+  gap: gapFor(l, idx.get(l.id)),
+  out: path.join(audioDir, `${l.id}.wav`),
+}));
 const script = `
-import json, sys, time
+import json, sys
+import numpy as np
 from kokoro_onnx import Kokoro
 import soundfile as sf
 job = json.load(sys.stdin)
@@ -51,8 +80,15 @@ k = Kokoro(${JSON.stringify(MODEL)}, ${JSON.stringify(VOICES)})
 out = {}
 for item in job:
     s, sr = k.create(item["text"], voice=${JSON.stringify(voice)}, speed=item.get("speed", 1.0), lang="en-gb")
+    spoken = round(len(s) / sr, 3)
+    gap = float(item.get("gap", 0.0))
+    if gap > 0:
+        s = np.concatenate([s, np.zeros(int(sr * gap), dtype=s.dtype)])
     sf.write(item["out"], s, sr)
-    out[item["id"]] = round(len(s) / sr, 3)
+    # both are reported: the gap is part of the file, so the duration the
+    # renderer and the subtitles use must include it, but pace is judged on
+    # the spoken part alone.
+    out[item["id"]] = {"total": round(len(s) / sr, 3), "spoken": spoken}
 print("___RESULT___" + json.dumps(out))
 `;
 const stdout = execFileSync("python3", ["-c", script], {
@@ -62,12 +98,16 @@ const stdout = execFileSync("python3", ["-c", script], {
 const recorded = JSON.parse(stdout.split("___RESULT___")[1]);
 
 for (const l of todo) {
-  const secs = recorded[l.id];
-  durations[l.id] = secs;
+  const { total, spoken } = recorded[l.id];
+  durations[l.id] = total;
   const words = l.vo.split(/\s+/).length;
-  const wpm = Math.round((words / secs) * 60);
-  const flag = wpm > 210 || wpm < 150 ? "  <-- check pace" : "";
-  console.log(`  ${l.id.padEnd(22)}${String(secs).padStart(7)}s  ${String(wpm).padStart(4)} wpm${flag}`);
+  const wpm = Math.round((words / spoken) * 60);
+  // The 150-210 band was set for a 1.0 read, so it has to scale with SPEED -
+  // otherwise a deliberate global slowdown flags almost every line and the
+  // warning stops meaning anything.
+  const flag = wpm > 210 * SPEED || wpm < 150 * SPEED ? "  <-- check pace" : "";
+  const gap = gapFor(l, idx.get(l.id));
+  console.log(`  ${l.id.padEnd(22)}${String(spoken).padStart(7)}s +${gap.toFixed(2)}s pause  ${String(wpm).padStart(4)} wpm${flag}`);
 }
 fs.writeFileSync(durFile, JSON.stringify(durations, null, 2) + "\n");
 const total = Object.values(durations).reduce((a, b) => a + b, 0);
