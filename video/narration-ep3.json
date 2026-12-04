@@ -16,13 +16,8 @@
 },
 {
 "id": "s04-method",
-"vo": "So we went back to two thousand and eight, the first year either of them won it, and for every year since we took the published voting results and took two names out. Not a simulation. Not a guess. The players the voters actually ranked behind them.",
-"sub": "We went back to 2008 — the first year either won it — and took two names out of the published voting results. Not a simulation. The players the voters actually ranked behind them."
-},
-{
-"id": "s05-caveat",
-"vo": "One thing before we start, and it matters. Voters rank a ballot. With two names gone, lower preferences would have moved in ways the published result cannot show. So this is not who would have won. It is the voters' next choice. A smaller claim, and a true one.",
-"sub": "Voters rank a ballot. With two names gone, lower preferences would have shifted in ways the result cannot show. So this is the voters' next choice — not who would have won."
+"vo": "So we went back to two thousand and eight, the first year either of them won it, and picked the player who would have won each year if Ronaldo and Messi had never played the game.",
+"sub": "We went back to 2008 — the first year either of them won it — and picked the player who would have won each year if Messi and Ronaldo never played."
 },
 {
 "id": "y2008",
@@ -85,9 +80,9 @@
 "sub": "2019 — Virgil van Dijk, Liverpool. Champions League winner. Messi 686 points, van Dijk 679. A 7-point margin."
 },
 {
-"id": "y2020-defer",
-"vo": "Then two thousand and twenty, which we are going to come back to at the end, because it is the one year in this whole run that we cannot answer honestly with a number.",
-"sub": "Then 2020 — which we'll come back to, because it's the one year we can't answer with a result."
+"id": "y2020",
+"vo": "Two thousand and twenty is the one year we cannot answer with a result, because there was no result. The pandemic cancelled the award. So there is no better choice than the man who won FIFA's best player that year. Robert Lewandowski. Fifty-five goals, and a treble.",
+"sub": "2020 — no award; the pandemic cancelled it. Robert Lewandowski, FIFA's Best Player that year. 55 goals and a treble."
 },
 {
 "id": "y2021",
@@ -118,16 +113,6 @@
 "id": "y2026",
 "vo": "And two thousand and twenty-six. Harry Kane. Sixty-one goals in fifty-one games for Bayern, the league and the cup, and a first Ballon d'Or at thirty-two. Ronaldo did not make the thirty. But Messi, at thirty-nine years old, playing in Miami, finished fifth in the world.",
 "sub": "2026 — Harry Kane, Bayern Munich. 61 goals in 51 games, the double, and a first Ballon d'Or. Messi still finished 5th."
-},
-{
-"id": "s20-twenty",
-"vo": "Which leaves one year. Two thousand and twenty, and we cannot answer it with a result, because there was no result. The pandemic cancelled the award. Nobody won it.",
-"sub": "2020 — no award. The pandemic cancelled it. There is no result to read."
-},
-{
-"id": "s21-owner",
-"vo": "So this one is mine, not the voters'. It is Lewandowski, and I don't think it is close. Fifty-five goals, and a treble. And here is the fact behind it: with no Ballon d'Or that year, the sport's other global award, FIFA's The Best, went to him.",
-"sub": "My call, not the voters': Robert Lewandowski. 55 goals and a treble — and FIFA's The Best went to him that year."
 },
 {
 "id": "s30-count",

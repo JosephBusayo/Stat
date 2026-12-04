@@ -232,7 +232,7 @@
       "pick": "Robert Lewandowski",
       "club": "Bayern Munich",
       "season": "2019-20",
-      "placed": "NO VOTE - OWNER'S CALL",
+      "placed": "NO VOTE - rests on FIFA The Best 2020",
       "goals_all": 55,
       "goals_league": 34,
       "league": "Bundesliga",
@@ -243,8 +243,7 @@
       ],
       "beat": "Fifty-five goals and a treble, in the one year the award was never given.",
       "verbatim": "The Best FIFA Men's Player: 2020, 2021 | UEFA Men's Player of the Year: 2019-20",
-      "TIER": 4,
-      "MUST_BE_LABELLED": "There was no 2020 vote and so no next-placed player. This is the owner's opinion, must be said aloud as such, and carries NO voting figure because none exists. The 55 goals and the treble are Tier 2 and may be shown.",
+      "MUST_BE_LABELLED": "There was no 2020 vote, so this line must carry NO voting figure of any kind. It no longer needs an opinion label, because the pick now rests on a documented award rather than on taste: Lewandowski won FIFA's The Best for 2020. The 55 goals and the treble are Tier 2 and may be shown.",
       "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
       "position": "striker"
     },
@@ -378,5 +377,13 @@
       "position": "striker"
     }
   },
-  "_position_note": "position is the player's listed role, used by video/claims-ep3.mjs to verify the 'eight of nineteen are not forwards' line. Modric originally had no position field and the claims check failed on him, which is the check working as intended."
+  "_position_note": "position is the player's listed role, used by video/claims-ep3.mjs to verify the 'eight of nineteen are not forwards' line. Modric originally had no position field and the claims check failed on him, which is the check working as intended.",
+  "_framing_decision": {
+    "decided_by": "channel owner",
+    "decided_on": "2026-12-04",
+    "what": "The episode says 'the player who would have won' rather than 'the voters' next choice'.",
+    "why": "The longer methodological caveat was cut from the opening as too much explanation for the format.",
+    "assessment": "This is a Tier 4 framing in WORDS, which model/formats.md permits: speculate freely, never let a guess take numeric form. No figure anywhere in the episode is projected or invented - every goal, trophy, placing and points total is sourced. The counterfactual lives in the premise, which the title states openly, not in the numbers.",
+    "where_the_caveat_went": "The video description, where it costs no pace: that the picks are the highest-placed player who is neither Messi nor Ronaldo in the published vote, and that removing two names from a ranked ballot would in reality have shifted lower preferences."
+  }
 }

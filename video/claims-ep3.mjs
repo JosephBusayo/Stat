@@ -52,8 +52,6 @@ const CLAIMS = {
   },
   "s03-question": () => /Ballon d'Or/.test(both("s03-question")),
   "s04-method": () => shows("s04-method", 2008) && Object.keys(S).includes("2008"),
-  // the narrower claim must actually be made
-  "s05-caveat": () => /next choice/i.test(both("s05-caveat")) && /not\s+(who\s+)?would have won/i.test(both("s05-caveat")),
 
   // ---- per-year lines: goals and club must match the table --------------
   ...Object.fromEntries(Object.entries(S).flatMap(([year, rec]) => {
@@ -92,17 +90,21 @@ const CLAIMS = {
     && !/73/.test(both("y2026")) && /5th|fifth/i.test(both("y2026")),
 
   // ---- 2020: the one Tier 4 moment, and the labelling is load-bearing ----
-  "y2020-defer": () => BD.editions.find((e) => e.year === 2020).podium.length === 0
-    && /can'?t answer|cannot answer/i.test(both("y2020-defer")),
-  "s20-twenty": () => /no (award|result)|cancelled/i.test(both("s20-twenty"))
-    && BD.editions.find((e) => e.year === 2020).podium.length === 0,
-  "s21-owner": () => {
+  // ---- 2020: no vote, so the pick must rest on the documented award -----
+  // This replaced an earlier "owner's opinion" treatment. The line now cites
+  // FIFA's The Best, which is a verified fact, so it no longer needs an opinion
+  // label - but it still must carry NO voting figure, because none exists.
+  "y2020": () => {
     const o = S["2020"];
-    // must be voiced as opinion, must carry no voting figure, must cite The Best
-    return /\b(mine|my call|I don't think|I do not think)\b/i.test(both("s21-owner"))
-      && /The Best/i.test(both("s21-owner"))
-      && shows("s21-owner", o.goals_all)
-      && !/point/i.test(both("s21-owner"));
+    if (BD.editions.find((e) => e.year === 2020).podium.length !== 0)
+      return "ballondor.json now shows a 2020 podium; the premise of this line is gone";
+    if (!/no award|cancelled|pandemic/i.test(both("y2020"))) return "must say the award was not given";
+    if (!/The Best|FIFA/i.test(both("y2020"))) return "must cite FIFA's The Best, which is what the pick rests on";
+    if (!o.verbatim.includes("The Best FIFA Men's Player: 2020"))
+      return "the stored verbatim no longer supports the FIFA award claim";
+    if (!shows("y2020", o.goals_all)) return `goals ${o.goals_all} not on screen`;
+    if (/\bpoints?\b|\bvotes?\b/i.test(both("y2020"))) return "must carry no voting figure - there was no vote";
+    return true;
   },
 
   // ---- the payoff counts: recomputed here, not trusted ------------------
