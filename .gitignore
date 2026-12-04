@@ -27,3 +27,7 @@ thumbnail/out/_variants.png
 
 # Kokoro ONNX model weights (354 MB, fetched by voice/fetch-model.sh)
 voice/models/
+
+# Episode 003 render inputs that are copies of files already tracked elsewhere
+video/public/audio-ep3/
+video/public/players/ep003/
