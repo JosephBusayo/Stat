@@ -31,3 +31,7 @@ voice/models/
 # Episode 003 render inputs that are copies of files already tracked elsewhere
 video/public/audio-ep3/
 video/public/players/ep003/
+video/out/ep3-*.mp4
+video/out/ep3-audio.m4a
+episodes/003-ballondor/ep3-upload.mp4
+episodes/003-ballondor/voice-preview-lily.mp3
