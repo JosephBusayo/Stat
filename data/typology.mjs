@@ -117,22 +117,36 @@ const share = (part, whole) =>
  *  percentage, so a long season cannot buy a player into a category. */
 export function metrics(row) {
   const m = row.minutes;
+  const per = (f) => r2(rate(row[f], m));
+  const sum2 = (a, b) =>
+    (typeof row[a] === "number" && typeof row[b] === "number") ? row[a] + row[b] : null;
   return {
-    npg_per90:            r2(rate(row.non_penalty_goals, m)),
-    shots_per90:          r2(rate(row.shots, m)),
-    assists_per90:        r2(rate(row.assists, m)),
-    big_chances_per90:    r2(rate(row.big_chances_created, m)),
-    key_passes_per90:     r2(rate(row.key_passes, m)),
-    pass_to_assist_per90: r2(rate(row.pass_to_assist, m)),
-    // CONTESTED, not won: see the note on TYPES["target man"]
-    aerials_contested_per90: r2(rate(
-      (typeof row.aerial_duels_won === "number" && typeof row.aerial_lost === "number")
-        ? row.aerial_duels_won + row.aerial_lost : null, m)),
-    aerials_won_per90:    r2(rate(row.aerial_duels_won, m)),
-    aerial_win_pct:       row.aerial_duels_pct ?? null,
-    headed_goal_share:    r2(share(row.headed_goals, row.goals)),
-    inside_box_share:     r2(share(row.goals_inside_box, row.goals)),
-    conversion_pct:       row.goal_conversion_pct ?? null,
+    // hold-up and aerial
+    aerials_contested_per90: r2(rate(sum2("aerial_duels_won", "aerial_lost"), m)),
+    aerial_win_pct:          row.aerial_duels_pct ?? null,
+    headed_goal_share:       r2(share(row.headed_goals, row.goals)),
+    ground_duels_won_per90:  per("ground_duels_won"),
+    fouls_won_per90:         per("was_fouled"),
+    dispossessed_per90:      per("dispossessed"),
+    // involvement
+    touches_per90:           per("touches"),
+    passes_per90:            per("passes"),
+    own_half_passes_per90:   per("own_half_passes"),
+    opp_half_passes_per90:   per("opp_half_passes"),
+    // creation
+    key_passes_per90:        per("key_passes"),
+    big_chances_per90:       per("big_chances_created"),
+    assists_per90:           per("assists"),
+    // finishing
+    npg_per90:               per("non_penalty_goals"),
+    shots_per90:             per("shots"),
+    big_chances_missed_per90: per("big_chances_missed"),
+    conversion_pct:          row.goal_conversion_pct ?? null,
+    // movement and pressing
+    offsides_per90:          per("offsides"),
+    tackles_interceptions_per90: r2(rate(sum2("tackles", "interceptions"), m)),
+    possession_won_att_third_per90: per("possession_won_att_third"),
+    fouls_per90:             per("fouls"),
   };
 }
 
@@ -140,55 +154,49 @@ export function metrics(row) {
  *  Order within a type carries no weight — the composite is a plain mean. */
 export const TYPES = {
   "target man": {
-    job: "Wins it in the air, holds it up, plays with his back to goal",
-    // volume before percentage: a win rate rewards a man who contests three
-    // duels and wins two over one who contests fifteen and wins nine, and the
-    // target man's job is to be the out-ball, which is a volume job.
-    // CORRECTED after the first run, and the correction is in the instrument,
-    // not in the answers. aerials_won_per90 IS contested-per-90 x win%, so
-    // pairing it with aerial_win_pct counted the rate twice and contradicted
-    // this file's own rule that volume leads. Duels CONTESTED per 90 is the
-    // volume term proper: how often a side aims at him, which is the target
-    // man's job. Win % stays as the separate quality term.
-    up: ["aerials_contested_per90", "aerial_win_pct", "headed_goal_share"],
-    down: [],
+    job: "Receives long, holds it up, wins it in the air",
+    // Heading alone put Ronaldo and Kane here on the first run. Holding the
+    // ball up is the job, and three proxies for it were in the data unused:
+    // a forward who receives with his back to goal and keeps it wins duels on
+    // the floor and gets fouled; one who cannot keep it is dispossessed.
+    // Contested, not won: won per 90 IS contested x win %, so pairing it with
+    // the percentage would count the rate twice.
+    up: ["aerials_contested_per90", "headed_goal_share",
+         "ground_duels_won_per90", "fouls_won_per90", "aerial_win_pct"],
+    down: ["dispossessed_per90"],
     requires: ["aerials_contested_per90"],
   },
-  "box finisher": {
-    job: "Lives in the area and converts",
-    // inside_box_share was REMOVED after the first run. Across fifteen elite
-    // strikers it ranged 0.77 to 1.00 with sd/mean of 0.066 - three times
-    // flatter than any other candidate and effectively a constant, because
-    // every elite striker scores about 93% of his goals inside the box. A
-    // z-score over a near-constant turns noise into a confident-looking term,
-    // and this one was REQUIRED for the category. A discriminant has to
-    // discriminate; this one cannot, on any set of players.
-    //
-    // Inside-box SHOT share would be the natural replacement and is not
-    // available: shot location begins at 2019/20 (0 of 39 collected rows
-    // before it, 39 of 39 after), so half the window has none.
-    //
-    // What is left is conversion against low creation: he takes the chances
-    // in the area and does nothing else. Thinner than intended, and said so.
-    up: ["conversion_pct"],
-    requires: ["conversion_pct"],
-    down: ["key_passes_per90", "big_chances_per90", "shots_per90"],
+  "box operator": {
+    job: "Scores, and does almost nothing else",
+    // Not "converts well": conversion % is the weakest metric available
+    // (sd/mean 0.140) and was this category's only positive term once the
+    // near-constant inside-box goal share was removed. What marks a poacher is
+    // how little else he does. Big chances MISSED counts upward on purpose -
+    // it measures being on the end of them, and a forward who is never in
+    // position has none to miss.
+    up: ["offsides_per90", "big_chances_missed_per90", "conversion_pct"],
+    down: ["touches_per90", "passes_per90", "key_passes_per90"],
+    requires: ["touches_per90"],
   },
-  "complete forward": {
-    job: "Scores and creates, both at elite level",
-    up: ["npg_per90", "assists_per90", "big_chances_per90"],
+  "withdrawn forward": {
+    job: "Drops into midfield and creates rather than finishes",
+    // Own-half passes are the signature and were missing before: a forward who
+    // drops in completes passes in his own half and a pure nine does not. Low
+    // offsides is the mirror of the box operator - he comes away from the last
+    // defender rather than playing his shoulder.
+    up: ["own_half_passes_per90", "passes_per90",
+         "opp_half_passes_per90", "key_passes_per90"],
+    down: ["shots_per90", "offsides_per90"],
+    requires: ["own_half_passes_per90"],
+  },
+  "pressing forward": {
+    job: "Leads the press and wins the ball high",
+    // The two strongest discriminators in the whole dataset (0.627 and 0.606),
+    // and they defined no category in the first attempt.
+    up: ["tackles_interceptions_per90", "possession_won_att_third_per90",
+         "fouls_per90"],
     down: [],
-    requires: ["npg_per90"],
-    // scoring and creating are multiplied, not added, so goals alone cannot
-    // buy entry. See conjunction() below.
-    conjunction: [["npg_per90"], ["assists_per90", "big_chances_per90"]],
-  },
-  "false nine": {
-    job: "Drops in; creates more than he finishes",
-    up: ["key_passes_per90", "big_chances_per90", "pass_to_assist_per90"],
-    // inside_box_share dropped here too, for the same reason
-    down: ["shots_per90"],
-    requires: ["key_passes_per90", "shots_per90"],
+    requires: ["possession_won_att_third_per90"],
   },
 };
 

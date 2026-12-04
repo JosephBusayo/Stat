@@ -429,3 +429,84 @@ aerial threat, box conversion, creation — and not into the four folk categorie
 football discourse uses. Options are in `plan.md`. The one thing not on the table
 is loosening the conjunction until the category fills up, which is tuning the
 method to fit a format.
+
+---
+
+# Fifth pass — the fault was the pool, not the metrics
+
+The types were rebuilt properly (`types.md`): job first, then metrics, then an
+availability and variance audit. Four chosen — target man, box operator,
+withdrawn forward, pressing forward. Re-running cost nothing.
+
+The result was worse in a way that finally pointed at the real problem:
+Lacazette and Lewandowski came out as **pressing forwards**, and Lukaku — the
+clearest target man in the set — fell to fourth in his own category.
+
+## 15. There is no pressing forward in the candidate set
+
+| Player | tackles+int /90 | poss. won att. third /90 |
+|---|---|---|
+| Griezmann | **2.26** | 0.18 |
+| Lacazette | 1.52 | 0.31 |
+| Lewandowski | 0.69 | **1.01** |
+| Lukaku | 0.35 | 0.32 |
+
+Two things are visible here and neither is about metric choice.
+
+First, the category's two metrics **disagree with each other**. Griezmann leads
+tackles and interceptions while sitting near the bottom for possession won high;
+Lewandowski is the exact reverse. Two metrics in one category ranking players in
+opposite orders means there is no coherent signal for them to find.
+
+Second, and the actual fault: **the candidate pool was selected by goals.** The
+genuine pressing forwards — Firmino, Gabriel Jesus, Werner — are not in it,
+because they do not score enough to make a top-15-by-goals list. So the pressing
+category ranks whichever goalscorer happens to tackle most, which is noise
+wearing a category name.
+
+This is upstream of everything. The metrics were adjusted three times; no choice
+of metric can fix a typology applied to a set that does not contain the types.
+`plan.md` said "candidate pool: 0 requests, already cached", which was true of
+*identifying the best scorers* and quietly wrong for *typing strikers*.
+
+## 16. And `dispossessed_per90` as a negative was a bad term
+
+Added on the reasoning that a forward who cannot keep the ball is dispossessed.
+But a target man receives under pressure constantly, so his absolute count is
+high for the very reason he is a target man:
+
+| Player | dispossessed /90 | touches /90 | per 100 touches |
+|---|---|---|---|
+| Lukaku | 2.00 | 39.6 | **5.05** |
+| Messi | 2.89 | 82.3 | 3.51 |
+| Haaland | 0.61 | 26.2 | 2.34 |
+
+It was this term that dropped Lukaku's target-man score from 1.27 to 0.35. Per
+touch the ordering changes and the spread narrows. The term is being dropped
+rather than rescued: it was reasoned from a story rather than from a measurement,
+which is how it got in.
+
+## The pool a typology actually needs
+
+Not the top scorers — forwards with enough minutes to measure, across the window.
+Widening to 30 reaches the players the missing categories need:
+
+| | goals | ranked seasons |
+|---|---|---|
+| Firmino | 96 | 10 |
+| Gabriel Jesus | 91 | 12 |
+| Werner | 110 | 11 |
+| Giroud | 106 | 12 |
+| Osimhen | 92 | 8 |
+| Havertz | 79 | 10 |
+| Vardy | 147 | 10 |
+| Džeko | 127 | 12 |
+
+**Cost:** 149 requests for 30 players at three peak seasons, league and
+Champions League. 78 are already spent and cached, so the extension is about
+**71 more** — one day's allowance.
+
+A consequence worth stating on screen: the best presser in the decade is not one
+of its best scorers, and a category whose top three are Firmino, Jesus and Werner
+is a different kind of entry from one topped by Haaland. That is the typology
+doing its job rather than failing at it.
