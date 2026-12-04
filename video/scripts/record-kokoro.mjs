@@ -50,7 +50,19 @@ const blockOf = (id) => (/^y\d/.test(id) ? "years" : Number((id.match(/^s(\d+)/)
 // Owner-set, 2026-12-04, after listening to the first two cuts: a uniform 1.1s
 // between lines, 1.3s where the episode changes section. The earlier, smaller
 // gaps still ran the lines too close together.
-const GAP = { within: { intro: 1.1, years: 1.1, payoff: 1.1 }, between: 1.3, last: 0.8 };
+const GAP = { within: { intro: 1.1, years: 1.8, payoff: 1.1 }, between: 1.3, last: 0.8 };
+
+// Kokoro has no pause markup, so a beat INSIDE a line has to be spliced in.
+// Where a line opens on a bare year - 'Two thousand and eight.' - the year is
+// synthesised separately from the rest and LEAD_PAUSE of silence is joined
+// between them, so the year lands before the name arrives. Lines that do not
+// open this way are left alone rather than split at an arbitrary full stop.
+const LEAD_PAUSE = 0.4;
+const leadSplit = (text) => {
+  // case-insensitive: "And two thousand and twenty-six." opens lower case
+  const m = text.match(/^((?:and )?(?:two thousand|nineteen)[^.]*\.)\s+([\s\S]+)$/i);
+  return m ? [m[1], m[2]] : null;
+};
 const gapFor = (l, i) => {
   if (typeof l.gap === "number") return l.gap;           // explicit override wins
   const next = lines[i + 1];
@@ -71,6 +83,8 @@ const job = todo.map((l) => ({
   id: l.id, text: l.vo,
   speed: (l.speed ?? 1.0) * SPEED,
   gap: gapFor(l, idx.get(l.id)),
+  lead: leadSplit(l.vo),
+  leadPause: l.leadPause ?? LEAD_PAUSE,
   out: path.join(audioDir, `${l.id}.wav`),
 }));
 const script = `
@@ -82,7 +96,15 @@ job = json.load(sys.stdin)
 k = Kokoro(${JSON.stringify(MODEL)}, ${JSON.stringify(VOICES)})
 out = {}
 for item in job:
-    s, sr = k.create(item["text"], voice=${JSON.stringify(voice)}, speed=item.get("speed", 1.0), lang="en-gb")
+    sp = item.get("speed", 1.0)
+    if item.get("lead"):
+        head, tail = item["lead"]
+        a, sr = k.create(head, voice=${JSON.stringify(voice)}, speed=sp, lang="en-gb")
+        b, _  = k.create(tail, voice=${JSON.stringify(voice)}, speed=sp, lang="en-gb")
+        pause = np.zeros(int(sr * float(item.get("leadPause", 0.0))), dtype=a.dtype)
+        s = np.concatenate([a, pause, b])
+    else:
+        s, sr = k.create(item["text"], voice=${JSON.stringify(voice)}, speed=sp, lang="en-gb")
     spoken = round(len(s) / sr, 3)
     gap = float(item.get("gap", 0.0))
     if gap > 0:

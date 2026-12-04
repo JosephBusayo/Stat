@@ -284,9 +284,19 @@ tried once and removed.
 
 **Silence between lines is part of the audio, not the layout.** Gaps are baked
 into each `.wav` by the recorder, so the durations the renderer and the
-subtitles read already include them. Owner-set sizes, 2026-12-04: **1.1s
-between lines, 1.3s where the episode changes section.** Two earlier and
-smaller settings were both rejected as running the lines too close together.
+subtitles read already include them. Owner-set sizes, 2026-12-04, after
+three listens: **1.8s between year entries, 1.1s elsewhere, 1.3s where the
+episode changes section, and 2.0s before the premise line.** Three successively
+smaller settings were each rejected as running the lines too close together —
+when in doubt, longer.
+
+There is also a pause **inside** a line. Kokoro has no pause markup, so where a
+line opens on a bare year the recorder synthesises the year and the rest
+separately and splices `LEAD_PAUSE` (0.4s) between them, so the year lands
+before the name arrives. Lines that do not open that way are left alone rather
+than split at an arbitrary full stop — on episode 003 three were reworded to
+open on the bare year instead, which also makes every year card start the same
+way on screen.
 
 **Three thumbnails and three titles is not the default.** It suited the
 striker episode, where the appeal was the controversy. It does not fit every

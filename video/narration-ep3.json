@@ -12,7 +12,8 @@
 {
 "id": "s03-question",
 "vo": "For fifteen years they did not just win the Ballon d'Or. They occupied it. And the question nobody ever gets to ask is simple. Who was standing behind them?",
-"sub": "For fifteen years they did not just win the Ballon d'Or. They occupied it. Who was standing behind them?"
+"sub": "For fifteen years they did not just win the Ballon d'Or. They occupied it. Who was standing behind them?",
+"gap": 2.0
 },
 {
 "id": "s04-method",
@@ -72,17 +73,17 @@
 },
 {
 "id": "y2018",
-"vo": "Two thousand and eighteen, and we do not have to remove anybody. Luka Modric won it. Two goals all season. Two. A third straight European Cup, a World Cup final with Croatia, and the Golden Ball as the best player at it. Ronaldo finished second. Messi finished fifth.",
+"vo": "Two thousand and eighteen. And here, we do not have to remove anybody. Luka Modric won it. Two goals all season. Two. A third straight European Cup, a World Cup final with Croatia, and the Golden Ball as the best player at it. Ronaldo finished second. Messi finished fifth.",
 "sub": "2018 — Luka Modrić actually won it. 2 goals. Champions League, World Cup final, Golden Ball. Ronaldo 2nd, Messi 5th."
 },
 {
 "id": "y2019",
-"vo": "Two thousand and nineteen is the cruellest number in this entire video. Virgil van Dijk, Liverpool, European champion, the only defender ever named UEFA's best player in Europe. Messi got six hundred and eighty-six votes. Van Dijk got six hundred and seventy-nine. Seven points.",
+"vo": "Two thousand and nineteen. The cruellest number in this entire video. Virgil van Dijk, Liverpool, European champion, the only defender ever named UEFA's best player in Europe. Messi got six hundred and eighty-six votes. Van Dijk got six hundred and seventy-nine. Seven points.",
 "sub": "2019 — Virgil van Dijk, Liverpool. Champions League winner. Messi 686 points, van Dijk 679. A 7-point margin."
 },
 {
 "id": "y2020",
-"vo": "Two thousand and twenty is the one year we cannot answer with a result, because there was no result. The pandemic cancelled the award. So there is no better choice than the man who won FIFA's best player that year. Robert Lewandowski. Fifty-five goals, and a treble.",
+"vo": "Two thousand and twenty. The one year we cannot answer with a result, because there was no result. The pandemic cancelled the award. So there is no better choice than the man who won FIFA's best player that year. Robert Lewandowski. Fifty-five goals, and a treble.",
 "sub": "2020 — no award; the pandemic cancelled it. Robert Lewandowski, FIFA's Best Player that year. 55 goals and a treble."
 },
 {
