@@ -191,7 +191,14 @@
           "Antoine Griezmann",
           "Atlético Madrid"
         ]
-      ]
+      ],
+      "the_two": {
+        "winner_points": 753,
+        "Lionel Messi": "5th (280 pts)",
+        "Cristiano Ronaldo": "2nd (476 pts)",
+        "note": "Ronaldo's club is given as Real Madrid / Juventus — he moved mid-year, and the award was still on a calendar-year basis."
+      },
+      "ranking_depth": "page lists 30 nominees"
     },
     {
       "year": 2019,
@@ -221,7 +228,12 @@
         "decided_on": "2026-12-04",
         "reasoning": "Nobody deserved it more that year; the owner's view is that he would have won it even with Messi and Ronaldo in contention.",
         "MUST_BE_LABELLED": "There was no 2020 vote, so there is no next-placed player and no documented answer. This is the ONLY year in the episode whose pick is an opinion rather than a published placing. It has to be marked as such on screen and said aloud as the host's call, or the episode is presenting an invented result in the same voice as seventeen sourced ones.",
-        "supporting_fact_to_verify": "Lewandowski is believed to have won the FIFA The Best Men's Player award for 2020. If confirmed, that is a tier 2 fact that props up the call without pretending to be a Ballon d'Or placing — and it is the strongest thing the episode can say here."
+        "supporting_fact_verified": {
+          "fact": "Lewandowski won The Best FIFA Men's Player for 2020 (and 2021).",
+          "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
+          "read_on": "2026-12-04",
+          "why_it_matters": "In the one year with no Ballon d'Or, the sport's other global individual award went to him. That lets the owner's call rest on a documented fact instead of taste alone — while still being labelled as the owner's call, because FIFA The Best is a different award."
+        }
       }
     },
     {
@@ -256,7 +268,14 @@
           "Kevin De Bruyne",
           "Manchester City"
         ]
-      ]
+      ],
+      "the_two": {
+        "winner_points": 549,
+        "Lionel Messi": "NOT NOMINATED — the page's lead states he was not nominated",
+        "Cristiano Ronaldo": "20th, with ZERO points",
+        "note": "The strongest beat of the five: one not nominated at all, the other last-but-ten on nil."
+      },
+      "ranking_depth": "page lists 30 nominees"
     },
     {
       "year": 2023,
@@ -290,7 +309,14 @@
           "Jude Bellingham",
           "Real Madrid"
         ]
-      ]
+      ],
+      "the_two": {
+        "winner_points": 1170,
+        "Lionel Messi": "not in the published ranking",
+        "Cristiano Ronaldo": "not in the published ranking",
+        "note": "Neither appears among the 30 nominees."
+      },
+      "ranking_depth": "page lists 30 nominees"
     },
     {
       "year": 2025,
@@ -307,7 +333,14 @@
           "Vitinha",
           "Paris Saint-Germain"
         ]
-      ]
+      ],
+      "the_two": {
+        "winner_points": 1380,
+        "Lionel Messi": "not in the published ranking",
+        "Cristiano Ronaldo": "not in the published ranking",
+        "note": "Neither appears among the 30 nominees."
+      },
+      "ranking_depth": "page lists 30 nominees"
     },
     {
       "year": 2026,
@@ -324,7 +357,27 @@
           "Lamine Yamal",
           "Barcelona"
         ]
-      ]
+      ],
+      "the_two": {
+        "winner_points": 1055,
+        "Lionel Messi": "5th (612 pts), at Inter Miami",
+        "Cristiano Ronaldo": "not in the published ranking",
+        "note": "Messi is still fifth in the world in 2026. Kane's win also ties into the strikers episode."
+      },
+      "ranking_depth": "page lists 30 nominees"
     }
-  ]
+  ],
+  "_placings_source": {
+    "what": "Messi and Ronaldo placings for the five years neither won, from the per-year Wikipedia articles.",
+    "urls": [
+      "https://en.wikipedia.org/wiki/2018_Ballon_d%27Or",
+      "https://en.wikipedia.org/wiki/2022_Ballon_d%27Or",
+      "https://en.wikipedia.org/wiki/2024_Ballon_d%27Or",
+      "https://en.wikipedia.org/wiki/2025_Ballon_d%27Or",
+      "https://en.wikipedia.org/wiki/2026_Ballon_d%27Or"
+    ],
+    "read_on": "2026-12-04",
+    "depth": "Each page lists 30 nominees, so 'not in the published ranking' means outside the top 30 — not merely outside the top 10. State it that precisely on screen.",
+    "caveat": "Taken from the verbatim page tables. A few lower rows print no rank number and were ordered by list position; none of those affect Messi or Ronaldo, whose placings are explicit."
+  }
 }
