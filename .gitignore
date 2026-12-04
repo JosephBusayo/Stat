@@ -24,3 +24,6 @@ thumbnail/fonts/Satoshi-*.ttf
 
 # thumbnail contact sheet: a working view, regenerated on demand
 thumbnail/out/_variants.png
+
+# Kokoro ONNX model weights (354 MB, fetched by voice/fetch-model.sh)
+voice/models/

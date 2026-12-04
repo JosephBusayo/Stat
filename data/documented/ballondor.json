@@ -1,0 +1,29 @@
+{
+  "_what": "Men's Ballon d'Or voting podium, 2008 onwards. Tier 2 (documented) under model/formats.md: a published fact, not a measurement, so it carries its source and the date it was read.",
+  "_source": "https://en.wikipedia.org/wiki/Ballon_d%27Or",
+  "_section": "Winners — table 'Ballon d'Or winners'",
+  "_read_on": "2026-12-04",
+  "_caveat": "Removing Messi and Ronaldo would not simply promote the next man: voters rank a ballot, and with two names absent lower preferences would have shifted in ways a published result cannot show. The claim this supports is 'the voters' next choice', NOT 'who would have won'. Say the narrower thing on screen.",
+  "_to_verify": "Clubs are as Wikipedia gives them. Per-year articles (e.g. '2008 Ballon d'Or') carry fuller results and have NOT been read. Goals, assists and titles for each player are NOT in this file and must be sourced before scripting.",
+  "editions": [
+    { "year": 2008, "podium": [["Cristiano Ronaldo","Manchester United"],["Lionel Messi","Barcelona"],["Fernando Torres","Liverpool"]] },
+    { "year": 2009, "podium": [["Lionel Messi","Barcelona"],["Cristiano Ronaldo","Real Madrid"],["Xavi","Barcelona"]] },
+    { "year": 2010, "podium": [["Lionel Messi","Barcelona"],["Andrés Iniesta","Barcelona"],["Xavi","Barcelona"]] },
+    { "year": 2011, "podium": [["Lionel Messi","Barcelona"],["Cristiano Ronaldo","Real Madrid"],["Xavi","Barcelona"]] },
+    { "year": 2012, "podium": [["Lionel Messi","Barcelona"],["Cristiano Ronaldo","Real Madrid"],["Andrés Iniesta","Barcelona"]] },
+    { "year": 2013, "podium": [["Cristiano Ronaldo","Real Madrid"],["Lionel Messi","Barcelona"],["Franck Ribéry","Bayern Munich"]] },
+    { "year": 2014, "podium": [["Cristiano Ronaldo","Real Madrid"],["Lionel Messi","Barcelona"],["Manuel Neuer","Bayern Munich"]] },
+    { "year": 2015, "podium": [["Lionel Messi","Barcelona"],["Cristiano Ronaldo","Real Madrid"],["Neymar","Barcelona"]] },
+    { "year": 2016, "podium": [["Cristiano Ronaldo","Real Madrid"],["Lionel Messi","Barcelona"],["Antoine Griezmann","Atlético Madrid"]] },
+    { "year": 2017, "podium": [["Cristiano Ronaldo","Real Madrid"],["Lionel Messi","Barcelona"],["Neymar","Paris Saint-Germain"]] },
+    { "year": 2018, "podium": [["Luka Modrić","Real Madrid"],["Cristiano Ronaldo","Juventus"],["Antoine Griezmann","Atlético Madrid"]] },
+    { "year": 2019, "podium": [["Lionel Messi","Barcelona"],["Virgil van Dijk","Liverpool"],["Cristiano Ronaldo","Juventus"]] },
+    { "year": 2020, "podium": [], "not_awarded": "Not awarded due to the COVID-19 pandemic" },
+    { "year": 2021, "podium": [["Lionel Messi","Paris Saint-Germain"],["Robert Lewandowski","Bayern Munich"],["Jorginho","Chelsea"]] },
+    { "year": 2022, "podium": [["Karim Benzema","Real Madrid"],["Sadio Mané","Bayern Munich"],["Kevin De Bruyne","Manchester City"]] },
+    { "year": 2023, "podium": [["Lionel Messi","Inter Miami"],["Erling Haaland","Manchester City"],["Kylian Mbappé","Paris Saint-Germain"]] },
+    { "year": 2024, "podium": [["Rodri","Manchester City"],["Vinícius Júnior","Real Madrid"],["Jude Bellingham","Real Madrid"]] },
+    { "year": 2025, "podium": [["Ousmane Dembélé","Paris Saint-Germain"],["Lamine Yamal","Barcelona"],["Vitinha","Paris Saint-Germain"]] },
+    { "year": 2026, "podium": [["Harry Kane","Bayern Munich"],["Kylian Mbappé","Real Madrid"],["Lamine Yamal","Barcelona"]] }
+  ]
+}
