@@ -157,17 +157,35 @@ sentence describing it was wrong, which is invisible on re-reading because the
 sentence is plausible and the numbers around it check out. Do not describe a
 list you have not just queried.
 
-### 4. Voice — `video/scripts/record-new.mjs`
+### 4. Voice — `video/scripts/record-kokoro.mjs`
 
-ElevenLabs **Alice** (`Xb7hH8MSUJpSbSDYk0k2`), British. The script records **only
-lines with no audio yet**, which matters because characters are metered.
+**Kokoro-82M, Apache-2.0, running locally. Free and unmetered — there is no
+character budget and no API key.** The owner moved off ElevenLabs on 2026-12-04.
 
-To change voice or re-record everything: move `video/public/audio/*.wav` aside and
-reset `video/src/durations.json` to `{}`.
+```bash
+bash voice/fetch-model.sh     # 354 MB of weights, gitignored
+node video/scripts/record-kokoro.mjs <narration.json> <durations.json> <audioDir> [voice]
+```
 
-Per-line pace varies a lot — the same voice can deliver one line at 140 wpm and the
-next at 240. Check the wpm column in the output and re-record outliers with a lower
-`speed` in `voice_settings` rather than time-stretching afterwards.
+Current voice: **`bf_lily`** — chosen as a trial from the four British female
+voices, replacing ElevenLabs Alice. If it does not hold up over an episode the
+fallback is `bf_alice`, which is the nearest match to the old voice. Samples of
+all four are in `voice/samples/`.
+
+Install note: `pip install kokoro` **fails** on this container's Python 3.13 —
+a dependency compiles against NumPy headers that need a newer Cython. Use
+`kokoro-onnx`, which ships prebuilt wheels. Generation runs at roughly three
+times real time on CPU.
+
+The recorder records **only lines with no audio yet**. That mattered before
+because characters were metered; it still matters for a different reason — a
+re-record changes a line's length, which moves every cue frame after it, so
+re-recording an unchanged line is a silent way to throw the subtitles out.
+To redo specific lines, delete their `.wav` files. To change voice wholesale,
+delete the audio directory and reset durations to `{}`.
+
+Per-line pace varies: the recorder prints wpm per line and flags anything
+outside 150–210.
 
 ### 5. Render — `video/`
 
