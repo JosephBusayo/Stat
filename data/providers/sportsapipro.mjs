@@ -137,3 +137,25 @@ export const seasons        = (tid, o)           => get(`/tournaments/${tid}/sea
 export const topPlayers     = (tid, sid, o)      => get(`/tournament/${tid}/season/${sid}/top-players`, o);
 export const playerSeason   = (pid, tid, sid, o) => get(`/players/${pid}/tournament/${tid}/season/${sid}/statistics`, o);
 export const player         = (pid, o)           => get(`/players/${pid}`, o);
+
+/** Forget the stored allowance, because the key behind it has been replaced.
+ *
+ *  The daily rollover is handled by windowExpired, which trusts the API's own
+ *  reset timestamp. A key swap is the other way the stored figure can go stale,
+ *  and it has no timestamp to expire it: remaining sits at 2 against a window
+ *  that has not ended, so the guard refuses every call even though the new key
+ *  has a full allowance — and only a call could correct the figure. The same
+ *  deadlock the reset logic was written to break, arriving by a different door.
+ *
+ *  Called when the key changes, never on a failure. A 401 or a 429 is not a new
+ *  key, and clearing the counter to get past one would just spend the real
+ *  allowance faster. */
+export function keyReplaced(note = null) {
+  const l = readLedger();
+  const before = { remaining: l.remaining, resets: l.resets };
+  l.remaining = null;
+  l.resets = null;
+  l.key_swaps = [...(l.key_swaps ?? []), { at: new Date().toISOString(), note, before }];
+  writeLedger(l);
+  return { cleared: before, swaps: l.key_swaps.length };
+}

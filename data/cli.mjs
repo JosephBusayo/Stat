@@ -218,6 +218,15 @@ const commands = {
     console.log(JSON.stringify(plan, null, 2));
   },
 
+  // Tell the adapter the API key has been replaced, so it stops refusing calls
+  // on an allowance that belonged to the old key.
+  "key-swapped": ([...note]) => {
+    const r = api.keyReplaced(note.join(" ") || null);
+    console.log(`cleared stored allowance (was ${r.cleared.remaining} left, ` +
+                `resets ${r.cleared.resets}); swap #${r.swaps}`);
+    console.log("the next request will learn the new allowance from its response headers");
+  },
+
   // Fetch /players/{id} for the pool and store positionsDetailed.
   //
   // One request per player, and the response never changes in a way that
