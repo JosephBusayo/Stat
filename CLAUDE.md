@@ -18,6 +18,17 @@ does not exist for a player or an era, say so on screen and rank them separately
 
 An honest gap is a story beat. An invented figure ends the channel.
 
+**This holds in speculative episodes too, where it is easier to forget.** The
+channel is widening into counterfactuals and opinion pieces ("who wins the
+Ballon d'Or without Messi and Ronaldo", "if they had swapped clubs"), and the
+risk there is not that speculation is unserious — it is **speculation wearing
+statistics.** A projected goal total for an imagined career, rendered in the
+same typeface and the same bar chart as a sourced figure, makes every real
+number in the catalogue look like it might also have been invented.
+Credibility is shared across every episode, so it can be spent from any one of
+them. Speculate freely; never let a guess take numeric form. Formats, tiers and
+what each may show: `model/formats.md`.
+
 ---
 
 ## Pipeline
