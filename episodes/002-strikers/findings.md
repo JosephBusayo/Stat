@@ -510,3 +510,79 @@ A consequence worth stating on screen: the best presser in the decade is not one
 of its best scorers, and a category whose top three are Firmino, Jesus and Werner
 is a different kind of entry from one topped by Haaland. That is the typology
 doing its job rather than failing at it.
+
+---
+
+# Sixth pass — who is missing, and the scope line the episode owes
+
+The role leaderboards work (`model/methodology.md`). Three of the four stand up.
+This records who is **not** in them and why, because that is the first thing a
+viewer will ask.
+
+## 17. Mbappé is in the set and reaches no top five
+
+He is labelled a forward and was collected. His best placing is **sixth**, among
+false nines. The reason is specific:
+
+| | Mbappé | rank of 15 |
+|---|---|---|
+| aerials contested /90 | 0.41 | **last** |
+| tackles + interceptions /90 | 0.34 | **last** |
+| touches /90 | 50.4 | 5th — too involved for a poacher |
+| own-half passes /90 | 4.52 | 10th — does not drop in |
+| offsides /90 | 1.10 | 3rd |
+| key passes /90 | 1.96 | 3rd |
+| dribbles /90 | 2.44 | 2nd |
+
+He runs in behind and creates, but does not hold the ball up, does not press, is
+too involved to be a poacher and does not drop deep enough to be a false nine.
+**The role that describes him is the runner** — high dribbles, high offsides, low
+touches, low own-half passes — and the runner was one of the two roles cut.
+
+That is an honest answer and a good beat: the fastest forward of the decade
+falls between four categories because the fifth was dropped. It is also exactly
+what `methodology.md` reserves an honourable mention for — a name a viewer
+expects, whose absence needs explaining and which must never imply he is worse.
+
+## 18. Three of the four roles are missing their textbook example
+
+The pool was cut by goals at fifteen, so:
+
+| Role | Missing | Pool rank | Goals |
+|---|---|---|---|
+| Poacher | **Vardy** | 19 | 147 |
+| | Cavani · Agüero · Icardi | 24 · 30 · 32 | 130 · 117 · 110 |
+| Target man | **Giroud** | 36 | 106 |
+| | Džeko · Osimhen | 25 · 50 | 127 · 92 |
+| Pressing | Firmino · Jesus · Werner | 44 · 54 · 34 | 96 · 91 · 110 |
+| Runner *(cut)* | Vinícius · Martial | 39 · — | 102 · — |
+
+Vardy is the poacher of the decade and missed the cut by four places.
+
+**Cost of extending** (78 requests already cached):
+
+| Extend to | New requests | Reaches |
+|---|---|---|
+| top 20 | **22** | Vardy, Lautaro |
+| top 25 | 47 | + Džeko, Cavani |
+| top 30 | 71 | + Agüero |
+| top 40 | 118 | + Giroud, Werner, Icardi |
+| top 55 | 180 | + Firmino, Jesus, Osimhen |
+
+Twenty-two requests — a fifth of one day — fixes the most visible hole in the
+whole episode.
+
+## 19. The scope line, whatever we collect
+
+The population has to be stated on screen, once, plainly. The claim the data
+supports is **not** "the best poacher of the decade". It is:
+
+> Among the highest-scoring strikers of the last decade, who best played each role.
+
+That is a real and defensible claim at any pool size, and it is the difference
+between a ranking and an overreach. Stating it also makes the honourable
+mentions land properly rather than reading as omissions.
+
+Everything is relative to the collected set — the z-scores, and therefore every
+score on every leaderboard. Adding players changes the numbers for everyone, so
+the pool must be final before any figure is committed to a frame.
