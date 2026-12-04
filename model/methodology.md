@@ -349,3 +349,65 @@ players whose peak sits earlier are never assigned a type on this method. They
 appear in their own segment, compared on goals and assists, which is what their
 era recorded. See `episodes/002-strikers/plan.md` for the scope decision and
 `findings.md` for what the earlier era does and does not carry.
+
+
+---
+
+# Role leaderboards — what replaced exclusive typing (episode 002, final)
+
+Exclusive assignment was the wrong shape and was abandoned. Sorting each player
+into one category forced a four-way partition onto a set that is not partitioned
+that way, so whoever sat top of an axis took its label whether or not it
+described him — and the answer depended on the pool, because a category with no
+genuine members simply ranked whoever came closest.
+
+**Each role now has its own leaderboard over five metrics ranked by importance
+to that role.** The question becomes "who best does this job", which is what was
+wanted, and a player who does two jobs appears in two lists. That is a fact
+about him, not a filing error.
+
+## Metrics are ranked, not equally weighted
+
+Roles are not defined by the same things. Goals belong in every role's five, but
+a poacher *is* his goal rate while a false nine is his creation and his
+involvement, with goals last. Weights are rank-based and fixed — 5/15, 4/15,
+3/15, 2/15, 1/15 — chosen for being monotonic and arbitrary-free, not tuned.
+
+The test that this is working: **the number one false nine scores fewer goals
+than players who do not make its top five at all.** Messi leads it at 2.373
+while Lewandowski, who outscores him, is absent. If the creation list and the
+goal list agreed, the roles would be decoration.
+
+A role with fewer than five honest metrics uses fewer. Pressing forward has
+four, because the clean pressing signals in this source are possession won high,
+tackles and interceptions, and fouls conceded. Padding to five with something
+that does not measure pressing is the same mistake as filling a third bar
+because the layout wants one.
+
+## Three metrics rejected, each for a reason found by measurement
+
+| Metric | Why not |
+|---|---|
+| inside-box goal share | sd/mean **0.066** across fifteen elite strikers. Every one scores ~93% of his goals in the box. Z-scoring a near-constant manufactures a confident number out of noise. |
+| conversion % | sd/mean 0.140, the weakest available. Kept only as the poacher's rank-2 term, where the concept demands it. |
+| **ground duels won per 90** | Correlates **0.928** with dribbles per 90. Duels won while *carrying* count in it: Messi wins 7.47 per 90 from 0.60 aerials contested. It is a dribbling metric and it had put Messi third among target men. |
+
+And one term dropped for being reasoned rather than measured: dispossessions per
+90 as a negative for target man. A target man receives under pressure constantly,
+so a high count is a consequence of the role, not evidence against it. It had cut
+Lukaku's score from 1.27 to 0.35.
+
+## The honesty note the episode owes
+
+**Hold-up play is not recorded anywhere in this source.** No passes received
+under pressure, no possession retained in contact. Target man is therefore
+measured on aerial volume, aerial success, headed goals and fouls won — a
+defensible proxy, and the frame should say so rather than imply the data knows
+more than it does.
+
+## The pool must not be selected by the thing being measured
+
+Selecting candidates by goals and then ranking them for pressing produces noise:
+the genuine pressing forwards do not score enough to be in such a pool, so the
+list returns whichever goalscorer happens to tackle most. A role leaderboard is
+only as honest as the population it runs over.

@@ -91,7 +91,7 @@ averaging, so goals alone cannot buy entry. On the 15 collected this leaves the
 category nearly empty — almost nobody inside an elite set clears both halves —
 which is a finding, not a fault.
 
-### 4. Withdrawn forward (false nine) — drops in and creates
+### 4. False nine — drops in and creates
 
 | Metric | Direction | sd/mean | |
 |---|---|---|---|
@@ -162,3 +162,20 @@ category at all.
 
 Six usable types is more than an episode can carry. Four or five is the format,
 so the choice is which to drop, and that is in `plan.md`.
+
+
+---
+
+## Final: four roles, as leaderboards
+
+Chosen 2026-12-04: **target man, poacher, false nine, pressing forward.**
+Complete forward dropped (it duplicates the overall ranking, and the conjunction
+left it with one name); runner dropped.
+
+Not exclusive categories — each role is a **leaderboard over five metrics ranked
+by importance to that role**, so a player can appear in two. See
+`model/methodology.md` for the weighting and the three metrics rejected by
+measurement.
+
+Standing on the collected fifteen, three of the four are sound. **Pressing
+forward is not**, and cannot be until the pool stops being selected by goals.

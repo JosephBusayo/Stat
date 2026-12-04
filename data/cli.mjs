@@ -10,6 +10,7 @@
 //   node data/cli.mjs plan-strikers <n> <seasonsEach> > plan.json
 //   node data/cli.mjs collect <plan.json>
 //   node data/cli.mjs type-strikers <rows.json>
+//   node data/cli.mjs roles <rows.json> [topN]
 
 import fs from "node:fs";
 import path from "node:path";
@@ -17,7 +18,9 @@ import * as api from "./providers/sportsapipro.mjs";
 import { playerSeasonRow, per90 } from "./normalise.mjs";
 import { poolFromTopPlayers, shortlistCreators } from "./pool.mjs";
 import { strikerPool, peakSeasonPlan } from "./strikers.mjs";
-import { typeStrikers } from "./typology.mjs";
+import { typeStrikers, metrics as roleMetrics, combineSeasons } from "./typology.mjs";
+import { rankRoles, ROLES } from "./roles.mjs";
+import { MIN_MINUTES_FOR_RATES } from "./normalise.mjs";
 import { seasonStartYear } from "./season.mjs";
 
 const OUT = path.join(import.meta.dirname, "rows");
@@ -168,6 +171,48 @@ const commands = {
     console.log(`\n${got.length} competition-seasons (${cached} cached, ${fetched} fetched)`);
     console.log("quota:", JSON.stringify(api.quota()));
     if (stopped) console.log(`\nstopped early: ${stopped}\nRe-run after the reset; cached work is kept.`);
+  },
+
+  /** Role leaderboards: five ranked metrics per role. A player can lead one
+   *  role and place well in another, which is a fact about him rather than a
+   *  filing error. */
+  roles: ([rowsFile, topN = "5"]) => {
+    const rows = JSON.parse(fs.readFileSync(rowsFile, "utf8"));
+    const byPlayer = new Map();
+    for (const r of rows) {
+      if (!byPlayer.has(r.player_id)) byPlayer.set(r.player_id, []);
+      byPlayer.get(r.player_id).push(r);
+    }
+    const profiles = [];
+    for (const [id, rs] of byPlayer) {
+      const seasons = combineSeasons(rs)
+        .filter((r) => typeof r.minutes === "number" && r.minutes >= MIN_MINUTES_FOR_RATES)
+        .sort((a, b) => (b.goals ?? 0) - (a.goals ?? 0))
+        .slice(0, 3);
+      if (!seasons.length) continue;
+      const ms = seasons.map(roleMetrics);
+      const avg = {};
+      for (const k of Object.keys(ms[0])) {
+        const v = ms.map((x) => x[k]).filter((x) => typeof x === "number");
+        avg[k] = v.length ? v.reduce((a, b) => a + b, 0) / v.length : null;
+      }
+      profiles.push({ player: rs[0].player, player_id: id, metrics: avg });
+    }
+    const ranked = rankRoles(profiles);
+    console.log(`${profiles.length} forwards, ranked separately for each role\n`);
+    for (const [role, list] of Object.entries(ranked)) {
+      const def = ROLES[role];
+      console.log(`${role.toUpperCase()} — ${def.job}`);
+      console.log(`  metrics, most important first:`);
+      def.metrics.forEach((m, i) =>
+        console.log(`    ${i + 1}. ${m.m.replace(/_per90$/, "/90").padEnd(32)}` +
+                    `${m.dir < 0 ? "lower" : "higher"}  ${m.why}`));
+      console.log("");
+      list.slice(0, Number(topN)).forEach((p, i) =>
+        console.log(`    ${String(i + 1).padStart(2)}. ${p.player.padEnd(24)}${String(p.score).padStart(7)}` +
+                    (p.missing.length ? `   (missing: ${p.missing.join(",")})` : "")));
+      console.log("");
+    }
   },
 
   /** Apply the pre-registered typology to collected rows. The rule is in
