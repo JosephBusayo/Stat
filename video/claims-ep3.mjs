@@ -160,7 +160,8 @@ const CLAIMS = {
 
 // Lines that assert nothing checkable. Named, so a new line cannot slip through
 // unlisted and unchecked.
-const EDITORIAL = new Set(["s01-open"]);
+// s34-next is the call to action; the end card that follows it is silent.
+const EDITORIAL = new Set(["s01-open", "s34-next"]);
 
 // Anything numeric or superlative in a line not covered above is a failure, not
 // a pass. This is the guard that catches a line added later.
