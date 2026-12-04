@@ -42,6 +42,10 @@ const SUMMABLE = [
   "goals_inside_box", "goals_outside_box",
   "shots_inside_box", "shots_outside_box",
   "pass_to_assist", "left_foot_goals", "right_foot_goals",
+  "ground_duels_won", "duels_lost", "was_fouled", "fouls",
+  "dispossessed", "possession_lost", "own_half_passes", "opp_half_passes",
+  "final_third_passes_total", "offsides", "attempt_assists", "crosses_total",
+  "shots_off_target", "blocked_shots", "free_kick_goals",
 ];
 
 /** Sum of the values that exist, or null when none do. Never treats a missing
@@ -72,6 +76,10 @@ export function combineSeason(rows) {
     ? ratio(out.aerial_duels_won, out.aerial_duels_won + out.aerial_lost) : null;
   out.goal_conversion_pct = ratio(out.goals, out.shots);
   out.pass_pct = ratio(out.passes_accurate, out.passes);
+  out.ground_duels_pct = (out.ground_duels_won !== null && out.duels_lost !== null)
+    ? ratio(out.ground_duels_won, out.ground_duels_won + out.duels_lost) : null;
+  out.scoring_frequency = (out.minutes !== null && out.goals)
+    ? Math.round(out.minutes / out.goals) : null;
   // these have no accurate/total pair in the row shape, so they cannot be
   // pooled honestly and are dropped rather than approximated
   out.long_balls_pct = null;

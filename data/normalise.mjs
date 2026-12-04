@@ -19,6 +19,20 @@ export const PLAYER_SEASON_FIELDS = [
   "shots_inside_box", "shots_outside_box",
   "goal_conversion_pct", "pass_to_assist",
   "left_foot_goals", "right_foot_goals",
+  // hold-up play, involvement depth and off-ball movement. All fully
+  // populated across the 108-field tier, so all usable from 2015/16 in the
+  // leagues and 2003/04 in Europe. Added after the first typology run showed
+  // the categories were being built from aerials alone, because nobody had
+  // checked what else was there: ground duels, fouls won and dispossessions
+  // measure holding the ball up far more directly than heading does, own-half
+  // passes measure how deep a forward drops, and offsides measures running
+  // the shoulder of the last defender.
+  "ground_duels_won", "ground_duels_pct", "duels_lost",
+  "was_fouled", "fouls", "dispossessed", "possession_lost",
+  "own_half_passes", "opp_half_passes", "final_third_passes_total",
+  "offsides", "attempt_assists", "crosses_total",
+  "shots_off_target", "blocked_shots", "free_kick_goals",
+  "scoring_frequency",
   "key_passes", "passes", "passes_accurate", "pass_pct",
   "final_third_passes", "long_balls", "long_balls_pct",
   "crosses", "crosses_pct", "shots", "shots_on_target", "dribbles",
@@ -93,6 +107,21 @@ export function playerSeasonRow(record, ctx) {
     tackles: num(s.tackles), interceptions: num(s.interceptions),
     duels_won: num(s.totalDuelsWon), duels_pct: pct(s.totalDuelsWonPercentage),
     possession_won_att_third: num(s.possessionWonAttThird),
+
+    ground_duels_won: num(s.groundDuelsWon),
+    ground_duels_pct: pct(s.groundDuelsWonPercentage),
+    duels_lost: num(s.duelLost),
+    was_fouled: num(s.wasFouled), fouls: num(s.fouls),
+    dispossessed: num(s.dispossessed), possession_lost: num(s.possessionLost),
+    own_half_passes: num(s.accurateOwnHalfPasses),
+    opp_half_passes: num(s.accurateOppositionHalfPasses),
+    final_third_passes_total: num(s.accurateFinalThirdPasses),
+    offsides: num(s.offsides),
+    attempt_assists: num(s.totalAttemptAssist),
+    crosses_total: num(s.totalCross),
+    shots_off_target: num(s.shotsOffTarget), blocked_shots: num(s.blockedShots),
+    free_kick_goals: num(s.freeKickGoal),
+    scoring_frequency: num(s.scoringFrequency),
     touches: num(s.touches), rating: num(s.rating),
 
     source: record.source, retrieved_at: record.retrieved_at, endpoint: record.endpoint,
