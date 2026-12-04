@@ -118,8 +118,15 @@ export const quota = () => {
   const expired = windowExpired(l);
   // calls.length is every call ever made, which is not an allowance figure.
   // What matters is how many fall inside the window now in force.
-  const since = expired ? Date.parse(l.resets)
-                        : Date.parse(l.resets ?? "") - 24 * 3600 * 1000;
+  let since = expired ? Date.parse(l.resets)
+                      : Date.parse(l.resets ?? "") - 24 * 3600 * 1000;
+  // A key swap starts a fresh allowance mid-window, so calls made before it
+  // were spent against a different account and must not be counted against
+  // this one. Without this, a swap made at 98 calls reports "used 196 of 100".
+  const lastSwap = l.key_swaps?.length
+    ? Date.parse(l.key_swaps[l.key_swaps.length - 1].at) : NaN;
+  if (Number.isFinite(lastSwap) && (!Number.isFinite(since) || lastSwap > since))
+    since = lastSwap;
   const inWindow = Number.isFinite(since)
     ? l.calls.filter((c) => Date.parse(c.at) >= since).length
     : null;
