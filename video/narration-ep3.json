@@ -1,0 +1,152 @@
+[
+{
+"id": "s01-open",
+"vo": "Lionel Messi and Cristiano Ronaldo are two of the greatest players ever to touch a football.",
+"sub": "Lionel Messi and Cristiano Ronaldo are two of the greatest players ever to touch a football."
+},
+{
+"id": "s02-honours",
+"vo": "Between them: thirteen Ballon d'Ors. Nine Champions Leagues. Twenty league titles. Two hundred and sixty-nine Champions League goals. Two hundred and seventy-two for their countries. More than nineteen hundred goals in total. And one World Cup. Messi's, in twenty twenty-two.",
+"sub": "Between them: 13 Ballon d'Ors. 9 Champions Leagues. 20 league titles. 269 Champions League goals. 272 for their countries. More than 1,900 goals in total. And one World Cup — Messi's, in 2022."
+},
+{
+"id": "s03-question",
+"vo": "For fifteen years they did not just win the Ballon d'Or. They occupied it. And the question nobody ever gets to ask is simple. Who was standing behind them?",
+"sub": "For fifteen years they did not just win the Ballon d'Or. They occupied it. Who was standing behind them?"
+},
+{
+"id": "s04-method",
+"vo": "So we went back to two thousand and eight, the first year either of them won it, and for every year since we took the published voting results and took two names out. Not a simulation. Not a guess. The players the voters actually ranked behind them.",
+"sub": "We went back to 2008 — the first year either won it — and took two names out of the published voting results. Not a simulation. The players the voters actually ranked behind them."
+},
+{
+"id": "s05-caveat",
+"vo": "One thing before we start, and it matters. Voters rank a ballot. With two names gone, lower preferences would have moved in ways the published result cannot show. So this is not who would have won. It is the voters' next choice. A smaller claim, and a true one.",
+"sub": "Voters rank a ballot. With two names gone, lower preferences would have shifted in ways the result cannot show. So this is the voters' next choice — not who would have won."
+},
+{
+"id": "y2008",
+"vo": "Two thousand and eight. Fernando Torres, Liverpool. Thirty-three goals. Liverpool won nothing that season, but in the summer Torres scored the winner in the European Championship final against Germany, and was named man of the match.",
+"sub": "2008 — Fernando Torres, Liverpool. 33 goals. Scored the winner in the Euro 2008 final against Germany."
+},
+{
+"id": "y2009",
+"vo": "Two thousand and nine. Not a striker. Xavi, Barcelona. Six league goals, ten in all. But twenty assists in La Liga, twenty-eight across the season, and a treble: the league, the cup and the European Cup.",
+"sub": "2009 — Xavi, Barcelona. 10 goals, 28 assists. Won La Liga, the Copa del Rey and the Champions League."
+},
+{
+"id": "y2010",
+"vo": "Two thousand and ten. Andres Iniesta, Barcelona, and this is the strangest entry in the whole list. One goal. One, in forty-two games. And it was the goal that won the World Cup final.",
+"sub": "2010 — Andrés Iniesta, Barcelona. 1 goal in 42 games — the goal that won the World Cup final."
+},
+{
+"id": "y2011",
+"vo": "Two thousand and eleven. Xavi again. Five goals, the league, and a second European Cup, Barcelona beating Manchester United three-one in the final.",
+"sub": "2011 — Xavi, Barcelona. 5 goals. Won La Liga and the Champions League."
+},
+{
+"id": "y2012",
+"vo": "Two thousand and twelve. Iniesta again. Eight goals, the Copa del Rey, and then Player of the Tournament as Spain won the European Championship. UEFA named him the best player in Europe.",
+"sub": "2012 — Andrés Iniesta, Barcelona. 8 goals. Euro 2012 winner and Player of the Tournament."
+},
+{
+"id": "y2013",
+"vo": "Two thousand and thirteen. Franck Ribery, Bayern Munich. Eleven goals, the Bundesliga's top assist provider, and a treble. UEFA's best player in Europe that year.",
+"sub": "2013 — Franck Ribéry, Bayern Munich. 11 goals. Won the treble; UEFA Best Player in Europe."
+},
+{
+"id": "y2014",
+"vo": "Two thousand and fourteen. And here is the one we did not expect. Manuel Neuer. A goalkeeper. Zero goals, obviously. The league, the cup, and then the World Cup with Germany, and the Golden Glove as the best goalkeeper at it.",
+"sub": "2014 — Manuel Neuer, Bayern Munich. A goalkeeper. Won the Bundesliga, the DFB-Pokal, the World Cup and the Golden Glove."
+},
+{
+"id": "y2015",
+"vo": "Two thousand and fifteen. Neymar, Barcelona. Thirty-nine goals, a treble, and joint top scorer in the Champions League. Level, that season, with Messi and Ronaldo themselves.",
+"sub": "2015 — Neymar, Barcelona. 39 goals. Won the treble; joint Champions League top scorer."
+},
+{
+"id": "y2016",
+"vo": "Two thousand and sixteen. Antoine Griezmann, Atletico Madrid. Thirty-two goals, the Golden Boot and Player of the Tournament at the European Championship. And he won nothing. He lost the Champions League final, and he lost the Euros final. The only man on this list who ended his year with no trophy at all.",
+"sub": "2016 — Antoine Griezmann, Atlético Madrid. 32 goals. Euro 2016 Golden Boot and Player of the Tournament — and lost both finals."
+},
+{
+"id": "y2017",
+"vo": "Two thousand and seventeen. Neymar again. Twenty goals in his last season at Barcelona, and then the move: two hundred and twenty-two million euros to Paris Saint-Germain. A world record that still stands today.",
+"sub": "2017 — Neymar. 20 goals in his final Barcelona season, then a world-record €222m move to PSG."
+},
+{
+"id": "y2018",
+"vo": "Two thousand and eighteen, and we do not have to remove anybody. Luka Modric won it. Two goals all season. Two. A third straight European Cup, a World Cup final with Croatia, and the Golden Ball as the best player at it. Ronaldo finished second. Messi finished fifth.",
+"sub": "2018 — Luka Modrić actually won it. 2 goals. Champions League, World Cup final, Golden Ball. Ronaldo 2nd, Messi 5th."
+},
+{
+"id": "y2019",
+"vo": "Two thousand and nineteen is the cruellest number in this entire video. Virgil van Dijk, Liverpool, European champion, the only defender ever named UEFA's best player in Europe. Messi got six hundred and eighty-six votes. Van Dijk got six hundred and seventy-nine. Seven points.",
+"sub": "2019 — Virgil van Dijk, Liverpool. Champions League winner. Messi 686 points, van Dijk 679. A 7-point margin."
+},
+{
+"id": "y2020-defer",
+"vo": "Then two thousand and twenty, which we are going to come back to at the end, because it is the one year in this whole run that we cannot answer honestly with a number.",
+"sub": "Then 2020 — which we'll come back to, because it's the one year we can't answer with a result."
+},
+{
+"id": "y2021",
+"vo": "Two thousand and twenty-one. Robert Lewandowski. Forty-one goals in twenty-nine Bundesliga games, breaking a record of Gerd Muller's that had stood for forty-nine years. He finished second.",
+"sub": "2021 — Robert Lewandowski, Bayern Munich. 41 Bundesliga goals in 29 games, breaking Gerd Müller's 49-year-old record."
+},
+{
+"id": "y2022",
+"vo": "Two thousand and twenty-two. Karim Benzema won it outright. Forty-four goals, the league, the European Cup, and the Champions League's top scorer. And the two of them? Messi was not nominated. Ronaldo finished twentieth, on nothing. Zero points.",
+"sub": "2022 — Karim Benzema, Real Madrid. 44 goals, La Liga and the Champions League. Messi not nominated; Ronaldo 20th on 0 points."
+},
+{
+"id": "y2023",
+"vo": "Two thousand and twenty-three. Erling Haaland, Manchester City. Fifty-two goals. Thirty-six of them in the Premier League, which nobody has ever beaten, and a treble, in his first season in England. He finished second to Messi.",
+"sub": "2023 — Erling Haaland, Manchester City. 52 goals, a record 36 in the Premier League, and the treble."
+},
+{
+"id": "y2024",
+"vo": "Two thousand and twenty-four. Rodri won it, and he is a holding midfielder. Nine goals. Fifty consecutive Premier League games without defeat, a fourth league title in a row, and Player of the Tournament as Spain won the Euros. Neither Messi nor Ronaldo made the list of thirty.",
+"sub": "2024 — Rodri, Manchester City. 9 goals. 50 unbeaten Premier League games, a 4th straight title, Euro 2024 Player of the Tournament."
+},
+{
+"id": "y2025",
+"vo": "Two thousand and twenty-five. Ousmane Dembele won it. Thirty-five goals, fifteen assists, Ligue One's top scorer, and a treble with Paris. Again, neither of them made the thirty.",
+"sub": "2025 — Ousmane Dembélé, PSG. 35 goals, 15 assists. Won the treble and the Ligue 1 Golden Boot."
+},
+{
+"id": "y2026",
+"vo": "And two thousand and twenty-six. Harry Kane. Sixty-one goals in fifty-one games for Bayern, the league and the cup, and a first Ballon d'Or at thirty-two. Ronaldo did not make the thirty. But Messi, at thirty-nine years old, playing in Miami, finished fifth in the world.",
+"sub": "2026 — Harry Kane, Bayern Munich. 61 goals in 51 games, the double, and a first Ballon d'Or. Messi still finished 5th."
+},
+{
+"id": "s20-twenty",
+"vo": "Which leaves one year. Two thousand and twenty, and we cannot answer it with a result, because there was no result. The pandemic cancelled the award. Nobody won it.",
+"sub": "2020 — no award. The pandemic cancelled it. There is no result to read."
+},
+{
+"id": "s21-owner",
+"vo": "So this one is mine, not the voters'. It is Lewandowski, and I don't think it is close. Fifty-five goals, and a treble. And here is the fact behind it: with no Ballon d'Or that year, the sport's other global award, FIFA's The Best, went to him.",
+"sub": "My call, not the voters': Robert Lewandowski. 55 goals and a treble — and FIFA's The Best went to him that year."
+},
+{
+"id": "s30-count",
+"vo": "So that is nineteen years, and fifteen different players.",
+"sub": "19 years. 15 different players."
+},
+{
+"id": "s31-finding",
+"vo": "And here is what surprised me most. Eight of those nineteen years do not go to a forward at all. They go to a goalkeeper, a centre-back, a holding midfielder, and two of the finest passers who ever played the game. Take the two greatest goalscorers out of football, and the award does not move to the next goalscorer. It moves to the people who were quietly winning everything anyway.",
+"sub": "8 of the 19 years do not go to a forward: a goalkeeper, a centre-back, a holding midfielder, and two of the finest passers ever."
+},
+{
+"id": "s32-barca",
+"vo": "And six of those nineteen years go to a Barcelona player. Xavi, Iniesta, Neymar. Remove Messi from football, and the Ballon d'Or mostly just goes to the man standing next to him.",
+"sub": "6 of the 19 go to a Barcelona player — Xavi, Iniesta, Neymar. Remove Messi, and it goes to the man next to him."
+},
+{
+"id": "s33-close",
+"vo": "Thirteen Ballon d'Ors, between two men, in a single generation. We tend to say that means they were the best. What the voting actually shows is how many careers were spent finishing second.",
+"sub": "13 Ballon d'Ors between two men in one generation. The voting shows how many careers were spent finishing second."
+}
+]

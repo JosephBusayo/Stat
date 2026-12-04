@@ -1,0 +1,382 @@
+{
+  "_what": "Per-year performance figures for each counterfactual pick in episode 003. Tier 2 (documented).",
+  "_method": "Read off each player's own Wikipedia article: the season row of the club career-statistics table, plus the Honours list. Figures marked verbatim were quoted from raw page text; nothing here comes from a model summary of an unread section.",
+  "_read_on": "2026-12-04",
+  "_important": "NONE of these club tables has an assists column. Assists exist for exactly two entries (Xavi 2008-09 and Dembele 2024-25) because the prose happens to state them. So assists CANNOT be the per-year stat for this episode. Goals, trophies and the individual award of that year can.",
+  "_basis_change": "Through 2021 the Ballon d'Or was awarded on the calendar year; from 2022 on the season. Where a case straddles two calendar years the script names the season it means.",
+  "years": {
+    "2008": {
+      "pick": "Fernando Torres",
+      "club": "Liverpool",
+      "season": "2007-08",
+      "placed": "3rd",
+      "goals_all": 33,
+      "goals_league": 24,
+      "league": "Premier League",
+      "won": [
+        "UEFA European Championship 2008 with Spain"
+      ],
+      "beat": "Scored the winner in the Euro 2008 final against Germany, 1-0, and was man of the match.",
+      "verbatim": "Torres scored the winner and was named the man of the match in the final against Germany in a 1-0 victory.",
+      "note": "Liverpool won no trophy in 2007-08. His case is Euro 2008 plus 33 goals.",
+      "source": "https://en.wikipedia.org/wiki/Fernando_Torres",
+      "position": "striker"
+    },
+    "2009": {
+      "pick": "Xavi",
+      "club": "Barcelona",
+      "season": "2008-09",
+      "placed": "3rd",
+      "goals_all": 10,
+      "goals_league": 6,
+      "league": "La Liga",
+      "assists_all": 28,
+      "assists_league": 20,
+      "won": [
+        "La Liga",
+        "Copa del Rey",
+        "UEFA Champions League"
+      ],
+      "beat": "A treble, and 28 assists - the only entry in the episode with a sourced assists figure.",
+      "verbatim": "Xavi was the highest assisting player in La Liga with 20 | he earned 28 assists overall that season",
+      "source": "https://en.wikipedia.org/wiki/Xavi_(footballer,_born_1980)",
+      "position": "midfielder"
+    },
+    "2010": {
+      "pick": "Andres Iniesta",
+      "club": "Barcelona",
+      "season": "2009-10",
+      "placed": "2nd",
+      "goals_all": 1,
+      "goals_league": 1,
+      "league": "La Liga",
+      "won": [
+        "La Liga",
+        "FIFA World Cup 2010 with Spain"
+      ],
+      "beat": "One goal in forty-two games all season - and the one that won the World Cup final.",
+      "verbatim": "he scored the winning goal in the final against the Netherlands, for which he was named the Man of the Match",
+      "source": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta",
+      "position": "midfielder"
+    },
+    "2011": {
+      "pick": "Xavi",
+      "club": "Barcelona",
+      "season": "2010-11",
+      "placed": "3rd",
+      "goals_all": 5,
+      "goals_league": 3,
+      "league": "La Liga",
+      "won": [
+        "La Liga",
+        "UEFA Champions League"
+      ],
+      "beat": "A second European Cup, Barcelona beating Manchester United 3-1 in the final.",
+      "assists_note": "NOT FOUND for 2010-11. Do not reuse the 2008-09 figure.",
+      "source": "https://en.wikipedia.org/wiki/Xavi_(footballer,_born_1980)",
+      "position": "midfielder"
+    },
+    "2012": {
+      "pick": "Andres Iniesta",
+      "club": "Barcelona",
+      "season": "2011-12",
+      "placed": "3rd",
+      "goals_all": 8,
+      "goals_league": 2,
+      "league": "La Liga",
+      "won": [
+        "Copa del Rey",
+        "UEFA Euro 2012 with Spain"
+      ],
+      "beat": "Player of the Tournament at Euro 2012, and UEFA Best Player in Europe.",
+      "verbatim": "UEFA Euro Player of the Tournament: 2012 | UEFA Best Player in Europe Award: 2012",
+      "source": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta",
+      "position": "midfielder"
+    },
+    "2013": {
+      "pick": "Franck Ribery",
+      "club": "Bayern Munich",
+      "season": "2012-13",
+      "placed": "3rd",
+      "goals_all": 11,
+      "goals_league": 10,
+      "league": "Bundesliga",
+      "won": [
+        "Bundesliga",
+        "DFB-Pokal",
+        "UEFA Champions League"
+      ],
+      "beat": "A treble, the Bundesliga's top assist provider, and UEFA Best Player in Europe.",
+      "verbatim": "UEFA Best Player in Europe Award: 2012-13 | Bundesliga top assist provider: 2010-11, 2011-12, 2012-13",
+      "assists_note": "The honour is a title, not a count. No assists number is on the page.",
+      "source": "https://en.wikipedia.org/wiki/Franck_Rib%C3%A9ry",
+      "position": "winger"
+    },
+    "2014": {
+      "pick": "Manuel Neuer",
+      "club": "Bayern Munich",
+      "season": "2013-14",
+      "placed": "3rd",
+      "goals_all": 0,
+      "goals_league": 0,
+      "league": "Bundesliga",
+      "position": "goalkeeper",
+      "won": [
+        "Bundesliga",
+        "DFB-Pokal",
+        "FIFA World Cup 2014 with Germany"
+      ],
+      "beat": "World Cup winner and Golden Glove as the tournament's best goalkeeper.",
+      "verbatim": "Neuer won the 2014 tournament with Germany as well as the Golden Glove award for being the best goalkeeper in the tournament.",
+      "clean_sheets_note": "NOT FOUND for 2013-14. The page gives 21 clean sheets for 2015-16, a different season - DO NOT USE IT HERE.",
+      "source": "https://en.wikipedia.org/wiki/Manuel_Neuer"
+    },
+    "2015": {
+      "pick": "Neymar",
+      "club": "Barcelona",
+      "season": "2014-15",
+      "placed": "3rd",
+      "goals_all": 39,
+      "goals_league": 22,
+      "league": "La Liga",
+      "won": [
+        "La Liga",
+        "Copa del Rey",
+        "UEFA Champions League"
+      ],
+      "beat": "A treble, 39 goals, and joint top scorer in the Champions League - level with Messi and Ronaldo.",
+      "verbatim": "UEFA Champions League top scorer: 2014-15 (tied with Cristiano Ronaldo and Lionel Messi)",
+      "source": "https://en.wikipedia.org/wiki/Neymar",
+      "position": "forward"
+    },
+    "2016": {
+      "pick": "Antoine Griezmann",
+      "club": "Atletico Madrid",
+      "season": "2015-16",
+      "placed": "3rd",
+      "goals_all": 32,
+      "goals_league": 22,
+      "league": "La Liga",
+      "won": [],
+      "beat": "Golden Boot and Player of the Tournament at Euro 2016 - and runner-up in both the Champions League and the Euros.",
+      "verbatim": "UEFA European Championship Golden Boot: 2016 | UEFA European Championship Player of the Tournament: 2016 | UEFA Champions League runner-up: 2015-16",
+      "note": "He won NOTHING that year. Two finals, two defeats. That is the beat - say it.",
+      "euro_goal_count_note": "The page states no Euro 2016 goal total. A count of its own goal table gives six, but the page does not assert it, so the script uses the Golden Boot honour and NO number.",
+      "source": "https://en.wikipedia.org/wiki/Antoine_Griezmann",
+      "position": "forward"
+    },
+    "2017": {
+      "pick": "Neymar",
+      "club": "Barcelona, then Paris Saint-Germain",
+      "season": "2016-17 at Barcelona",
+      "placed": "3rd",
+      "goals_all": 20,
+      "goals_league": 13,
+      "league": "La Liga",
+      "won": [
+        "Copa del Rey"
+      ],
+      "beat": "Left for Paris in a world-record 222 million euro transfer, still the largest ever paid.",
+      "verbatim": "In 2017, Neymar joined Paris Saint-Germain in a world-record 222 million transfer",
+      "note": "The award was still on a calendar year, so 2017 spans his last Barcelona season and the move. Name the season.",
+      "source": "https://en.wikipedia.org/wiki/Neymar",
+      "position": "forward"
+    },
+    "2018": {
+      "pick": "Luka Modric",
+      "club": "Real Madrid",
+      "season": "2017-18",
+      "placed": "WON IT",
+      "winner_points": 753,
+      "goals_all": 2,
+      "goals_league": 1,
+      "league": "La Liga",
+      "won": [
+        "UEFA Champions League",
+        "FIFA Club World Cup",
+        "World Cup runner-up with Croatia"
+      ],
+      "beat": "Two goals all season. A third straight European Cup, a World Cup final, and the Golden Ball as its best player.",
+      "verbatim": "He individually won the Golden Ball as the tournament's best player in 2018 | starting in the final victory against Liverpool which saw Madrid win their third consecutive title",
+      "the_two": {
+        "Cristiano Ronaldo": "2nd, 476 pts",
+        "Lionel Messi": "5th, 280 pts"
+      },
+      "source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
+      "position": "midfielder"
+    },
+    "2019": {
+      "pick": "Virgil van Dijk",
+      "club": "Liverpool",
+      "season": "2018-19",
+      "placed": "2nd",
+      "goals_all": 6,
+      "goals_league": 4,
+      "league": "Premier League",
+      "position": "centre-back",
+      "won": [
+        "UEFA Champions League"
+      ],
+      "beat": "Lost the Ballon d'Or by SEVEN POINTS - 686 to 679 - and is still the only defender ever to be named UEFA Men's Player of the Year.",
+      "verbatim": "the only defender to win the UEFA Men's Player of the Year Award | PFA Players' Player of the Year: 2018-19",
+      "margin": {
+        "Lionel Messi": 686,
+        "Virgil van Dijk": 679,
+        "gap": 7,
+        "source": "https://en.wikipedia.org/wiki/2019_Ballon_d%27Or"
+      },
+      "clean_sheets_note": "NOT FOUND. No season clean-sheet figure on the page.",
+      "source": "https://en.wikipedia.org/wiki/Virgil_van_Dijk"
+    },
+    "2020": {
+      "pick": "Robert Lewandowski",
+      "club": "Bayern Munich",
+      "season": "2019-20",
+      "placed": "NO VOTE - OWNER'S CALL",
+      "goals_all": 55,
+      "goals_league": 34,
+      "league": "Bundesliga",
+      "won": [
+        "Bundesliga",
+        "DFB-Pokal",
+        "UEFA Champions League"
+      ],
+      "beat": "Fifty-five goals and a treble, in the one year the award was never given.",
+      "verbatim": "The Best FIFA Men's Player: 2020, 2021 | UEFA Men's Player of the Year: 2019-20",
+      "TIER": 4,
+      "MUST_BE_LABELLED": "There was no 2020 vote and so no next-placed player. This is the owner's opinion, must be said aloud as such, and carries NO voting figure because none exists. The 55 goals and the treble are Tier 2 and may be shown.",
+      "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
+      "position": "striker"
+    },
+    "2021": {
+      "pick": "Robert Lewandowski",
+      "club": "Bayern Munich",
+      "season": "2020-21",
+      "placed": "2nd",
+      "goals_all": 48,
+      "goals_league": 41,
+      "league": "Bundesliga",
+      "won": [
+        "Bundesliga"
+      ],
+      "beat": "Forty-one goals in twenty-nine Bundesliga games, breaking a record of Gerd Muller's that had stood forty-nine years.",
+      "verbatim": "he scored 41 goals in 29 Bundesliga appearances | surpassing Gerd Muller's single-season record of 40 goals, which had stood for 49 years",
+      "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
+      "position": "striker"
+    },
+    "2022": {
+      "pick": "Karim Benzema",
+      "club": "Real Madrid",
+      "season": "2021-22",
+      "placed": "WON IT",
+      "winner_points": 549,
+      "goals_all": 44,
+      "goals_league": 27,
+      "league": "La Liga",
+      "ucl_goals": 15,
+      "won": [
+        "La Liga",
+        "UEFA Champions League"
+      ],
+      "beat": "Forty-four goals, the league and the European Cup, and the Champions League's top scorer.",
+      "verbatim": "Benzema finished as Champions League top scorer as he won his fifth title in 2022 | Pichichi Trophy: 2021-22",
+      "the_two": {
+        "Lionel Messi": "NOT NOMINATED",
+        "Cristiano Ronaldo": "20th, ZERO points"
+      },
+      "source": "https://en.wikipedia.org/wiki/Karim_Benzema",
+      "position": "striker"
+    },
+    "2023": {
+      "pick": "Erling Haaland",
+      "club": "Manchester City",
+      "season": "2022-23",
+      "placed": "2nd",
+      "goals_all": 52,
+      "goals_league": 36,
+      "league": "Premier League",
+      "won": [
+        "Premier League",
+        "FA Cup",
+        "UEFA Champions League"
+      ],
+      "beat": "Thirty-six goals - the most anyone has scored in a Premier League season - a treble, in his first year in England.",
+      "verbatim": "setting records for the most goals in a Premier League season (36) | the most goals by a Premier League player in all competitions in a single season (52) | treble-winning debut season",
+      "source": "https://en.wikipedia.org/wiki/Erling_Haaland",
+      "position": "striker"
+    },
+    "2024": {
+      "pick": "Rodri",
+      "club": "Manchester City",
+      "season": "2023-24",
+      "placed": "WON IT",
+      "winner_points": 1170,
+      "goals_all": 9,
+      "goals_league": 8,
+      "league": "Premier League",
+      "position": "defensive midfielder",
+      "won": [
+        "Premier League",
+        "UEFA Euro 2024 with Spain"
+      ],
+      "beat": "Fifty consecutive Premier League games without defeat, a fourth league title in a row, and Player of the Tournament at the Euros.",
+      "verbatim": "he reached his 50th consecutive undefeated Premier League match with his club, placing him second only to Sol Campbell with 56 games | helped the club win an unprecedented fourth consecutive Premier League title | UEFA European Championship Player of the Tournament: 2024",
+      "the_two": {
+        "Lionel Messi": "not among the 30 nominees",
+        "Cristiano Ronaldo": "not among the 30 nominees"
+      },
+      "pass_completion_note": "NOT FOUND for 2023-24. The only figure on the page is for 2021-22 - a different season. DO NOT USE IT.",
+      "source": "https://en.wikipedia.org/wiki/Rodri"
+    },
+    "2025": {
+      "pick": "Ousmane Dembele",
+      "club": "Paris Saint-Germain",
+      "season": "2024-25",
+      "placed": "WON IT",
+      "winner_points": 1380,
+      "goals_all": 35,
+      "goals_league": 21,
+      "league": "Ligue 1",
+      "assists_all": 15,
+      "won": [
+        "Ligue 1",
+        "Coupe de France",
+        "UEFA Champions League"
+      ],
+      "beat": "A treble, Ligue 1's top scorer, and Champions League Player of the Season.",
+      "verbatim": "contributing 33 goals and 15 assists in 49 appearances as PSG won a continental treble | Ligue 1 top goalscorer: 2024-25",
+      "DISCREPANCY": "The page disagrees with itself: the career table row gives 35 goals in 53 games, the lead gives 33 in 49. The script uses the table figure (35), as it does for all nineteen entries, and this note records the other. The 15 assists come from the lead, the only assists figure available.",
+      "the_two": {
+        "Lionel Messi": "not among the 30 nominees",
+        "Cristiano Ronaldo": "not among the 30 nominees"
+      },
+      "source": "https://en.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9",
+      "position": "winger"
+    },
+    "2026": {
+      "pick": "Harry Kane",
+      "club": "Bayern Munich",
+      "season": "2025-26",
+      "placed": "WON IT",
+      "winner_points": 1055,
+      "goals_all": 61,
+      "goals_league": 36,
+      "league": "Bundesliga",
+      "ucl_goals": 14,
+      "won": [
+        "Bundesliga",
+        "DFB-Pokal"
+      ],
+      "beat": "Sixty-one goals in fifty-one games, a domestic double, and a first Ballon d'Or at thirty-two.",
+      "verbatim": "totalling 61 goals across the 2025-26 season | European Golden Shoe: 2023-24, 2025-26",
+      "CORRECTION": "An earlier figure of '73 goals for club and country' came from the 2026 Ballon d'Or page. Kane's own article does not state 73 anywhere. It gives 61 for the club season; England's calendar-year rows are 9 for 2025 and 15 for 2026, which cannot be combined into a season total without doing arithmetic no page does. The script uses 61 and calls it his Bayern season.",
+      "the_two": {
+        "Lionel Messi": "5th, 612 pts, Inter Miami",
+        "Cristiano Ronaldo": "not among the 30 nominees"
+      },
+      "source": "https://en.wikipedia.org/wiki/Harry_Kane",
+      "position": "striker"
+    }
+  },
+  "_position_note": "position is the player's listed role, used by video/claims-ep3.mjs to verify the 'eight of nineteen are not forwards' line. Modric originally had no position field and the claims check failed on him, which is the check working as intended."
+}
