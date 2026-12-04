@@ -516,26 +516,44 @@ Position was reported and never filtered. It is now filtered, because the
 episode asks which *striker* did each job, and a winger who scores is not an
 answer to that question however good his numbers are.
 
-The provider cannot supply this. Its per-player endpoint returns no position
-field at all — null in every row held — and its pooled lists give one letter
-that disagrees with the needed distinction in both directions: F for Messi,
-Griezmann, Son and Dybala, none of whom is a centre-forward, and M for Salah
-and Neymar, who outscore most of the strikers in the pool.
+The provider supplies this, but not where the pipeline was looking. Two dead
+ends first, both checked:
 
-Nor can it be derived from the metrics, and the attempt is circular: what marks
-a winger out in this data is a profile unlike a centre-forward's, which is
-precisely what the role scores measure. Deriving position from those metrics and
-then ranking on them would guarantee the answer.
+- the **per-player statistics** endpoint returns no position field at all —
+  null in every row held;
+- the **pooled lists** give one letter, and it cannot carry the distinction:
+  Messi and Sterling are both `F`.
 
-So the calls are **editorial, declared in advance, and reasoned one player at a
-time** in `data/positions.mjs` — the rule being whether leading the line was his
-main job across the window, not whether he can play there. Five are marked as
-genuinely close. On screen they appear as a judgement with the reason given,
-never as a statistic. This is the only editorial input anywhere in the pipeline
-and it is kept in one file so it can be argued with.
+Deriving position from the role metrics is not an option either, and the attempt
+is circular — what marks a winger out in this data is a profile unlike a
+centre-forward's, which is precisely what the role scores measure. Ranking on
+metrics derived from those same metrics would guarantee the answer.
 
-Eight of the thirty are held out: Salah, Messi, Griezmann, Neymar, Son, Mané,
-Sterling, Dybala. Twenty-two centre-forwards remain for twenty list places.
+The field that does the job is on a third endpoint, `/players/{id}`:
+**`positionsDetailed`**, an ordered list of position codes.
+
+| | `position` | `positionsDetailed` |
+|---|---|---|
+| Messi | F | `ST, RW, AM` |
+| Sterling | F | `LW, RW` |
+
+**The rule: a player is a centre-forward if `positionsDetailed` contains ST or
+CF.** Not whether it is listed first, and not weighted. The provider gives an
+order but documents no meaning for it, so reading significance into first place
+would be our inference wearing the provider's authority. Containing ST is a
+claim the field actually makes.
+
+Messi contains ST and is on the lists. Sterling does not and is held out, with
+the reason built from the codes themselves: "listed as left winger and right
+winger — not a striker."
+
+This replaced an editorial table of hand-written calls, which was the only place
+in the pipeline where a published list depended on an opinion. It is gone, and
+nothing is left in its place: a player whose profile has not been fetched raises
+an error rather than defaulting either way, because assuming a default is how a
+winger reaches a strikers list or a striker silently vanishes from one.
+
+One request per player, 30 for the pool, cached forever like everything else.
 
 ## 4. The cross-era segment is cut
 
@@ -554,8 +572,11 @@ Honestly stated, because each of these is a place a viewer can object:
   so the episode must never say "ever".
 - **European football is not counted.** A Champions League hat-trick is absent
   from every number on screen. The scope line has to say so.
-- **Position is a judgement.** Eight players are held out on a call, not a
-  measurement, and five more are called centre-forwards on balance.
+- **Position is the provider's call, not a reading of play.** A player is a
+  striker here if `positionsDetailed` says ST or CF. That is a sourced field
+  rather than an opinion, but it is still a label: it has no notion of how a
+  player was used in a given season, so a striker converted to a winger mid-
+  decade is counted as a striker throughout.
 - **Honourable mentions carry the weight.** Everyone excluded by position or by
   placing has to appear there with a real number and a stated reason, or the
   episode is hiding its exclusions rather than defending them.

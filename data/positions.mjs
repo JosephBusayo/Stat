@@ -1,96 +1,99 @@
-// Who is actually a centre-forward.
+// Who is a centre-forward — from the provider, not from us.
 //
-// THIS FILE IS EDITORIAL. Every other number in this project is traceable to a
-// provider response; these labels are not, and they must never be presented as
-// though they were. On screen they appear as a judgement with the reason given,
-// never as a statistic.
+// This file used to hold an editorial judgement per player. It no longer does,
+// and that is a straight improvement: it was the only place in the pipeline
+// where a list depended on an opinion.
 //
-// It exists because the provider's position field cannot carry this
-// distinction, which was checked rather than assumed:
+// The replacement is a real field. `/players/{id}` returns `positionsDetailed`,
+// an ordered list of position codes:
 //
-//   per-player endpoint   position is null in every row we hold — it does not
-//                         return the field at all
-//   pooled lists          one letter, counted over the player's ranked seasons:
-//                           Messi F:16    Griezmann F:19   Son F:12
-//                           Dybala F:12   Mbappé F:20      Lewandowski F:22
-//                           Salah M:19    Neymar M:15
+//   Messi     position F   positionsDetailed ["ST","RW","AM"]
+//   Sterling  position F   positionsDetailed ["LW","RW"]
 //
-// The letter disagrees with the distinction this episode needs in both
-// directions at once. It calls Messi, Griezmann, Son and Dybala forwards, and
-// none of the four is a centre-forward; it calls Salah and Neymar midfielders,
-// when both outscore most of the strikers in the pool. A single letter cannot
-// separate a number nine from a winger who scores, and that is the only
-// separation the lists turn on.
+// The single `position` letter cannot tell those two apart — both are F — which
+// is why relying on it would have put a winger in a strikers list. The detailed
+// codes separate them cleanly and from the source.
 //
-// Nor can the distinction be derived from the metrics. The obvious attempt is
-// circular: the thing that marks a winger out in this data is a profile unlike
-// a centre-forward's, which is exactly what the role scores measure. Deriving
-// position from those metrics and then ranking by them would guarantee the
-// answer. So the call is made openly and in advance instead, with the reason
-// recorded next to it and the provider's own letter kept alongside so the
-// disagreement stays visible.
+// THE RULE: a player is a centre-forward if `positionsDetailed` contains ST or
+// CF. Not whether it is listed first, and not weighted — the provider gives an
+// order but documents no meaning for it, so reading significance into first
+// place would be our inference dressed as their data. Containing ST is a claim
+// the field actually makes.
 //
-// The rule: a player is a centre-forward if leading the line was his main job
-// across 2015/16 -> 2025/26. Not whether he can play there, and not where he
-// finished his career — where he spent the decade. Hybrids are called on the
-// balance of the window, and the ones that are genuinely close say so.
+// Messi contains ST, so he is on the lists. Sterling does not, so he is not.
+//
+// A player with no cached profile is an ERROR, never a default. Assuming either
+// answer for a missing lookup is how a winger ends up in a strikers list, or a
+// striker silently vanishes from one.
 
-export const CENTRE_FORWARD = "cf";
-export const WIDE = "wide";
-export const DEEPER = "deeper";
+import fs from "node:fs";
+import path from "node:path";
 
-/** reason is read aloud or put on screen whenever a player is held out of a
- *  list, so it has to be a sentence a viewer would accept, not a code. */
-export const POSITION_CALL = {
-  // --- centre-forwards -----------------------------------------------------
-  "Robert Lewandowski":       { role: CENTRE_FORWARD, reason: "Centre-forward throughout, at Dortmund, Bayern and Barcelona." },
-  "Harry Kane":               { role: CENTRE_FORWARD, reason: "Centre-forward throughout, drops deep but leads the line." },
-  "Erling Haaland":           { role: CENTRE_FORWARD, reason: "Centre-forward throughout." },
-  "Karim Benzema":            { role: CENTRE_FORWARD, reason: "Real Madrid's centre-forward for the whole window." },
-  "Cristiano Ronaldo":        { role: CENTRE_FORWARD, reason: "A winger earlier in his career, but a centre-forward for all of this decade." },
-  "Luis Suárez":              { role: CENTRE_FORWARD, reason: "Centre-forward at Barcelona and Atlético." },
-  "Romelu Lukaku":            { role: CENTRE_FORWARD, reason: "Centre-forward throughout." },
-  "Ciro Immobile":            { role: CENTRE_FORWARD, reason: "Lazio's centre-forward for the whole window." },
-  "Wissam Ben Yedder":        { role: CENTRE_FORWARD, reason: "Centre-forward at Sevilla and Monaco." },
-  "Alexandre Lacazette":      { role: CENTRE_FORWARD, reason: "Centre-forward at Lyon and Arsenal." },
-  "Lautaro Martínez":         { role: CENTRE_FORWARD, reason: "Inter's centre-forward, usually in a front two." },
-  "Jamie Vardy":              { role: CENTRE_FORWARD, reason: "Leicester's centre-forward for the whole window." },
-  "Edinson Cavani":           { role: CENTRE_FORWARD, reason: "Centre-forward at PSG and Manchester United." },
-  "Edin Džeko":               { role: CENTRE_FORWARD, reason: "Centre-forward throughout." },
-  "Serhou Guirassy":          { role: CENTRE_FORWARD, reason: "Centre-forward throughout." },
-  "Álvaro Morata":            { role: CENTRE_FORWARD, reason: "Centre-forward throughout." },
-  "Sergio Agüero":            { role: CENTRE_FORWARD, reason: "City's centre-forward for his part of the window." },
-  // hybrids called as centre-forwards, on the balance of the decade
-  "Kylian Mbappé":            { role: CENTRE_FORWARD, close: true, reason: "Played off the left for much of his PSG spell, but leads the line for Real Madrid and France." },
-  "Pierre-Emerick Aubameyang": { role: CENTRE_FORWARD, close: true, reason: "Used on the left at Arsenal, but a centre-forward at Dortmund, Marseille and Barcelona." },
-  "Iago Aspas":               { role: CENTRE_FORWARD, close: true, reason: "Celta's forward, sometimes in a front two, but the man leading their line." },
-  "Andrej Kramarić":          { role: CENTRE_FORWARD, close: true, reason: "Plays as a forward for Hoffenheim, often in a two rather than alone." },
-  "Gerard Moreno":            { role: CENTRE_FORWARD, close: true, reason: "Villarreal's forward, shifted left at times but a striker by trade." },
+const FILE = path.join(import.meta.dirname, "rows", "positions.json");
 
-  // --- not centre-forwards -------------------------------------------------
-  "Mohamed Salah":            { role: WIDE, reason: "Scores like a striker but plays on the right wing." },
-  "Neymar":                   { role: WIDE, reason: "A left-sided forward, not a centre-forward." },
-  "Sadio Mané":               { role: WIDE, reason: "Mostly a left winger; used centrally only in spells." },
-  "Son Heung-min":            { role: WIDE, reason: "A left-sided forward for nearly all of the window." },
-  "Raheem Sterling":          { role: WIDE, reason: "A winger, on either flank." },
-  "Lionel Messi":             { role: DEEPER, reason: "A false nine and a right winger — he creates from deeper than a centre-forward." },
-  "Antoine Griezmann":        { role: DEEPER, reason: "Plays off the striker, and latterly as a ten." },
-  "Paulo Dybala":             { role: DEEPER, reason: "A second striker and playmaker rather than a number nine." },
+/** Codes that mean "leads the line". */
+export const CENTRE_FORWARD_CODES = new Set(["ST", "CF"]);
+
+/** Human-readable names, for the on-screen reason when a player is held out. */
+export const CODE_NAMES = {
+  ST: "striker", CF: "centre-forward",
+  LW: "left winger", RW: "right winger",
+  AM: "attacking midfielder", MC: "central midfielder",
+  ML: "left midfielder", MR: "right midfielder",
+  DM: "defensive midfielder", M: "midfielder",
+  DL: "left back", DR: "right back", DC: "centre back",
+  GK: "goalkeeper",
 };
 
-/** True only for a declared centre-forward. An unlisted player is NOT assumed
- *  to be one — a missing call is a gap to fill, not a default, and silently
- *  treating it as a yes is how a winger ends up in a strikers list. */
+let cache = null;
+function load() {
+  if (cache) return cache;
+  cache = fs.existsSync(FILE) ? JSON.parse(fs.readFileSync(FILE, "utf8")) : {};
+  return cache;
+}
+
+/** The provider's record for a player, by name. */
+export function positionRecord(player) {
+  const byName = load();
+  return byName[player] ?? null;
+}
+
+export function detailedPositions(player) {
+  return positionRecord(player)?.positionsDetailed ?? null;
+}
+
+/** True if the provider lists this player as a striker or centre-forward.
+ *  Throws for a player whose profile has not been fetched — a missing lookup is
+ *  a gap to fill, not an answer. */
 export function isCentreForward(player) {
-  return POSITION_CALL[player]?.role === CENTRE_FORWARD;
+  const rec = positionRecord(player);
+  if (!rec) throw new Error(
+    `no position profile for "${player}" — run: node data/cli.mjs player-positions`);
+  const codes = rec.positionsDetailed ?? [];
+  return codes.some((c) => CENTRE_FORWARD_CODES.has(c));
 }
 
+/** Why a held-out player is held out, in words, built from the codes the
+ *  provider gave. Read on screen, so it has to stand on its own. */
 export function positionReason(player) {
-  return POSITION_CALL[player]?.reason ?? null;
+  const codes = detailedPositions(player) ?? [];
+  if (!codes.length) return null;
+  const names = codes.map((c) => CODE_NAMES[c] ?? c);
+  const listed = names.length === 1 ? names[0]
+    : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
+  return `Listed as ${listed} — not a striker.`;
 }
 
-/** Players in the pool with no call recorded. Must be empty before any list is
- *  published. */
+/** Players with no profile cached. Must be empty before any list is published. */
 export function unclassified(players) {
-  return players.filter((p) => !POSITION_CALL[p]);
+  const byName = load();
+  return players.filter((p) => !byName[p]);
 }
+
+export function save(records) {
+  fs.mkdirSync(path.dirname(FILE), { recursive: true });
+  fs.writeFileSync(FILE, JSON.stringify(records, null, 2) + "\n");
+  cache = records;
+}
+
+export { FILE as POSITIONS_FILE };

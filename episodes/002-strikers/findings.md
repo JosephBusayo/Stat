@@ -936,3 +936,44 @@ a query that returns true, and the check runs before recording — recording is
 the expensive step and the one that makes an error permanent. A line with no
 entry is either plainly editorial ("he is the best in the air in this group" is
 backed by a rank) or it does not get recorded.
+
+---
+
+## 31. `positionsDetailed` — the field that removed the only opinion in the pipeline
+
+The position filter was built on hand-written editorial calls, because the two
+endpoints in use could not support it: the per-player statistics endpoint
+returns no position at all, and the pooled lists return one letter that is `F`
+for both Messi and Sterling.
+
+A third endpoint settles it. `/players/{id}` returns `positionsDetailed`:
+
+| Player | `position` | `positionsDetailed` |
+|---|---|---|
+| Messi | F | `ST, RW, AM` |
+| Sterling | F | `LW, RW` |
+
+So the provider does list Messi as a striker, and does not list Sterling as one.
+The rule becomes: **contains ST or CF**. Not first-listed — the order carries no
+documented meaning, and treating it as ranked would be our inference presented
+as theirs.
+
+Two things worth recording about how this was missed.
+
+**The endpoint was already in the adapter.** `player(pid)` has been defined in
+`data/providers/sportsapipro.mjs` the whole time and had never been called once:
+zero cached responses against 163 pooled lists and 83 player-season statistics.
+The conclusion "the provider cannot tell a striker from a winger" was drawn from
+the two endpoints in use, and written into the methodology as a fact about the
+provider, when it was a fact about which endpoints had been tried.
+
+**The editorial table reached the same answers and was still worse.** Its calls
+and `positionsDetailed` agree on Messi only by accident — the table held Messi
+out as "a false nine and a right winger", and the provider lists him ST. The
+table was wrong, defensibly reasoned, and unfalsifiable from inside the project.
+That is the argument against editorial inputs in general: this one was not
+careless, and it was still the weakest link in the pipeline.
+
+The guard that replaced it: a player with no cached profile raises an error.
+Defaulting to "striker" puts wingers in the lists, defaulting to "not" deletes
+strikers from them, and both failures are silent.

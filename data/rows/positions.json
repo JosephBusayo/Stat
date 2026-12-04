@@ -1,0 +1,23 @@
+{
+  "Lionel Messi": {
+    "player": "Lionel Messi",
+    "player_id": 12994,
+    "position": "F",
+    "positionsDetailed": [
+      "ST",
+      "RW",
+      "AM"
+    ],
+    "retrieved_at": "2026-12-04T10:09:29.618Z"
+  },
+  "Raheem Sterling": {
+    "player": "Raheem Sterling",
+    "player_id": 138534,
+    "position": "F",
+    "positionsDetailed": [
+      "LW",
+      "RW"
+    ],
+    "retrieved_at": "2026-12-04T10:09:17.342Z"
+  }
+}

@@ -22,7 +22,7 @@ import { poolFromTopPlayers, shortlistCreators } from "./pool.mjs";
 import { strikerPool, peakSeasonPlan } from "./strikers.mjs";
 import { typeStrikers, metrics as roleMetrics, combineSeasons, careerWindow } from "./typology.mjs";
 import { rankRoles, ROLES, baseline as roleBaseline, overall } from "./roles.mjs";
-import { isCentreForward, unclassified, POSITION_CALL } from "./positions.mjs";
+import { isCentreForward, unclassified, positionReason, save, POSITIONS_FILE, CENTRE_FORWARD_CODES } from "./positions.mjs";
 import { MIN_MINUTES_FOR_RATES } from "./normalise.mjs";
 import { seasonStartYear } from "./season.mjs";
 
@@ -218,6 +218,59 @@ const commands = {
     console.log(JSON.stringify(plan, null, 2));
   },
 
+  // Fetch /players/{id} for the pool and store positionsDetailed.
+  //
+  // One request per player, and the response never changes in a way that
+  // matters, so it is cached forever like everything else. Reads from cache
+  // first, so a re-run after the quota resets picks up where it stopped.
+  "player-positions": ([n = "30", minGoals = "40"]) => {
+    const { rows } = strikerPool({ from: WINDOW.from, to: WINDOW.to, minGoals: Number(minGoals) });
+    const picked = rows.slice(0, Number(n));
+    const out = { ...(fs.existsSync(POSITIONS_FILE)
+      ? JSON.parse(fs.readFileSync(POSITIONS_FILE, "utf8")) : {}) };
+
+    const store = (r, rec) => {
+      const p = rec.data?.data?.player ?? rec.data?.data ?? rec.data;
+      out[r.player] = {
+        player: r.player, player_id: r.player_id,
+        position: p.position ?? null,
+        positionsDetailed: p.positionsDetailed ?? null,
+        retrieved_at: rec.retrieved_at,
+      };
+      save(out);   // after each one, so a stop mid-run loses nothing
+    };
+
+    // Cache first, for every player, before anything is fetched. Two passes
+    // rather than one because the quota guard throws on the first uncached
+    // player, and a single loop would then never reach the cached ones behind
+    // it — the run would report nothing held when it holds plenty.
+    let fromCache = 0;
+    for (const r of picked) {
+      if (out[r.player]) { fromCache++; continue; }
+      try { store(r, api.player(r.player_id, { cachedOnly: true })); fromCache++; }
+      catch { /* not cached; the fetch pass will try */ }
+    }
+
+    let fetched = 0, stopped = null;
+    for (const r of picked) {
+      if (out[r.player]) continue;
+      try { store(r, api.player(r.player_id)); fetched++; }
+      catch (e) { stopped = `${r.player}: ${e.message}`; break; }
+    }
+
+    for (const r of picked) {
+      const rec = out[r.player];
+      if (!rec) { console.log(`  ${r.player.padEnd(26)}(not fetched)`); continue; }
+      const codes = rec.positionsDetailed ?? [];
+      const cf = codes.some((c) => CENTRE_FORWARD_CODES.has(c));
+      console.log(`  ${r.player.padEnd(26)}${rec.position ?? "?"}  ` +
+        `${codes.join("/").padEnd(14)}${cf ? "striker" : "HELD OUT"}`);
+    }
+    const missing = picked.filter((r) => !out[r.player]).length;
+    console.log(`\n${fetched} fetched, ${fromCache} already held, ${missing} still missing`);
+    if (stopped) console.log(`stopped at ${stopped}`);
+  },
+
   // Every domestic-league season in the window for the top n of the pool. This
   // is the collection the decade model needs: no best-three filter, because the
   // profile is the whole decade, and no Champions League, because its coverage
@@ -313,7 +366,7 @@ const commands = {
 
     const missing = unclassified(profiles.map((p) => p.player));
     if (missing.length)
-      throw new Error(`no position call for: ${missing.join(", ")} — add to data/positions.mjs`);
+      throw new Error(`no position profile for: ${missing.join(", ")}\n  run: node data/cli.mjs player-positions`);
 
     const ranked = rankRoles(profiles);
     const cf = profiles.filter((p) => isCentreForward(p.player));
@@ -328,7 +381,7 @@ const commands = {
         .filter((p) => !isCentreForward(p.player) && p.wouldBe <= Number(topN));
       for (const p of heldOut)
         console.log(`     -- ${p.player} would have been ${p.wouldBe} (${p.score}): ` +
-                    `${POSITION_CALL[p.player].reason}`);
+                    `${positionReason(p.player)}`);
       if (heldOut.length) console.log("");
     }
   },
@@ -357,7 +410,7 @@ const commands = {
     });
     for (const p of heldOut)
       console.log(`     -- ${p.player} would have been ${p.wouldBe} (${p.score}): ` +
-                  `${POSITION_CALL[p.player].reason}`);
+                  `${positionReason(p.player)}`);
     if (unscored.length) {
       console.log(`\nnot scored overall (missing a role):`);
       for (const p of unscored) console.log(`    ${p.player.padEnd(24)}missing ${p.missing.join(", ")}`);
