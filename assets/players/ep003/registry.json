@@ -8,25 +8,128 @@
   },
   "_ERA_MISMATCH": "Four photographs show the player in a kit from a different season than the year being discussed. Minor, and viewers rarely notice, but noted so it is a choice rather than an oversight.",
   "players": {
-    "torres":      { "year": 2008, "file": "torres.jpg", "px": "2752x1548", "kit": "Liverpool, Carlsberg era", "era_ok": true },
-    "xavi":        { "year": "2009, 2011", "file": "xavi.jpg", "px": "654x469", "kit": "Barcelona 2010-11", "era_ok": true },
-    "iniesta":     { "year": "2010, 2012", "file": "iniesta.jpg", "px": "678x452", "kit": "Barcelona 2012-13", "era_ok": true },
-    "ribery":      { "year": 2013, "file": "ribery.jpg", "px": "588x420", "kit": "Bayern red", "era_ok": true },
-    "neuer":       { "year": 2014, "file": "neuer.jpg", "px": "1920x1440", "kit": "Bayern modern black/grey keeper shirt", "era_ok": false, "note": "Recent kit, not 2014." },
-    "neymar":      { "year": "2015, 2017", "file": "neymar.jpg", "px": "495x619", "kit": "Barcelona 2013-14", "era_ok": true },
-    "griezmann":   { "year": 2016, "file": "griezmann.jpg", "px": "495x619", "kit": "Atletico with Riyadh Air sponsor", "era_ok": false, "note": "Sponsor dates this to 2024 or later, not 2016." },
-    "modric":      { "year": 2018, "file": "modric.jpg", "px": "554x554", "kit": "Real Madrid recent white", "era_ok": false, "note": "Not the 2018 kit." },
-    "lewandowski": { "year": "2020, 2021", "file": "lewandowski.jpg", "px": "495x619", "kit": "Bayern 2021-22 red", "era_ok": true },
-    "benzema":     { "year": 2022, "file": "benzema.jpg", "px": "678x452", "kit": "Real Madrid 2021-22", "era_ok": true },
-    "rodri":       { "year": 2024, "file": "rodri.jpg", "px": "1200x857", "kit": "Manchester City light blue", "era_ok": true },
-    "kane":        { "year": 2026, "file": "kane.jpg", "px": "682x450", "kit": "Bayern 2023-24 red", "era_ok": false, "note": "Not the 2025-26 kit." }
+    "torres": {
+      "year": 2008,
+      "file": "torres.jpg",
+      "px": "2752x1548",
+      "kit": "Liverpool, Carlsberg era",
+      "era_ok": true
+    },
+    "xavi": {
+      "year": "2009, 2011",
+      "file": "xavi.jpg",
+      "px": "654x469",
+      "kit": "Barcelona 2010-11",
+      "era_ok": true
+    },
+    "iniesta": {
+      "year": "2010, 2012",
+      "file": "iniesta.jpg",
+      "px": "678x452",
+      "kit": "Barcelona 2012-13",
+      "era_ok": true
+    },
+    "ribery": {
+      "year": 2013,
+      "file": "ribery.jpg",
+      "px": "588x420",
+      "kit": "Bayern red",
+      "era_ok": true
+    },
+    "neuer": {
+      "year": 2014,
+      "file": "neuer.jpg",
+      "px": "1920x1440",
+      "kit": "Bayern modern black/grey keeper shirt",
+      "era_ok": false,
+      "note": "Recent kit, not 2014."
+    },
+    "neymar": {
+      "year": "2015, 2017",
+      "file": "neymar.jpg",
+      "px": "495x619",
+      "kit": "Barcelona 2013-14",
+      "era_ok": true
+    },
+    "griezmann": {
+      "year": 2016,
+      "file": "griezmann.jpg",
+      "px": "495x619",
+      "kit": "Atletico with Riyadh Air sponsor",
+      "era_ok": false,
+      "note": "Sponsor dates this to 2024 or later, not 2016."
+    },
+    "modric": {
+      "year": 2018,
+      "file": "modric.jpg",
+      "px": "554x554",
+      "kit": "Real Madrid recent white",
+      "era_ok": false,
+      "note": "Not the 2018 kit."
+    },
+    "lewandowski": {
+      "year": "2020, 2021",
+      "file": "lewandowski.jpg",
+      "px": "495x619",
+      "kit": "Bayern 2021-22 red",
+      "era_ok": true
+    },
+    "benzema": {
+      "year": 2022,
+      "file": "benzema.jpg",
+      "px": "678x452",
+      "kit": "Real Madrid 2021-22",
+      "era_ok": true
+    },
+    "rodri": {
+      "year": 2024,
+      "file": "rodri.jpg",
+      "px": "1200x857",
+      "kit": "Manchester City light blue",
+      "era_ok": true
+    },
+    "kane": {
+      "year": 2026,
+      "file": "kane.jpg",
+      "px": "682x450",
+      "kit": "Bayern 2023-24 red",
+      "era_ok": false,
+      "note": "Not the 2025-26 kit."
+    },
+    "vandijk": {
+      "year": 2019,
+      "file": "vandijk.jpg",
+      "px": "1657x1243",
+      "kit": "Liverpool 2019-20",
+      "era_ok": true
+    },
+    "haaland": {
+      "year": 2023,
+      "file": "haaland.jpg",
+      "px": "1920x1080",
+      "kit": "Manchester City 2022-23",
+      "era_ok": true
+    },
+    "dembele": {
+      "year": 2025,
+      "file": "dembele.jpg",
+      "px": "479x640",
+      "kit": "PSG 2024-25",
+      "era_ok": true
+    }
   },
-  "_MISSING": {
-    "van_dijk": "2019 - Liverpool. Needed.",
-    "haaland":  "2023 - Manchester City. Needed.",
-    "dembele":  "2025 - Paris Saint-Germain. Needed.",
-    "messi":    "Needed for the opening and the thumbnail.",
-    "ronaldo":  "Needed for the opening and the thumbnail."
+  "_RESOLUTION_SIZE": "The renderer composes at 1920x1080. Largest: torres 2752px, neuer 1920, haaland 1920, vandijk 1657, rodri 1200, ronaldo 1200. Smallest: dembele 479, griezmann/lewandowski/neymar 495, messi 498. The small ones are fine at a third of frame but will soften as a full-bleed hero, so the scene layout should keep faces at card size rather than full-bleed.",
+  "the_two": {
+    "messi": {
+      "file": "messi.jpg",
+      "px": "498x616",
+      "kit": "Barcelona 2010-11"
+    },
+    "ronaldo": {
+      "file": "ronaldo.jpg",
+      "px": "1200x1200",
+      "kit": "Real Madrid 2016-17"
+    }
   },
-  "_RESOLUTION_SIZE": "The renderer composes at 1920x1080. Six of the twelve are under 700px wide, which will soften noticeably when a face fills a third of the frame. Acceptable for a cutaway, visibly soft for a hero shot. The Wikipedia alternatives are mostly larger."
+  "_COMPLETE": "All 15 picks plus Messi and Ronaldo now have a photograph. 17 of 17."
 }

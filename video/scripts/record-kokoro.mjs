@@ -39,7 +39,9 @@ if (!todo.length) { console.log("nothing to do"); process.exit(0); }
 
 // One python process for the whole batch: loading the model takes far longer
 // than synthesising a line, so per-line processes would dominate the runtime.
-const job = todo.map((l) => ({ id: l.id, text: l.vo, out: path.join(audioDir, `${l.id}.wav`) }));
+// speed is optional per line: Kokoro paces some sentences faster than others,
+// and a line flagged above 210 wpm is slowed here rather than reworded.
+const job = todo.map((l) => ({ id: l.id, text: l.vo, speed: l.speed ?? 1.0, out: path.join(audioDir, `${l.id}.wav`) }));
 const script = `
 import json, sys, time
 from kokoro_onnx import Kokoro
@@ -48,7 +50,7 @@ job = json.load(sys.stdin)
 k = Kokoro(${JSON.stringify(MODEL)}, ${JSON.stringify(VOICES)})
 out = {}
 for item in job:
-    s, sr = k.create(item["text"], voice=${JSON.stringify(voice)}, speed=1.0, lang="en-gb")
+    s, sr = k.create(item["text"], voice=${JSON.stringify(voice)}, speed=item.get("speed", 1.0), lang="en-gb")
     sf.write(item["out"], s, sr)
     out[item["id"]] = round(len(s) / sr, 3)
 print("___RESULT___" + json.dumps(out))
