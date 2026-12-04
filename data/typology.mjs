@@ -411,3 +411,32 @@ export function careerWindow(rows, { from, to, leagueOnly = true } = {}) {
   if (typeof pooled.minutes !== "number" || pooled.minutes < MIN_MINUTES_FOR_RATES) return null;
   return pooled;
 }
+
+/** Players in `plan` whose collected rows do not cover every planned
+ *  player-season. Returns [{ player, player_id, have, of, missing }].
+ *
+ *  A decade profile built from part of a player's seasons is still a
+ *  valid-looking profile — real rates, computable z-scores, and a place at the
+ *  top of a list with nothing on screen to say it is partial. Mid-collection
+ *  that put Lukaku first among target men on three seasons of ten. Partial data
+ *  is not a smaller sample of the same thing; it is a different player. */
+export function incompletePlayers(rows, plan) {
+  const have = new Map();
+  for (const r of rows) {
+    if (!have.has(r.player_id)) have.set(r.player_id, new Set());
+    have.get(r.player_id).add(`${r.season}|${r.competition}`);
+  }
+  const want = new Map();
+  for (const x of plan) {
+    if (!want.has(x.player_id)) want.set(x.player_id, { player: x.player, keys: new Set() });
+    want.get(x.player_id).keys.add(`${x.season}|${x.competition}`);
+  }
+  const out = [];
+  for (const [id, { player, keys }] of want) {
+    const got = have.get(id) ?? new Set();
+    const missing = [...keys].filter((k) => !got.has(k));
+    if (missing.length)
+      out.push({ player, player_id: id, have: keys.size - missing.length, of: keys.size, missing });
+  }
+  return out;
+}

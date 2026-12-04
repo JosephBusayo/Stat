@@ -20,7 +20,7 @@ import * as api from "./providers/sportsapipro.mjs";
 import { playerSeasonRow, per90 } from "./normalise.mjs";
 import { poolFromTopPlayers, shortlistCreators } from "./pool.mjs";
 import { strikerPool, peakSeasonPlan } from "./strikers.mjs";
-import { typeStrikers, metrics as roleMetrics, combineSeasons, careerWindow } from "./typology.mjs";
+import { typeStrikers, metrics as roleMetrics, combineSeasons, careerWindow, incompletePlayers } from "./typology.mjs";
 import { rankRoles, ROLES, baseline as roleBaseline, overall } from "./roles.mjs";
 import { isCentreForward, unclassified, positionReason, save, POSITIONS_FILE, CENTRE_FORWARD_CODES } from "./positions.mjs";
 import { MIN_MINUTES_FOR_RATES } from "./normalise.mjs";
@@ -68,7 +68,28 @@ const profilesFrom = (rowsFile) => {
     if (!byPlayer.has(r.player_id)) byPlayer.set(r.player_id, []);
     byPlayer.get(r.player_id).push(r);
   }
+
+  // A HALF-COLLECTED PLAYER MUST NOT BE SCORED.
+  //
+  // A decade profile built from three of a player's ten seasons is still a
+  // valid-looking profile: the rates are real, the z-scores compute, and the
+  // list prints with him at the top. Mid-collection this produced Lukaku first
+  // among target men on three seasons of ten, and nothing on screen would have
+  // said so. The figures would each have been traceable to a source and the
+  // ranking would still have been a fiction.
+  //
+  // So completeness is checked against the plan the rows were collected from,
+  // and an incomplete player is withheld rather than ranked. Partial data is
+  // not a smaller sample of the same thing; it is a different player.
+  const planFile = rowsFile.replace(/\.rows\.json$/, ".json");
+  let incomplete = [];
+  if (planFile !== rowsFile && fs.existsSync(planFile)) {
+    incomplete = incompletePlayers(rows, JSON.parse(fs.readFileSync(planFile, "utf8")));
+    for (const p of incomplete) byPlayer.delete(p.player_id);
+  }
+
   const profiles = [];
+  profiles.incomplete = incomplete;
   for (const [id, rs] of byPlayer) {
     const career = careerWindow(rs, { ...WINDOW, leagueOnly: true });
     if (!career) continue;
@@ -379,7 +400,15 @@ const commands = {
 
     const ranked = rankRoles(profiles);
     const cf = profiles.filter((p) => isCentreForward(p.player));
-    console.log(`${profiles.length} forwards scored, ${cf.length} centre-forwards listed\n`);
+    console.log(`${profiles.length} forwards scored, ${cf.length} centre-forwards listed`);
+    if (profiles.incomplete?.length) {
+      console.log(`\n  *** PROVISIONAL — ${profiles.incomplete.length} player(s) withheld, ` +
+                  `collection unfinished. NOT FOR PUBLICATION. ***`);
+      for (const p of profiles.incomplete)
+        console.log(`      ${p.player.padEnd(26)}${p.have}/${p.of} seasons`);
+      console.log(`      finish: node data/cli.mjs collect data/rows/plan-decade.json`);
+    }
+    console.log("");
 
     for (const [role, list] of Object.entries(ranked)) {
       printRole(role, list.filter((p) => isCentreForward(p.player)), topN);
@@ -408,7 +437,11 @@ const commands = {
     const roles = Object.keys(ranked);
     const g = new Map(profiles.map((p) => [p.player, p]));
     console.log(`Closest to doing all four jobs — mean of the four role scores`);
-    console.log(`(not a ranking of who is best; see model/methodology.md)\n`);
+    console.log(`(not a ranking of who is best; see model/methodology.md)`);
+    if (profiles.incomplete?.length)
+      console.log(`\n  *** PROVISIONAL — ${profiles.incomplete.length} player(s) withheld, ` +
+                  `collection unfinished. NOT FOR PUBLICATION. ***`);
+    console.log("");
     console.log("    ".padEnd(8) + "player".padEnd(24) + "overall" +
                 roles.map((r) => r.split(" ")[0].slice(0, 8).padStart(10)).join("") + "    goals");
     list.slice(0, Number(topN)).forEach((p, i) => {
