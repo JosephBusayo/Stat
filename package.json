@@ -1,13 +1,13 @@
 {
   "name": "stat",
   "version": "1.0.0",
-  "description": "A repeatable pipeline for producing original, data-driven football player-comparison videos (6–7 min landscape for YouTube, adapted vertical cuts for TikTok and Shorts).",
+  "description": "A repeatable pipeline for producing original, data-driven football player-comparison videos (6\u20137 min landscape for YouTube, adapted vertical cuts for TikTok and Shorts).",
   "main": "index.js",
   "directories": {
     "doc": "docs"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test data/*.test.mjs"
   },
   "repository": {
     "type": "git",

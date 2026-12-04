@@ -41,8 +41,31 @@ node data/cli.mjs quota
 node data/cli.mjs seasons <competition>
 node data/cli.mjs pool <competition> <season>
 node data/cli.mjs shortlist ...
+node data/cli.mjs player-positions       # /players/{id} -> positionsDetailed
+node data/cli.mjs plan-decade            # writes the collection plan
+node data/cli.mjs key-swapped            # after the owner supplies a new key
 node data/cli.mjs sweep ...        # expensive: one request per competition-season
 ```
+
+**Three endpoints, and they carry different things.** This cost a wrong
+conclusion once — see findings §31 — so it is written down:
+
+| Endpoint | Gives | Position? |
+|---|---|---|
+| `/tournament/{t}/season/{s}/top-players` | censored top-50 per category | one letter, `F`/`M`/… |
+| `/players/{p}/tournament/{t}/season/{s}/statistics` | the 108-field season row | **none at all** |
+| `/players/{p}` | profile | **`positionsDetailed`**: `ST`, `LW`, `AM`, … |
+
+The single letter cannot separate a striker from a winger — Messi and Sterling
+are both `F`. `positionsDetailed` can: Messi is `ST/RW/AM`, Sterling is `LW/RW`.
+**A player is a centre-forward iff `positionsDetailed` contains `ST` or `CF`**,
+and that is the only position rule anywhere in the pipeline. Before concluding
+the provider lacks a field, check all three.
+
+**A new key:** the owner pastes it into the secure credential form, never into
+chat, and the proxy injects it. Then run `key-swapped` — the quota guard refuses
+at two remaining, and after a swap that figure belongs to the spent key, so
+without it the guard refuses every call on a fresh allowance.
 
 Already cached: Big 5 + Champions League **2015/16 → 2026/27**, Big 5
 **2000/01 → 2014/15**, and Champions League **2003/04 → 2014/15**. 175 responses.
@@ -78,8 +101,23 @@ Similarity is **distance from the reference**, not rank in the population. Ranki
 on **raw totals** — league normalisation exists (`normalise-season.mjs`) but is for
 spoken commentary only, never for reordering a table.
 
-Position is a starting point, not a filter. A wing-back who created as many big
-chances belongs in the comparison, with the difference named out loud.
+**Position is a filter for episode 002, and was not for 001.** In 001 a
+wing-back who created as many big chances belonged in the comparison, with the
+difference named out loud. In 002 the question is which *striker* does each job,
+so a winger who scores is not an answer however good his numbers are: lists are
+filtered to `positionsDetailed` containing `ST` or `CF`. Everyone in the pool is
+still *scored*, and anyone held out who would have placed is named with the
+position he is listed as — which is what makes the exclusion defensible rather
+than just a smaller pool.
+
+**Episode 002 is a decade model, not a peak model.** A player's profile is his
+whole 2015/16 → 2025/26 domestic-league record pooled into one aggregate:
+counting stats summed, ratios recomputed from those totals, each rate divided by
+the minutes its own field was observed over. Not an average of per-season rates
+— that weights a 300-minute injury season as heavily as a 3,000-minute one.
+Champions League rows are excluded here, because European coverage across the
+pool runs from ten seasons to none and pooling it measures different players in
+different competitions.
 
 ### 3. Script — `episodes/<id>/script.md`, `video/narration.json`
 
@@ -88,6 +126,25 @@ chances belongs in the comparison, with the difference named out loud.
 ("422"). Both are needed; captions and speech are not the same text.
 
 Pace runs ~175 wpm. Budget ~5,500 characters for a 6½-minute episode.
+
+**Every line that asserts something about the data needs a query that proves
+it.** `video/claims.mjs` pairs each narration id with a function that must
+return true, and it runs **before recording** — recording is the expensive step
+and the one that makes an error permanent:
+
+```bash
+node video/claims.mjs video/narration-ep2.json data/rows/plan-decade.rows.json
+```
+
+A line making a factual claim with no entry fails the check; a line that truly
+asserts nothing goes in `EDITORIAL` by name. This exists because three false
+lines shipped — "one man in three of the four lists", Kane as "the only man in
+three of these four lists", and "the data lists Messi and Salah as midfielders"
+— and all three had the same cause: **prose written about a table from memory
+while the table sat one query away.** The model was right every time; only the
+sentence describing it was wrong, which is invisible on re-reading because the
+sentence is plausible and the numbers around it check out. Do not describe a
+list you have not just queried.
 
 ### 4. Voice — `video/scripts/record-new.mjs`
 
@@ -213,13 +270,32 @@ They can be deleted.
 Episode 001 — *Who could replace Kevin De Bruyne?* — is delivered: 6m34s, 1080p30,
 −14 LUFS, subtitles, thumbnail.
 
-Episode 002 is in planning: a typology of strikers — the recognised categories, the
-top five in each, then an overall top five.
+Episode 002 — *the types of striker, and the best of the decade in each* — has been
+cut once and is being rebuilt. **A full version was delivered (10m40s) and should
+not be published:** it was built on peak-three seasons rather than the decade, it
+reached outside the pool's centre-forwards, and it contains a false line (see
+findings §30). Treat the rendered output as superseded; the brand, scene
+components and render chain are all sound and are reused as they are.
+
+The rebuilt model is pre-registered in `model/methodology.md` under
+"Revision, 2026-12-04 — the decade model". Shape: four role lists of five
+centre-forwards each, then an overall five, plus three honourable mentions that
+each carry a real number and a stated reason for missing out.
 
 Open items:
 
+- **Collection is unfinished: 215 player-seasons + 28 position profiles.** The
+  plan is `data/rows/plan-decade.json`; collection skips what is cached and
+  `player-positions` saves after each lookup, so a run stopped by the quota
+  guard loses nothing. Three days at 100/day, or one if the owner supplies the
+  second and third keys.
+- **ElevenLabs is at ~2,055 characters** against a ~9,500-character re-record.
+  The whole script changes, so no audio can be cut until a new key arrives.
+- The script rewrite still promises the 2000s cross-era segment at `s12-scope`.
+  That segment is **cut**; `plan-historic.json` and `plan-bridge.json` are gone.
 - Repository is still **public**; making it private is a settings change the owner
   must make (the API proxy blocks repository-settings writes).
-- ElevenLabs quota resets 2 January; the owner supplies a second key when it runs out.
 - Google Drive delivery folder exists but the connector **caps uploads at 10 MB**, so
   only thumbnails and subtitles can be placed there from here, not video.
+- Scheduled tasks are blocked by the permission classifier, so daily collection
+  needs a nudge from the owner rather than running unattended.
