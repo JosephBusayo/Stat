@@ -804,3 +804,72 @@ rather than trusting it turned a silent omission into a stopped build.
 
 Cost: 714 characters of the 10,000-character voice budget, which is why the
 episode finished with 69 to spare.
+
+## 28. Why three peak seasons and not the whole decade
+
+A fair challenge from the owner: if the claim is "best of the last decade", why
+average a player's three best seasons rather than all of them?
+
+The answer is that the players do not have the same decade.
+
+| seasons in the window | players |
+|---|---|
+| 11 | Lewandowski, Kane, Salah, Griezmann |
+| 10 | Mbappé, Aubameyang, Lukaku |
+| 9 | Ben Yedder, Lacazette |
+| 8 | Messi, Benzema, Immobile |
+| **7** | **Ronaldo, Haaland, Suárez** |
+
+Averaging everything compares eleven seasons of Lewandowski against seven of
+Haaland, and it does not compare like with like: Haaland's seven are all prime
+years, while Ronaldo's seven run from 30 to 37 and include his Juventus and
+Manchester United decline. **A full-decade average would push Ronaldo further
+down, not up** — it would be measuring longevity and ageing, not the question
+being asked, which is what kind of striker a man was when he was at his best.
+
+Peak-three also costs less: 78 player-season-competitions against roughly 230
+for every season of every player, which is two and a half days of quota rather
+than one.
+
+The real objection to peak-three is different and worth stating: seasons are
+chosen by **pooled goals**, and the role metrics are then read off those
+seasons. Selecting on one variable and measuring others is a mild bias — a
+player's highest-scoring seasons are not necessarily his most representative
+ones as a target man. It is accepted here because the alternative, selecting
+peak seasons per role, would give each player a different three seasons in each
+list and make the overall mean meaningless.
+
+Five peak seasons instead of three would halve the sampling noise at a cost of
+about 50 more requests. Worth revisiting if the lists look unstable after the
+pool widens.
+
+## 29. The honourable-mention rule was incoherent, and the pool is widening
+
+"Highest scorers whose best placing is outside the top three" let Cristiano
+Ronaldo be an honourable mention while sitting fourth among target men. A
+mention has to be someone who appears on **no** list; that was the definition
+from the start and the rule I wrote did not implement it.
+
+At five per list — 5 + 5 + 5 + 4 = 19 slots over fifteen players — exactly two
+fall outside everything: **Mbappé and Immobile**.
+
+The owner has chosen to widen the pool to thirty rather than accept two. That
+is the right call for a second reason: the pressing list is weak because the
+pool was selected by goals, and the next fifteen by ranked goals include
+genuine high-pressing wide forwards — Mané, Sterling, Son, Neymar — who should
+give that category real members for the first time.
+
+`data/rows/plan-pool30.json`: **71 requests**, three peak seasons each, league
+and Champions League.
+
+Two consequences to state before the numbers come back:
+
+**Every score changes.** Scores are z-scores against the collected set, so
+widening from fifteen to thirty moves every player's number and can reorder
+every list. Nothing currently rendered survives.
+
+**The pool stops being purely central strikers.** Four of the fifteen additions
+play wide. Position is reported and never filtered — the same rule that keeps
+Messi and Salah, both labelled midfielders, in the current set — but the
+episode has to say on screen that the population is "the thirty highest-scoring
+attackers of the decade", not "the thirty best centre-forwards".
