@@ -1,0 +1,78 @@
+Who is the best striker of the last decade? There are four answers — one for each job a number nine is asked to do.
+
+Every figure here is from league and Champions League football pooled together, across each player's three best seasons. The window is 2015/16 to 2025/26, which is where this depth of data begins.
+
+CHAPTERS
+0:00 There is no best striker
+0:37 How a role is scored
+1:21 Honourable mentions
+2:19 Target man
+4:08 Poacher
+5:52 False nine
+7:40 Pressing forward
+8:56 The overall list
+10:07 Before the data
+
+THE METHOD
+
+Each role is scored on up to five metrics, ranked by how much each one defines the job and weighted 5/4/3/2/1. Every metric is turned into a z-score across the fifteen players, so a score of 0 is the average of this group of elite scorers — not zero ability. A negative score is below that average, not bad.
+
+Goals appear in every role, but at different ranks. For a poacher the goal rate is the first metric; for a false nine it is the fifth. That is why the best false nine can score fewer goals than the third.
+
+TARGET MAN — aerial duels contested, then goals headed, then aerial duels won, then fouls won, then non-penalty goals
+POACHER — non-penalty goals, then shot conversion, then touches, then offsides, then passes
+FALSE NINE — key passes, then big chances created, then passes in own half, then passes, then non-penalty goals
+PRESSING FORWARD — possession won in final third, then tackles + interceptions, then fouls committed, then non-penalty goals
+
+The overall list is the unweighted mean of the four role scores. It measures how close a player comes to doing all four jobs — it is not a ranking of who is best, and it is labelled that way on screen.
+
+THE LISTS
+
+TARGET MAN
+  1. Romelu Lukaku — 0.997 — 76 goals, 19 assists (20/21, 16/17, 19/20)
+  2. Robert Lewandowski — 0.876 — 143 goals, 22 assists (19/20, 21/22, 20/21)
+  3. Harry Kane — 0.751 — 131 goals, 23 assists (25/26, 23/24, 17/18)
+  4. Cristiano Ronaldo — 0.722 — 129 goals, 34 assists (15/16, 17/18, 16/17)
+  5. Erling Haaland — 0.413 — 120 goals, 25 assists (22/23, 20/21, 25/26)
+  6. Pierre-Emerick Aubameyang — 0.000 — 90 goals, 15 assists (16/17, 17/18, 15/16)
+
+POACHER
+  1. Robert Lewandowski — 0.869 — 143 goals, 22 assists (19/20, 21/22, 20/21)
+  2. Erling Haaland — 0.865 — 120 goals, 25 assists (22/23, 20/21, 25/26)
+  3. Luis Suárez — 0.587 — 105 goals, 46 assists (15/16, 16/17, 17/18)
+  4. Pierre-Emerick Aubameyang — 0.504 — 90 goals, 15 assists (16/17, 17/18, 15/16)
+  5. Harry Kane — 0.415 — 131 goals, 23 assists (25/26, 23/24, 17/18)
+  6. Ciro Immobile — 0.047 — 92 goals, 20 assists (19/20, 17/18, 21/22)
+
+FALSE NINE
+  1. Lionel Messi — 2.373 — 136 goals, 41 assists (18/19, 16/17, 17/18)
+  2. Antoine Griezmann — 0.696 — 73 goals, 23 assists (15/16, 23/24, 16/17)
+  3. Mohamed Salah — 0.678 — 105 goals, 51 assists (17/18, 24/25, 21/22)
+  4. Karim Benzema — 0.360 — 99 goals, 30 assists (21/22, 20/21, 15/16)
+  5. Luis Suárez — 0.244 — 105 goals, 46 assists (15/16, 16/17, 17/18)
+  6. Kylian Mbappé — 0.239 — 115 goals, 22 assists (25/26, 24/25, 18/19)
+
+PRESSING FORWARD
+  1. Robert Lewandowski — 0.997 — 143 goals, 22 assists (19/20, 21/22, 20/21)
+  2. Alexandre Lacazette — 0.711 — 76 goals, 11 assists (16/17, 22/23, 15/16)
+  3. Wissam Ben Yedder — 0.321 — 64 goals, 18 assists (21/22, 20/21, 22/23)
+  4. Harry Kane — 0.210 — 131 goals, 23 assists (25/26, 23/24, 17/18)
+  5. Antoine Griezmann — 0.186 — 73 goals, 23 assists (15/16, 23/24, 16/17)
+  6. Erling Haaland — 0.055 — 120 goals, 25 assists (22/23, 20/21, 25/26)
+
+OVERALL — closest to doing all four jobs
+  1. Robert Lewandowski — 0.580 — target man +0.88 · poacher +0.87 · false nine -0.42 · pressing forward +1.00
+  2. Lionel Messi — 0.263 — target man -0.62 · poacher -0.73 · false nine +2.37 · pressing forward +0.03
+  3. Harry Kane — 0.248 — target man +0.75 · poacher +0.41 · false nine -0.38 · pressing forward +0.21
+  4. Luis Suárez — 0.163 — target man -0.16 · poacher +0.59 · false nine +0.24 · pressing forward -0.02
+  5. Erling Haaland — 0.086 — target man +0.41 · poacher +0.86 · false nine -0.99 · pressing forward +0.06
+
+WHAT THIS DOES NOT ANSWER
+
+The fifteen players were selected for scoring goals, so the pressing list is the weakest thing here: a specialist presser was never going to be in the pool. It runs to four rather than six and it is the best pressers among high-scoring strikers, nothing more.
+
+Strikers whose best seasons came before 2015/16 — Drogba, Ibrahimović, Henry, Eto'o, Totti, Rooney — are not ranked. The data for their era carries fewer metrics, and ranking them on fewer metrics while calling it the same measurement would not be honest. They get their own episode.
+
+Positions are reported, never filtered: the data lists Messi and Salah as midfielders.
+
+Data: SportsAPIPro. Method and every intermediate figure: github.com/JosephBusayo/Stat
