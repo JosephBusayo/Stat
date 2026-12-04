@@ -23,15 +23,25 @@ has room for about four words at a legible size.
 The fix is to let the **picture** carry "if they never existed" and the **text**
 carry the question. Messi and Ronaldo struck out needs no caption.
 
-**Recommended:**
+**Built — `thumbnail.png`, 1280x720:**
 
-- Two large faces, Messi and Ronaldo, desaturated, each with a heavy terracotta
+- Messi and Ronaldo large and mono on the right, each under a heavy terracotta
   strike-through.
-- Behind or beside them, a tight grid of the other faces in full colour.
-- Text, two lines, Satoshi 700: small eyebrow **WITHOUT THESE TWO** over big
-  **WHO WINS?**
-- One hero element per frame, per the brand note: the strike-throughs are it, so
-  the type stays chalk on ink.
+- A single row of six winners across the top, in colour: Xavi, Neuer, van Dijk,
+  Lewandowski, Rodri, Kane. A keeper, a centre-back, two midfielders and two
+  forwards, which is the episode's finding in one glance.
+- **WITHOUT THESE TWO** over **WHO WINS?**, with "19 years of Ballon d'Or votes,
+  recounted" beneath.
+
+Two things were fixed by looking at the render rather than the markup:
+
+- The winners were first laid out as a two-row grid on the right, and the whole
+  bottom row sat behind the two large cards, invisible. One row across the top
+  instead.
+- The supplied Messi photograph is a dark, moody frame and his face vanished at
+  thumbnail size - which defeats the point of striking it out. It is cropped to
+  the face and lifted hard. Worth knowing for future episodes: a photograph that
+  looks good full-screen can be useless in a thumbnail.
 
 **Alternates if that reads too quiet:**
 
