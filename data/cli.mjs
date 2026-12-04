@@ -21,7 +21,7 @@ import { playerSeasonRow, per90 } from "./normalise.mjs";
 import { poolFromTopPlayers, shortlistCreators } from "./pool.mjs";
 import { strikerPool, peakSeasonPlan } from "./strikers.mjs";
 import { typeStrikers, metrics as roleMetrics, combineSeasons } from "./typology.mjs";
-import { rankRoles, ROLES, baseline as roleBaseline } from "./roles.mjs";
+import { rankRoles, ROLES, baseline as roleBaseline, overall } from "./roles.mjs";
 import { MIN_MINUTES_FOR_RATES } from "./normalise.mjs";
 import { seasonStartYear } from "./season.mjs";
 
@@ -255,6 +255,28 @@ const commands = {
     const ranked = rankRoles(profiles);
     console.log(`${profiles.length} forwards, ranked separately for each role\n`);
     for (const [role, list] of Object.entries(ranked)) printRole(role, list, topN);
+  },
+
+  overall: ([rowsFile, topN = "5"]) => {
+    const profiles = profilesFrom(rowsFile);
+    const ranked = rankRoles(profiles);
+    const { ranked: list, unscored } = overall(ranked);
+    const roles = Object.keys(ranked);
+    const g = new Map(profiles.map((p) => [p.player, p]));
+    console.log(`Closest to doing all four jobs — mean of the four role scores`);
+    console.log(`(not a ranking of who is best; see model/methodology.md)\n`);
+    console.log("    ".padEnd(8) + "player".padEnd(24) + "overall" +
+                roles.map((r) => r.split(" ")[0].slice(0, 8).padStart(10)).join("") + "    goals");
+    list.slice(0, Number(topN)).forEach((p, i) => {
+      const prof = g.get(p.player);
+      console.log(`    ${String(i + 1).padStart(2)}. ${p.player.padEnd(24)}${String(p.score).padStart(7)}` +
+        roles.map((r) => String(p.scores[r]).padStart(10)).join("") +
+        `   ${String(prof.goals).padStart(4)}G ${String(prof.assists).padStart(3)}A`);
+    });
+    if (unscored.length) {
+      console.log(`\nnot scored overall (missing a role):`);
+      for (const p of unscored) console.log(`    ${p.player.padEnd(24)}missing ${p.missing.join(", ")}`);
+    }
   },
 
   // Honourable mentions: players scored against the ranking pool's FROZEN

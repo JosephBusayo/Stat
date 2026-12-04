@@ -655,3 +655,54 @@ M, inside the ranked set.
 Collection plan is `data/rows/plan-mentions.json`: fifteen requests, three peak
 seasons each, league and Champions League pooled. Four requests remained on
 2026-12-04, so this runs after the window resets.
+
+## 23. The overall list, and the one name it does not describe well
+
+Method pre-registered in `model/methodology.md` before it was run: the
+unweighted mean of a player's four role scores, which measures how close he
+comes to doing all four jobs — not who is best.
+
+```
+    player                  overall    target   poacher     false  pressing   goals
+ 1. Robert Lewandowski         0.580     0.876     0.869    -0.423     0.997   143G  22A
+ 2. Lionel Messi               0.263    -0.617    -0.734     2.373     0.031   136G  41A
+ 3. Harry Kane                 0.248     0.751     0.415    -0.382     0.210   131G  23A
+ 4. Luis Suárez                0.163    -0.157     0.587     0.244    -0.021   105G  46A
+ 5. Erling Haaland             0.086     0.413     0.865    -0.989     0.055   120G  25A
+```
+
+Lewandowski wins it by more than twice the gap between second and fifth, and he
+wins it the way the method is meant to reward: top three in three of the four
+roles, and the one he is negative in is the false nine, the job furthest from
+his own. That is as clean a result as this project has produced.
+
+**Second place is the problem.** Messi's 0.263 is one role score of 2.373 — the
+largest number anywhere in the model — averaged against two negatives. Under the
+mean he is second. Under a median of the same four scores he leaves the top five
+entirely:
+
+| by mean | by median |
+|---|---|
+| 1. Lewandowski 0.580 | 1. Lewandowski 0.873 |
+| 2. Messi 0.263 | 2. Kane 0.313 |
+| 3. Kane 0.248 | 3. Haaland 0.234 |
+| 4. Suárez 0.163 | 4. Suárez 0.112 |
+| 5. Haaland 0.086 | 5. Griezmann 0.067 |
+
+The median is a diagnostic, run after the fact, and it does not get to replace
+the method — swapping formulas once the names are visible is exactly the move
+this project refuses. The pre-registered mean stands.
+
+What the finding does change is the **presentation**. The overall table shows all
+four role columns beside the overall score, for every player, so Messi's second
+place is visibly one tall column and two short ones rather than a uniform
+excellence the number alone would imply. Lewandowski's first place is visibly
+three tall columns. A viewer can see which kind of second place it is without
+being told, and the narration says it out loud for the one case where it matters.
+
+## 24. What the overall is not allowed to be called
+
+"Best striker of the decade" is not a claim this method supports and the data
+cannot settle it. The on-screen label is "closest to doing all four jobs". The
+distinction is not pedantry: the two answers differ, and the first name on the
+list is the same either way only by luck.

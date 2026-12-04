@@ -163,3 +163,33 @@ export function rankRoles(profiles, { against = null } = {}) {
   }
   return out;
 }
+
+/** The overall list: the unweighted mean of a player's four role scores, which
+ *  measures how close he comes to doing all four jobs — not who is best.
+ *  Defined in model/methodology.md before it was ever run.
+ *
+ *  Scored only for players present in EVERY role. A mean over three jobs is not
+ *  a mean over four, and averaging whatever happens to be present would reward
+ *  missing data. Players short of the full set are returned separately so the
+ *  omission is visible rather than silent. */
+export function overall(ranked) {
+  const roles = Object.keys(ranked);
+  const seen = new Map();
+  for (const role of roles) {
+    for (const p of ranked[role]) {
+      if (!seen.has(p.player)) seen.set(p.player, { player: p.player, player_id: p.player_id, scores: {} });
+      seen.get(p.player).scores[role] = p.score;
+    }
+  }
+  const full = [], partial = [];
+  for (const p of seen.values()) {
+    const got = roles.filter((r) => typeof p.scores[r] === "number");
+    if (got.length < roles.length) {
+      partial.push({ ...p, missing: roles.filter((r) => !got.includes(r)) });
+      continue;
+    }
+    const m = got.reduce((a, r) => a + p.scores[r], 0) / roles.length;
+    full.push({ ...p, score: Math.round(m * 1000) / 1000 });
+  }
+  return { ranked: full.sort((a, b) => b.score - a.score), unscored: partial };
+}

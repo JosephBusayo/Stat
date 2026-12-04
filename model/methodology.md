@@ -411,3 +411,49 @@ Selecting candidates by goals and then ranking them for pressing produces noise:
 the genuine pressing forwards do not score enough to be in such a pool, so the
 list returns whichever goalscorer happens to tackle most. A role leaderboard is
 only as honest as the population it runs over.
+
+## The overall ranking — defined before it was computed
+
+The episode closes on one list across the four roles. The method is written here
+first, deliberately, because an overall ranking is the easiest place in the whole
+project to pick a formula by looking at which names it produces.
+
+**The overall score is the unweighted mean of a player's four role scores.**
+
+That is the question it answers, and it is narrower than "best striker":
+
+> Which of these strikers comes closest to doing all four jobs.
+
+Three properties of that definition, all of them intended:
+
+1. **It is not a scoring table.** Goals appear in all four roles, so a high
+   overall needs goals — but a player who only scores cannot reach the top of it.
+2. **It penalises the specialist, and that is the point of having it at the end
+   of four specialist lists.** A man can top a role list and finish mid-table
+   overall. Nothing is wrong when that happens; it is the two lists measuring
+   different things.
+3. **A high overall is a stronger claim than it looks**, because the roles pull
+   against each other. `touches/90` counts *against* a poacher and *for* a false
+   nine; `passes/90` likewise. No profile can be at the top of both axes, so the
+   mean is structurally capped and a score well above zero means a player is
+   genuinely near the front of jobs that conflict.
+
+Rejected alternatives, and why:
+
+- **A player's best single role score.** Rewards the narrowest specialism and
+  would be won by whoever sits furthest out on one axis — a result about one
+  metric wearing the title of an overall ranking.
+- **A fresh set of "what a striker is for" metrics, scored once.** This is the
+  honest-looking option that cannot be built: the union of the four role metric
+  sets contains the same metric in opposite directions, so there is no single
+  direction to score it in. Picking one direction would be choosing a favoured
+  kind of striker and calling it neutral.
+
+Two guards, fixed in advance:
+
+- A player is given an overall score only if he is scored in **all four** roles.
+  A mean over three jobs is not a mean over four, and averaging whatever happens
+  to be present would quietly reward missing data.
+- The on-screen label says what the number measures. "Closest to doing all four
+  jobs", not "best striker of the decade" — the second is a claim this method
+  does not support and the data cannot settle.
