@@ -1,0 +1,1267 @@
+{
+  "lists": {
+    "target man": [
+      {
+        "rank": 1,
+        "player": "Romelu Lukaku",
+        "score": 0.997,
+        "goals": 76,
+        "assists": 19,
+        "seasons": [
+          "20/21",
+          "16/17",
+          "19/20"
+        ],
+        "terms": [
+          {
+            "m": "aerials_contested_per90",
+            "z": 2.5,
+            "raw": 5.768
+          },
+          {
+            "m": "headed_goal_share",
+            "z": 0.61,
+            "raw": 0.15
+          },
+          {
+            "m": "aerial_win_pct",
+            "z": 0.72,
+            "raw": 46.733
+          },
+          {
+            "m": "fouls_won_per90",
+            "z": -0.5,
+            "raw": 0.973
+          },
+          {
+            "m": "npg_per90",
+            "z": -1.12,
+            "raw": 0.589
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "player": "Robert Lewandowski",
+        "score": 0.876,
+        "goals": 143,
+        "assists": 22,
+        "seasons": [
+          "19/20",
+          "21/22",
+          "20/21"
+        ],
+        "terms": [
+          {
+            "m": "aerials_contested_per90",
+            "z": 1,
+            "raw": 3.764
+          },
+          {
+            "m": "headed_goal_share",
+            "z": 1,
+            "raw": 0.174
+          },
+          {
+            "m": "aerial_win_pct",
+            "z": 0.76,
+            "raw": 47.033
+          },
+          {
+            "m": "fouls_won_per90",
+            "z": 0.13,
+            "raw": 1.24
+          },
+          {
+            "m": "npg_per90",
+            "z": 1.6,
+            "raw": 1.022
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "player": "Harry Kane",
+        "score": 0.751,
+        "goals": 131,
+        "assists": 23,
+        "seasons": [
+          "25/26",
+          "23/24",
+          "17/18"
+        ],
+        "terms": [
+          {
+            "m": "aerials_contested_per90",
+            "z": 0.5,
+            "raw": 3.096
+          },
+          {
+            "m": "headed_goal_share",
+            "z": 0.87,
+            "raw": 0.165
+          },
+          {
+            "m": "aerial_win_pct",
+            "z": 1.23,
+            "raw": 50.9
+          },
+          {
+            "m": "fouls_won_per90",
+            "z": 0.46,
+            "raw": 1.381
+          },
+          {
+            "m": "npg_per90",
+            "z": 0.69,
+            "raw": 0.877
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "player": "Cristiano Ronaldo",
+        "score": 0.722,
+        "goals": 129,
+        "assists": 34,
+        "seasons": [
+          "15/16",
+          "17/18",
+          "16/17"
+        ],
+        "terms": [
+          {
+            "m": "aerials_contested_per90",
+            "z": 0.21,
+            "raw": 2.707
+          },
+          {
+            "m": "headed_goal_share",
+            "z": 1.24,
+            "raw": 0.188
+          },
+          {
+            "m": "aerial_win_pct",
+            "z": 1.4,
+            "raw": 52.233
+          },
+          {
+            "m": "fouls_won_per90",
+            "z": 0.08,
+            "raw": 1.22
+          },
+          {
+            "m": "npg_per90",
+            "z": 0.48,
+            "raw": 0.844
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "player": "Erling Haaland",
+        "score": 0.413,
+        "goals": 120,
+        "assists": 25,
+        "seasons": [
+          "22/23",
+          "20/21",
+          "25/26"
+        ],
+        "terms": [
+          {
+            "m": "aerials_contested_per90",
+            "z": 0.41,
+            "raw": 2.983
+          },
+          {
+            "m": "headed_goal_share",
+            "z": -0.02,
+            "raw": 0.112
+          },
+          {
+            "m": "aerial_win_pct",
+            "z": 1.74,
+            "raw": 55.033
+          },
+          {
+            "m": "fouls_won_per90",
+            "z": -0.96,
+            "raw": 0.777
+          },
+          {
+            "m": "npg_per90",
+            "z": 0.89,
+            "raw": 0.909
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "player": "Pierre-Emerick Aubameyang",
+        "score": 0,
+        "goals": 90,
+        "assists": 15,
+        "seasons": [
+          "16/17",
+          "17/18",
+          "15/16"
+        ],
+        "terms": [
+          {
+            "m": "aerials_contested_per90",
+            "z": 0.54,
+            "raw": 3.147
+          },
+          {
+            "m": "headed_goal_share",
+            "z": 0.23,
+            "raw": 0.127
+          },
+          {
+            "m": "aerial_win_pct",
+            "z": -0.38,
+            "raw": 37.767
+          },
+          {
+            "m": "fouls_won_per90",
+            "z": -1.33,
+            "raw": 0.616
+          },
+          {
+            "m": "npg_per90",
+            "z": 0.24,
+            "raw": 0.806
+          }
+        ]
+      }
+    ],
+    "poacher": [
+      {
+        "rank": 1,
+        "player": "Robert Lewandowski",
+        "score": 0.869,
+        "goals": 143,
+        "assists": 22,
+        "seasons": [
+          "19/20",
+          "21/22",
+          "20/21"
+        ],
+        "terms": [
+          {
+            "m": "npg_per90",
+            "z": 1.6,
+            "raw": 1.022
+          },
+          {
+            "m": "conversion_pct",
+            "z": 1.01,
+            "raw": 26.533
+          },
+          {
+            "m": "touches_per90",
+            "z": -0.43,
+            "raw": 40.386
+          },
+          {
+            "m": "offsides_per90",
+            "z": -0.46,
+            "raw": 0.642
+          },
+          {
+            "m": "passes_per90",
+            "z": -0.61,
+            "raw": 23.562
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "player": "Erling Haaland",
+        "score": 0.865,
+        "goals": 120,
+        "assists": 25,
+        "seasons": [
+          "22/23",
+          "20/21",
+          "25/26"
+        ],
+        "terms": [
+          {
+            "m": "npg_per90",
+            "z": 0.89,
+            "raw": 0.909
+          },
+          {
+            "m": "conversion_pct",
+            "z": 1.26,
+            "raw": 27.367
+          },
+          {
+            "m": "touches_per90",
+            "z": -1.56,
+            "raw": 26.391
+          },
+          {
+            "m": "offsides_per90",
+            "z": -1.36,
+            "raw": 0.328
+          },
+          {
+            "m": "passes_per90",
+            "z": -1.52,
+            "raw": 14.65
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "player": "Luis Suárez",
+        "score": 0.587,
+        "goals": 105,
+        "assists": 46,
+        "seasons": [
+          "15/16",
+          "16/17",
+          "17/18"
+        ],
+        "terms": [
+          {
+            "m": "npg_per90",
+            "z": 0.52,
+            "raw": 0.851
+          },
+          {
+            "m": "conversion_pct",
+            "z": 0.25,
+            "raw": 24.033
+          },
+          {
+            "m": "touches_per90",
+            "z": -0.07,
+            "raw": 44.853
+          },
+          {
+            "m": "offsides_per90",
+            "z": 2.44,
+            "raw": 1.649
+          },
+          {
+            "m": "passes_per90",
+            "z": -0.09,
+            "raw": 28.61
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "player": "Pierre-Emerick Aubameyang",
+        "score": 0.504,
+        "goals": 90,
+        "assists": 15,
+        "seasons": [
+          "16/17",
+          "17/18",
+          "15/16"
+        ],
+        "terms": [
+          {
+            "m": "npg_per90",
+            "z": 0.24,
+            "raw": 0.806
+          },
+          {
+            "m": "conversion_pct",
+            "z": 0.17,
+            "raw": 23.767
+          },
+          {
+            "m": "touches_per90",
+            "z": -1.14,
+            "raw": 31.559
+          },
+          {
+            "m": "offsides_per90",
+            "z": 0.59,
+            "raw": 1.007
+          },
+          {
+            "m": "passes_per90",
+            "z": -1.07,
+            "raw": 19.094
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "player": "Harry Kane",
+        "score": 0.415,
+        "goals": 131,
+        "assists": 23,
+        "seasons": [
+          "25/26",
+          "23/24",
+          "17/18"
+        ],
+        "terms": [
+          {
+            "m": "npg_per90",
+            "z": 0.69,
+            "raw": 0.877
+          },
+          {
+            "m": "conversion_pct",
+            "z": 0.2,
+            "raw": 23.867
+          },
+          {
+            "m": "touches_per90",
+            "z": -0.61,
+            "raw": 38.212
+          },
+          {
+            "m": "offsides_per90",
+            "z": -0.32,
+            "raw": 0.691
+          },
+          {
+            "m": "passes_per90",
+            "z": -0.77,
+            "raw": 21.944
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "player": "Ciro Immobile",
+        "score": 0.047,
+        "goals": 92,
+        "assists": 20,
+        "seasons": [
+          "19/20",
+          "17/18",
+          "21/22"
+        ],
+        "terms": [
+          {
+            "m": "npg_per90",
+            "z": -0.59,
+            "raw": 0.674
+          },
+          {
+            "m": "conversion_pct",
+            "z": 0.51,
+            "raw": 24.9
+          },
+          {
+            "m": "touches_per90",
+            "z": -0.4,
+            "raw": 40.801
+          },
+          {
+            "m": "offsides_per90",
+            "z": 0.05,
+            "raw": 0.82
+          },
+          {
+            "m": "passes_per90",
+            "z": -0.31,
+            "raw": 26.444
+          }
+        ]
+      }
+    ],
+    "false nine": [
+      {
+        "rank": 1,
+        "player": "Lionel Messi",
+        "score": 2.373,
+        "goals": 136,
+        "assists": 41,
+        "seasons": [
+          "18/19",
+          "16/17",
+          "17/18"
+        ],
+        "terms": [
+          {
+            "m": "key_passes_per90",
+            "z": 2.54,
+            "raw": 2.713
+          },
+          {
+            "m": "big_chances_per90",
+            "z": 3.03,
+            "raw": 0.889
+          },
+          {
+            "m": "own_half_passes_per90",
+            "z": 1.23,
+            "raw": 7.412
+          },
+          {
+            "m": "passes_per90",
+            "z": 2.82,
+            "raw": 56.909
+          },
+          {
+            "m": "npg_per90",
+            "z": 1.43,
+            "raw": 0.995
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "player": "Antoine Griezmann",
+        "score": 0.696,
+        "goals": 73,
+        "assists": 23,
+        "seasons": [
+          "15/16",
+          "23/24",
+          "16/17"
+        ],
+        "terms": [
+          {
+            "m": "key_passes_per90",
+            "z": 0.44,
+            "raw": 1.759
+          },
+          {
+            "m": "big_chances_per90",
+            "z": -0.31,
+            "raw": 0.324
+          },
+          {
+            "m": "own_half_passes_per90",
+            "z": 2.96,
+            "raw": 10.179
+          },
+          {
+            "m": "passes_per90",
+            "z": 1.18,
+            "raw": 41
+          },
+          {
+            "m": "npg_per90",
+            "z": -1.73,
+            "raw": 0.494
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "player": "Mohamed Salah",
+        "score": 0.678,
+        "goals": 105,
+        "assists": 51,
+        "seasons": [
+          "17/18",
+          "24/25",
+          "21/22"
+        ],
+        "terms": [
+          {
+            "m": "key_passes_per90",
+            "z": 1.38,
+            "raw": 2.185
+          },
+          {
+            "m": "big_chances_per90",
+            "z": 1.08,
+            "raw": 0.56
+          },
+          {
+            "m": "own_half_passes_per90",
+            "z": -0.32,
+            "raw": 4.915
+          },
+          {
+            "m": "passes_per90",
+            "z": 0.24,
+            "raw": 31.821
+          },
+          {
+            "m": "npg_per90",
+            "z": -0.58,
+            "raw": 0.676
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "player": "Karim Benzema",
+        "score": 0.36,
+        "goals": 99,
+        "assists": 30,
+        "seasons": [
+          "21/22",
+          "20/21",
+          "15/16"
+        ],
+        "terms": [
+          {
+            "m": "key_passes_per90",
+            "z": 0.28,
+            "raw": 1.687
+          },
+          {
+            "m": "big_chances_per90",
+            "z": -0.13,
+            "raw": 0.354
+          },
+          {
+            "m": "own_half_passes_per90",
+            "z": 0.91,
+            "raw": 6.894
+          },
+          {
+            "m": "passes_per90",
+            "z": 0.77,
+            "raw": 36.98
+          },
+          {
+            "m": "npg_per90",
+            "z": 0.25,
+            "raw": 0.807
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "player": "Luis Suárez",
+        "score": 0.244,
+        "goals": 105,
+        "assists": 46,
+        "seasons": [
+          "15/16",
+          "16/17",
+          "17/18"
+        ],
+        "terms": [
+          {
+            "m": "key_passes_per90",
+            "z": 0.31,
+            "raw": 1.702
+          },
+          {
+            "m": "big_chances_per90",
+            "z": 0.97,
+            "raw": 0.541
+          },
+          {
+            "m": "own_half_passes_per90",
+            "z": -0.71,
+            "raw": 4.29
+          },
+          {
+            "m": "passes_per90",
+            "z": -0.09,
+            "raw": 28.61
+          },
+          {
+            "m": "npg_per90",
+            "z": 0.52,
+            "raw": 0.851
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "player": "Kylian Mbappé",
+        "score": 0.239,
+        "goals": 115,
+        "assists": 22,
+        "seasons": [
+          "25/26",
+          "24/25",
+          "18/19"
+        ],
+        "terms": [
+          {
+            "m": "key_passes_per90",
+            "z": 0.87,
+            "raw": 1.956
+          },
+          {
+            "m": "big_chances_per90",
+            "z": 0,
+            "raw": 0.378
+          },
+          {
+            "m": "own_half_passes_per90",
+            "z": -0.57,
+            "raw": 4.521
+          },
+          {
+            "m": "passes_per90",
+            "z": 0.24,
+            "raw": 31.831
+          },
+          {
+            "m": "npg_per90",
+            "z": 0.41,
+            "raw": 0.832
+          }
+        ]
+      }
+    ],
+    "pressing forward": [
+      {
+        "rank": 1,
+        "player": "Robert Lewandowski",
+        "score": 0.997,
+        "goals": 143,
+        "assists": 22,
+        "seasons": [
+          "19/20",
+          "21/22",
+          "20/21"
+        ],
+        "terms": [
+          {
+            "m": "possession_won_att_third_per90",
+            "z": 1.94,
+            "raw": 1.017
+          },
+          {
+            "m": "tackles_interceptions_per90",
+            "z": -0.18,
+            "raw": 0.691
+          },
+          {
+            "m": "fouls_per90",
+            "z": 0.59,
+            "raw": 1.076
+          },
+          {
+            "m": "npg_per90",
+            "z": 1.6,
+            "raw": 1.022
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "player": "Alexandre Lacazette",
+        "score": 0.711,
+        "goals": 76,
+        "assists": 11,
+        "seasons": [
+          "16/17",
+          "22/23",
+          "15/16"
+        ],
+        "terms": [
+          {
+            "m": "possession_won_att_third_per90",
+            "z": -0.61,
+            "raw": 0.296
+          },
+          {
+            "m": "tackles_interceptions_per90",
+            "z": 1.52,
+            "raw": 1.504
+          },
+          {
+            "m": "fouls_per90",
+            "z": 2.9,
+            "raw": 1.893
+          },
+          {
+            "m": "npg_per90",
+            "z": -0.88,
+            "raw": 0.627
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "player": "Wissam Ben Yedder",
+        "score": 0.321,
+        "goals": 64,
+        "assists": 18,
+        "seasons": [
+          "21/22",
+          "20/21",
+          "22/23"
+        ],
+        "terms": [
+          {
+            "m": "possession_won_att_third_per90",
+            "z": 1.85,
+            "raw": 0.993
+          },
+          {
+            "m": "tackles_interceptions_per90",
+            "z": 0.15,
+            "raw": 0.848
+          },
+          {
+            "m": "fouls_per90",
+            "z": -0.71,
+            "raw": 0.615
+          },
+          {
+            "m": "npg_per90",
+            "z": -1.61,
+            "raw": 0.512
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "player": "Harry Kane",
+        "score": 0.21,
+        "goals": 131,
+        "assists": 23,
+        "seasons": [
+          "25/26",
+          "23/24",
+          "17/18"
+        ],
+        "terms": [
+          {
+            "m": "possession_won_att_third_per90",
+            "z": 0.44,
+            "raw": 0.593
+          },
+          {
+            "m": "tackles_interceptions_per90",
+            "z": -0.05,
+            "raw": 0.75
+          },
+          {
+            "m": "fouls_per90",
+            "z": -0.14,
+            "raw": 0.816
+          },
+          {
+            "m": "npg_per90",
+            "z": 0.69,
+            "raw": 0.877
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "player": "Antoine Griezmann",
+        "score": 0.186,
+        "goals": 73,
+        "assists": 23,
+        "seasons": [
+          "15/16",
+          "23/24",
+          "16/17"
+        ],
+        "terms": [
+          {
+            "m": "possession_won_att_third_per90",
+            "z": -0.93,
+            "raw": 0.206
+          },
+          {
+            "m": "tackles_interceptions_per90",
+            "z": 3,
+            "raw": 2.218
+          },
+          {
+            "m": "fouls_per90",
+            "z": -0.44,
+            "raw": 0.711
+          },
+          {
+            "m": "npg_per90",
+            "z": -1.73,
+            "raw": 0.494
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "player": "Erling Haaland",
+        "score": 0.055,
+        "goals": 120,
+        "assists": 25,
+        "seasons": [
+          "22/23",
+          "20/21",
+          "25/26"
+        ],
+        "terms": [
+          {
+            "m": "possession_won_att_third_per90",
+            "z": 0.53,
+            "raw": 0.619
+          },
+          {
+            "m": "tackles_interceptions_per90",
+            "z": -0.8,
+            "raw": 0.389
+          },
+          {
+            "m": "fouls_per90",
+            "z": -0.15,
+            "raw": 0.813
+          },
+          {
+            "m": "npg_per90",
+            "z": 0.89,
+            "raw": 0.909
+          }
+        ]
+      }
+    ]
+  },
+  "best": {
+    "Robert Lewandowski": {
+      "best": 1,
+      "role": "poacher",
+      "goals": 143,
+      "assists": 22,
+      "seasons": [
+        "19/20",
+        "21/22",
+        "20/21"
+      ]
+    },
+    "Harry Kane": {
+      "best": 3,
+      "role": "target man",
+      "goals": 131,
+      "assists": 23,
+      "seasons": [
+        "25/26",
+        "23/24",
+        "17/18"
+      ]
+    },
+    "Kylian Mbappé": {
+      "best": 6,
+      "role": "false nine",
+      "goals": 115,
+      "assists": 22,
+      "seasons": [
+        "25/26",
+        "24/25",
+        "18/19"
+      ]
+    },
+    "Mohamed Salah": {
+      "best": 3,
+      "role": "false nine",
+      "goals": 105,
+      "assists": 51,
+      "seasons": [
+        "17/18",
+        "24/25",
+        "21/22"
+      ]
+    },
+    "Lionel Messi": {
+      "best": 1,
+      "role": "false nine",
+      "goals": 136,
+      "assists": 41,
+      "seasons": [
+        "18/19",
+        "16/17",
+        "17/18"
+      ]
+    },
+    "Cristiano Ronaldo": {
+      "best": 4,
+      "role": "target man",
+      "goals": 129,
+      "assists": 34,
+      "seasons": [
+        "15/16",
+        "17/18",
+        "16/17"
+      ]
+    },
+    "Erling Haaland": {
+      "best": 2,
+      "role": "poacher",
+      "goals": 120,
+      "assists": 25,
+      "seasons": [
+        "22/23",
+        "20/21",
+        "25/26"
+      ]
+    },
+    "Karim Benzema": {
+      "best": 4,
+      "role": "false nine",
+      "goals": 99,
+      "assists": 30,
+      "seasons": [
+        "21/22",
+        "20/21",
+        "15/16"
+      ]
+    },
+    "Pierre-Emerick Aubameyang": {
+      "best": 4,
+      "role": "poacher",
+      "goals": 90,
+      "assists": 15,
+      "seasons": [
+        "16/17",
+        "17/18",
+        "15/16"
+      ]
+    },
+    "Luis Suárez": {
+      "best": 3,
+      "role": "poacher",
+      "goals": 105,
+      "assists": 46,
+      "seasons": [
+        "15/16",
+        "16/17",
+        "17/18"
+      ]
+    },
+    "Antoine Griezmann": {
+      "best": 2,
+      "role": "false nine",
+      "goals": 73,
+      "assists": 23,
+      "seasons": [
+        "15/16",
+        "23/24",
+        "16/17"
+      ]
+    },
+    "Ciro Immobile": {
+      "best": 6,
+      "role": "poacher",
+      "goals": 92,
+      "assists": 20,
+      "seasons": [
+        "19/20",
+        "17/18",
+        "21/22"
+      ]
+    },
+    "Romelu Lukaku": {
+      "best": 1,
+      "role": "target man",
+      "goals": 76,
+      "assists": 19,
+      "seasons": [
+        "20/21",
+        "16/17",
+        "19/20"
+      ]
+    },
+    "Wissam Ben Yedder": {
+      "best": 3,
+      "role": "pressing forward",
+      "goals": 64,
+      "assists": 18,
+      "seasons": [
+        "21/22",
+        "20/21",
+        "22/23"
+      ]
+    },
+    "Alexandre Lacazette": {
+      "best": 2,
+      "role": "pressing forward",
+      "goals": 76,
+      "assists": 11,
+      "seasons": [
+        "16/17",
+        "22/23",
+        "15/16"
+      ]
+    }
+  },
+  "overall": [
+    {
+      "player": "Robert Lewandowski",
+      "score": 0.58,
+      "scores": {
+        "target man": 0.876,
+        "poacher": 0.869,
+        "false nine": -0.423,
+        "pressing forward": 0.997
+      },
+      "goals": 143,
+      "assists": 22
+    },
+    {
+      "player": "Lionel Messi",
+      "score": 0.263,
+      "scores": {
+        "target man": -0.617,
+        "poacher": -0.734,
+        "false nine": 2.373,
+        "pressing forward": 0.031
+      },
+      "goals": 136,
+      "assists": 41
+    },
+    {
+      "player": "Harry Kane",
+      "score": 0.248,
+      "scores": {
+        "target man": 0.751,
+        "poacher": 0.415,
+        "false nine": -0.382,
+        "pressing forward": 0.21
+      },
+      "goals": 131,
+      "assists": 23
+    },
+    {
+      "player": "Luis Suárez",
+      "score": 0.163,
+      "scores": {
+        "target man": -0.157,
+        "poacher": 0.587,
+        "false nine": 0.244,
+        "pressing forward": -0.021
+      },
+      "goals": 105,
+      "assists": 46
+    },
+    {
+      "player": "Erling Haaland",
+      "score": 0.086,
+      "scores": {
+        "target man": 0.413,
+        "poacher": 0.865,
+        "false nine": -0.989,
+        "pressing forward": 0.055
+      },
+      "goals": 120,
+      "assists": 25
+    },
+    {
+      "player": "Alexandre Lacazette",
+      "score": 0.072,
+      "scores": {
+        "target man": -0.088,
+        "poacher": -0.072,
+        "false nine": -0.265,
+        "pressing forward": 0.711
+      },
+      "goals": 76,
+      "assists": 11
+    },
+    {
+      "player": "Romelu Lukaku",
+      "score": -0.054,
+      "scores": {
+        "target man": 0.997,
+        "poacher": -0.207,
+        "false nine": -0.561,
+        "pressing forward": -0.445
+      },
+      "goals": 76,
+      "assists": 19
+    },
+    {
+      "player": "Karim Benzema",
+      "score": -0.056,
+      "scores": {
+        "target man": -0.065,
+        "poacher": -0.153,
+        "false nine": 0.36,
+        "pressing forward": -0.366
+      },
+      "goals": 99,
+      "assists": 30
+    },
+    {
+      "player": "Cristiano Ronaldo",
+      "score": -0.061,
+      "scores": {
+        "target man": 0.722,
+        "poacher": -0.264,
+        "false nine": -0.096,
+        "pressing forward": -0.608
+      },
+      "goals": 129,
+      "assists": 34
+    },
+    {
+      "player": "Antoine Griezmann",
+      "score": -0.076,
+      "scores": {
+        "target man": -0.052,
+        "poacher": -1.133,
+        "false nine": 0.696,
+        "pressing forward": 0.186
+      },
+      "goals": 73,
+      "assists": 23
+    },
+    {
+      "player": "Wissam Ben Yedder",
+      "score": -0.128,
+      "scores": {
+        "target man": -0.386,
+        "poacher": 0.035,
+        "false nine": -0.484,
+        "pressing forward": 0.321
+      },
+      "goals": 64,
+      "assists": 18
+    },
+    {
+      "player": "Ciro Immobile",
+      "score": -0.23,
+      "scores": {
+        "target man": -0.156,
+        "poacher": 0.047,
+        "false nine": -0.477,
+        "pressing forward": -0.335
+      },
+      "goals": 92,
+      "assists": 20
+    },
+    {
+      "player": "Pierre-Emerick Aubameyang",
+      "score": -0.246,
+      "scores": {
+        "target man": 0,
+        "poacher": 0.504,
+        "false nine": -0.911,
+        "pressing forward": -0.576
+      },
+      "goals": 90,
+      "assists": 15
+    },
+    {
+      "player": "Kylian Mbappé",
+      "score": -0.249,
+      "scores": {
+        "target man": -0.978,
+        "poacher": -0.053,
+        "false nine": 0.239,
+        "pressing forward": -0.204
+      },
+      "goals": 115,
+      "assists": 22
+    },
+    {
+      "player": "Mohamed Salah",
+      "score": -0.311,
+      "scores": {
+        "target man": -1.26,
+        "poacher": -0.706,
+        "false nine": 0.678,
+        "pressing forward": 0.044
+      },
+      "goals": 105,
+      "assists": 51
+    }
+  ]
+}

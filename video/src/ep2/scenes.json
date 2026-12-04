@@ -1,0 +1,1579 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "id": "s01-hook",
+   "frames": 245,
+   "kind": "statement",
+   "props": {
+    "head": "There is no best striker",
+    "sub": "There are four different jobs"
+   },
+   "tail": 28
+  },
+  {
+   "id": "s02-premise",
+   "frames": 333,
+   "kind": "statement",
+   "props": {
+    "head": "Four lists. They disagree.",
+    "sub": "One for each job a number nine is asked to do"
+   },
+   "tail": 28
+  },
+  {
+   "id": "s03-scope",
+   "frames": 449,
+   "kind": "statement",
+   "props": {
+    "head": "2015/16 — 2025/26",
+    "sub": "League + Champions League pooled · each player's three best seasons"
+   },
+   "tail": 28
+  },
+  {
+   "id": "s04-ranked",
+   "frames": 486,
+   "kind": "statement",
+   "props": {
+    "head": "Ranked, not added",
+    "sub": "The first metric defines the role. Goals are not always first."
+   },
+   "tail": 28
+  },
+  {
+   "id": "s04-zero",
+   "frames": 461,
+   "kind": "statement",
+   "props": {
+    "head": "0 = average of this group",
+    "sub": "Not zero ability — average among elite goalscorers"
+   },
+   "tail": 28
+  },
+  {
+   "id": "s04-position",
+   "frames": 316,
+   "kind": "statement",
+   "props": {
+    "head": "Position reported, never filtered",
+    "sub": "The data calls Messi and Salah midfielders"
+   },
+   "tail": 28
+  },
+  {
+   "id": "s05-hm-intro",
+   "frames": 178,
+   "kind": "statement",
+   "props": {
+    "head": "Honourable mentions",
+    "sub": "The biggest scorers who never crack a top three"
+   },
+   "tail": 28
+  },
+  {
+   "id": "s05-hm-ronaldo",
+   "frames": 417,
+   "kind": "mention",
+   "props": {
+    "player": "Cristiano Ronaldo",
+    "goals": 129,
+    "assists": 34,
+    "best": 4,
+    "bestRole": "target man",
+    "seasons": [
+     "15/16",
+     "17/18",
+     "16/17"
+    ]
+   },
+   "tail": 28
+  },
+  {
+   "id": "s05-hm-mbappe",
+   "frames": 426,
+   "kind": "mention",
+   "props": {
+    "player": "Kylian Mbappé",
+    "goals": 115,
+    "assists": 22,
+    "best": 6,
+    "bestRole": "false nine",
+    "seasons": [
+     "25/26",
+     "24/25",
+     "18/19"
+    ]
+   },
+   "tail": 28
+  },
+  {
+   "id": "s05-hm-benzema",
+   "frames": 311,
+   "kind": "mention",
+   "props": {
+    "player": "Karim Benzema",
+    "goals": 99,
+    "assists": 30,
+    "best": 4,
+    "bestRole": "false nine",
+    "seasons": [
+     "21/22",
+     "20/21",
+     "15/16"
+    ]
+   },
+   "tail": 28
+  },
+  {
+   "id": "s05-hm-close",
+   "frames": 241,
+   "kind": "statement",
+   "props": {
+    "head": "Not worse players.",
+    "sub": "Measured on one job, somebody else did more of it."
+   },
+   "tail": 28
+  },
+  {
+   "id": "s06-tm-intro",
+   "frames": 396,
+   "kind": "roleintro",
+   "props": {
+    "role": "target man",
+    "job": "His side plays towards him",
+    "metrics": [
+     "Aerial duels contested",
+     "Goals headed",
+     "Aerial duels won",
+     "Fouls won",
+     "Non-penalty goals"
+    ]
+   },
+   "cues": {
+    "list": 87
+   },
+   "tail": 26
+  },
+  {
+   "id": "s06-tm-one",
+   "frames": 468,
+   "kind": "entry",
+   "cues": {
+    "score": 55,
+    "metric": 124,
+    "goals": 413
+   },
+   "props": {
+    "role": "target man",
+    "rank": 1,
+    "player": "Romelu Lukaku",
+    "score": "0.997",
+    "goals": 76,
+    "assists": 19,
+    "seasons": [
+     "20/21",
+     "16/17",
+     "19/20"
+    ],
+    "metrics": [
+     {
+      "label": "Aerial duels contested",
+      "unit": "/90",
+      "value": "5.8",
+      "z": 2.5
+     },
+     {
+      "label": "Goals headed",
+      "unit": "%",
+      "value": "15",
+      "z": 0.61
+     },
+     {
+      "label": "Aerial duels won",
+      "unit": "%",
+      "value": "47",
+      "z": 0.72
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s06-tm-two",
+   "frames": 442,
+   "kind": "entry",
+   "cues": {
+    "score": 61,
+    "metric": 137,
+    "goals": 335
+   },
+   "props": {
+    "role": "target man",
+    "rank": 2,
+    "player": "Robert Lewandowski",
+    "score": "0.876",
+    "goals": 143,
+    "assists": 22,
+    "seasons": [
+     "19/20",
+     "21/22",
+     "20/21"
+    ],
+    "metrics": [
+     {
+      "label": "Aerial duels contested",
+      "unit": "/90",
+      "value": "3.8",
+      "z": 1
+     },
+     {
+      "label": "Goals headed",
+      "unit": "%",
+      "value": "17",
+      "z": 1
+     },
+     {
+      "label": "Aerial duels won",
+      "unit": "%",
+      "value": "47",
+      "z": 0.76
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s06-tm-three",
+   "frames": 394,
+   "kind": "entry",
+   "cues": {
+    "score": 48,
+    "metric": 108,
+    "goals": 311
+   },
+   "props": {
+    "role": "target man",
+    "rank": 3,
+    "player": "Harry Kane",
+    "score": "0.751",
+    "goals": 131,
+    "assists": 23,
+    "seasons": [
+     "25/26",
+     "23/24",
+     "17/18"
+    ],
+    "metrics": [
+     {
+      "label": "Aerial duels contested",
+      "unit": "/90",
+      "value": "3.1",
+      "z": 0.5
+     },
+     {
+      "label": "Goals headed",
+      "unit": "%",
+      "value": "17",
+      "z": 0.87
+     },
+     {
+      "label": "Aerial duels won",
+      "unit": "%",
+      "value": "51",
+      "z": 1.23
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s06-tm-four",
+   "frames": 483,
+   "kind": "entry",
+   "cues": {
+    "score": 51,
+    "metric": 115,
+    "goals": 394
+   },
+   "props": {
+    "role": "target man",
+    "rank": 4,
+    "player": "Cristiano Ronaldo",
+    "score": "0.722",
+    "goals": 129,
+    "assists": 34,
+    "seasons": [
+     "15/16",
+     "17/18",
+     "16/17"
+    ],
+    "metrics": [
+     {
+      "label": "Aerial duels contested",
+      "unit": "/90",
+      "value": "2.7",
+      "z": 0.21
+     },
+     {
+      "label": "Goals headed",
+      "unit": "%",
+      "value": "19",
+      "z": 1.24
+     },
+     {
+      "label": "Aerial duels won",
+      "unit": "%",
+      "value": "52",
+      "z": 1.4
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s06-tm-five",
+   "frames": 439,
+   "kind": "entry",
+   "cues": {
+    "score": 45,
+    "metric": 101,
+    "goals": 360
+   },
+   "props": {
+    "role": "target man",
+    "rank": 5,
+    "player": "Erling Haaland",
+    "score": "0.413",
+    "goals": 120,
+    "assists": 25,
+    "seasons": [
+     "22/23",
+     "20/21",
+     "25/26"
+    ],
+    "metrics": [
+     {
+      "label": "Aerial duels contested",
+      "unit": "/90",
+      "value": "3.0",
+      "z": 0.41
+     },
+     {
+      "label": "Goals headed",
+      "unit": "%",
+      "value": "11",
+      "z": -0.02
+     },
+     {
+      "label": "Aerial duels won",
+      "unit": "%",
+      "value": "55",
+      "z": 1.74
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s06-tm-six",
+   "frames": 511,
+   "kind": "entry",
+   "cues": {
+    "score": 55,
+    "metric": 83,
+    "goals": 456
+   },
+   "props": {
+    "role": "target man",
+    "rank": 6,
+    "player": "Pierre-Emerick Aubameyang",
+    "score": "0.000",
+    "goals": 90,
+    "assists": 15,
+    "seasons": [
+     "16/17",
+     "17/18",
+     "15/16"
+    ],
+    "metrics": [
+     {
+      "label": "Aerial duels contested",
+      "unit": "/90",
+      "value": "3.1",
+      "z": 0.54
+     },
+     {
+      "label": "Goals headed",
+      "unit": "%",
+      "value": "13",
+      "z": 0.23
+     },
+     {
+      "label": "Aerial duels won",
+      "unit": "%",
+      "value": "38",
+      "z": -0.38
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s07-po-intro",
+   "frames": 426,
+   "kind": "roleintro",
+   "props": {
+    "role": "poacher",
+    "job": "He lives in the box",
+    "metrics": [
+     "Non-penalty goals",
+     "Shot conversion",
+     "Touches",
+     "Offsides",
+     "Passes"
+    ]
+   },
+   "cues": {
+    "list": 94
+   },
+   "tail": 26
+  },
+  {
+   "id": "s07-po-one",
+   "frames": 424,
+   "kind": "entry",
+   "cues": {
+    "score": 53,
+    "metric": 119,
+    "goals": 331
+   },
+   "props": {
+    "role": "poacher",
+    "rank": 1,
+    "player": "Robert Lewandowski",
+    "score": "0.869",
+    "goals": 143,
+    "assists": 22,
+    "seasons": [
+     "19/20",
+     "21/22",
+     "20/21"
+    ],
+    "metrics": [
+     {
+      "label": "Non-penalty goals",
+      "unit": "/90",
+      "value": "1.02",
+      "z": 1.6
+     },
+     {
+      "label": "Shot conversion",
+      "unit": "%",
+      "value": "27",
+      "z": 1.01
+     },
+     {
+      "label": "Touches",
+      "unit": "/90",
+      "value": "40",
+      "z": 0.43
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s07-po-two",
+   "frames": 457,
+   "kind": "entry",
+   "cues": {
+    "score": 52,
+    "metric": 118,
+    "goals": 366
+   },
+   "props": {
+    "role": "poacher",
+    "rank": 2,
+    "player": "Erling Haaland",
+    "score": "0.865",
+    "goals": 120,
+    "assists": 25,
+    "seasons": [
+     "22/23",
+     "20/21",
+     "25/26"
+    ],
+    "metrics": [
+     {
+      "label": "Non-penalty goals",
+      "unit": "/90",
+      "value": "0.91",
+      "z": 0.89
+     },
+     {
+      "label": "Shot conversion",
+      "unit": "%",
+      "value": "27",
+      "z": 1.26
+     },
+     {
+      "label": "Touches",
+      "unit": "/90",
+      "value": "26",
+      "z": 1.56
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s07-po-three",
+   "frames": 478,
+   "kind": "entry",
+   "cues": {
+    "score": 50,
+    "metric": 113,
+    "goals": 390
+   },
+   "props": {
+    "role": "poacher",
+    "rank": 3,
+    "player": "Luis Suárez",
+    "score": "0.587",
+    "goals": 105,
+    "assists": 46,
+    "seasons": [
+     "15/16",
+     "16/17",
+     "17/18"
+    ],
+    "metrics": [
+     {
+      "label": "Non-penalty goals",
+      "unit": "/90",
+      "value": "0.85",
+      "z": 0.52
+     },
+     {
+      "label": "Shot conversion",
+      "unit": "%",
+      "value": "24",
+      "z": 0.25
+     },
+     {
+      "label": "Touches",
+      "unit": "/90",
+      "value": "45",
+      "z": 0.07
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s07-po-four",
+   "frames": 412,
+   "kind": "entry",
+   "cues": {
+    "score": 63,
+    "metric": 143,
+    "goals": 349
+   },
+   "props": {
+    "role": "poacher",
+    "rank": 4,
+    "player": "Pierre-Emerick Aubameyang",
+    "score": "0.504",
+    "goals": 90,
+    "assists": 15,
+    "seasons": [
+     "16/17",
+     "17/18",
+     "15/16"
+    ],
+    "metrics": [
+     {
+      "label": "Non-penalty goals",
+      "unit": "/90",
+      "value": "0.81",
+      "z": 0.24
+     },
+     {
+      "label": "Shot conversion",
+      "unit": "%",
+      "value": "24",
+      "z": 0.17
+     },
+     {
+      "label": "Touches",
+      "unit": "/90",
+      "value": "32",
+      "z": 1.14
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s07-po-five",
+   "frames": 428,
+   "kind": "entry",
+   "cues": {
+    "score": 50,
+    "metric": 113,
+    "goals": 340
+   },
+   "props": {
+    "role": "poacher",
+    "rank": 5,
+    "player": "Harry Kane",
+    "score": "0.415",
+    "goals": 131,
+    "assists": 23,
+    "seasons": [
+     "25/26",
+     "23/24",
+     "17/18"
+    ],
+    "metrics": [
+     {
+      "label": "Non-penalty goals",
+      "unit": "/90",
+      "value": "0.88",
+      "z": 0.69
+     },
+     {
+      "label": "Shot conversion",
+      "unit": "%",
+      "value": "24",
+      "z": 0.2
+     },
+     {
+      "label": "Touches",
+      "unit": "/90",
+      "value": "38",
+      "z": 0.61
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s07-po-six",
+   "frames": 343,
+   "kind": "entry",
+   "cues": {
+    "score": 55,
+    "metric": 123,
+    "goals": 288
+   },
+   "props": {
+    "role": "poacher",
+    "rank": 6,
+    "player": "Ciro Immobile",
+    "score": "0.047",
+    "goals": 92,
+    "assists": 20,
+    "seasons": [
+     "19/20",
+     "17/18",
+     "21/22"
+    ],
+    "metrics": [
+     {
+      "label": "Non-penalty goals",
+      "unit": "/90",
+      "value": "0.67",
+      "z": -0.59
+     },
+     {
+      "label": "Shot conversion",
+      "unit": "%",
+      "value": "25",
+      "z": 0.51
+     },
+     {
+      "label": "Touches",
+      "unit": "/90",
+      "value": "41",
+      "z": 0.4
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s08-f9-intro",
+   "frames": 451,
+   "kind": "roleintro",
+   "props": {
+    "role": "false nine",
+    "job": "He builds the attack he finishes",
+    "metrics": [
+     "Key passes",
+     "Big chances created",
+     "Passes in own half",
+     "Passes",
+     "Non-penalty goals"
+    ]
+   },
+   "cues": {
+    "list": 99
+   },
+   "tail": 26
+  },
+  {
+   "id": "s08-f9-one",
+   "frames": 577,
+   "kind": "entry",
+   "cues": {
+    "score": 54,
+    "metric": 121,
+    "goals": 483
+   },
+   "props": {
+    "role": "false nine",
+    "rank": 1,
+    "player": "Lionel Messi",
+    "score": "2.373",
+    "goals": 136,
+    "assists": 41,
+    "seasons": [
+     "18/19",
+     "16/17",
+     "17/18"
+    ],
+    "metrics": [
+     {
+      "label": "Key passes",
+      "unit": "/90",
+      "value": "2.71",
+      "z": 2.54
+     },
+     {
+      "label": "Big chances created",
+      "unit": "/90",
+      "value": "0.89",
+      "z": 3.03
+     },
+     {
+      "label": "Passes in own half",
+      "unit": "/90",
+      "value": "7.4",
+      "z": 1.23
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s08-f9-two",
+   "frames": 414,
+   "kind": "entry",
+   "cues": {
+    "score": 52,
+    "metric": 116,
+    "goals": 362
+   },
+   "props": {
+    "role": "false nine",
+    "rank": 2,
+    "player": "Antoine Griezmann",
+    "score": "0.696",
+    "goals": 73,
+    "assists": 23,
+    "seasons": [
+     "15/16",
+     "23/24",
+     "16/17"
+    ],
+    "metrics": [
+     {
+      "label": "Key passes",
+      "unit": "/90",
+      "value": "1.76",
+      "z": 0.44
+     },
+     {
+      "label": "Big chances created",
+      "unit": "/90",
+      "value": "0.32",
+      "z": -0.31
+     },
+     {
+      "label": "Passes in own half",
+      "unit": "/90",
+      "value": "10.2",
+      "z": 2.96
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s08-f9-three",
+   "frames": 343,
+   "kind": "entry",
+   "cues": {
+    "score": 49,
+    "metric": 110,
+    "goals": 257
+   },
+   "props": {
+    "role": "false nine",
+    "rank": 3,
+    "player": "Mohamed Salah",
+    "score": "0.678",
+    "goals": 105,
+    "assists": 51,
+    "seasons": [
+     "17/18",
+     "24/25",
+     "21/22"
+    ],
+    "metrics": [
+     {
+      "label": "Key passes",
+      "unit": "/90",
+      "value": "2.19",
+      "z": 1.38
+     },
+     {
+      "label": "Big chances created",
+      "unit": "/90",
+      "value": "0.56",
+      "z": 1.08
+     },
+     {
+      "label": "Passes in own half",
+      "unit": "/90",
+      "value": "4.9",
+      "z": -0.32
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s08-f9-four",
+   "frames": 366,
+   "kind": "entry",
+   "cues": {
+    "score": 52,
+    "metric": 105,
+    "goals": 314
+   },
+   "props": {
+    "role": "false nine",
+    "rank": 4,
+    "player": "Karim Benzema",
+    "score": "0.360",
+    "goals": 99,
+    "assists": 30,
+    "seasons": [
+     "21/22",
+     "20/21",
+     "15/16"
+    ],
+    "metrics": [
+     {
+      "label": "Key passes",
+      "unit": "/90",
+      "value": "1.69",
+      "z": 0.28
+     },
+     {
+      "label": "Big chances created",
+      "unit": "/90",
+      "value": "0.35",
+      "z": -0.13
+     },
+     {
+      "label": "Passes in own half",
+      "unit": "/90",
+      "value": "6.9",
+      "z": 0.91
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s08-f9-five",
+   "frames": 461,
+   "kind": "entry",
+   "cues": {
+    "score": 50,
+    "metric": 112,
+    "goals": 374
+   },
+   "props": {
+    "role": "false nine",
+    "rank": 5,
+    "player": "Luis Suárez",
+    "score": "0.244",
+    "goals": 105,
+    "assists": 46,
+    "seasons": [
+     "15/16",
+     "16/17",
+     "17/18"
+    ],
+    "metrics": [
+     {
+      "label": "Key passes",
+      "unit": "/90",
+      "value": "1.70",
+      "z": 0.31
+     },
+     {
+      "label": "Big chances created",
+      "unit": "/90",
+      "value": "0.54",
+      "z": 0.97
+     },
+     {
+      "label": "Passes in own half",
+      "unit": "/90",
+      "value": "4.3",
+      "z": -0.71
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s08-f9-six",
+   "frames": 493,
+   "kind": "entry",
+   "cues": {
+    "score": 51,
+    "metric": 114,
+    "goals": 405
+   },
+   "props": {
+    "role": "false nine",
+    "rank": 6,
+    "player": "Kylian Mbappé",
+    "score": "0.239",
+    "goals": 115,
+    "assists": 22,
+    "seasons": [
+     "25/26",
+     "24/25",
+     "18/19"
+    ],
+    "metrics": [
+     {
+      "label": "Key passes",
+      "unit": "/90",
+      "value": "1.96",
+      "z": 0.87
+     },
+     {
+      "label": "Big chances created",
+      "unit": "/90",
+      "value": "0.38",
+      "z": 0
+     },
+     {
+      "label": "Passes in own half",
+      "unit": "/90",
+      "value": "4.5",
+      "z": -0.57
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s09-pf-intro",
+   "frames": 514,
+   "kind": "roleintro",
+   "props": {
+    "role": "pressing forward",
+    "job": "He wins the ball high",
+    "metrics": [
+     "Possession won in final third",
+     "Tackles + interceptions",
+     "Fouls committed",
+     "Non-penalty goals"
+    ]
+   },
+   "cues": {
+    "list": 113
+   },
+   "tail": 26
+  },
+  {
+   "id": "s09-pf-one",
+   "frames": 439,
+   "kind": "entry",
+   "cues": {
+    "score": 50,
+    "metric": 113,
+    "goals": 351
+   },
+   "props": {
+    "role": "pressing forward",
+    "rank": 1,
+    "player": "Robert Lewandowski",
+    "score": "0.997",
+    "goals": 143,
+    "assists": 22,
+    "seasons": [
+     "19/20",
+     "21/22",
+     "20/21"
+    ],
+    "metrics": [
+     {
+      "label": "Possession won in final third",
+      "unit": "/90",
+      "value": "1.02",
+      "z": 1.94
+     },
+     {
+      "label": "Tackles + interceptions",
+      "unit": "/90",
+      "value": "0.69",
+      "z": -0.18
+     },
+     {
+      "label": "Fouls committed",
+      "unit": "/90",
+      "value": "1.08",
+      "z": 0.59
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s09-pf-two",
+   "frames": 528,
+   "kind": "entry",
+   "cues": {
+    "score": 53,
+    "metric": 119,
+    "goals": 475
+   },
+   "props": {
+    "role": "pressing forward",
+    "rank": 2,
+    "player": "Alexandre Lacazette",
+    "score": "0.711",
+    "goals": 76,
+    "assists": 11,
+    "seasons": [
+     "16/17",
+     "22/23",
+     "15/16"
+    ],
+    "metrics": [
+     {
+      "label": "Possession won in final third",
+      "unit": "/90",
+      "value": "0.30",
+      "z": -0.61
+     },
+     {
+      "label": "Tackles + interceptions",
+      "unit": "/90",
+      "value": "1.50",
+      "z": 1.52
+     },
+     {
+      "label": "Fouls committed",
+      "unit": "/90",
+      "value": "1.89",
+      "z": 2.9
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s09-pf-three",
+   "frames": 313,
+   "kind": "entry",
+   "cues": {
+    "score": 65,
+    "metric": 131,
+    "goals": 261
+   },
+   "props": {
+    "role": "pressing forward",
+    "rank": 3,
+    "player": "Wissam Ben Yedder",
+    "score": "0.321",
+    "goals": 64,
+    "assists": 18,
+    "seasons": [
+     "21/22",
+     "20/21",
+     "22/23"
+    ],
+    "metrics": [
+     {
+      "label": "Possession won in final third",
+      "unit": "/90",
+      "value": "0.99",
+      "z": 1.85
+     },
+     {
+      "label": "Tackles + interceptions",
+      "unit": "/90",
+      "value": "0.85",
+      "z": 0.15
+     },
+     {
+      "label": "Fouls committed",
+      "unit": "/90",
+      "value": "0.61",
+      "z": -0.71
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s09-pf-four",
+   "frames": 394,
+   "kind": "entry",
+   "cues": {
+    "score": 46,
+    "metric": 93,
+    "goals": 313
+   },
+   "props": {
+    "role": "pressing forward",
+    "rank": 4,
+    "player": "Harry Kane",
+    "score": "0.210",
+    "goals": 131,
+    "assists": 23,
+    "seasons": [
+     "25/26",
+     "23/24",
+     "17/18"
+    ],
+    "metrics": [
+     {
+      "label": "Possession won in final third",
+      "unit": "/90",
+      "value": "0.59",
+      "z": 0.44
+     },
+     {
+      "label": "Tackles + interceptions",
+      "unit": "/90",
+      "value": "0.75",
+      "z": -0.05
+     },
+     {
+      "label": "Fouls committed",
+      "unit": "/90",
+      "value": "0.82",
+      "z": -0.14
+     }
+    ]
+   },
+   "tail": 20
+  },
+  {
+   "id": "s10-ov-intro",
+   "frames": 294,
+   "kind": "statement",
+   "props": {
+    "head": "One list",
+    "sub": "Not the best striker — closest to doing all four jobs"
+   },
+   "tail": 28
+  },
+  {
+   "id": "s10-ov-5",
+   "frames": 298,
+   "kind": "overall",
+   "props": {
+    "rows": [
+     {
+      "player": "Robert Lewandowski",
+      "score": "0.580",
+      "scores": {
+       "target man": 0.876,
+       "poacher": 0.869,
+       "false nine": -0.423,
+       "pressing forward": 0.997
+      },
+      "goals": 143,
+      "assists": 22
+     },
+     {
+      "player": "Lionel Messi",
+      "score": "0.263",
+      "scores": {
+       "target man": -0.617,
+       "poacher": -0.734,
+       "false nine": 2.373,
+       "pressing forward": 0.031
+      },
+      "goals": 136,
+      "assists": 41
+     },
+     {
+      "player": "Harry Kane",
+      "score": "0.248",
+      "scores": {
+       "target man": 0.751,
+       "poacher": 0.415,
+       "false nine": -0.382,
+       "pressing forward": 0.21
+      },
+      "goals": 131,
+      "assists": 23
+     },
+     {
+      "player": "Luis Suárez",
+      "score": "0.163",
+      "scores": {
+       "target man": -0.157,
+       "poacher": 0.587,
+       "false nine": 0.244,
+       "pressing forward": -0.021
+      },
+      "goals": 105,
+      "assists": 46
+     },
+     {
+      "player": "Erling Haaland",
+      "score": "0.086",
+      "scores": {
+       "target man": 0.413,
+       "poacher": 0.865,
+       "false nine": -0.989,
+       "pressing forward": 0.055
+      },
+      "goals": 120,
+      "assists": 25
+     }
+    ],
+    "reveal": 1
+   },
+   "tail": 22
+  },
+  {
+   "id": "s10-ov-4",
+   "frames": 240,
+   "kind": "overall",
+   "props": {
+    "rows": [
+     {
+      "player": "Robert Lewandowski",
+      "score": "0.580",
+      "scores": {
+       "target man": 0.876,
+       "poacher": 0.869,
+       "false nine": -0.423,
+       "pressing forward": 0.997
+      },
+      "goals": 143,
+      "assists": 22
+     },
+     {
+      "player": "Lionel Messi",
+      "score": "0.263",
+      "scores": {
+       "target man": -0.617,
+       "poacher": -0.734,
+       "false nine": 2.373,
+       "pressing forward": 0.031
+      },
+      "goals": 136,
+      "assists": 41
+     },
+     {
+      "player": "Harry Kane",
+      "score": "0.248",
+      "scores": {
+       "target man": 0.751,
+       "poacher": 0.415,
+       "false nine": -0.382,
+       "pressing forward": 0.21
+      },
+      "goals": 131,
+      "assists": 23
+     },
+     {
+      "player": "Luis Suárez",
+      "score": "0.163",
+      "scores": {
+       "target man": -0.157,
+       "poacher": 0.587,
+       "false nine": 0.244,
+       "pressing forward": -0.021
+      },
+      "goals": 105,
+      "assists": 46
+     },
+     {
+      "player": "Erling Haaland",
+      "score": "0.086",
+      "scores": {
+       "target man": 0.413,
+       "poacher": 0.865,
+       "false nine": -0.989,
+       "pressing forward": 0.055
+      },
+      "goals": 120,
+      "assists": 25
+     }
+    ],
+    "reveal": 2
+   },
+   "tail": 22
+  },
+  {
+   "id": "s10-ov-3",
+   "frames": 173,
+   "kind": "overall",
+   "props": {
+    "rows": [
+     {
+      "player": "Robert Lewandowski",
+      "score": "0.580",
+      "scores": {
+       "target man": 0.876,
+       "poacher": 0.869,
+       "false nine": -0.423,
+       "pressing forward": 0.997
+      },
+      "goals": 143,
+      "assists": 22
+     },
+     {
+      "player": "Lionel Messi",
+      "score": "0.263",
+      "scores": {
+       "target man": -0.617,
+       "poacher": -0.734,
+       "false nine": 2.373,
+       "pressing forward": 0.031
+      },
+      "goals": 136,
+      "assists": 41
+     },
+     {
+      "player": "Harry Kane",
+      "score": "0.248",
+      "scores": {
+       "target man": 0.751,
+       "poacher": 0.415,
+       "false nine": -0.382,
+       "pressing forward": 0.21
+      },
+      "goals": 131,
+      "assists": 23
+     },
+     {
+      "player": "Luis Suárez",
+      "score": "0.163",
+      "scores": {
+       "target man": -0.157,
+       "poacher": 0.587,
+       "false nine": 0.244,
+       "pressing forward": -0.021
+      },
+      "goals": 105,
+      "assists": 46
+     },
+     {
+      "player": "Erling Haaland",
+      "score": "0.086",
+      "scores": {
+       "target man": 0.413,
+       "poacher": 0.865,
+       "false nine": -0.989,
+       "pressing forward": 0.055
+      },
+      "goals": 120,
+      "assists": 25
+     }
+    ],
+    "reveal": 3
+   },
+   "tail": 22
+  },
+  {
+   "id": "s10-ov-2",
+   "frames": 470,
+   "kind": "overall",
+   "props": {
+    "rows": [
+     {
+      "player": "Robert Lewandowski",
+      "score": "0.580",
+      "scores": {
+       "target man": 0.876,
+       "poacher": 0.869,
+       "false nine": -0.423,
+       "pressing forward": 0.997
+      },
+      "goals": 143,
+      "assists": 22
+     },
+     {
+      "player": "Lionel Messi",
+      "score": "0.263",
+      "scores": {
+       "target man": -0.617,
+       "poacher": -0.734,
+       "false nine": 2.373,
+       "pressing forward": 0.031
+      },
+      "goals": 136,
+      "assists": 41
+     },
+     {
+      "player": "Harry Kane",
+      "score": "0.248",
+      "scores": {
+       "target man": 0.751,
+       "poacher": 0.415,
+       "false nine": -0.382,
+       "pressing forward": 0.21
+      },
+      "goals": 131,
+      "assists": 23
+     },
+     {
+      "player": "Luis Suárez",
+      "score": "0.163",
+      "scores": {
+       "target man": -0.157,
+       "poacher": 0.587,
+       "false nine": 0.244,
+       "pressing forward": -0.021
+      },
+      "goals": 105,
+      "assists": 46
+     },
+     {
+      "player": "Erling Haaland",
+      "score": "0.086",
+      "scores": {
+       "target man": 0.413,
+       "poacher": 0.865,
+       "false nine": -0.989,
+       "pressing forward": 0.055
+      },
+      "goals": 120,
+      "assists": 25
+     }
+    ],
+    "reveal": 4
+   },
+   "tail": 22
+  },
+  {
+   "id": "s10-ov-1",
+   "frames": 509,
+   "kind": "overall",
+   "props": {
+    "rows": [
+     {
+      "player": "Robert Lewandowski",
+      "score": "0.580",
+      "scores": {
+       "target man": 0.876,
+       "poacher": 0.869,
+       "false nine": -0.423,
+       "pressing forward": 0.997
+      },
+      "goals": 143,
+      "assists": 22
+     },
+     {
+      "player": "Lionel Messi",
+      "score": "0.263",
+      "scores": {
+       "target man": -0.617,
+       "poacher": -0.734,
+       "false nine": 2.373,
+       "pressing forward": 0.031
+      },
+      "goals": 136,
+      "assists": 41
+     },
+     {
+      "player": "Harry Kane",
+      "score": "0.248",
+      "scores": {
+       "target man": 0.751,
+       "poacher": 0.415,
+       "false nine": -0.382,
+       "pressing forward": 0.21
+      },
+      "goals": 131,
+      "assists": 23
+     },
+     {
+      "player": "Luis Suárez",
+      "score": "0.163",
+      "scores": {
+       "target man": -0.157,
+       "poacher": 0.587,
+       "false nine": 0.244,
+       "pressing forward": -0.021
+      },
+      "goals": 105,
+      "assists": 46
+     },
+     {
+      "player": "Erling Haaland",
+      "score": "0.086",
+      "scores": {
+       "target man": 0.413,
+       "poacher": 0.865,
+       "false nine": -0.989,
+       "pressing forward": 0.055
+      },
+      "goals": 120,
+      "assists": 25
+     }
+    ],
+    "reveal": 5
+   },
+   "tail": 22
+  },
+  {
+   "id": "s11-historic",
+   "frames": 548,
+   "kind": "statement",
+   "props": {
+    "head": "Before the data",
+    "sub": "Measured properly in their own episode",
+    "names": [
+     "Didier Drogba",
+     "Zlatan Ibrahimović",
+     "Thierry Henry",
+     "Samuel Eto'o",
+     "Francesco Totti",
+     "Wayne Rooney"
+    ]
+   },
+   "tail": 28
+  },
+  {
+   "id": "s12-close",
+   "frames": 323,
+   "kind": "statement",
+   "props": {
+    "head": "Which would you rank first?",
+    "sub": "Every metric and figure is in the description"
+   },
+   "tail": 64
+  }
+ ]
+}

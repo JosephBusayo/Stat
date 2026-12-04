@@ -10,6 +10,7 @@ import { S12ListProof } from "./scenes/ListProof";
 import { S20ListIntro, S26Historical, S27Caveat, S28Twist, S29Close, S30Career } from "./scenes/List";
 import { ListEntry } from "./scenes/ListEntry";
 import { ENTRIES } from "./scenes/entries";
+import { Episode2, TOTAL as EP2_TOTAL } from "./ep2/Episode";
 
 const entry = (id: string): React.FC<{ portrait?: boolean }> =>
   ({ portrait }) => <ListEntry d={ENTRIES[id]} portrait={portrait} />;
@@ -146,5 +147,10 @@ export const RemotionRoot: React.FC = () => (
       fps={FPS} width={1920} height={1080} defaultProps={{ portrait: false }} />
     <Composition id="Episode-Portrait" component={Episode} durationInFrames={TOTAL}
       fps={FPS} width={1080} height={1920} defaultProps={{ portrait: true }} />
-  </>
+      <Composition id="Ep2-Landscape" component={Episode2}
+      durationInFrames={EP2_TOTAL} fps={30} width={1920} height={1080} />
+    <Composition id="Ep2-Portrait" component={Episode2}
+      durationInFrames={EP2_TOTAL} fps={30} width={1080} height={1920}
+      defaultProps={{ portrait: true }} />
+</>
 );

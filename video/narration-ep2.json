@@ -1,0 +1,227 @@
+[
+ {
+  "id": "s01-hook",
+  "vo": "There is no such thing as the best striker. There are four different jobs — and almost nobody is good at all of them.",
+  "sub": "There is no such thing as the best striker. There are four different jobs — and almost nobody is good at all of them."
+ },
+ {
+  "id": "s02-premise",
+  "vo": "So we ranked the decade's highest-scoring strikers four separate times — once for each job a number nine gets asked to do. The four lists disagree with each other, and that is the point.",
+  "sub": "So we ranked the decade's highest-scoring strikers four separate times — once for each job a number nine gets asked to do. The four lists disagree with each other, and that is the point."
+ },
+ {
+  "id": "s03-scope",
+  "vo": "Every number pools league and Champions League football, across each player's three best seasons. The window starts in twenty fifteen-sixteen, where the detailed data begins. Earlier eras carry fewer metrics, so they are not mixed in.",
+  "sub": "Every number pools league and Champions League football, across each player's three best seasons. The window starts in 2015/16, where the detailed data begins. Earlier eras carry fewer metrics, so they are not mixed in."
+ },
+ {
+  "id": "s04-ranked",
+  "vo": "Each role has up to five metrics, ranked by how much they define it. For a poacher, the goal rate is the job. For a false nine, creation comes first and goals come last — so the best false nine can score fewer than the third.",
+  "sub": "Each role has up to five metrics, ranked by how much they define it. For a poacher, the goal rate is the job. For a false nine, creation comes first and goals come last — so the best false nine can score fewer than the third."
+ },
+ {
+  "id": "s04-zero",
+  "vo": "The number beside each name is distance from this group's average. Zero is average among elite goalscorers, not zero ability. Three of these four sixth places sit within six hundredths of zero — no real claim to the role.",
+  "sub": "The number beside each name is distance from this group's average. Zero is average among elite goalscorers, not zero ability. Three of these four sixth places sit within six hundredths of zero — no real claim to the role."
+ },
+ {
+  "id": "s04-position",
+  "vo": "And the data lists Messi and Salah as midfielders. We report that label but never filter on it — filtering would have deleted the clearest false nine in the set.",
+  "sub": "And the data lists Messi and Salah as midfielders. We report that label but never filter on it — filtering would have deleted the clearest false nine in the set."
+ },
+ {
+  "id": "s05-hm-intro",
+  "vo": "Before the lists, three honourable mentions: the biggest scorers here who never crack a single top three.",
+  "sub": "Before the lists, three honourable mentions: the biggest scorers here who never crack a single top three."
+ },
+ {
+  "id": "s05-hm-ronaldo",
+  "vo": "Cristiano Ronaldo. A hundred and twenty-nine goals and thirty-four assists across his three best seasons, and the second-highest share of headed goals in the group. His best finish anywhere is fourth.",
+  "sub": "Cristiano Ronaldo. 129 goals and 34 assists across his three best seasons, and the second-highest share of headed goals in the group. His best finish anywhere is fourth."
+ },
+ {
+  "id": "s05-hm-mbappe",
+  "vo": "Kylian Mbappé. A hundred and fifteen goals — and he contests nought point four aerial duels per ninety minutes, fewer than anyone else measured. Romelu Lukaku contests fourteen times as many.",
+  "sub": "Kylian Mbappé. 115 goals — and he contests 0.4 aerial duels per 90, fewer than anyone else measured. Romelu Lukaku contests 14 times as many."
+ },
+ {
+  "id": "s05-hm-benzema",
+  "vo": "Karim Benzema. Ninety-nine goals, thirty assists, and the highest share of headed goals of all fifteen players. He still only finishes fourth as a false nine.",
+  "sub": "Karim Benzema. 99 goals, 30 assists, and the highest share of headed goals of all 15 players. He still only finishes fourth as a false nine."
+ },
+ {
+  "id": "s05-hm-close",
+  "vo": "None of that means the players ahead of them are better footballers. It means that for the one job being measured, somebody else did more of it.",
+  "sub": "None of that means the players ahead of them are better footballers. It means that for the one job being measured, somebody else did more of it."
+ },
+ {
+  "id": "s06-tm-intro",
+  "vo": "The target man. His side plays towards him, so the first metric is how often that happens — aerial duels contested — then headed goals, then duels won, then fouls won, and last, goals.",
+  "sub": "The target man. His side plays towards him, so the first metric is how often that happens — aerial duels contested — then headed goals, then duels won, then fouls won, and last, goals."
+ },
+ {
+  "id": "s06-tm-one",
+  "vo": "Number one. Romelu Lukaku, nought point nine nine seven. Five point eight aerial duels contested per ninety minutes — fifty per cent more than anyone else in this entire study. Seventy-six goals, nineteen assists.",
+  "sub": "Number one. Romelu Lukaku, 0.997. 5.8 aerial duels contested per 90 — 50% more than anyone else in the study. 76 goals, 19 assists."
+ },
+ {
+  "id": "s06-tm-two",
+  "vo": "Number two. Robert Lewandowski, nought point eight seven six. Three point eight duels contested, and seventeen per cent of his goals headed. A hundred and forty-three goals, twenty-two assists.",
+  "sub": "Number two. Robert Lewandowski, 0.876. 3.8 duels contested, and 17% of his goals headed. 143 goals, 22 assists."
+ },
+ {
+  "id": "s06-tm-three",
+  "vo": "Number three. Harry Kane, nought point seven five one. Fifty-one per cent of his aerial duels won — the best win rate in the top three. A hundred and thirty-one goals, twenty-three assists.",
+  "sub": "Number three. Harry Kane, 0.751. 51% of his aerial duels won — the best win rate in the top three. 131 goals, 23 assists."
+ },
+ {
+  "id": "s06-tm-four",
+  "vo": "Number four. Cristiano Ronaldo, nought point seven two two. Nineteen per cent of his goals with his head, and fifty-two per cent of duels won. He contests far fewer than Lukaku. A hundred and twenty-nine goals, thirty-four assists.",
+  "sub": "Number four. Cristiano Ronaldo, 0.722. 19% of his goals headed, and 52% of duels won. He contests far fewer than Lukaku. 129 goals, 34 assists."
+ },
+ {
+  "id": "s06-tm-five",
+  "vo": "Number five. Erling Haaland, nought point four one three. Fifty-five per cent of his aerial duels won — the highest rate of anyone here. He just is not aimed at very often. A hundred and twenty goals, twenty-five assists.",
+  "sub": "Number five. Erling Haaland, 0.413. 55% of his aerial duels won — the highest rate of anyone here. He just isn't aimed at very often. 120 goals, 25 assists."
+ },
+ {
+  "id": "s06-tm-six",
+  "vo": "Number six. Pierre-Emerick Aubameyang, exactly zero. Three point one duels contested, but only thirty-eight per cent won. This is the average of the group — the line where the role stops describing anybody. Ninety goals, fifteen assists.",
+  "sub": "Number six. Pierre-Emerick Aubameyang, exactly 0.000. 3.1 duels contested, but only 38% won. This is the group average — where the role stops describing anybody. 90 goals, 15 assists."
+ },
+ {
+  "id": "s07-po-intro",
+  "vo": "The poacher. He lives in the box. Non-penalty goals per ninety first, then conversion — then two metrics where less is better: touches and passes. A poacher is not meant to be in the build-up.",
+  "sub": "The poacher. He lives in the box. Non-penalty goals per ninety first, then conversion — then two metrics where less is better: touches and passes. A poacher is not meant to be in the build-up."
+ },
+ {
+  "id": "s07-po-one",
+  "vo": "Number one. Robert Lewandowski, nought point eight six nine. One point nought two non-penalty goals per ninety minutes — the highest rate in the study. A hundred and forty-three goals, twenty-two assists.",
+  "sub": "Number one. Robert Lewandowski, 0.869. 1.02 non-penalty goals per 90 — the highest rate in the study. 143 goals, 22 assists."
+ },
+ {
+  "id": "s07-po-two",
+  "vo": "Number two. Erling Haaland, nought point eight six five. Twenty-seven per cent of his shots scored, on twenty-six touches per ninety — fewer touches than anyone else measured. A hundred and twenty goals, twenty-five assists.",
+  "sub": "Number two. Erling Haaland, 0.865. 27% of his shots scored, on 26 touches per 90 — fewer than anyone else measured. 120 goals, 25 assists."
+ },
+ {
+  "id": "s07-po-three",
+  "vo": "Number three. Luis Suárez, nought point five eight seven. Nought point eight five non-penalty goals per ninety, but forty-five touches a game — he does far more than a pure poacher. A hundred and five goals, forty-six assists.",
+  "sub": "Number three. Luis Suárez, 0.587. 0.85 non-penalty goals per 90, but 45 touches a game — far more than a pure poacher. 105 goals, 46 assists."
+ },
+ {
+  "id": "s07-po-four",
+  "vo": "Number four. Pierre-Emerick Aubameyang, nought point five nought four. Thirty-two touches and nineteen passes per ninety. Almost nothing outside the penalty area. Ninety goals, fifteen assists.",
+  "sub": "Number four. Pierre-Emerick Aubameyang, 0.504. 32 touches and 19 passes per 90. Almost nothing outside the penalty area. 90 goals, 15 assists."
+ },
+ {
+  "id": "s07-po-five",
+  "vo": "Number five. Harry Kane, nought point four one five. Nought point eight eight goals per ninety — second here — dragged down by thirty-eight touches a game. A hundred and thirty-one goals, twenty-three assists.",
+  "sub": "Number five. Harry Kane, 0.415. 0.88 goals per 90 — second here — dragged down by 38 touches a game. 131 goals, 23 assists."
+ },
+ {
+  "id": "s07-po-six",
+  "vo": "Number six. Ciro Immobile, nought point nought four seven. Twenty-five per cent conversion, on a goal rate below the group average. Ninety-two goals, twenty assists.",
+  "sub": "Number six. Ciro Immobile, 0.047. 25% conversion, on a goal rate below the group average. 92 goals, 20 assists."
+ },
+ {
+  "id": "s08-f9-intro",
+  "vo": "The false nine. He drops out of the attack and builds it instead. Key passes first, then big chances created, then passes in his own half — a pure striker never has the ball there. Goals are fifth of five.",
+  "sub": "The false nine. He drops out of the attack and builds it instead. Key passes first, then big chances created, then passes in his own half — a pure striker never has the ball there. Goals are fifth of five."
+ },
+ {
+  "id": "s08-f9-one",
+  "vo": "Number one. Lionel Messi, two point three seven three. Nought point eight nine big chances created per ninety minutes. That is three standard deviations above this group — the largest single number anywhere in the model. A hundred and thirty-six goals, forty-one assists.",
+  "sub": "Number one. Lionel Messi, 2.373. 0.89 big chances created per 90 — three standard deviations above the group, the largest single number in the model. 136 goals, 41 assists."
+ },
+ {
+  "id": "s08-f9-two",
+  "vo": "Number two. Antoine Griezmann, nought point six nine six. Ten point two passes per ninety in his own half — nobody else comes close to dropping that deep. Seventy-three goals, twenty-three assists.",
+  "sub": "Number two. Antoine Griezmann, 0.696. 10.2 passes per 90 in his own half — nobody else drops that deep. 73 goals, 23 assists."
+ },
+ {
+  "id": "s08-f9-three",
+  "vo": "Number three. Mohamed Salah, nought point six seven eight. Two point one nine key passes per ninety, second only to Messi. A hundred and five goals, fifty-one assists.",
+  "sub": "Number three. Mohamed Salah, 0.678. 2.19 key passes per 90, second only to Messi. 105 goals, 51 assists."
+ },
+ {
+  "id": "s08-f9-four",
+  "vo": "Number four. Karim Benzema, nought point three six. Six point nine passes per ninety in his own half, on one point seven key passes. Ninety-nine goals, thirty assists.",
+  "sub": "Number four. Karim Benzema, 0.360. 6.9 passes per 90 in his own half, on 1.7 key passes. 99 goals, 30 assists."
+ },
+ {
+  "id": "s08-f9-five",
+  "vo": "Number five. Luis Suárez, nought point two four four. Nought point five four big chances created per ninety — third highest here — but he stays high up the pitch. A hundred and five goals, forty-six assists.",
+  "sub": "Number five. Luis Suárez, 0.244. 0.54 big chances created per 90 — third highest — but he stays high up the pitch. 105 goals, 46 assists."
+ },
+ {
+  "id": "s08-f9-six",
+  "vo": "Number six. Kylian Mbappé, nought point two three nine. One point nine six key passes per ninety, third in the whole study. Everything else about him is a sprinter, not a playmaker. A hundred and fifteen goals, twenty-two assists.",
+  "sub": "Number six. Kylian Mbappé, 0.239. 1.96 key passes per 90, third in the study. Everything else about him is a sprinter, not a playmaker. 115 goals, 22 assists."
+ },
+ {
+  "id": "s09-pf-intro",
+  "vo": "The pressing forward — the one list this data cannot really answer. These fifteen were picked for scoring goals, so a specialist presser was never going to be here. It runs to four, not six, and it is the best pressers among high-scoring strikers. Nothing more.",
+  "sub": "The pressing forward — the one list this data cannot really answer. These fifteen were picked for scoring goals, so a specialist presser was never going to be here. It runs to four, not six, and it is the best pressers among high-scoring strikers. Nothing more."
+ },
+ {
+  "id": "s09-pf-one",
+  "vo": "Number one. Robert Lewandowski, nought point nine nine seven. One point nought two possessions won in the final third per ninety minutes — the highest in the study. A hundred and forty-three goals, twenty-two assists.",
+  "sub": "Number one. Robert Lewandowski, 0.997. 1.02 possessions won in the final third per 90 — the highest in the study. 143 goals, 22 assists."
+ },
+ {
+  "id": "s09-pf-two",
+  "vo": "Number two. Alexandre Lacazette, nought point seven one one. One point five tackles and interceptions, and one point eight nine fouls per ninety — more fouls than anyone here. That is the cost of pressing hard. Seventy-six goals, eleven assists.",
+  "sub": "Number two. Alexandre Lacazette, 0.711. 1.5 tackles and interceptions, and 1.89 fouls per 90 — more than anyone here. That's the cost of pressing hard. 76 goals, 11 assists."
+ },
+ {
+  "id": "s09-pf-three",
+  "vo": "Number three. Wissam Ben Yedder, nought point three two one. Nought point nine nine possessions won high, almost matching Lewandowski. Sixty-four goals, eighteen assists.",
+  "sub": "Number three. Wissam Ben Yedder, 0.321. 0.99 possessions won high, almost matching Lewandowski. 64 goals, 18 assists."
+ },
+ {
+  "id": "s09-pf-four",
+  "vo": "Number four. Harry Kane, nought point two one. Nought point five nine won in the final third — the only man in three of these four lists. A hundred and thirty-one goals, twenty-three assists.",
+  "sub": "Number four. Harry Kane, 0.210. 0.59 won in the final third — the only man in three of these four lists. 131 goals, 23 assists."
+ },
+ {
+  "id": "s10-ov-intro",
+  "vo": "So, one list. Not the best striker — the average of the four role scores, which answers something narrower: who comes closest to doing all four jobs.",
+  "sub": "So, one list. Not the best striker — the average of the four role scores, which answers something narrower: who comes closest to doing all four jobs."
+ },
+ {
+  "id": "s10-ov-5",
+  "vo": "Fifth, Erling Haaland, nought point nought eight six. A poacher and nothing else — minus nought point nine nine as a false nine.",
+  "sub": "Fifth, Erling Haaland, 0.086. A poacher and nothing else — −0.99 as a false nine."
+ },
+ {
+  "id": "s10-ov-4",
+  "vo": "Fourth, Luis Suárez, nought point one six three. The most balanced profile here: positive in three of the four.",
+  "sub": "Fourth, Luis Suárez, 0.163. The most balanced profile here: positive in three of the four."
+ },
+ {
+  "id": "s10-ov-3",
+  "vo": "Third, Harry Kane, nought point two four eight. Top six in three lists out of four.",
+  "sub": "Third, Harry Kane, 0.248. Top six in three lists out of four."
+ },
+ {
+  "id": "s10-ov-2",
+  "vo": "Second, Lionel Messi, nought point two six three — and this second place is one number. Two point three seven as a false nine, averaged against well below average as a target man and a poacher. Look at the columns, not the total.",
+  "sub": "Second, Lionel Messi, 0.263 — and this second place is one number. 2.37 as a false nine, averaged against well below average as a target man and a poacher. Look at the columns, not the total."
+ },
+ {
+  "id": "s10-ov-1",
+  "vo": "And first, Robert Lewandowski, nought point five eight — more than twice the gap between second and fifth. Top three as a target man, a poacher and a presser. The only list he is negative in is the false nine — the job furthest from his own.",
+  "sub": "And first, Robert Lewandowski, 0.580 — more than twice the gap between second and fifth. Top three as a target man, a poacher and a presser. The only list he's negative in is the false nine — the job furthest from his own."
+ },
+ {
+  "id": "s11-historic",
+  "vo": "One absence you will have noticed. Drogba, Ibrahimović, Henry, Eto'o, Totti, Rooney — their best seasons sit before this data exists in the same detail. Ranking them on fewer metrics and calling it the same measurement would be dishonest. They get their own episode.",
+  "sub": "One absence you will have noticed. Drogba, Ibrahimović, Henry, Eto'o, Totti, Rooney — their best seasons sit before this data exists in the same detail. Ranking them on fewer metrics and calling it the same measurement would be dishonest. They get their own episode."
+ },
+ {
+  "id": "s12-close",
+  "vo": "Four jobs, four answers, one man in three of the four lists. If you think the weighting is wrong, every metric and figure is in the description. Tell us what you would rank first.",
+  "sub": "Four jobs, four answers, one man in three of the four lists. If you think the weighting is wrong, every metric and figure is in the description. Tell us what you would rank first."
+ }
+]
