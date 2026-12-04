@@ -152,9 +152,13 @@ Tested, not assumed:
 | Wikipedia | Fetchable, and carries full Ballon d'Or voting tables. Good as a starting point and a cross-check, not as a sole citation for a headline figure. |
 | News platforms | Fetchable individually. Each needs source plus date-read recorded. |
 
-**Lead, untested:** `aws.fbref.com` surfaced in search results with an awards
-path while `fbref.com` is blocked. Worth one request to see whether that host
-serves. If it does, it is a strong Tier 2 source for awards and honours.
+**Not a lead:** `aws.fbref.com` surfaces in search results with an awards path
+while `fbref.com` returns a Cloudflare challenge. Do not try it. The challenge
+is fbref refusing automated access to their content, and reaching the same
+content through another of their hostnames is circumventing that refusal rather
+than finding a new source. The same goes for any mirror, cache or alternate
+host of a site that has turned us away. If fbref's data is wanted, the route is
+their stated terms, not a side door.
 
 Anything Tier 2 goes in `data/documented/` as a small JSON file per topic:
 the figure, the source URL, the date read, and a note where sources disagree.
