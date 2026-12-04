@@ -47,7 +47,10 @@ fs.mkdirSync(audioDir, { recursive: true });
 // Which block a line belongs to, so a section change gets a longer pause than
 // a step within a section.
 const blockOf = (id) => (/^y\d/.test(id) ? "years" : Number((id.match(/^s(\d+)/) || [])[1]) >= 30 ? "payoff" : "intro");
-const GAP = { within: { intro: 0.5, years: 0.75, payoff: 0.6 }, between: 1.1, last: 0.6 };
+// Owner-set, 2026-12-04, after listening to the first two cuts: a uniform 1.1s
+// between lines, 1.3s where the episode changes section. The earlier, smaller
+// gaps still ran the lines too close together.
+const GAP = { within: { intro: 1.1, years: 1.1, payoff: 1.1 }, between: 1.3, last: 0.8 };
 const gapFor = (l, i) => {
   if (typeof l.gap === "number") return l.gap;           // explicit override wins
   const next = lines[i + 1];

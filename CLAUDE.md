@@ -266,6 +266,28 @@ and nobody from the Ballon d'Or era.** Every image needs a free licence and a
 credit in `CREDITS.md` and `registry.json`; the credit is burned into the frame
 and goes in the description.
 
+**Record the voice before building the video.** Established on episode 003 and
+it is now the order of work: script, then record, then send the owner the
+narration as an audio file, then build scenes. The owner hears the pacing and
+the read while changing them is still free. Once cue timings are generated,
+every re-record shifts every frame after it — so the cheap moment to judge the
+voice is before a single scene exists. This is a reordering of the pipeline's
+voice and render stages, not an extra step.
+
+**The owner's music bed is the background of every episode unless they say
+otherwise.** `video/public/music/bed.mp3`. It goes under the narration in the
+preview too, not only in the final mix, because the owner is judging the
+episode's feel from that preview. Mix used: music at −20 dB, side-chain ducked
+under the voice (threshold 0.03, ratio 12, attack 20 ms, release 500 ms), whole
+thing normalised to −14 LUFS. No other ambience — a synthesised room tone was
+tried once and removed.
+
+**Silence between lines is part of the audio, not the layout.** Gaps are baked
+into each `.wav` by the recorder, so the durations the renderer and the
+subtitles read already include them. Owner-set sizes, 2026-12-04: **1.1s
+between lines, 1.3s where the episode changes section.** Two earlier and
+smaller settings were both rejected as running the lines too close together.
+
 **Three thumbnails and three titles is not the default.** It suited the
 striker episode, where the appeal was the controversy. It does not fit every
 topic. Ask what the thumbnail should be, and the owner will say when they have
@@ -281,7 +303,7 @@ an idea of their own.
 | Fallback | Inter |
 | Palette | `video/src/theme.ts` — chalk `#EDF1EC`, pitch green `#2F6F5E` (one hero element per frame), terracotta `#C2673F`, gold `#D9A520`, ink `#15201C` |
 | Watermark | centred, 8.2% from top, 17% opacity, over the picture so it cannot be cropped off |
-| Voice | ElevenLabs Alice, British |
+| Voice | **Kokoro `bf_lily`**, British, local. Global pace **0.9**. |
 | Music | `video/public/music/bed.mp3`, supplied by the owner — **the only background bed.** A synthesised room tone was removed; do not reintroduce ambience. |
 
 ### Fonts and licensing
