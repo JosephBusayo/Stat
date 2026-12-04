@@ -1140,12 +1140,12 @@
   },
   {
    "id": "s09-pf-four",
-   "frames": 394,
+   "frames": 373,
    "kind": "entry",
    "cues": {
-    "score": 46,
-    "metric": 93,
-    "goals": 313
+    "score": 41,
+    "metric": 83,
+    "goals": 301
    },
    "props": {
     "role": "pressing forward",
@@ -1567,7 +1567,7 @@
   },
   {
    "id": "s12-close",
-   "frames": 323,
+   "frames": 347,
    "kind": "statement",
    "props": {
     "head": "Which would you rank first?",

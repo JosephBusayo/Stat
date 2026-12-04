@@ -770,3 +770,37 @@ player cannot be in a list and a comparison against that list at once.
 
 Plans built, to run when the window resets: `plan-mentions.json` (15 requests),
 `plan-historic.json` (34), `plan-bridge.json` (12). Sixty-one of a hundred.
+
+## 27. Two recorded lines were false, and the thumbnail would have repeated it
+
+Writing the closing narration I put down "one man in three of the four lists",
+and in the pressing segment, of Harry Kane, "the only man in three of these four
+lists". Both were recorded in Alice's voice before either was checked.
+
+Counting list memberships across the four top sixes:
+
+| lists | players |
+|---|---|
+| 3 | **Lewandowski** (target #2, poacher #1, press #1), **Kane** (#3, #5, #4), **Haaland** (#5, #2, #6) |
+| 2 | Aubameyang, Suárez, Griezmann |
+| 1 | Lukaku, Ronaldo, Immobile, Messi, Salah, Benzema, Mbappé, Lacazette, Ben Yedder |
+| 4 | **nobody** |
+
+So "one man" was wrong three times over, and "the only man" was wrong twice.
+Both lines were rewritten and re-recorded: Kane is now "one of only three men in
+three of these four lists", and the close is "not one player who makes all four
+lists" — which is both true and a better ending than the one I had written.
+
+Two things are worth keeping from this:
+
+**The error came from writing prose about a table instead of querying it.** Every
+other figure in the script was pulled from `lists.json`; these two were typed
+from memory of having looked at the lists. That is the whole difference.
+
+**The format check caught the fix, not the fix's author.** Rewriting Kane's line
+I dropped its goals sentence, and `ep2-data.mjs` refused to build — "expected a
+metric sentence and a goals sentence". A generator that parses the written shape
+rather than trusting it turned a silent omission into a stopped build.
+
+Cost: 714 characters of the 10,000-character voice budget, which is why the
+episode finished with 69 to spare.

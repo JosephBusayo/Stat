@@ -181,8 +181,8 @@
  },
  {
   "id": "s09-pf-four",
-  "vo": "Number four. Harry Kane, nought point two one. Nought point five nine won in the final third — the only man in three of these four lists. A hundred and thirty-one goals, twenty-three assists.",
-  "sub": "Number four. Harry Kane, 0.210. 0.59 won in the final third — the only man in three of these four lists. 131 goals, 23 assists."
+  "vo": "Number four. Harry Kane, nought point two one. Nought point five nine won in the final third — one of only three men in three of these four lists. A hundred and thirty-one goals, twenty-three assists.",
+  "sub": "Number four. Harry Kane, 0.210. 0.59 won in the final third — one of only three men in three of these four lists. 131 goals, 23 assists."
  },
  {
   "id": "s10-ov-intro",
@@ -221,7 +221,7 @@
  },
  {
   "id": "s12-close",
-  "vo": "Four jobs, four answers, one man in three of the four lists. If you think the weighting is wrong, every metric and figure is in the description. Tell us what you would rank first.",
-  "sub": "Four jobs, four answers, one man in three of the four lists. If you think the weighting is wrong, every metric and figure is in the description. Tell us what you would rank first."
+  "vo": "Four jobs, four answers, and not one player who makes all four lists. If you think the weighting is wrong, every metric and figure is in the description. Tell us what you would rank first.",
+  "sub": "Four jobs, four answers, and not one player who makes all four lists. If you think the weighting is wrong, every metric and figure is in the description. Tell us what you would rank first."
  }
 ]
