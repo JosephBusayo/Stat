@@ -7,7 +7,7 @@ argument rather than announcing a conclusion. Changes from v1 throughout:
 - the four categories are named up front so the viewer knows the shape
 - honourable mentions are explained before they are given, as asked
 - a comment prompt before the first list
-- the scope line now promises the 2000s segment instead of apologising for it
+- the scope line closes the decade scope; the 2000s segment it used to promise is cut
 - **entry lines no longer speak the role score.** It stays on screen. Saying
   "nought point seven five one" out loud was the driest thing in the episode
   and bought nothing the frame was not already showing.
@@ -68,10 +68,17 @@ argument rather than announcing a conclusion. Changes from v1 throughout:
 > lists. Let's see how many you get.
 
 **`s12-scope`**
-> One more thing. We're mostly looking at the last decade, because a lot of
-> these metrics simply were not recorded before that. But stay to the end: we
-> bring in the strikers going back to the 2000s whose numbers still put them
-> among the best there has ever been.
+> One more thing. This is the last decade — the ten seasons from twenty
+> fifteen-sixteen, league football only. Not the best ever. The best now. Some
+> of these metrics were not recorded before that, and we are not going to
+> pretend to measure what nobody counted.
+
+*Changed 2026-12-04.* This line used to promise a 2000s segment. That segment is
+cut: the episode ranks the strikers of one decade, and reaching back invited the
+all-time argument the decade framing exists to avoid. The line now closes the
+scope rather than opening it, and it has to be honest about two exclusions a
+viewer will notice — Champions League football is not counted, and Messi and
+Ronaldo are measured in their thirties.
 
 **`s13-zero`**
 > Last thing, on the numbers. The score beside each name is distance from the
@@ -97,20 +104,18 @@ Role intros keep the ranked metric list, spoken as a list:
 
 ---
 
-## THE 2000s SEGMENT (new — needs collection)
+## THE 2000s SEGMENT — CUT
 
-Promised by `s12-scope`, so it has to be real. Six strikers whose best three
-seasons began before 2015, measured on goals and assists only — the two metrics
-every season back to 2000/01 carries — pooled across league and Champions League,
-same as everybody else.
+Removed 2026-12-04 on the owner's instruction: "we're not looking at who was the
+best striker of all time. We're looking at the best strikers in the past decade."
 
-Ranked on cached figures (floors until collected): Ibrahimović 112, Mario Gómez
-98, Henry 97, Eto'o 95, Makaay 87, Drogba 82.
+`plan-historic.json` and `plan-bridge.json` are deleted. Nothing in the episode
+reaches before 2015/16.
 
-Plus the two who span both eras and beat every modern figure on their own peak
-three: **Messi 171** and **Ronaldo 165**, against Lewandowski's 143.
-
-`data/rows/plan-historic.json` (34 requests) + `plan-bridge.json` (12).
+The figures it was built on are kept here only so nobody re-derives them: they
+were peak-three totals pooling league and Champions League, on goals and assists
+alone, which is all that survives back to 2000/01. They are not comparable with
+anything in the current model, which is a pooled decade of league football.
 
 ---
 
