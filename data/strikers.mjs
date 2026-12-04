@@ -153,17 +153,34 @@ export function strikerPool({
 
 /** Which player-seasons are worth spending a request on.
  *
- *  Typing a striker needs aerial, box-touch and heading data, none of which is
- *  in the pooled lists — so each candidate costs one request per season. Full
- *  careers would run to hundreds; a player's best seasons are what the typology
- *  is actually about, so the plan asks for those and says so on screen. */
-export function peakSeasons(row, { count = 3 } = {}) {
-  return [...row.rows]
-    .sort((a, b) => (b.stats.goals ?? 0) - (a.stats.goals ?? 0))
-    .slice(0, count)
-    .map((r) => ({
-      player_id: r.player_id, player: r.player,
-      competition: r.competition, season: r.season, club: r.club,
-      goals_ranked: r.stats.goals ?? null,
-    }));
+ *  Typing a striker needs aerial, box-location and heading data, none of which
+ *  is in the pooled lists, so each candidate costs one request per
+ *  player-season-competition. Full careers would run to hundreds; a player's
+ *  best seasons are what the typology is about, so the plan asks for those.
+ *
+ *  A season means league AND Champions League, because that is what a season
+ *  is: 20 league goals and 5 in Europe is a 25-goal season. So peak seasons
+ *  are chosen on the COMBINED goal total and then every competition in that
+ *  season is requested — otherwise the Champions League half of a peak season
+ *  would be silently missing from a figure presented as the season's. */
+export function peakSeasonPlan(row, { count = 3 } = {}) {
+  const bySeason = new Map();
+  for (const r of row.rows) {
+    if (!bySeason.has(r.season)) bySeason.set(r.season, []);
+    bySeason.get(r.season).push(r);
+  }
+  const seasons = [...bySeason.entries()]
+    .map(([season, rows]) => ({
+      season, rows,
+      goals: rows.reduce((n, r) => n + (r.stats.goals ?? 0), 0),
+    }))
+    .sort((a, b) => b.goals - a.goals)
+    .slice(0, count);
+
+  return seasons.flatMap((s) => s.rows.map((r) => ({
+    player_id: r.player_id, player: r.player,
+    competition: r.competition, season: r.season, club: r.club,
+    goals_ranked: r.stats.goals ?? null,
+    season_goals_combined: s.goals,
+  })));
 }

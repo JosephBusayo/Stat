@@ -15,6 +15,86 @@ import { MIN_MINUTES_FOR_RATES } from "./normalise.mjs";
 
 const r2 = (x) => (x === null ? null : Math.round(x * 1000) / 1000);
 
+/** Counting stats add across competitions; percentages do not.
+ *
+ *  A striker's season is his league season plus his European one — 20 league
+ *  goals and 5 in the Champions League is a 25-goal season, and that is how
+ *  anyone discussing it would count. So rows for the same player and season
+ *  are pooled before anything is computed from them.
+ *
+ *  Percentages are RECOMPUTED from their components, never averaged. Averaging
+ *  an 81.8% aerial rate over 11 European duels with a 42% rate over 180 league
+ *  duels would weight eleven duels as heavily as a hundred and eighty. Both of
+ *  the percentages the typology uses happen to be derivable from counts that do
+ *  add up, which is the only reason pooling is safe here:
+ *    aerial win %  = won / (won + lost)
+ *    conversion %  = goals / shots
+ *  A percentage whose components are not both present becomes null rather than
+ *  being carried over from one competition as if it covered both. */
+const SUMMABLE = [
+  "appearances", "starts", "minutes",
+  "goals", "assists", "penalty_goals", "non_penalty_goals",
+  "big_chances_created", "big_chances_missed", "key_passes",
+  "passes", "passes_accurate", "final_third_passes", "long_balls",
+  "crosses", "shots", "shots_on_target", "dribbles",
+  "tackles", "interceptions", "duels_won", "possession_won_att_third", "touches",
+  "aerial_duels_won", "aerial_lost", "headed_goals",
+  "goals_inside_box", "goals_outside_box",
+  "shots_inside_box", "shots_outside_box",
+  "pass_to_assist", "left_foot_goals", "right_foot_goals",
+];
+
+/** Sum of the values that exist, or null when none do. Never treats a missing
+ *  value as a zero — one competition's silence must not read as a zero that
+ *  drags the pooled total below the truth. */
+const addUp = (rows, field) => {
+  const vals = rows.map((r) => r[field]).filter((v) => typeof v === "number");
+  return vals.length ? vals.reduce((a, b) => a + b, 0) : null;
+};
+
+/** Pool one player's rows for a single season across competitions. */
+export function combineSeason(rows) {
+  if (rows.length === 1) return { ...rows[0], competitions: [rows[0].competition] };
+  const out = {
+    player_id: rows[0].player_id, player: rows[0].player,
+    position: rows[0].position ?? null,
+    season: rows[0].season,
+    club: rows[0].club ?? null,
+    competitions: rows.map((r) => r.competition),
+    competition: rows.map((r) => r.competition).join(" + "),
+  };
+  for (const f of SUMMABLE) out[f] = addUp(rows, f);
+
+  const ratio = (a, b) =>
+    (typeof a === "number" && typeof b === "number" && b > 0)
+      ? Math.round((a / b) * 1000) / 10 : null;
+  out.aerial_duels_pct = (out.aerial_duels_won !== null && out.aerial_lost !== null)
+    ? ratio(out.aerial_duels_won, out.aerial_duels_won + out.aerial_lost) : null;
+  out.goal_conversion_pct = ratio(out.goals, out.shots);
+  out.pass_pct = ratio(out.passes_accurate, out.passes);
+  // these have no accurate/total pair in the row shape, so they cannot be
+  // pooled honestly and are dropped rather than approximated
+  out.long_balls_pct = null;
+  out.crosses_pct = null;
+  out.duels_pct = null;
+  out.rating = null;   // a mean of ratings is not a rating
+
+  out.source = rows[0].source;
+  out.retrieved_at = rows[0].retrieved_at;
+  out.endpoint = rows.map((r) => r.endpoint);
+  return out;
+}
+
+/** Pool every row of a player into one row per season. */
+export function combineSeasons(rows) {
+  const bySeason = new Map();
+  for (const r of rows) {
+    if (!bySeason.has(r.season)) bySeason.set(r.season, []);
+    bySeason.get(r.season).push(r);
+  }
+  return [...bySeason.values()].map(combineSeason);
+}
+
 /** A rate per 90, or null — never a zero standing in for "unknown". */
 const rate = (v, minutes) =>
   (typeof v === "number" && typeof minutes === "number" && minutes > 0)
@@ -36,6 +116,10 @@ export function metrics(row) {
     big_chances_per90:    r2(rate(row.big_chances_created, m)),
     key_passes_per90:     r2(rate(row.key_passes, m)),
     pass_to_assist_per90: r2(rate(row.pass_to_assist, m)),
+    // CONTESTED, not won: see the note on TYPES["target man"]
+    aerials_contested_per90: r2(rate(
+      (typeof row.aerial_duels_won === "number" && typeof row.aerial_lost === "number")
+        ? row.aerial_duels_won + row.aerial_lost : null, m)),
     aerials_won_per90:    r2(rate(row.aerial_duels_won, m)),
     aerial_win_pct:       row.aerial_duels_pct ?? null,
     headed_goal_share:    r2(share(row.headed_goals, row.goals)),
@@ -52,20 +136,35 @@ export const TYPES = {
     // volume before percentage: a win rate rewards a man who contests three
     // duels and wins two over one who contests fifteen and wins nine, and the
     // target man's job is to be the out-ball, which is a volume job.
-    up: ["aerials_won_per90", "aerial_win_pct", "headed_goal_share"],
+    // CORRECTED after the first run, and the correction is in the instrument,
+    // not in the answers. aerials_won_per90 IS contested-per-90 x win%, so
+    // pairing it with aerial_win_pct counted the rate twice and contradicted
+    // this file's own rule that volume leads. Duels CONTESTED per 90 is the
+    // volume term proper: how often a side aims at him, which is the target
+    // man's job. Win % stays as the separate quality term.
+    up: ["aerials_contested_per90", "aerial_win_pct", "headed_goal_share"],
     down: [],
-    // the volume term is not optional. Renormalising over whatever survived
-    // could score a target man on win percentage alone, which is the exact
-    // thing the note above says not to do.
-    requires: ["aerials_won_per90"],
+    requires: ["aerials_contested_per90"],
   },
   "box finisher": {
     job: "Lives in the area and converts",
-    up: ["inside_box_share", "conversion_pct"],
-    requires: ["inside_box_share"],
-    // without a negative term this collapses into "good forward": what marks a
-    // poacher is not that he scores more, but that scoring is all he does.
-    down: ["key_passes_per90", "big_chances_per90"],
+    // inside_box_share was REMOVED after the first run. Across fifteen elite
+    // strikers it ranged 0.77 to 1.00 with sd/mean of 0.066 - three times
+    // flatter than any other candidate and effectively a constant, because
+    // every elite striker scores about 93% of his goals inside the box. A
+    // z-score over a near-constant turns noise into a confident-looking term,
+    // and this one was REQUIRED for the category. A discriminant has to
+    // discriminate; this one cannot, on any set of players.
+    //
+    // Inside-box SHOT share would be the natural replacement and is not
+    // available: shot location begins at 2019/20 (0 of 39 collected rows
+    // before it, 39 of 39 after), so half the window has none.
+    //
+    // What is left is conversion against low creation: he takes the chances
+    // in the area and does nothing else. Thinner than intended, and said so.
+    up: ["conversion_pct"],
+    requires: ["conversion_pct"],
+    down: ["key_passes_per90", "big_chances_per90", "shots_per90"],
   },
   "complete forward": {
     job: "Scores and creates, both at elite level",
@@ -79,7 +178,8 @@ export const TYPES = {
   "false nine": {
     job: "Drops in; creates more than he finishes",
     up: ["key_passes_per90", "big_chances_per90", "pass_to_assist_per90"],
-    down: ["shots_per90", "inside_box_share"],
+    // inside_box_share dropped here too, for the same reason
+    down: ["shots_per90"],
     requires: ["key_passes_per90", "shots_per90"],
   },
 };
@@ -105,7 +205,10 @@ export function typeStrikers(players, {
   // one profile per player: the mean of his best scoring seasons above the
   // minutes floor, so a type describes a peak rather than a cameo
   const profiles = players.map((p) => {
-    const eligible = p.rows.filter((r) =>
+    // league + Champions League pooled into one row per season before anything
+    // is measured, so a peak season is the whole season
+    const seasonRows = combineSeasons(p.rows);
+    const eligible = seasonRows.filter((r) =>
       typeof r.minutes === "number" && r.minutes >= MIN_MINUTES_FOR_RATES);
     const used = [...eligible]
       .sort((a, b) => (b.goals ?? 0) - (a.goals ?? 0))
@@ -113,16 +216,17 @@ export function typeStrikers(players, {
     const ms = used.map(metrics);
     const mean = {};
     const coverage = {};
-    for (const k of Object.keys(metrics(p.rows[0] ?? {}))) {
+    for (const k of Object.keys(metrics(seasonRows[0] ?? {}))) {
       const vals = ms.map((x) => x[k]).filter((x) => typeof x === "number");
       mean[k] = vals.length ? vals.reduce((a, b) => a + b, 0) / vals.length : null;
       coverage[k] = { have: vals.length, of: ms.length };
     }
     return {
       player: p.player, player_id: p.player_id,
-      seasons_used: used.map((r) => `${r.competition} ${r.season}`),
-      dropped_for_minutes: eligible.length < p.rows.length
-        ? p.rows.length - eligible.length : 0,
+      seasons_used: used.map((r) =>
+        `${r.season} (${(r.competitions ?? []).length} comps, ${r.minutes} min)`),
+      dropped_for_minutes: eligible.length < seasonRows.length
+        ? seasonRows.length - eligible.length : 0,
       metrics: mean, coverage,
     };
   }).filter((p) => p.seasons_used.length > 0);

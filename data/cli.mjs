@@ -16,7 +16,7 @@ import path from "node:path";
 import * as api from "./providers/sportsapipro.mjs";
 import { playerSeasonRow, per90 } from "./normalise.mjs";
 import { poolFromTopPlayers, shortlistCreators } from "./pool.mjs";
-import { strikerPool, peakSeasons } from "./strikers.mjs";
+import { strikerPool, peakSeasonPlan } from "./strikers.mjs";
 import { typeStrikers } from "./typology.mjs";
 import { seasonStartYear } from "./season.mjs";
 
@@ -126,9 +126,15 @@ const commands = {
    *  each. One request per line, so the line count IS the quota cost. */
   "plan-strikers": ([n = "15", each = "3", minGoals = "40"]) => {
     const { rows } = strikerPool({ minGoals: Number(minGoals) });
-    const plan = rows.slice(0, Number(n))
-      .flatMap((r) => peakSeasons(r, { count: Number(each) }));
-    console.error(`${plan.length} player-seasons = ${plan.length} requests`);
+    const picked = rows.slice(0, Number(n));
+    const plan = picked.flatMap((r) => peakSeasonPlan(r, { count: Number(each) }));
+    for (const r of picked) {
+      const mine = plan.filter((x) => x.player_id === r.player_id);
+      const seasons = [...new Set(mine.map((x) => x.season))];
+      console.error(`  ${r.player.padEnd(24)}${String(mine.length).padStart(3)} requests  ` +
+        seasons.map((sn) => `${sn}:${mine.filter((x) => x.season === sn).length}`).join(" "));
+    }
+    console.error(`\n${plan.length} player-season-competitions = ${plan.length} requests`);
     console.log(JSON.stringify(plan, null, 2));
   },
 

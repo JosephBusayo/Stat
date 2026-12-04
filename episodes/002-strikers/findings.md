@@ -348,3 +348,84 @@ biases toward elite clubs and would leave Vardy and Immobile with almost nothing
 
 Three options, costed, in `plan.md`. Not taken unilaterally: it changes what the
 episode is.
+
+---
+
+# Fourth pass — the typology ran, and the labels are what broke
+
+78 requests spent (4 left today). Rows in `data/rows/plan-typing.rows.json`:
+15 strikers, their three peak seasons, league **and** Champions League pooled per
+season as decided — 20 league goals plus 5 in Europe is a 25-goal season.
+
+Pooling needed care. Percentages are recomputed from components, never averaged:
+Drogba-style, a player with 81.8% aerial success over 11 European duels and 42%
+over 180 league duels has a true pooled rate of 45%, while averaging the two
+gives 61.75%. A 17-point error, in the direction that invents target men.
+
+## 13. Two defects in my own instrument, found after the first run
+
+Both are faults in the measuring device, identifiable from the metrics alone
+without reference to which names came out where. The pre-registered output is
+preserved at
+`/tmp/claude-0/-home-user-Stat/4a6eccd7-9c60-55be-8822-be48af383932/scratchpad/prereg-result.txt`
+and only **Luis Suárez** moved between the two, so neither fix rescued a
+preferred answer.
+
+**`inside_box_share` cannot discriminate.** Spread across the fifteen:
+
+| Metric | sd / mean |
+|---|---|
+| `inside_box_share` | **0.066** |
+| conversion % | 0.142 |
+| aerial win % | 0.199 |
+| npg per 90 | 0.207 |
+| aerials won per 90 | 0.653 |
+
+It ranges 0.77 to 1.00 — every elite striker scores about 93% of his goals
+inside the box. A z-score over a near-constant turns noise into a
+confident-looking term, and this one was **required** for the box-finisher
+category. Removed. Inside-box *shot* share would be the natural replacement and
+is unavailable: shot location begins at **2019/20** (0 of 39 collected rows
+before it, 39 of 39 from it), so half the window has none.
+
+**`aerials_won_per90` double-counted the rate.** Won per 90 *is* contested per 90
+times win percentage, so pairing it with aerial win % weighted the rate twice —
+and contradicted this project's own rule that volume leads, which was written one
+paragraph above the metric that broke it. Now duels **contested** per 90: how
+often a side aims at him, which is the job.
+
+## 14. The categories came out 4 / 5 / 1 / 5
+
+| Category | Members |
+|---|---|
+| Target man | Lukaku 1.27 · **Ronaldo 0.95** · Lewandowski 0.92 · **Kane 0.87** |
+| Box finisher | Ben Yedder 0.98 · Haaland 0.87* · Aubameyang 0.63 · Lacazette 0.60 · Immobile 0.57 |
+| **Complete forward** | **Benzema 0.25*** |
+| False nine | Messi 1.72* · Salah 0.93 · Suárez 0.56* · Griezmann 0.49 · Mbappé 0.09* |
+
+`*` straddle — top two within 0.3 of a standard deviation.
+
+Two things are wrong with this, and neither is the arithmetic.
+
+**The labels do not describe what is measured.** Ronaldo and Kane land as target
+men on real numbers — 52.2% and 50.9% aerial success, 19% and 17% of their goals
+headed. That is a true description of their aerial output. It is not what "target
+man" means: a target man holds the ball up and plays with his back to goal, and
+**this source has nothing that measures hold-up play** — no passes received under
+pressure, no possession retained in contact. The aerial profile is a proxy, and
+it puts Ronaldo in Lukaku's bucket.
+
+**Complete forward is nearly empty.** The conjunction is demanding by design —
+score *and* create, taking the weaker half rather than the average — and inside a
+set of fifteen elite strikers almost nobody clears both. Messi has the highest
+complete-forward score of anyone (1.43) but scores higher still as a false nine,
+so the category keeps only Benzema. A "top three in each of four categories"
+format cannot be built on 4 / 5 / 1 / 5.
+
+## The decision this forces
+
+The honest reading is that the data separates these players on **three axes** —
+aerial threat, box conversion, creation — and not into the four folk categories
+football discourse uses. Options are in `plan.md`. The one thing not on the table
+is loosening the conjunction until the category fills up, which is tuning the
+method to fit a format.
