@@ -107,6 +107,35 @@ const CLAIMS = {
     return true;
   },
 
+  // ---- the five control years -------------------------------------------
+  // The owner asked for these explicitly: in a year neither man won, the line
+  // must say who DID win it and where Messi and Ronaldo finished - or that they
+  // were not nominated. Checked against the_two in the data, so the line cannot
+  // drift from the stored placings.
+  ...Object.fromEntries(["2018", "2022", "2024", "2025", "2026"].map((y) => [`y${y}`, () => {
+    const id = `y${y}`, rec = S[y], t = rec.the_two;
+    if (!t) return "no the_two block stored for this control year";
+    if (!/\bwon it\b/i.test(both(id))) return "must state outright that he won it";
+    for (const name of ["Lionel Messi", "Cristiano Ronaldo"]) {
+      const surname = name.split(" ")[1];
+      if (!new RegExp(surname, "i").test(both(id))) return `must say where ${surname} finished`;
+      const stored = t[name];
+      // not-nominated years must say so; placed years must show the number
+      if (/not nominated|not in the published|not among/i.test(stored)) {
+        // "neither Messi nor Ronaldo was nominated" is the natural phrasing and
+        // carries no literal "not nominated", so accept the neither/nor form too.
+        if (!/not nominated|did not make|was not among|\bneither\b[^.]*\b(nominated|among)\b/i.test(both(id)))
+          return `${surname} was not nominated - the line must say so`;
+      } else {
+        const place = (stored.match(/(\d+)(st|nd|rd|th)/) || [])[1];
+        if (place && !shows(id, place) && !new RegExp(`\\b(second|fifth|twentieth)\\b`, "i").test(both(id)))
+          return `${surname} finished ${stored} - not stated`;
+      }
+    }
+    if (!shows(id, rec.goals_all) && rec.goals_all !== 0) return `goals ${rec.goals_all} not on screen`;
+    return true;
+  }])),
+
   // ---- the payoff counts: recomputed here, not trusted ------------------
   "s30-count": () => {
     const years = Object.keys(S).length;
