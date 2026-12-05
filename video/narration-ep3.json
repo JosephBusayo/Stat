@@ -139,8 +139,8 @@
   },
   {
     "id": "s34-next",
-    "vo": "So, what would you like me to make next? Tell me in the comments, and I will make it.",
+    "vo": "So, what would you like me to make next?",
     "sub": "What would you like me to make next?",
-    "speed": 0.78
+    "speed": 0.95
   }
 ]

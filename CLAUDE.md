@@ -298,6 +298,12 @@ than split at an arbitrary full stop — on episode 003 three were reworded to
 open on the bare year instead, which also makes every year card start the same
 way on screen.
 
+**End on the question, and stop there.** The last spoken line of an episode is
+*"So, what would you like me to make next?"* (or "what video would you like to
+see next?"). Nothing follows it — no "tell me in the comments", no "and I will
+make it". The owner has asked for this twice. A silent thanks-for-watching card
+follows.
+
 **Three thumbnails and three titles is not the default.** It suited the
 striker episode, where the appeal was the controversy. It does not fit every
 topic. Ask what the thumbnail should be, and the owner will say when they have

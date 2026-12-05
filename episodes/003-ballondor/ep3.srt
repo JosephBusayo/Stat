@@ -324,6 +324,6 @@ The voting shows how many careers were
 spent finishing second.
 
 69
-00:08:26,624 --> 00:08:32,533
+00:08:26,624 --> 00:08:29,184
 What would you like me to make next?
 

@@ -526,6 +526,11 @@ then build.
 - **His music bed is the background of every video unless he says otherwise** —
   including in previews.
 - **Ask what the thumbnail should be.** He will say when he has an idea.
+- **End every episode on the question and nothing else.** The closing line is
+  *"So, what would you like me to make next?"* — or "what video would you like
+  to see next?". Do **not** append "tell me in the comments", "and I will make
+  it", or any other tail. He has asked for this twice; the padding is
+  unnecessary and he does not want it. The end card that follows is silent.
 - He gives feedback in voice notes and in batches. Read the whole message before
   acting: a single note often contains a data request, a copy change and a
   layout change at once.
