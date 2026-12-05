@@ -45,233 +45,263 @@ each year if Messi and Ronaldo never
 played.
 
 11
-00:00:47,527 --> 00:00:54,114
+00:00:47,527 --> 00:00:57,580
 2008 — Fernando Torres, Liverpool. 33
-goals.
+goals, 24 in the Premier League —
 
 12
-00:00:54,114 --> 00:01:02,647
-Scored the winner in the Euro 2008 final
-against Germany.
+00:00:57,580 --> 00:01:06,359
+behind only Ronaldo. Scored the winner in
+the Euro 2008 final.
 
 13
-00:01:04,447 --> 00:01:10,617
-2009 — Xavi, Barcelona. 10 goals, 28
-assists.
+00:01:08,159 --> 00:01:11,670
+2009 — Xavi, Barcelona.
 
 14
-00:01:10,617 --> 00:01:18,159
-Won La Liga, the Copa del Rey and the
-Champions League.
+00:01:11,670 --> 00:01:23,730
+28 assists, the most in La Liga, and the
+Champions League's best-rated player —
 
 15
-00:01:19,959 --> 00:01:27,644
+00:01:23,730 --> 00:01:28,463
+ahead of Messi. Won the treble.
+
+16
+00:01:30,263 --> 00:01:39,593
 2010 — Andrés Iniesta, Barcelona. 1 goal
 in 42 games —
 
-16
-00:01:27,644 --> 00:01:33,052
-the goal that won the World Cup final.
-
 17
-00:01:34,852 --> 00:01:45,300
-2011 — Xavi, Barcelona. 5 goals. Won La
-Liga and the Champions League.
+00:01:39,593 --> 00:01:50,823
+and it won Spain the World Cup, in the
+116th minute of the final.
 
 18
-00:01:47,100 --> 00:01:53,043
-2012 — Andrés Iniesta, Barcelona. 8 goals.
+00:01:52,623 --> 00:01:55,923
+2011 — Xavi, Barcelona.
 
 19
-00:01:53,043 --> 00:01:59,553
+00:01:55,923 --> 00:02:05,250
+1,244 completed passes in the Champions
+League, more than anyone.
+
+20
+00:02:05,250 --> 00:02:10,559
+Won La Liga and the Champions League.
+
+21
+00:02:12,359 --> 00:02:22,288
+2012 — Andrés Iniesta, Barcelona. 9 league
+assists, 90% passing in Europe.
+
+22
+00:02:22,288 --> 00:02:28,460
 Euro 2012 winner and Player of the
 Tournament.
 
-20
-00:02:01,353 --> 00:02:07,106
-2013 — Franck Ribéry, Bayern Munich. 11
-goals.
+23
+00:02:30,260 --> 00:02:34,361
+2013 — Franck Ribéry, Bayern Munich.
 
-21
-00:02:07,106 --> 00:02:12,484
-Won the treble; UEFA Best Player in
+24
+00:02:34,361 --> 00:02:39,714
+11 goals, the Bundesliga's top assist
+provider,
+
+25
+00:02:39,714 --> 00:02:44,612
+the treble, and UEFA Best Player in
 Europe.
 
-22
-00:02:14,284 --> 00:02:20,299
+26
+00:02:46,412 --> 00:02:52,666
 2014 — Manuel Neuer, Bayern Munich. A
 goalkeeper.
 
-23
-00:02:20,299 --> 00:02:28,892
-Won the Bundesliga, the DFB-Pokal, the
-World Cup and the Golden Glove.
+27
+00:02:52,666 --> 00:03:01,855
+31 Champions League saves, 4 clean sheets,
+25 of 25 runs out successful.
 
-24
-00:02:30,692 --> 00:02:35,618
+28
+00:03:01,855 --> 00:03:10,023
+Won the Bundesliga, the cup, the World Cup
+and the Golden Glove.
+
+29
+00:03:11,823 --> 00:03:16,749
 2015 — Neymar, Barcelona. 39 goals.
 
-25
-00:02:35,618 --> 00:02:42,655
+30
+00:03:16,749 --> 00:03:23,786
 Won the treble; joint Champions League top
 scorer.
 
-26
-00:02:44,455 --> 00:02:52,482
+31
+00:03:25,586 --> 00:03:33,613
 2016 — Antoine Griezmann, Atlético Madrid.
 32 goals.
 
-27
-00:02:52,482 --> 00:03:03,906
+32
+00:03:33,613 --> 00:03:45,037
 Euro 2016 Golden Boot and Player of the
 Tournament — and lost both finals.
 
-28
-00:03:05,706 --> 00:03:07,845
-2017 — Neymar.
+33
+00:03:46,837 --> 00:03:57,186
+2017 — Neymar. 20 goals, 94 key passes and
+168 completed dribbles —
 
-29
-00:03:07,845 --> 00:03:19,759
-20 goals in his final Barcelona season,
-then a world-record €222m move to PSG.
+34
+00:03:57,186 --> 00:04:07,226
+the most of each in Spain. Then a
+world-record €222m move to PSG.
 
-30
-00:03:21,559 --> 00:03:28,495
+35
+00:04:09,026 --> 00:04:19,372
 2018 — Luka Modrić actually won it. 2
-goals.
+goals, 1,390 passes at 90%.
 
-31
-00:03:28,495 --> 00:03:39,687
+36
+00:04:19,372 --> 00:04:30,674
 Champions League, World Cup final, Golden
 Ball. Ronaldo 2nd, Messi 5th.
 
-32
-00:03:41,487 --> 00:03:51,484
-2019 — Virgil van Dijk, Liverpool.
+37
+00:04:32,474 --> 00:04:42,961
+2019 — Virgil van Dijk, Liverpool. Not
+dribbled past once in 38 league games.
+
+38
+00:04:42,961 --> 00:04:50,860
+181 headers won, 20 clean sheets,
 Champions League winner.
 
-33
-00:03:51,484 --> 00:03:59,786
-Messi 686 points, van Dijk 679. A 7-point
-margin.
+39
+00:04:50,860 --> 00:04:56,853
+Messi 686 points, van Dijk 679 — a gap of
+7.
 
-34
-00:04:01,586 --> 00:04:07,782
+40
+00:04:58,653 --> 00:05:04,849
 2020 — no award; the pandemic cancelled
 it.
 
-35
-00:04:07,782 --> 00:04:18,157
+41
+00:05:04,849 --> 00:05:15,224
 Robert Lewandowski, FIFA's Best Player
 that year. 55 goals and a treble.
 
-36
-00:04:19,957 --> 00:04:24,494
+42
+00:05:17,024 --> 00:05:21,561
 2021 — Robert Lewandowski, Bayern Munich.
 
-37
-00:04:24,494 --> 00:04:32,794
+43
+00:05:21,561 --> 00:05:29,861
 41 Bundesliga goals in 29 games, breaking
 Gerd Müller's 49-year-old record.
 
-38
-00:04:34,594 --> 00:04:44,601
-2022 — Karim Benzema, Real Madrid. 44
-goals, La Liga and the Champions League.
+44
+00:05:31,661 --> 00:05:37,568
+2022 — Karim Benzema, Real Madrid, won it.
 
-39
-00:04:44,601 --> 00:04:50,503
+45
+00:05:37,568 --> 00:05:46,007
+44 goals; top of La Liga for goals,
+involvements and rating.
+
+46
+00:05:46,007 --> 00:05:52,477
 Messi not nominated; Ronaldo 20th on 0
 points.
 
-40
-00:04:52,303 --> 00:04:58,142
+47
+00:05:54,277 --> 00:06:00,116
 2023 — Erling Haaland, Manchester City.
 
-41
-00:04:58,142 --> 00:05:07,124
+48
+00:06:00,116 --> 00:06:09,098
 52 goals, a record 36 in the Premier
 League, and the treble.
 
-42
-00:05:08,924 --> 00:05:13,049
+49
+00:06:10,898 --> 00:06:14,954
 2024 — Rodri, Manchester City, won it.
 
-43
-00:05:13,049 --> 00:05:18,261
-9 goals, 50 unbeaten Premier League games,
-a 4th
+50
+00:06:14,954 --> 00:06:23,813
+The Premier League’s highest-rated player;
+3,359 passes at 92.5%, more than anyone.
 
-44
-00:05:18,261 --> 00:05:23,797
-straight title, Euro 2024 Player of the
-Tournament.
+51
+00:06:23,813 --> 00:06:31,925
+50 games unbeaten, a 4th straight title,
+Euro 2024 Player of the Tournament.
 
-45
-00:05:23,797 --> 00:05:28,140
+52
+00:06:31,925 --> 00:06:36,194
 Neither Messi nor Ronaldo was nominated.
 
-46
-00:05:29,940 --> 00:05:33,094
+53
+00:06:37,994 --> 00:06:41,148
 2025 — Ousmane Dembélé, PSG, won it.
 
-47
-00:05:33,094 --> 00:05:38,439
+54
+00:06:41,148 --> 00:06:46,493
 35 goals, 15 assists, the treble and the
 Ligue 1 Golden Boot.
 
-48
-00:05:38,439 --> 00:05:44,484
+55
+00:06:46,493 --> 00:06:52,538
 For the second year running, neither Messi
 nor Ronaldo was nominated.
 
-49
-00:05:46,284 --> 00:05:57,037
+56
+00:06:54,338 --> 00:07:05,036
 2026 — Harry Kane, Bayern Munich, won it.
-61 goals in 51 games and the double.
+61 goals in 51 games, 36 in the league —
 
-50
-00:05:57,037 --> 00:06:03,516
-Ronaldo not nominated; Messi 5th on 612
-points.
+57
+00:07:05,036 --> 00:07:14,429
+a goal every 66 minutes. Ronaldo not
+nominated; Messi 5th on 612 points.
 
-51
-00:06:04,816 --> 00:06:08,272
+58
+00:07:15,729 --> 00:07:19,185
 19 years. 15 different players.
 
-52
-00:06:09,372 --> 00:06:20,942
+59
+00:07:20,285 --> 00:07:31,855
 8 of the 19 years do not go to a forward:
 a goalkeeper, a centre-back,
 
-53
-00:06:20,942 --> 00:06:30,364
+60
+00:07:31,855 --> 00:07:41,277
 a holding midfielder, and two of the
 finest passers ever.
 
-54
-00:06:31,464 --> 00:06:37,793
+61
+00:07:42,377 --> 00:07:48,706
 6 of the 19 go to a Barcelona player —
 Xavi, Iniesta, Neymar.
 
-55
-00:06:37,793 --> 00:06:42,877
+62
+00:07:48,706 --> 00:07:53,790
 Remove Messi, and it goes to the man next
 to him.
 
-56
-00:06:43,977 --> 00:06:49,110
+63
+00:07:54,890 --> 00:08:00,023
 13 Ballon d'Ors between two men in one
 generation.
 
-57
-00:06:49,110 --> 00:06:55,474
+64
+00:08:00,023 --> 00:08:06,387
 The voting shows how many careers were
 spent finishing second.
 
-58
-00:06:56,574 --> 00:07:04,147
-If there's a video you want me to make
-next, tell me in the comments. I'll make
-it.
+65
+00:08:07,487 --> 00:08:13,396
+What would you like me to make next?
 

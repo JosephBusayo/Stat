@@ -20,7 +20,27 @@
       "verbatim": "Torres scored the winner and was named the man of the match in the final against Germany in a 1-0 victory.",
       "note": "Liverpool won no trophy in 2007-08. His case is Euro 2008 plus 33 goals.",
       "source": "https://en.wikipedia.org/wiki/Fernando_Torres",
-      "position": "striker"
+      "position": "striker",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics",
+        "comp": "Premier League 2007-08",
+        "fields": {
+          "goals": 24,
+          "assists": 3,
+          "appearances": 33,
+          "minutesPlayed": 2528
+        },
+        "ranks": {
+          "goals": "2nd of 50",
+          "scoringFrequency": "3rd of 50 (a goal every 105 minutes)"
+        },
+        "headline": {
+          "stat": "24 league goals",
+          "context": "second only to Ronaldo in the Premier League"
+        }
+      }
     },
     "2009": {
       "pick": "Xavi",
@@ -40,7 +60,41 @@
       "beat": "A treble, and 28 assists - the only entry in the episode with a sourced assists figure.",
       "verbatim": "Xavi was the highest assisting player in La Liga with 20 | he earned 28 assists overall that season",
       "source": "https://en.wikipedia.org/wiki/Xavi_(footballer,_born_1980)",
-      "position": "midfielder"
+      "position": "midfielder",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics + /tournament/{t}/season/{s}/top-players (pooled top-50 per category)",
+        "comp": "La Liga 2008-09 and Champions League 2008-09",
+        "fields": {
+          "la_liga": {
+            "goals": 6,
+            "assists": 22,
+            "appearances": 35
+          },
+          "ucl": {
+            "rating": 7.98,
+            "goals": 2,
+            "assists": 7,
+            "accuratePasses": 890,
+            "accuratePassesPercentage": 92,
+            "keyPasses": 41,
+            "appearances": 12
+          }
+        },
+        "ranks": {
+          "la_liga_assists": "1st of 50 in La Liga",
+          "ucl_rating": "1st of 50 in the Champions League",
+          "ucl_assists": "1st of 50",
+          "ucl_accuratePasses": "1st of 50",
+          "ucl_keyPasses": "2nd of 50"
+        },
+        "headline": {
+          "stat": "22 assists",
+          "context": "more than anyone else in Spain — and the best rated player in the whole of Europe"
+        }
+      },
+      "DISCREPANCY": "League assists disagree: the Wikipedia article says 20 and the provider returns 22. Both agree he led La Liga. So no league assist figure goes on screen for 2009 - the line uses the 28 overall (single-sourced) and the rank without a number."
     },
     "2010": {
       "pick": "Andres Iniesta",
@@ -57,7 +111,35 @@
       "beat": "One goal in forty-two games all season - and the one that won the World Cup final.",
       "verbatim": "he scored the winning goal in the final against the Netherlands, for which he was named the Man of the Match",
       "source": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta",
-      "position": "midfielder"
+      "position": "midfielder",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics",
+        "comp": "La Liga 2009-10 and Champions League 2009-10",
+        "fields": {
+          "la_liga": {
+            "goals": 1,
+            "assists": 5,
+            "appearances": 29,
+            "minutesPlayed": 1929
+          },
+          "ucl": {
+            "accuratePasses": 490,
+            "accuratePassesPercentage": 88.1,
+            "appearances": 9
+          }
+        },
+        "ranks": {
+          "ucl_accuratePasses": "9th of 50"
+        },
+        "VERIFIED": "The single league goal is real: the per-player endpoint returns goals=1 over 29 appearances. Checked 2026-12-05 at the owner's request.",
+        "headline": {
+          "stat": "one league goal",
+          "context": "and then the goal that won Spain the World Cup, in the 116th minute of the final",
+          "lead_with": "achievement"
+        }
+      }
     },
     "2011": {
       "pick": "Xavi",
@@ -74,7 +156,35 @@
       "beat": "A second European Cup, Barcelona beating Manchester United 3-1 in the final.",
       "assists_note": "NOT FOUND for 2010-11. Do not reuse the 2008-09 figure.",
       "source": "https://en.wikipedia.org/wiki/Xavi_(footballer,_born_1980)",
-      "position": "midfielder"
+      "position": "midfielder",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics + /tournament/{t}/season/{s}/top-players (pooled top-50 per category)",
+        "comp": "La Liga 2010-11 and Champions League 2010-11",
+        "fields": {
+          "la_liga": {
+            "goals": 3,
+            "assists": 7,
+            "appearances": 31
+          },
+          "ucl": {
+            "rating": 7.7,
+            "accuratePasses": 1244,
+            "bigChancesCreated": 6,
+            "appearances": 12
+          }
+        },
+        "ranks": {
+          "ucl_accuratePasses": "1st of 50",
+          "ucl_bigChancesCreated": "4th of 50",
+          "ucl_rating": "5th of 50"
+        },
+        "headline": {
+          "stat": "1,244 accurate passes",
+          "context": "more than any other player in the Champions League"
+        }
+      }
     },
     "2012": {
       "pick": "Andres Iniesta",
@@ -91,7 +201,33 @@
       "beat": "Player of the Tournament at Euro 2012, and UEFA Best Player in Europe.",
       "verbatim": "UEFA Euro Player of the Tournament: 2012 | UEFA Best Player in Europe Award: 2012",
       "source": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta",
-      "position": "midfielder"
+      "position": "midfielder",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics + /tournament/{t}/season/{s}/top-players (pooled top-50 per category)",
+        "comp": "La Liga 2011-12 and Champions League 2011-12",
+        "fields": {
+          "la_liga": {
+            "goals": 2,
+            "assists": 9,
+            "appearances": 27
+          },
+          "ucl": {
+            "goals": 3,
+            "accuratePassesPercentage": 90.2,
+            "appearances": 8
+          }
+        },
+        "ranks": {
+          "la_liga_assists": "9th of 50"
+        },
+        "headline": {
+          "stat": "Player of the Tournament at the Euros",
+          "context": "with nine league assists behind it",
+          "lead_with": "achievement"
+        }
+      }
     },
     "2013": {
       "pick": "Franck Ribery",
@@ -110,7 +246,35 @@
       "verbatim": "UEFA Best Player in Europe Award: 2012-13 | Bundesliga top assist provider: 2010-11, 2011-12, 2012-13",
       "assists_note": "The honour is a title, not a count. No assists number is on the page.",
       "source": "https://en.wikipedia.org/wiki/Franck_Rib%C3%A9ry",
-      "position": "winger"
+      "position": "winger",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics",
+        "comp": "Bundesliga 2012-13 and Champions League 2012-13",
+        "fields": {
+          "bundesliga": {
+            "goals": 10,
+            "appearances": 27
+          },
+          "ucl": {
+            "goals": 1,
+            "assists": 2,
+            "successfulDribbles": 29,
+            "keyPasses": 21,
+            "appearances": 12
+          }
+        },
+        "ranks": {
+          "ucl_successfulDribbles": "10th of 50"
+        },
+        "DISCREPANCY": "The provider returns assists=0 for the Bundesliga season, which contradicts the Wikipedia honour \"Bundesliga top assist provider: 2012-13\". Pre-2015/16 domestic assists are unreliable. The documented honour stands; no provider assist number goes on screen.",
+        "headline": {
+          "stat": "the treble",
+          "context": "Bundesliga, cup and Champions League, and named the best player in Europe",
+          "lead_with": "achievement"
+        }
+      }
     },
     "2014": {
       "pick": "Manuel Neuer",
@@ -129,7 +293,33 @@
       "beat": "World Cup winner and Golden Glove as the tournament's best goalkeeper.",
       "verbatim": "Neuer won the 2014 tournament with Germany as well as the Golden Glove award for being the best goalkeeper in the tournament.",
       "clean_sheets_note": "NOT FOUND for 2013-14. The page gives 21 clean sheets for 2015-16, a different season - DO NOT USE IT HERE.",
-      "source": "https://en.wikipedia.org/wiki/Manuel_Neuer"
+      "source": "https://en.wikipedia.org/wiki/Manuel_Neuer",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics",
+        "comp": "Champions League 2013-14",
+        "fields": {
+          "ucl": {
+            "saves": 31,
+            "cleanSheet": 4,
+            "penaltyFaced": 3,
+            "penaltySave": 1,
+            "runsOut": 25,
+            "successfulRunsOut": 25,
+            "goalsConceded": 13,
+            "appearances": 12
+          }
+        },
+        "ranks": {
+          "ucl_cleanSheet": "5th of 30 goalkeepers"
+        },
+        "NOTE": "Bundesliga 2013-14 predates the provider's deep domestic coverage, so it returns no goalkeeping fields at all. The Champions League does carry them from 2003/04, which is why the European season is the one quoted.",
+        "headline": {
+          "stat": "25 runs out of his box, all 25 successful",
+          "context": "with 31 saves, four clean sheets and a penalty saved"
+        }
+      }
     },
     "2015": {
       "pick": "Neymar",
@@ -147,7 +337,21 @@
       "beat": "A treble, 39 goals, and joint top scorer in the Champions League - level with Messi and Ronaldo.",
       "verbatim": "UEFA Champions League top scorer: 2014-15 (tied with Cristiano Ronaldo and Lionel Messi)",
       "source": "https://en.wikipedia.org/wiki/Neymar",
-      "position": "forward"
+      "position": "forward",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics",
+        "comp": "La Liga 2014-15",
+        "fields": {
+          "goals": 22,
+          "appearances": 33
+        },
+        "headline": {
+          "stat": "39 goals",
+          "context": "in a treble-winning season"
+        }
+      }
     },
     "2016": {
       "pick": "Antoine Griezmann",
@@ -163,7 +367,28 @@
       "note": "He won NOTHING that year. Two finals, two defeats. That is the beat - say it.",
       "euro_goal_count_note": "The page states no Euro 2016 goal total. A count of its own goal table gives six, but the page does not assert it, so the script uses the Golden Boot honour and NO number.",
       "source": "https://en.wikipedia.org/wiki/Antoine_Griezmann",
-      "position": "forward"
+      "position": "forward",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics + /tournament/{t}/season/{s}/top-players (pooled top-50 per category)",
+        "comp": "La Liga 2015-16",
+        "fields": {
+          "goals": 22,
+          "assists": 5,
+          "goalsAssistsSum": 27,
+          "rating": 7.33,
+          "appearances": 38
+        },
+        "ranks": {
+          "goals": "6th of 50",
+          "goalsAssistsSum": "7th of 50"
+        },
+        "headline": {
+          "stat": "32 goals",
+          "context": "and nothing at all to show for them"
+        }
+      }
     },
     "2017": {
       "pick": "Neymar",
@@ -180,7 +405,31 @@
       "verbatim": "In 2017, Neymar joined Paris Saint-Germain in a world-record 222 million transfer",
       "note": "The award was still on a calendar year, so 2017 spans his last Barcelona season and the move. Name the season.",
       "source": "https://en.wikipedia.org/wiki/Neymar",
-      "position": "forward"
+      "position": "forward",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics + /tournament/{t}/season/{s}/top-players (pooled top-50 per category)",
+        "comp": "La Liga 2016-17",
+        "fields": {
+          "goals": 13,
+          "assists": 11,
+          "keyPasses": 94,
+          "successfulDribbles": 168,
+          "rating": 8.04,
+          "appearances": 30
+        },
+        "ranks": {
+          "keyPasses": "1st of 50",
+          "successfulDribbles": "1st of 50",
+          "rating": "2nd of 50",
+          "assists": "3rd of 50"
+        },
+        "headline": {
+          "stat": "94 key passes and 168 completed dribbles",
+          "context": "more of each than anyone else in Spain"
+        }
+      }
     },
     "2018": {
       "pick": "Luka Modric",
@@ -203,7 +452,27 @@
         "Lionel Messi": "5th, 280 pts"
       },
       "source": "https://en.wikipedia.org/wiki/Luka_Modri%C4%87",
-      "position": "midfielder"
+      "position": "midfielder",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics",
+        "comp": "La Liga 2017-18",
+        "fields": {
+          "goals": 1,
+          "assists": 6,
+          "accuratePasses": 1390,
+          "accuratePassesPercentage": 89.9,
+          "bigChancesCreated": 8,
+          "successfulDribbles": 48,
+          "appearances": 26
+        },
+        "headline": {
+          "stat": "a third straight Champions League and a World Cup final",
+          "context": "on 1,390 passes at ninety per cent",
+          "lead_with": "achievement"
+        }
+      }
     },
     "2019": {
       "pick": "Virgil van Dijk",
@@ -226,7 +495,29 @@
         "source": "https://en.wikipedia.org/wiki/2019_Ballon_d%27Or"
       },
       "clean_sheets_note": "NOT FOUND. No season clean-sheet figure on the page.",
-      "source": "https://en.wikipedia.org/wiki/Virgil_van_Dijk"
+      "source": "https://en.wikipedia.org/wiki/Virgil_van_Dijk",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics",
+        "comp": "Premier League 2018-19",
+        "fields": {
+          "dribbledPast": 0,
+          "aerialDuelsWon": 181,
+          "aerialDuelsWonPercentage": 74.2,
+          "totalDuelsWonPercentage": 75.8,
+          "cleanSheet": 20,
+          "goalsConceded": 22,
+          "clearances": 199,
+          "goals": 4,
+          "appearances": 38,
+          "minutesPlayed": 3385
+        },
+        "headline": {
+          "stat": "not dribbled past once",
+          "context": "in 38 league games — 181 headers won, 20 clean sheets"
+        }
+      }
     },
     "2020": {
       "pick": "Robert Lewandowski",
@@ -245,7 +536,28 @@
       "verbatim": "The Best FIFA Men's Player: 2020, 2021 | UEFA Men's Player of the Year: 2019-20",
       "MUST_BE_LABELLED": "There was no 2020 vote, so this line must carry NO voting figure of any kind. It no longer needs an opinion label, because the pick now rests on a documented award rather than on taste: Lewandowski won FIFA's The Best for 2020. The 55 goals and the treble are Tier 2 and may be shown.",
       "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
-      "position": "striker"
+      "position": "striker",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics + /tournament/{t}/season/{s}/top-players (pooled top-50 per category)",
+        "comp": "Bundesliga 2019-20",
+        "fields": {
+          "goals": 34,
+          "rating": 7.67,
+          "scoringFrequency": 81.2,
+          "appearances": 31
+        },
+        "ranks": {
+          "goals": "1st of 50",
+          "rating": "1st of 50",
+          "scoringFrequency": "1st of 50 (a goal every 81 minutes)"
+        },
+        "headline": {
+          "stat": "55 goals",
+          "context": "34 of them in the league, more than anyone"
+        }
+      }
     },
     "2021": {
       "pick": "Robert Lewandowski",
@@ -261,7 +573,20 @@
       "beat": "Forty-one goals in twenty-nine Bundesliga games, breaking a record of Gerd Muller's that had stood forty-nine years.",
       "verbatim": "he scored 41 goals in 29 Bundesliga appearances | surpassing Gerd Muller's single-season record of 40 goals, which had stood for 49 years",
       "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
-      "position": "striker"
+      "position": "striker",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics",
+        "comp": "Bundesliga 2020-21",
+        "fields": {
+          "goals": 41
+        },
+        "headline": {
+          "stat": "41 league goals",
+          "context": "a record that had stood for 49 years"
+        }
+      }
     },
     "2022": {
       "pick": "Karim Benzema",
@@ -284,7 +609,32 @@
         "Cristiano Ronaldo": "20th, ZERO points"
       },
       "source": "https://en.wikipedia.org/wiki/Karim_Benzema",
-      "position": "striker"
+      "position": "striker",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics + /tournament/{t}/season/{s}/top-players (pooled top-50 per category)",
+        "comp": "La Liga 2021-22",
+        "fields": {
+          "goals": 27,
+          "assists": 12,
+          "goalsAssistsSum": 39,
+          "rating": 7.73,
+          "bigChancesCreated": 15,
+          "appearances": 32
+        },
+        "ranks": {
+          "goals": "1st of 50",
+          "goalsAssistsSum": "1st of 50",
+          "rating": "1st of 50",
+          "assists": "2nd of 50",
+          "bigChancesCreated": "1st of 50"
+        },
+        "headline": {
+          "stat": "27 goals and 12 assists",
+          "context": "top of La Liga for both goals and rating"
+        }
+      }
     },
     "2023": {
       "pick": "Erling Haaland",
@@ -302,7 +652,29 @@
       "beat": "Thirty-six goals - the most anyone has scored in a Premier League season - a treble, in his first year in England.",
       "verbatim": "setting records for the most goals in a Premier League season (36) | the most goals by a Premier League player in all competitions in a single season (52) | treble-winning debut season",
       "source": "https://en.wikipedia.org/wiki/Erling_Haaland",
-      "position": "striker"
+      "position": "striker",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics + /tournament/{t}/season/{s}/top-players (pooled top-50 per category)",
+        "comp": "Premier League 2022-23",
+        "fields": {
+          "goals": 36,
+          "assists": 8,
+          "goalsAssistsSum": 44,
+          "scoringFrequency": 77.1,
+          "appearances": 35
+        },
+        "ranks": {
+          "goals": "1st of 50",
+          "goalsAssistsSum": "1st of 50",
+          "scoringFrequency": "1st of 50 (a goal every 77 minutes)"
+        },
+        "headline": {
+          "stat": "36 league goals",
+          "context": "the most anyone has scored in a Premier League season"
+        }
+      }
     },
     "2024": {
       "pick": "Rodri",
@@ -325,7 +697,31 @@
         "Cristiano Ronaldo": "not among the 30 nominees"
       },
       "pass_completion_note": "NOT FOUND for 2023-24. The only figure on the page is for 2021-22 - a different season. DO NOT USE IT.",
-      "source": "https://en.wikipedia.org/wiki/Rodri"
+      "source": "https://en.wikipedia.org/wiki/Rodri",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics + /tournament/{t}/season/{s}/top-players (pooled top-50 per category)",
+        "comp": "Premier League 2023-24",
+        "fields": {
+          "rating": 8.01,
+          "accuratePasses": 3359,
+          "accuratePassesPercentage": 92.5,
+          "accurateLongBalls": 241,
+          "assists": 9,
+          "goals": 8,
+          "appearances": 34
+        },
+        "ranks": {
+          "rating": "1st of 50",
+          "accuratePasses": "1st of 50",
+          "accurateLongBalls": "1st of 50"
+        },
+        "headline": {
+          "stat": "3,359 accurate passes at ninety-two per cent",
+          "context": "and the highest match rating in the league"
+        }
+      }
     },
     "2025": {
       "pick": "Ousmane Dembele",
@@ -350,7 +746,30 @@
         "Cristiano Ronaldo": "not among the 30 nominees"
       },
       "source": "https://en.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9",
-      "position": "winger"
+      "position": "winger",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics + /tournament/{t}/season/{s}/top-players (pooled top-50 per category)",
+        "comp": "Ligue 1 2024-25",
+        "fields": {
+          "goals": 21,
+          "assists": 6,
+          "goalsAssistsSum": 27,
+          "shotsOnTarget": 51,
+          "scoringFrequency": 82.7,
+          "appearances": 29
+        },
+        "ranks": {
+          "goals": "1st of 50",
+          "goalsAssistsSum": "1st of 50",
+          "shotsOnTarget": "1st of 50"
+        },
+        "headline": {
+          "stat": "35 goals",
+          "context": "21 in the league, more than anyone in France"
+        }
+      }
     },
     "2026": {
       "pick": "Harry Kane",
@@ -374,7 +793,30 @@
         "Cristiano Ronaldo": "not among the 30 nominees"
       },
       "source": "https://en.wikipedia.org/wiki/Harry_Kane",
-      "position": "striker"
+      "position": "striker",
+      "provider": {
+        "read": "2026-12-05",
+        "source": "SportsAPIPro",
+        "endpoint": "/players/{p}/tournament/{t}/season/{s}/statistics + /tournament/{t}/season/{s}/top-players (pooled top-50 per category)",
+        "comp": "Bundesliga 2025-26",
+        "fields": {
+          "goals": 36,
+          "assists": 5,
+          "goalsAssistsSum": 41,
+          "rating": 7.84,
+          "scoringFrequency": 66.2,
+          "appearances": 31
+        },
+        "ranks": {
+          "goals": "1st of 50",
+          "goalsAssistsSum": "1st of 50",
+          "scoringFrequency": "1st of 50 (a goal every 66 minutes)"
+        },
+        "headline": {
+          "stat": "36 league goals",
+          "context": "a goal every 66 minutes"
+        }
+      }
     }
   },
   "_position_note": "position is the player's listed role, used by video/claims-ep3.mjs to verify the 'eight of nineteen are not forwards' line. Modric originally had no position field and the claims check failed on him, which is the check working as intended.",
@@ -385,5 +827,12 @@
     "why": "The longer methodological caveat was cut from the opening as too much explanation for the format.",
     "assessment": "This is a Tier 4 framing in WORDS, which model/formats.md permits: speculate freely, never let a guess take numeric form. No figure anywhere in the episode is projected or invented - every goal, trophy, placing and points total is sourced. The counterfactual lives in the premise, which the title states openly, not in the numbers.",
     "where_the_caveat_went": "The video description, where it costs no pace: that the picks are the highest-placed player who is neither Messi nor Ronaldo in the published vote, and that removing two names from a ranked ballot would in reality have shifted lower preferences."
+  },
+  "_provider_pass": {
+    "date": "2026-12-05",
+    "why": "The owner's note: the goal counts alone did not make these players look like Ballon d'Or winners, and several of them are not strikers. So every year was given a figure from the provider that speaks to what the player actually did, with the pooled-list rank that proves it.",
+    "how": "Cached pooled top-50 lists gave the ranks; 13 per-player season rows were fetched live (the 108-field endpoint) for the players whose pooled entries were thin. 13 requests of the day's 100.",
+    "era_note": "Domestic deep data starts 2015/16; the Champions League carries it from 2003/04. That is why Xavi, Iniesta, Ribery and Neuer are quoted on their European seasons and the modern picks on their league ones.",
+    "rule": "Every figure here is a provider return or a published fact. Nothing is computed across competitions and nothing is estimated."
   }
 }

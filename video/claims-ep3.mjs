@@ -37,6 +37,14 @@ const shows = (id, n) => {
 };
 const says = (id, re) => re.test(both(id));
 
+// Years whose card deliberately leads with a provider metric instead of a goal
+// count, because the pick is not a forward and his goal total is not the thing
+// that earned the placing. These are NOT exempt from checking - each one is
+// required below to carry a provider block, and PROVIDER_FIGURES then asserts
+// the exact figure against the API return. The rule is "every year card carries
+// a figure traceable to the data", not "every year card carries goals".
+const LEADS_WITH_PROVIDER = new Set(["2009", "2011", "2012", "2019", "2024"]);
+
 const CLAIMS = {
   // ---- opening: every figure must match the-two.json exactly -------------
   "s02-honours": () => {
@@ -63,7 +71,11 @@ const CLAIMS = {
       if (!new RegExp(surname, "i").test(both(id))) return `does not name ${rec.pick}`;
       // 2014 is a goalkeeper on zero goals: the line must say so instead
       if (rec.goals_all === 0) return /goalkeeper/i.test(both(id)) || "zero-goal entry must name the position";
-      if (!shows(id, rec.goals_all)) return `goals ${rec.goals_all} not on screen`;
+      if (LEADS_WITH_PROVIDER.has(year)) {
+        if (!rec.provider) return "leads with a provider metric but stores no provider block";
+      } else if (!shows(id, rec.goals_all)) {
+        return `goals ${rec.goals_all} not on screen`;
+      }
       return true;
     }]];
   })),
@@ -132,7 +144,8 @@ const CLAIMS = {
           return `${surname} finished ${stored} - not stated`;
       }
     }
-    if (!shows(id, rec.goals_all) && rec.goals_all !== 0) return `goals ${rec.goals_all} not on screen`;
+    if (!LEADS_WITH_PROVIDER.has(y) && !shows(id, rec.goals_all) && rec.goals_all !== 0)
+      return `goals ${rec.goals_all} not on screen`;
     return true;
   }])),
 
@@ -157,6 +170,92 @@ const CLAIMS = {
   },
   "s33-close": () => shows("s33-close", TWO.combined_safe_for_screen.ballon_dor),
 };
+
+// ---- provider figures -------------------------------------------------
+// The owner's note on 2026-12-05 was that the goal counts alone did not make
+// these players look like Ballon d'Or winners, so 13 per-player season rows
+// were fetched and every year card now carries a figure that speaks to what
+// the player actually did. Those figures are stored under years.<y>.provider,
+// and this block asserts that what the script SAYS equals what the API
+// RETURNED - which is the only thing standing between a strong line and an
+// invented one. Composed with the checks above, not replacing them.
+const dig = (year, path) => path.split(".").reduce((o, k) => o?.[k], S[year]);
+const PROVIDER_FIGURES = {
+  2008: [["provider.fields.goals", 24]],
+  2011: [["provider.fields.ucl.accuratePasses", 1244]],
+  2012: [["provider.fields.la_liga.assists", 9],
+         ["provider.fields.ucl.accuratePassesPercentage", 90, "round"]],
+  2014: [["provider.fields.ucl.saves", 31], ["provider.fields.ucl.cleanSheet", 4],
+         ["provider.fields.ucl.successfulRunsOut", 25]],
+  2017: [["provider.fields.keyPasses", 94], ["provider.fields.successfulDribbles", 168]],
+  2018: [["provider.fields.accuratePasses", 1390],
+         ["provider.fields.accuratePassesPercentage", 90, "round"]],
+  2019: [["provider.fields.aerialDuelsWon", 181], ["provider.fields.cleanSheet", 20],
+         ["provider.fields.appearances", 38]],
+  2024: [["provider.fields.accuratePasses", 3359],
+         ["provider.fields.accuratePassesPercentage", 92.5]],
+  2026: [["provider.fields.goals", 36],
+         ["provider.fields.scoringFrequency", 66, "round"]],
+};
+for (const [year, pairs] of Object.entries(PROVIDER_FIGURES)) {
+  const id = `y${year}`, prev = CLAIMS[id];
+  CLAIMS[id] = () => {
+    const r = prev ? prev() : true;
+    if (r !== true) return r;
+    if (!S[year].provider) return "no provider block stored";
+    for (const [path, shown, mode] of pairs) {
+      const v = dig(year, path);
+      if (v === undefined) return `provider path ${path} is missing`;
+      const got = mode === "round" ? Math.round(Number(v)) : Number(v);
+      if (got !== Number(shown)) return `${path} returned ${v}, script quotes ${shown}`;
+      if (!shows(id, shown)) return `${shown} (${path}) is not on screen`;
+    }
+    return true;
+  };
+}
+
+// 2019's whole beat is a zero, so it gets its own assertion: the provider must
+// really return dribbledPast = 0, and the line must claim it in words, because
+// a zero cannot be checked by looking for a digit on screen.
+{
+  const prev = CLAIMS["y2019"];
+  CLAIMS["y2019"] = () => {
+    const r = prev(); if (r !== true) return r;
+    if (dig("2019", "provider.fields.dribbledPast") !== 0)
+      return "dribbledPast is no longer 0 - the central claim of this line is gone";
+    if (!/dribbled past/i.test(both("y2019"))) return "must state he was not dribbled past";
+    return true;
+  };
+}
+
+// 2009's league assist figure is contested (20 published, 22 from the provider),
+// so the line must carry the overall 28 and NEITHER league figure.
+{
+  const prev = CLAIMS["y2009"];
+  CLAIMS["y2009"] = () => {
+    const r = prev(); if (r !== true) return r;
+    if (!shows("y2009", S["2009"].assists_all)) return "the 28 overall assists must be on screen";
+    if (/\b(20|22) assists\b/i.test(both("y2009")))
+      return "sources disagree on the league assist figure; it must not be stated";
+    if (!/most|more .* than any/i.test(both("y2009"))) return "must state he led La Liga for assists";
+    return true;
+  };
+}
+
+// 2013's assist claim is the documented honour, not a provider number: the
+// provider returns 0 for that season and is wrong. So the line may say he led
+// the Bundesliga for assists but must not put a figure to it.
+{
+  const prev = CLAIMS["y2013"];
+  CLAIMS["y2013"] = () => {
+    const r = prev(); if (r !== true) return r;
+    if (!S["2013"].verbatim.includes("Bundesliga top assist provider"))
+      return "the stored verbatim no longer supports the assist-provider claim";
+    if (/\d+ assists/i.test(both("y2013")))
+      return "pre-2015 domestic assists are unreliable here; no figure may be given";
+    return true;
+  };
+}
 
 // Lines that assert nothing checkable. Named, so a new line cannot slip through
 // unlisted and unchecked.
