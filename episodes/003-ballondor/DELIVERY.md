@@ -52,3 +52,25 @@ lifted hard.
   `assets/players/ep003/registry.json`.
 - Title and description are in `title-and-thumbnail.md`. The description
   carries the methodology note that was cut from the voiceover for pace.
+
+## v3 — 2026-12-05
+
+8m37s · 1080p30 · −14.04 LUFS, −0.99 dBTP · 48 kHz · BT.709 · 98 MB · 69 subtitle cues.
+
+Supersedes the 7m08s first cut. The extra 89 seconds are the provider pass:
+every year card now carries a figure that argues for the pick rather than a
+goal count that argued against it.
+
+Open before publishing:
+
+- **Player photograph licensing is still unresolved.** Production is finished;
+  publishing is not cleared until each image in `assets/players/ep003/` has a
+  free licence and a credit in `CREDITS.md` and `registry.json`.
+- **The Ballon d'Or trophy image was never received into the repository.** The
+  owner supplied one on 2026-12-04 but the container was recycled and it was
+  not committed. It is wanted in the thumbnail and on the year cards. It will
+  need a free licence like the player photographs — the glyph set carries a
+  note that it holds no official trophy artwork for that reason, so a
+  photograph of the real trophy is a licensing question, not just an asset.
+- **The thumbnail has not been rebuilt for v3** and still reflects the first
+  cut. It is waiting on the trophy image.
