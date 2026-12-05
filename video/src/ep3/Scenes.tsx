@@ -13,8 +13,8 @@ const C = theme.colors, F = theme.fonts;
 /** Portrait tile. Deliberately card-sized, never full-bleed: several of the
  *  supplied photographs are around 480px wide and would visibly soften if a
  *  face filled the frame. */
-const Portrait: React.FC<{ src: string; delay?: number; w?: number; h?: number; focus?: string }> =
-({ src, delay = 0, w = 560, h = 700, focus = "50% 22%" }) => {
+const Portrait: React.FC<{ src: string; delay?: number; w?: number; h?: number; focus?: string; lift?: number }> =
+({ src, delay = 0, w = 560, h = 700, focus = "50% 22%", lift = 1 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const p = spring({ frame: frame - delay, fps, config: theme.spring.smooth });
@@ -30,7 +30,10 @@ const Portrait: React.FC<{ src: string; delay?: number; w?: number; h?: number; 
     }}>
       <Img src={staticFile(src)} style={{
         width: "100%", height: "100%", objectFit: "cover", objectPosition: focus,
-        transform: `scale(${zoom})`, filter: "grayscale(.18) contrast(1.06) saturate(.95)",
+        transform: `scale(${zoom})`,
+        // `lift` brightens a frame that was shot dark; the Messi photograph on the
+        // closing screen sits beside a bright Ronaldo one and reads as murky at 1.
+        filter: `grayscale(.18) contrast(1.06) saturate(.95) brightness(${lift})`,
       }}/>
       <AbsoluteFill style={{ background: `linear-gradient(180deg, transparent 52%, rgba(21,32,29,.5))` }}/>
       <AbsoluteFill style={{ background: C.primary, mixBlendMode: "soft-light", opacity: 0.14 }}/>
@@ -416,7 +419,7 @@ export const S33Close: React.FC = () => (
   <Frame><SceneExit>
     <AbsoluteFill style={{ flexDirection: "row", alignItems: "center", justifyContent: "center",
       padding: "0 70px", gap: 54 }}>
-      <Portrait src="players/ep003/messi.jpg" delay={4} w={300} h={420} focus="50% 26%" />
+      <Portrait src="players/ep003/messi.jpg" delay={4} w={300} h={420} focus="50% 20%" lift={1.45} />
       <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", gap: 42 }}>
         <Entrance>
           <div style={{ fontSize: 36, color: C.textDim, textAlign: "center", lineHeight: 1.35 }}>

@@ -29,9 +29,13 @@ thumbnail/out/_variants.png
 voice/models/
 
 # Episode 003 render inputs that are copies of files already tracked elsewhere
-video/public/audio-ep3/
+# video/public/audio-ep3 is now a symlink to video/audio-ep3, and the symlink
+# itself IS committed - it is what stops the renderer reading a stale second
+# copy of the narration. git does not traverse a symlinked directory, and the
+# .wav rule above covers the real files anyway.
 video/public/players/ep003/
 video/out/ep3-*.mp4
 video/out/ep3-audio.m4a
 episodes/003-ballondor/ep3-upload.mp4
 episodes/003-ballondor/voice-preview-lily.mp3
+episodes/003-ballondor/voice-preview-v2.mp3
