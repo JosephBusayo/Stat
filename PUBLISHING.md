@@ -100,6 +100,44 @@ Link the video that continues *this* viewer's journey, not simply the newest one
 "Somebody just watched a comparison — where do they need to go next?" This is how
 session time is built: one video into another into another.
 
+**An end screen can be added to a video that is already public.** It is metadata,
+not part of the file, so pointing an old episode at a new one needs no re-upload
+and no re-render. In YouTube Studio: *Content → the video → Editor → End screen →
+Element → Video → Choose a specific video.* Drag the element where you want it,
+drag its bar on the timeline to set when it appears, then Save.
+
+**But it occupies the last 5–20 seconds of the picture, overlaying whatever is
+there.** So an episode has to be *designed* with somewhere for it to sit, and
+ours currently are not:
+
+| Episode | Last 20 seconds | End screen fits? |
+|---|---|---|
+| 001 | closing line sits left-of-centre; the right side and the lower third are empty | **Yes** — put the element right or lower-right and it covers nothing |
+| 003 | the closing screen is full-bleed: Messi left, Ronaldo right, text centre, then a 3-second card | **No** — any element lands on a face or on the text |
+
+**Design rule from this, for every episode from 004:** the end card must run
+**about 20 seconds, not 3**, and must be mostly empty — a title, the channel mark,
+and clear space in the lower-right for YouTube to fill. It is not dead air: the
+music bed carries it, and that is where the subscribe and next-video elements
+live. `END_CARD_FRAMES` is at the top of each episode's `Episode.tsx`.
+
+### 6b. The other ways to point one video at another
+
+The end screen is the strongest but not the only one, and the others have no
+layout cost:
+
+- **Cards** — the small "ⓘ" that appears mid-video. *Editor → Cards → Video.*
+  Useful for sending people somewhere at the moment it becomes relevant rather
+  than at the end. Place it at a line that references the other episode.
+- **A playlist containing both, in order.** This is the one that produces
+  autoplay: finish 001 and 003 starts on its own. It also tells YouTube the two
+  belong together. Do this first — it is thirty seconds of work and it is the
+  only mechanism that keeps working after someone has clicked away.
+- **The description** — a "Watch next" line near the top, above the fold.
+- **A pinned comment** with the link.
+
+Do all four. They cost nothing and they catch different viewers.
+
 ### 7. Subtitles
 
 Ours ship as a real `.srt` from `scripts/subs.mjs`. Upload it rather than relying
@@ -242,9 +280,20 @@ question so the two reinforce each other.
 **Already aligned.** Chapters come from the render's own timing data, so they
 cannot drift from the video the way hand-typed timestamps do.
 
-**The gap: the end screen.** Episode 001 is the only episode, so there is no
-"next video" to send anyone to. Until episode 002 exists the end screen can only
-carry subscribe and the channel. From 002 onward each episode's end screen should
-point at the previous one, and 001's end screen should be edited to point at 002
-on the day 002 goes live — which is a deliberate, diarised task, not something to
-remember by luck.
+**The gap: the end screen.** Episode 001 is the only published episode, so there
+is nowhere to send anyone yet. The moment a second episode is live, 001 has to be
+edited to point at it — a deliberate, diarised task, not something to remember by
+luck. The checklist for that day:
+
+1. Upload the new episode and get it processed (unlisted is enough to obtain a
+   URL; it does not need to be public yet).
+2. Create or update a playlist holding both in order.
+3. Edit 001: *Editor → End screen → Element → Video → specific video*, placed
+   **right or lower-right**, where 001's closing frames are empty.
+4. Add a card in 001 at a moment the other episode is relevant.
+5. Add a "Watch next" line to 001's description, above the fold.
+6. Update 001's pinned comment.
+
+Episode 003 is cut and will be the first to need this. Note that 003 cannot
+return the favour from its own end screen until its end card is lengthened — see
+§6 — so until then 003 points back at 001 by playlist, card and description only.
