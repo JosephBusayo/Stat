@@ -243,8 +243,14 @@ export const YearCard: React.FC<{ y: typeof YEARS[number] }> = ({ y }) => {
           <Entrance delay={12} y={28}>
             <div style={{ fontFamily: F.display, fontWeight: 700, fontSize: 86, lineHeight: 1,
               letterSpacing: "-.035em" }}>{y.name}</div>
+            {/* The position sits beside the club on every card. Nine goals from
+                a defensive midfielder is a different statement from nine goals,
+                and the episode's whole finding is that eight of these nineteen
+                are not forwards — so the card should say which. */}
             <div style={{ fontSize: 27, letterSpacing: ".12em", textTransform: "uppercase",
-              color: C.textDim, fontWeight: 600, marginTop: 14 }}>{y.club}</div>
+              color: C.textDim, fontWeight: 600, marginTop: 14 }}>
+              {y.club}<span style={{ color: C.primary }}> · {y.position}</span>
+            </div>
           </Entrance>
 
           <Entrance delay={26} y={24} style={{ marginTop: 10 }}>

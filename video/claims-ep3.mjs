@@ -43,7 +43,7 @@ const says = (id, re) => re.test(both(id));
 // required below to carry a provider block, and PROVIDER_FIGURES then asserts
 // the exact figure against the API return. The rule is "every year card carries
 // a figure traceable to the data", not "every year card carries goals".
-const LEADS_WITH_PROVIDER = new Set(["2009", "2011", "2012", "2019", "2024"]);
+const LEADS_WITH_PROVIDER = new Set(["2011", "2012", "2019"]);
 
 const CLAIMS = {
   // ---- opening: every figure must match the-two.json exactly -------------
@@ -192,8 +192,11 @@ const PROVIDER_FIGURES = {
          ["provider.fields.accuratePassesPercentage", 90, "round"]],
   2019: [["provider.fields.aerialDuelsWon", 181], ["provider.fields.cleanSheet", 20],
          ["provider.fields.appearances", 38]],
+  2020: [["provider.fields.scoringFrequency", 81, "round"]],
+  2023: [["provider.fields.scoringFrequency", 77, "round"]],
   2024: [["provider.fields.accuratePasses", 3359],
          ["provider.fields.accuratePassesPercentage", 92.5]],
+  2025: [["provider.fields.goals", 21]],
   2026: [["provider.fields.goals", 36],
          ["provider.fields.scoringFrequency", 66, "round"]],
 };
@@ -253,6 +256,53 @@ for (const [year, pairs] of Object.entries(PROVIDER_FIGURES)) {
       return "the stored verbatim no longer supports the assist-provider claim";
     if (/\d+ assists/i.test(both("y2013")))
       return "pre-2015 domestic assists are unreliable here; no figure may be given";
+    return true;
+  };
+}
+
+// The owner asked for Rodri's nine goals to be stated WITH the position that
+// makes them remarkable. Both halves are checked: drop the position and the
+// number is unimpressive, drop the number and the point is gone.
+{
+  const prev = CLAIMS["y2024"];
+  CLAIMS["y2024"] = () => {
+    const r = prev(); if (r !== true) return r;
+    if (!/defensive midfield/i.test(both("y2024"))) return "must name the position he played";
+    if (S["2024"].position !== "defensive midfielder")
+      return `the table lists him as ${S["2024"].position}`;
+    if (!shows("y2024", S["2024"].goals_all)) return "his nine goals must be on screen";
+    return true;
+  };
+}
+
+// Every pick on double figures states its goal total, whatever else the card
+// leads with. This is the owner's rule, and it is cheaper to enforce than to
+// re-check by eye each time a line is reworded.
+{
+  for (const [year, rec] of Object.entries(S)) {
+    const id = `y${year}`;
+    if (!byId[id] || (rec.goals_all ?? 0) < 10) continue;
+    const prev = CLAIMS[id];
+    CLAIMS[id] = () => {
+      const r = prev ? prev() : true; if (r !== true) return r;
+      return shows(id, rec.goals_all) || `${rec.goals_all} goals is double figures and must be stated`;
+    };
+  }
+}
+
+// 2025 claims three league-leading ranks rather than quoting three figures.
+// A rank is as falsifiable as a number, so it is checked as one: each must
+// really be 1st in the stored pooled-list ranks.
+{
+  const prev = CLAIMS["y2025"];
+  CLAIMS["y2025"] = () => {
+    const r = prev(); if (r !== true) return r;
+    const ranks = S["2025"].provider.ranks;
+    for (const k of ["goals", "shotsOnTarget", "goalsAssistsSum"]) {
+      if (!/^1st/.test(ranks[k] ?? "")) return `${k} is ${ranks[k] ?? "unranked"}, not 1st`;
+    }
+    if (!/nobody .* scored more/i.test(both("y2025"))) return "must claim he led for goals";
+    if (!/hit the target|shots on target/i.test(both("y2025"))) return "must claim he led for shots on target";
     return true;
   };
 }

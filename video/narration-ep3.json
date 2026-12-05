@@ -28,8 +28,8 @@
   },
   {
     "id": "y2009",
-    "vo": "Two thousand and nine. Xavi, Barcelona, and he is not a striker. Six league goals. But twenty-eight assists across the season, more in La Liga than any other player, and in the Champions League that season he was rated the best player in the competition. Ahead of Messi. He won the league, the cup and the European Cup.",
-    "sub": "2009 — Xavi, Barcelona. 28 assists, the most in La Liga, and the Champions League's best-rated player — ahead of Messi. Won the treble."
+    "vo": "Two thousand and nine. Xavi, Barcelona, and he is not a striker. Ten goals, six of them in the league. But twenty-eight assists across the season, more in La Liga than any other player, and in the Champions League that season he was rated the best player in the competition. Ahead of Messi. He won the league, the cup and the European Cup.",
+    "sub": "2009 — Xavi, Barcelona. 10 goals and 28 assists, the most in La Liga, and the Champions League’s best-rated player — ahead of Messi. Won the treble."
   },
   {
     "id": "y2010",
@@ -83,13 +83,13 @@
   },
   {
     "id": "y2020",
-    "vo": "Two thousand and twenty. The one year we cannot answer with a result, because there was no result. The pandemic cancelled the award. So there is no better choice than the man who won FIFA's best player that year. Robert Lewandowski. Fifty-five goals, and a treble.",
-    "sub": "2020 — no award; the pandemic cancelled it. Robert Lewandowski, FIFA's Best Player that year. 55 goals and a treble."
+    "vo": "Two thousand and twenty. The one year we cannot answer with a result, because there was no result. The pandemic cancelled the award. So there is no better choice than the man who won FIFA's best player that year. Robert Lewandowski. Fifty-five goals, a treble, a goal every eighty-one minutes, and the highest match rating in the Bundesliga.",
+    "sub": "2020 — no award; the pandemic cancelled it. Robert Lewandowski, FIFA’s Best Player that year. 55 goals and a treble — a goal every 81 minutes, and the Bundesliga’s highest match rating."
   },
   {
     "id": "y2021",
-    "vo": "Two thousand and twenty-one. Robert Lewandowski. Forty-one goals in twenty-nine Bundesliga games, breaking a record of Gerd Muller's that had stood for forty-nine years. He finished second.",
-    "sub": "2021 — Robert Lewandowski, Bayern Munich. 41 Bundesliga goals in 29 games, breaking Gerd Müller's 49-year-old record."
+    "vo": "Two thousand and twenty-one. Robert Lewandowski. Forty-eight goals across the season, forty-one of them in twenty-nine Bundesliga games, breaking a record of Gerd Muller's that had stood for forty-nine years. He finished second.",
+    "sub": "2021 — Robert Lewandowski, Bayern Munich. 48 goals, 41 of them in 29 Bundesliga games, breaking Gerd Müller’s 49-year-old record."
   },
   {
     "id": "y2022",
@@ -98,18 +98,19 @@
   },
   {
     "id": "y2023",
-    "vo": "Two thousand and twenty-three. Erling Haaland, Manchester City. Fifty-two goals. Thirty-six of them in the Premier League, which nobody has ever beaten, and a treble, in his first season in England. He finished second to Messi.",
-    "sub": "2023 — Erling Haaland, Manchester City. 52 goals, a record 36 in the Premier League, and the treble."
+    "vo": "Two thousand and twenty-three. Erling Haaland, Manchester City. Fifty-two goals. Thirty-six of them in the Premier League, which nobody has ever beaten, a goal every seventy-seven minutes, and a treble, in his first season in England. He finished second to Messi.",
+    "sub": "2023 — Erling Haaland, Manchester City. 52 goals, a record 36 in the Premier League — a goal every 77 minutes — and the treble in his first season in England."
   },
   {
     "id": "y2024",
-    "vo": "Two thousand and twenty-four. Rodri won it, and he is a holding midfielder. Nine goals. But the highest match rating of any player in the Premier League, and three thousand three hundred and fifty-nine passes completed at ninety-two and a half per cent. More than anyone. Fifty league games without defeat, a fourth title in a row, and Player of the Tournament as Spain won the Euros. And neither Messi nor Ronaldo was among the thirty players nominated.",
-    "sub": "2024 — Rodri, Manchester City, won it. The Premier League’s highest-rated player; 3,359 passes at 92.5%, more than anyone. 50 games unbeaten, a 4th straight title, Euro 2024 Player of the Tournament. Neither Messi nor Ronaldo was nominated."
+    "vo": "Two thousand and twenty-four. Rodri won it, and he is a defensive midfielder. Nine goals from in front of the back four. And the highest match rating of any player in the Premier League, three thousand three hundred and fifty-nine passes completed at ninety-two and a half per cent, and more long balls found than anyone. Fifty league games without defeat, a fourth title in a row, and Player of the Tournament as Spain won the Euros. And neither Messi nor Ronaldo was among the thirty players nominated.",
+    "sub": "2024 — Rodri, Manchester City, won it. A defensive midfielder: 9 goals, the league’s highest match rating, and 3,359 passes at 92.5% — more than anyone. 50 games unbeaten, a 4th straight title, Euro 2024 Player of the Tournament. Neither Messi nor Ronaldo was nominated.",
+    "speed": 0.9
   },
   {
     "id": "y2025",
-    "vo": "Two thousand and twenty-five. Ousmane Dembele won it. Thirty-five goals, fifteen assists, Ligue One's top scorer, and a treble with Paris. And for the second year running, neither Messi nor Ronaldo was nominated at all.",
-    "sub": "2025 — Ousmane Dembélé, PSG, won it. 35 goals, 15 assists, the treble and the Ligue 1 Golden Boot. For the second year running, neither Messi nor Ronaldo was nominated."
+    "vo": "Two thousand and twenty-five. Ousmane Dembele won it. Thirty-five goals, twenty-one of them in Ligue One, and fifteen assists. Nobody in France scored more, nobody hit the target more often, and nobody had a hand in more goals. A treble with Paris. And for the second year running, neither Messi nor Ronaldo was nominated at all.",
+    "sub": "2025 — Ousmane Dembélé, PSG, won it. 35 goals, 21 in Ligue 1, and 15 assists — top of the league for goals, shots on target and goal involvements. Won the treble. For the second year running, neither Messi nor Ronaldo was nominated."
   },
   {
     "id": "y2026",
