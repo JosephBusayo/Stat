@@ -33,7 +33,8 @@ voice/models/
 # itself IS committed - it is what stops the renderer reading a stale second
 # copy of the narration. git does not traverse a symlinked directory, and the
 # .wav rule above covers the real files anyway.
-video/public/players/ep003/
+# video/public/players/ep003 is a symlink to the tracked assets/players/ep003,
+# and the symlink itself IS committed, so a fresh checkout needs no copy step.
 video/out/ep3-*.mp4
 video/out/ep3-audio.m4a
 episodes/003-ballondor/ep3-upload.mp4
