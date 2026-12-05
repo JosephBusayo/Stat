@@ -40,7 +40,7 @@ export const YEARS = [
       "Copa del Rey",
       "UEFA Champions League"
     ],
-    "beat": "A treble, and 28 assists - the only entry in the episode with a sourced assists figure.",
+    "beat": null,
     "wonIt": false,
     "placed": "3rd",
     "two": null,
@@ -67,7 +67,7 @@ export const YEARS = [
       "La Liga",
       "FIFA World Cup 2010 with Spain"
     ],
-    "beat": "One goal in forty-two games all season - and the one that won the World Cup final.",
+    "beat": "The only goal of the World Cup final, in the 116th minute.",
     "wonIt": false,
     "placed": "2nd",
     "two": null,
@@ -200,7 +200,7 @@ export const YEARS = [
       "Copa del Rey",
       "UEFA Champions League"
     ],
-    "beat": "A treble, 39 goals, and joint top scorer in the Champions League - level with Messi and Ronaldo.",
+    "beat": "A treble, and joint top scorer in the Champions League - level with Messi and Ronaldo.",
     "wonIt": false,
     "placed": "3rd",
     "two": null,
@@ -268,7 +268,7 @@ export const YEARS = [
       "FIFA Club World Cup",
       "World Cup runner-up with Croatia"
     ],
-    "beat": "Two goals all season. A third straight European Cup, a World Cup final, and the Golden Ball as its best player.",
+    "beat": "A third straight European Cup, a World Cup final, and the Golden Ball as its best player.",
     "wonIt": true,
     "placed": "WON IT",
     "two": {
@@ -330,7 +330,7 @@ export const YEARS = [
       "DFB-Pokal",
       "UEFA Champions League"
     ],
-    "beat": "Fifty-five goals and a treble, in the one year the award was never given.",
+    "beat": "The one year the award was never given.",
     "wonIt": false,
     "placed": "NO VOTE - rests on FIFA The Best 2020",
     "two": null,
@@ -351,7 +351,7 @@ export const YEARS = [
     "trophies": [
       "Bundesliga"
     ],
-    "beat": "Forty-one goals in twenty-nine Bundesliga games, breaking a record of Gerd Muller's that had stood forty-nine years.",
+    "beat": "Breaking a record of Gerd Muller’s that had stood forty-nine years.",
     "wonIt": false,
     "placed": "2nd",
     "two": null,
@@ -373,7 +373,7 @@ export const YEARS = [
       "La Liga",
       "UEFA Champions League"
     ],
-    "beat": "Forty-four goals, the league and the European Cup, and the Champions League's top scorer.",
+    "beat": "The league, the European Cup, and the Champions League’s top scorer.",
     "wonIt": true,
     "placed": "WON IT",
     "two": {
@@ -404,7 +404,7 @@ export const YEARS = [
       "FA Cup",
       "UEFA Champions League"
     ],
-    "beat": "Thirty-six goals - the most anyone has scored in a Premier League season - a treble, in his first year in England.",
+    "beat": "The most goals anyone has scored in a Premier League season - and a treble, in his first year in England.",
     "wonIt": false,
     "placed": "2nd",
     "two": null,
@@ -482,7 +482,7 @@ export const YEARS = [
       "Bundesliga",
       "DFB-Pokal"
     ],
-    "beat": "Sixty-one goals in fifty-one games, a domestic double, and a first Ballon d'Or at thirty-two.",
+    "beat": "A domestic double, and a first Ballon d’Or.",
     "wonIt": true,
     "placed": "WON IT",
     "two": {

@@ -57,7 +57,7 @@
         "Copa del Rey",
         "UEFA Champions League"
       ],
-      "beat": "A treble, and 28 assists - the only entry in the episode with a sourced assists figure.",
+      "beat": null,
       "verbatim": "Xavi was the highest assisting player in La Liga with 20 | he earned 28 assists overall that season",
       "source": "https://en.wikipedia.org/wiki/Xavi_(footballer,_born_1980)",
       "position": "midfielder",
@@ -94,7 +94,8 @@
           "context": "more than anyone else in Spain — and the best rated player in the whole of Europe"
         }
       },
-      "DISCREPANCY": "League assists disagree: the Wikipedia article says 20 and the provider returns 22. Both agree he led La Liga. So no league assist figure goes on screen for 2009 - the line uses the 28 overall (single-sourced) and the rank without a number."
+      "DISCREPANCY": "League assists disagree: the Wikipedia article says 20 and the provider returns 22. Both agree he led La Liga. So no league assist figure goes on screen for 2009 - the line uses the 28 overall (single-sourced) and the rank without a number.",
+      "_beat_removed": "The old caption read \"the only entry in the episode with a sourced assists figure\" - production shorthand that reached the screen. The card already carries the metric, the goals, the assists and the trophies, so it needs no caption at all."
     },
     "2010": {
       "pick": "Andres Iniesta",
@@ -108,7 +109,7 @@
         "La Liga",
         "FIFA World Cup 2010 with Spain"
       ],
-      "beat": "One goal in forty-two games all season - and the one that won the World Cup final.",
+      "beat": "The only goal of the World Cup final, in the 116th minute.",
       "verbatim": "he scored the winning goal in the final against the Netherlands, for which he was named the Man of the Match",
       "source": "https://en.wikipedia.org/wiki/Andr%C3%A9s_Iniesta",
       "position": "midfielder",
@@ -334,7 +335,7 @@
         "Copa del Rey",
         "UEFA Champions League"
       ],
-      "beat": "A treble, 39 goals, and joint top scorer in the Champions League - level with Messi and Ronaldo.",
+      "beat": "A treble, and joint top scorer in the Champions League - level with Messi and Ronaldo.",
       "verbatim": "UEFA Champions League top scorer: 2014-15 (tied with Cristiano Ronaldo and Lionel Messi)",
       "source": "https://en.wikipedia.org/wiki/Neymar",
       "position": "forward",
@@ -445,7 +446,7 @@
         "FIFA Club World Cup",
         "World Cup runner-up with Croatia"
       ],
-      "beat": "Two goals all season. A third straight European Cup, a World Cup final, and the Golden Ball as its best player.",
+      "beat": "A third straight European Cup, a World Cup final, and the Golden Ball as its best player.",
       "verbatim": "He individually won the Golden Ball as the tournament's best player in 2018 | starting in the final victory against Liverpool which saw Madrid win their third consecutive title",
       "the_two": {
         "Cristiano Ronaldo": "2nd, 476 pts",
@@ -532,7 +533,7 @@
         "DFB-Pokal",
         "UEFA Champions League"
       ],
-      "beat": "Fifty-five goals and a treble, in the one year the award was never given.",
+      "beat": "The one year the award was never given.",
       "verbatim": "The Best FIFA Men's Player: 2020, 2021 | UEFA Men's Player of the Year: 2019-20",
       "MUST_BE_LABELLED": "There was no 2020 vote, so this line must carry NO voting figure of any kind. It no longer needs an opinion label, because the pick now rests on a documented award rather than on taste: Lewandowski won FIFA's The Best for 2020. The 55 goals and the treble are Tier 2 and may be shown.",
       "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
@@ -570,7 +571,7 @@
       "won": [
         "Bundesliga"
       ],
-      "beat": "Forty-one goals in twenty-nine Bundesliga games, breaking a record of Gerd Muller's that had stood forty-nine years.",
+      "beat": "Breaking a record of Gerd Muller’s that had stood forty-nine years.",
       "verbatim": "he scored 41 goals in 29 Bundesliga appearances | surpassing Gerd Muller's single-season record of 40 goals, which had stood for 49 years",
       "source": "https://en.wikipedia.org/wiki/Robert_Lewandowski",
       "position": "striker",
@@ -602,7 +603,7 @@
         "La Liga",
         "UEFA Champions League"
       ],
-      "beat": "Forty-four goals, the league and the European Cup, and the Champions League's top scorer.",
+      "beat": "The league, the European Cup, and the Champions League’s top scorer.",
       "verbatim": "Benzema finished as Champions League top scorer as he won his fifth title in 2022 | Pichichi Trophy: 2021-22",
       "the_two": {
         "Lionel Messi": "NOT NOMINATED",
@@ -649,7 +650,7 @@
         "FA Cup",
         "UEFA Champions League"
       ],
-      "beat": "Thirty-six goals - the most anyone has scored in a Premier League season - a treble, in his first year in England.",
+      "beat": "The most goals anyone has scored in a Premier League season - and a treble, in his first year in England.",
       "verbatim": "setting records for the most goals in a Premier League season (36) | the most goals by a Premier League player in all competitions in a single season (52) | treble-winning debut season",
       "source": "https://en.wikipedia.org/wiki/Erling_Haaland",
       "position": "striker",
@@ -785,7 +786,7 @@
         "Bundesliga",
         "DFB-Pokal"
       ],
-      "beat": "Sixty-one goals in fifty-one games, a domestic double, and a first Ballon d'Or at thirty-two.",
+      "beat": "A domestic double, and a first Ballon d’Or.",
       "verbatim": "totalling 61 goals across the 2025-26 season | European Golden Shoe: 2023-24, 2025-26",
       "CORRECTION": "An earlier figure of '73 goals for club and country' came from the 2026 Ballon d'Or page. Kane's own article does not state 73 anywhere. It gives 61 for the club season; England's calendar-year rows are 9 for 2025 and 15 for 2026, which cannot be combined into a season total without doing arithmetic no page does. The script uses 61 and calls it his Bayern season.",
       "the_two": {
@@ -816,7 +817,8 @@
           "stat": "36 league goals",
           "context": "a goal every 66 minutes"
         }
-      }
+      },
+      "_beat_removed": "The old caption ended \"at thirty-two\", an age computed from a birth date rather than read anywhere. The same figure was taken out of the narration earlier and survived here."
     }
   },
   "_position_note": "position is the player's listed role, used by video/claims-ep3.mjs to verify the 'eight of nineteen are not forwards' line. Modric originally had no position field and the claims check failed on him, which is the check working as intended.",

@@ -307,6 +307,33 @@ for (const [year, pairs] of Object.entries(PROVIDER_FIGURES)) {
   };
 }
 
+// ---- on-screen captions ------------------------------------------------
+// The `beat` on each year card is burned into the frame but was never checked,
+// because it lives in the data file rather than the narration. One of them
+// reached a finished render reading "the only entry in the episode with a
+// sourced assists figure" - notes to ourselves, shown to the viewer. Another
+// still carried an age that had already been pulled from the script for being
+// computed rather than read. Both are the same failure: the captions were
+// edited as data and reviewed as data, and nobody read them as copy.
+// "the provider" is shoptalk; "top assist provider" is ordinary football
+// copy, so the word alone cannot be the trigger.
+const SHOPTALK = /\bthe provider\b|\b(entry|entries|episode|sourced|unsourced|Tier \d|data ?set|the table|on screen|claims?-? ?check|verbatim|TODO|placeholder)\b/i;
+{
+  const prev = CLAIMS["s30-count"];
+  CLAIMS["s30-count"] = () => {
+    const r = prev(); if (r !== true) return r;
+    for (const [year, rec] of Object.entries(S)) {
+      if (!rec.beat) continue;
+      const m = rec.beat.match(SHOPTALK);
+      if (m) return `${year} caption reads like a production note ("${m[0]}"): ${rec.beat}`;
+      // an age on screen has to come from somewhere; none of these do
+      if (/\bat (thirty|forty|twenty)[- ]?\w*\b/i.test(rec.beat))
+        return `${year} caption states an age, which is computed and not read from a source`;
+    }
+    return true;
+  };
+}
+
 // Lines that assert nothing checkable. Named, so a new line cannot slip through
 // unlisted and unchecked.
 // s34-next is the call to action; the end card that follows it is silent.
