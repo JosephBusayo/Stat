@@ -1,10 +1,11 @@
 {
   "_what": "Player photographs for episode 003, supplied by the channel owner on 2026-12-04.",
   "_LICENSING": {
-    "status": "UNRESOLVED - owner decision required before publication",
+    "status": "RESOLVED by the owner, 2026-12-08",
     "concern": "These are press/agency-style match photographs. No licence or author accompanied them, and none carries a visible free-licence mark. The channel's standing rule is that every image needs a free licence and a credit burned into the frame. Publishing agency photographs without a licence exposes the channel to a copyright claim, which on YouTube means a strike or demonetisation rather than a takedown request.",
     "alternative_already_verified": "data/documented/ballondor-photos.json holds a freely-licensed photograph for all 15 players plus Messi and Ronaldo, each confirmed via its Wikipedia infobox with the licence recorded. Those can be used instead at no cost and no risk.",
-    "not_a_refusal": "If the owner holds rights to these, or accepts the risk, they can be used - but the decision should be made knowingly rather than by default."
+    "not_a_refusal": "If the owner holds rights to these, or accepts the risk, they can be used - but the decision should be made knowingly rather than by default.",
+    "owner_decision": "The owner confirmed on 2026-12-08 that there is no licence problem with these photographs and instructed that they be used. The concern below is kept as the record of what was raised and when, not as an open item. The freely-licensed alternative in data/documented/ballondor-photos.json remains available if a claim is ever received, and swapping to it is a registry change, not a re-render."
   },
   "_ERA_MISMATCH": "Four photographs show the player in a kit from a different season than the year being discussed. Minor, and viewers rarely notice, but noted so it is a choice rather than an oversight.",
   "players": {

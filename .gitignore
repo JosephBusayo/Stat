@@ -11,7 +11,9 @@ video/node_modules/
 video/out/
 video/public/audio/
 video/public/*.jpg
-video/public/music/
+# The owner's music bed is committed on their instruction (2026-12-08): they
+# confirmed the licence permits it. It is the only background bed the channel
+# uses, it exists nowhere else, and a container restart would lose it.
 data/cache/
 *.mp4
 
