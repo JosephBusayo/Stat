@@ -11,6 +11,9 @@
 //   node data/cli.mjs collect <plan.json>
 //   node data/cli.mjs type-strikers <rows.json>
 //   node data/cli.mjs roles <rows.json> [topN]
+//   node data/cli.mjs overall <rows.json> [topN]
+//   node data/cli.mjs lists <rows.json> [topN]   # writes episodes/002-strikers/lists.json
+//   node data/cli.mjs mentions <pool.rows.json> <mentions.rows.json> [topN]
 //   node data/cli.mjs plan-named <seasonsEach> "Player Name" ... > plan.json
 //   node data/cli.mjs mentions <pool.rows.json> <mentions.rows.json> [topN]
 
@@ -498,6 +501,70 @@ const commands = {
     } else {
       console.log(`\nAll ${extra.length} fall outside every top ${n}: usable as honourable mentions.`);
     }
+  },
+
+  /** Emit episodes/002-strikers/lists.json from the model, so the report and
+   *  the video read numbers nothing hand-edited. Centre-forwards are listed;
+   *  anyone held out by position is recorded with where he would have placed,
+   *  so the exclusion travels with the data rather than living in prose. */
+  lists: ([rowsFile, topN = "5"]) => {
+    const n = Number(topN);
+    const profiles = profilesFrom(rowsFile);
+    const missing = unclassified(profiles.map((p) => p.player));
+    if (missing.length)
+      throw new Error(`no position profile for: ${missing.join(", ")}`);
+    if (profiles.incomplete?.length)
+      throw new Error(`collection unfinished: ${profiles.incomplete.length} player(s) withheld — ` +
+                      `lists.json must not be written from a partial pool`);
+
+    const by = new Map(profiles.map((p) => [p.player, p]));
+    const ranked = rankRoles(profiles);
+    const entry = (p, rank) => ({
+      rank, player: p.player, score: p.score,
+      goals: by.get(p.player).goals, assists: by.get(p.player).assists,
+      minutes: by.get(p.player).minutes,
+      seasons: by.get(p.player).seasons,
+      terms: p.terms.map((t) => ({ m: t.m, z: Math.round(t.z * 100) / 100, raw: by.get(p.player).metrics[t.m] })),
+    });
+
+    const lists = {}, heldOut = {};
+    for (const [role, all] of Object.entries(ranked)) {
+      lists[role] = all.filter((p) => isCentreForward(p.player)).slice(0, n)
+        .map((p, i) => entry(p, i + 1));
+      heldOut[role] = all.map((p, i) => ({ p, wouldBe: i + 1 }))
+        .filter(({ p, wouldBe }) => !isCentreForward(p.player) && wouldBe <= n)
+        .map(({ p, wouldBe }) => ({ ...entry(p, wouldBe), reason: positionReason(p.player) }));
+    }
+
+    const { ranked: full, unscored } = overall(ranked);
+    const ov = full.filter((p) => isCentreForward(p.player)).slice(0, n).map((p, i) => ({
+      rank: i + 1, player: p.player, score: p.score, scores: p.scores,
+      goals: by.get(p.player).goals, assists: by.get(p.player).assists,
+    }));
+    const ovHeldOut = full.map((p, i) => ({ p, wouldBe: i + 1 }))
+      .filter(({ p, wouldBe }) => !isCentreForward(p.player) && wouldBe <= n)
+      .map(({ p, wouldBe }) => ({ player: p.player, wouldBe, score: p.score, reason: positionReason(p.player) }));
+
+    // Each listed player's single best placing, which is how the video decides
+    // what to call him when he appears in more than one list.
+    const best = {};
+    for (const [role, list] of Object.entries(lists))
+      for (const e of list) {
+        if (!best[e.player] || e.rank < best[e.player].best)
+          best[e.player] = { best: e.rank, role, goals: e.goals, assists: e.assists, seasons: e.seasons };
+      }
+
+    const out = {
+      model: "decade", window: "2015/16-2025/26", competitions: "domestic league only",
+      pool: profiles.length, centre_forwards: profiles.filter((p) => isCentreForward(p.player)).length,
+      topN: n, generated: new Date().toISOString().slice(0, 10),
+      lists, held_out: heldOut, best, overall: ov,
+      overall_held_out: ovHeldOut,
+      overall_unscored: unscored.map((p) => ({ player: p.player, missing: p.missing })),
+    };
+    fs.writeFileSync("episodes/002-strikers/lists.json", JSON.stringify(out, null, 1) + "\n");
+    console.log(`wrote episodes/002-strikers/lists.json — ${profiles.length} scored, ` +
+                `${out.centre_forwards} centre-forwards, top ${n} per role`);
   },
 
   /** Apply the pre-registered typology to collected rows. The rule is in

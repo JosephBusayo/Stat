@@ -1,17 +1,25 @@
 # Episode 002 — every list, every metric
 
 Generated from `episodes/002-strikers/lists.json` by `data/report.mjs`.
+Do not hand-edit either file; rerun `node data/cli.mjs lists` instead.
 
-All figures pool **league + Champions League** across each player's **three best
-seasons** (chosen by pooled goals), 2015/16 onward. Rates are per 90 minutes,
-averaged across those three seasons.
+Model: **the decade**, 2015/16-2025/26, **domestic league only**. A player's profile is
+his whole record across that window pooled into one aggregate — counting stats
+summed, ratios recomputed from those totals, each rate divided by the minutes its
+own field was observed over. Not an average of per-season rates, which would
+weight a 300-minute injury season as heavily as a 3,000-minute one.
 
-**`z`** is how far the player sits from this group of fifteen, in standard
+Pool: **30 forwards scored**, of whom **26 are listed** —
+a player is listed only if `positionsDetailed` contains `ST` or `CF`. Everyone in
+the pool is still scored, and anyone held out who would have placed is named
+under his list with the position he is listed as.
+
+**`z`** is how far the player sits from this pool of 30, in standard
 deviations, *already signed for the role* — so `+` always means "more like this
 role", even where the metric is one you want less of (a poacher's touches).
 
 **Score** is the weighted mean of those z-scores, weights 5/4/3/2/1 by metric
-rank. **0 = the average of these fifteen**, not zero ability.
+rank. **0 = the average of these 30**, not zero ability.
 
 
 ## TARGET MAN — Receives long, holds it up, wins it in the air
@@ -26,14 +34,13 @@ rank. **0 = the average of these fifteen**, not zero ability.
 
 | # | player | score | goals | assists | Aerial duels contested | Goals headed | Aerial duels won | Fouls won | Non-penalty goals |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | **Romelu Lukaku** | 0.997 | 76 | 19 | 5.77/90<br><sub>z +2.50</sub> | 15.0%<br><sub>z +0.61</sub> | 46.7%<br><sub>z +0.72</sub> | 0.97/90<br><sub>z −0.50</sub> | 0.589/90<br><sub>z −1.12</sub> |
-| 2 | **Robert Lewandowski** | 0.876 | 143 | 22 | 3.76/90<br><sub>z +1.00</sub> | 17.4%<br><sub>z +1.00</sub> | 47.0%<br><sub>z +0.76</sub> | 1.24/90<br><sub>z +0.13</sub> | 1.022/90<br><sub>z +1.60</sub> |
-| 3 | **Harry Kane** | 0.751 | 131 | 23 | 3.10/90<br><sub>z +0.50</sub> | 16.5%<br><sub>z +0.87</sub> | 50.9%<br><sub>z +1.23</sub> | 1.38/90<br><sub>z +0.46</sub> | 0.877/90<br><sub>z +0.69</sub> |
-| 4 | **Cristiano Ronaldo** | 0.722 | 129 | 34 | 2.71/90<br><sub>z +0.21</sub> | 18.8%<br><sub>z +1.24</sub> | 52.2%<br><sub>z +1.40</sub> | 1.22/90<br><sub>z +0.08</sub> | 0.844/90<br><sub>z +0.48</sub> |
-| 5 | **Erling Haaland** | 0.413 | 120 | 25 | 2.98/90<br><sub>z +0.41</sub> | 11.2%<br><sub>z −0.02</sub> | 55.0%<br><sub>z +1.74</sub> | 0.78/90<br><sub>z −0.96</sub> | 0.909/90<br><sub>z +0.89</sub> |
-| 6 | **Pierre-Emerick Aubameyang** | 0.000 | 90 | 15 | 3.15/90<br><sub>z +0.54</sub> | 12.7%<br><sub>z +0.23</sub> | 37.8%<br><sub>z −0.38</sub> | 0.62/90<br><sub>z −1.33</sub> | 0.806/90<br><sub>z +0.24</sub> |
+| 1 | **Serhou Guirassy** | 1.578 | 105 | 7 | 6.57/90<br><sub>z +2.19</sub> | 21.9%<br><sub>z +1.49</sub> | 52.7%<br><sub>z +1.44</sub> | 2.26/90<br><sub>z +1.09</sub> | 0.606/90<br><sub>z +0.27</sub> |
+| 2 | **Álvaro Morata** | 1.457 | 99 | 42 | 4.69/90<br><sub>z +1.12</sub> | 28.3%<br><sub>z +2.44</sub> | 53.5%<br><sub>z +1.52</sub> | 2.39/90<br><sub>z +1.26</sub> | 0.493/90<br><sub>z −0.57</sub> |
+| 3 | **Edin Džeko** | 1.424 | 107 | 43 | 6.58/90<br><sub>z +2.20</sub> | 20.6%<br><sub>z +1.30</sub> | 57.7%<br><sub>z +1.99</sub> | 1.43/90<br><sub>z −0.06</sub> | 0.480/90<br><sub>z −0.67</sub> |
+| 4 | **Romelu Lukaku** | 0.710 | 163 | 51 | 5.50/90<br><sub>z +1.58</sub> | 16.6%<br><sub>z +0.71</sub> | 47.2%<br><sub>z +0.82</sub> | 0.75/90<br><sub>z −1.00</sub> | 0.493/90<br><sub>z −0.57</sub> |
+| 5 | **Robert Lewandowski** | 0.627 | 304 | 49 | 3.69/90<br><sub>z +0.55</sub> | 15.8%<br><sub>z +0.59</sub> | 47.4%<br><sub>z +0.85</sub> | 1.44/90<br><sub>z −0.05</sub> | 0.822/90<br><sub>z +1.87</sub> |
 
-Seasons used: Lukaku (20/21, 16/17, 19/20) · Lewandowski (19/20, 21/22, 20/21) · Kane (25/26, 23/24, 17/18) · Ronaldo (15/16, 17/18, 16/17) · Haaland (22/23, 20/21, 25/26) · Aubameyang (16/17, 17/18, 15/16)
+Coverage: Guirassy (7 seasons, 13,524 min) · Morata (10 seasons, 17,148 min) · Džeko (8 seasons, 19,500 min) · Lukaku (10 seasons, 26,085 min) · Lewandowski (11 seasons, 28,679 min)
 
 
 ## POACHER — Lives in the box and scores; does little else
@@ -48,14 +55,13 @@ Seasons used: Lukaku (20/21, 16/17, 19/20) · Lewandowski (19/20, 21/22, 20/21) 
 
 | # | player | score | goals | assists | Non-penalty goals | Shot conversion | Touches | Offsides | Passes |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | **Robert Lewandowski** | 0.869 | 143 | 22 | 1.022/90<br><sub>z +1.60</sub> | 26.5%<br><sub>z +1.01</sub> | 40.4/90<br><sub>z +0.43</sub> | 0.64/90<br><sub>z −0.46</sub> | 23.6/90<br><sub>z +0.61</sub> |
-| 2 | **Erling Haaland** | 0.865 | 120 | 25 | 0.909/90<br><sub>z +0.89</sub> | 27.4%<br><sub>z +1.26</sub> | 26.4/90<br><sub>z +1.56</sub> | 0.33/90<br><sub>z −1.36</sub> | 14.7/90<br><sub>z +1.52</sub> |
-| 3 | **Luis Suárez** | 0.587 | 105 | 46 | 0.851/90<br><sub>z +0.52</sub> | 24.0%<br><sub>z +0.25</sub> | 44.9/90<br><sub>z +0.07</sub> | 1.65/90<br><sub>z +2.44</sub> | 28.6/90<br><sub>z +0.09</sub> |
-| 4 | **Pierre-Emerick Aubameyang** | 0.504 | 90 | 15 | 0.806/90<br><sub>z +0.24</sub> | 23.8%<br><sub>z +0.17</sub> | 31.6/90<br><sub>z +1.14</sub> | 1.01/90<br><sub>z +0.59</sub> | 19.1/90<br><sub>z +1.07</sub> |
-| 5 | **Harry Kane** | 0.415 | 131 | 23 | 0.877/90<br><sub>z +0.69</sub> | 23.9%<br><sub>z +0.20</sub> | 38.2/90<br><sub>z +0.61</sub> | 0.69/90<br><sub>z −0.32</sub> | 21.9/90<br><sub>z +0.77</sub> |
-| 6 | **Ciro Immobile** | 0.047 | 92 | 20 | 0.674/90<br><sub>z −0.59</sub> | 24.9%<br><sub>z +0.51</sub> | 40.8/90<br><sub>z +0.40</sub> | 0.82/90<br><sub>z +0.05</sub> | 26.4/90<br><sub>z +0.31</sub> |
+| 1 | **Edinson Cavani** | 1.332 | 115 | 25 | 0.720/90<br><sub>z +1.11</sub> | 25.3%<br><sub>z +1.79</sub> | 31.4/90<br><sub>z +1.14</sub> | 1.13/90<br><sub>z +1.46</sub> | 20.8/90<br><sub>z +0.92</sub> |
+| 2 | **Erling Haaland** | 1.245 | 174 | 39 | 0.800/90<br><sub>z +1.71</sub> | 25.4%<br><sub>z +1.82</sub> | 26.9/90<br><sub>z +1.45</sub> | 0.31/90<br><sub>z −1.47</sub> | 15.2/90<br><sub>z +1.45</sub> |
+| 3 | **Luis Suárez** | 1.024 | 163 | 60 | 0.741/90<br><sub>z +1.27</sub> | 22.4%<br><sub>z +0.89</sub> | 42.8/90<br><sub>z +0.35</sub> | 1.29/90<br><sub>z +2.05</sub> | 27.5/90<br><sub>z +0.29</sub> |
+| 4 | **Robert Lewandowski** | 1.019 | 304 | 49 | 0.822/90<br><sub>z +1.87</sub> | 21.6%<br><sub>z +0.65</sub> | 38.5/90<br><sub>z +0.65</sub> | 0.81/90<br><sub>z +0.31</sub> | 22.4/90<br><sub>z +0.77</sub> |
+| 5 | **Kylian Mbappé** | 0.775 | 246 | 72 | 0.810/90<br><sub>z +1.78</sub> | 21.0%<br><sub>z +0.46</sub> | 55.3/90<br><sub>z −0.51</sub> | 1.11/90<br><sub>z +1.39</sub> | 34.6/90<br><sub>z −0.38</sub> |
 
-Seasons used: Lewandowski (19/20, 21/22, 20/21) · Haaland (22/23, 20/21, 25/26) · Suárez (15/16, 16/17, 17/18) · Aubameyang (16/17, 17/18, 15/16) · Kane (25/26, 23/24, 17/18) · Immobile (19/20, 17/18, 21/22)
+Coverage: Cavani (6 seasons, 12,378 min) · Haaland (7 seasons, 16,417 min) · Suárez (7 seasons, 18,101 min) · Lewandowski (11 seasons, 28,679 min) · Mbappé (10 seasons, 23,452 min)
 
 
 ## FALSE NINE — Drops into midfield; creates more than he finishes
@@ -70,14 +76,13 @@ Seasons used: Lewandowski (19/20, 21/22, 20/21) · Haaland (22/23, 20/21, 25/26)
 
 | # | player | score | goals | assists | Key passes | Big chances created | Passes in own half | Passes | Non-penalty goals |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | **Lionel Messi** | 2.373 | 136 | 41 | 2.71/90<br><sub>z +2.54</sub> | 0.89/90<br><sub>z +3.03</sub> | 7.41/90<br><sub>z +1.23</sub> | 56.9/90<br><sub>z +2.82</sub> | 0.995/90<br><sub>z +1.43</sub> |
-| 2 | **Antoine Griezmann** | 0.696 | 73 | 23 | 1.76/90<br><sub>z +0.44</sub> | 0.32/90<br><sub>z −0.31</sub> | 10.18/90<br><sub>z +2.96</sub> | 41.0/90<br><sub>z +1.18</sub> | 0.494/90<br><sub>z −1.73</sub> |
-| 3 | **Mohamed Salah** | 0.678 | 105 | 51 | 2.19/90<br><sub>z +1.38</sub> | 0.56/90<br><sub>z +1.08</sub> | 4.92/90<br><sub>z −0.32</sub> | 31.8/90<br><sub>z +0.24</sub> | 0.676/90<br><sub>z −0.58</sub> |
-| 4 | **Karim Benzema** | 0.360 | 99 | 30 | 1.69/90<br><sub>z +0.28</sub> | 0.35/90<br><sub>z −0.13</sub> | 6.89/90<br><sub>z +0.91</sub> | 37.0/90<br><sub>z +0.77</sub> | 0.807/90<br><sub>z +0.25</sub> |
-| 5 | **Luis Suárez** | 0.244 | 105 | 46 | 1.70/90<br><sub>z +0.31</sub> | 0.54/90<br><sub>z +0.97</sub> | 4.29/90<br><sub>z −0.71</sub> | 28.6/90<br><sub>z −0.09</sub> | 0.851/90<br><sub>z +0.52</sub> |
-| 6 | **Kylian Mbappé** | 0.239 | 115 | 22 | 1.96/90<br><sub>z +0.87</sub> | 0.38/90<br><sub>z +0.00</sub> | 4.52/90<br><sub>z −0.57</sub> | 31.8/90<br><sub>z +0.24</sub> | 0.832/90<br><sub>z +0.41</sub> |
+| 1 | **Lionel Messi** | 2.482 | 210 | 110 | 2.75/90<br><sub>z +2.26</sub> | 0.93/90<br><sub>z +3.77</sub> | 8.91/90<br><sub>z +1.25</sub> | 60.7/90<br><sub>z +2.84</sub> | 0.759/90<br><sub>z +1.40</sub> |
+| 2 | **Neymar** | 2.347 | 119 | 71 | 3.15/90<br><sub>z +3.02</sub> | 0.75/90<br><sub>z +2.61</sub> | 9.52/90<br><sub>z +1.53</sub> | 58.8/90<br><sub>z +2.66</sub> | 0.537/90<br><sub>z −0.24</sub> |
+| 3 | **Paulo Dybala** | 1.347 | 104 | 50 | 2.43/90<br><sub>z +1.66</sub> | 0.45/90<br><sub>z +0.66</sub> | 11.78/90<br><sub>z +2.59</sub> | 44.7/90<br><sub>z +1.33</sub> | 0.413/90<br><sub>z −1.16</sub> |
+| 4 | **Antoine Griezmann** | 0.664 | 140 | 75 | 1.76/90<br><sub>z +0.37</sub> | 0.41/90<br><sub>z +0.44</sub> | 10.02/90<br><sub>z +1.77</sub> | 41.5/90<br><sub>z +1.03</sub> | 0.435/90<br><sub>z −1.00</sub> |
+| 5 | **Iago Aspas** | 0.535 | 152 | 58 | 2.07/90<br><sub>z +0.97</sub> | 0.37/90<br><sub>z +0.16</sub> | 8.20/90<br><sub>z +0.91</sub> | 36.6/90<br><sub>z +0.57</sub> | 0.387/90<br><sub>z −1.36</sub> |
 
-Seasons used: Messi (18/19, 16/17, 17/18) · Griezmann (15/16, 23/24, 16/17) · Salah (17/18, 24/25, 21/22) · Benzema (21/22, 20/21, 15/16) · Suárez (15/16, 16/17, 17/18) · Mbappé (25/26, 24/25, 18/19)
+Coverage: Messi (8 seasons, 22,163 min) · Neymar (8 seasons, 15,094 min) · Dybala (8 seasons, 16,358 min) · Griezmann (10 seasons, 26,504 min) · Aspas (10 seasons, 26,737 min)
 
 
 ## PRESSING FORWARD — Leads the press and wins the ball high
@@ -91,14 +96,17 @@ Seasons used: Messi (18/19, 16/17, 17/18) · Griezmann (15/16, 23/24, 16/17) · 
 
 | # | player | score | goals | assists | Possession won in final third | Tackles + interceptions | Fouls committed | Non-penalty goals |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **Robert Lewandowski** | 0.997 | 143 | 22 | 1.02/90<br><sub>z +1.94</sub> | 0.69/90<br><sub>z −0.18</sub> | 1.08/90<br><sub>z +0.59</sub> | 1.022/90<br><sub>z +1.60</sub> |
-| 2 | **Alexandre Lacazette** | 0.711 | 76 | 11 | 0.30/90<br><sub>z −0.61</sub> | 1.50/90<br><sub>z +1.52</sub> | 1.89/90<br><sub>z +2.90</sub> | 0.627/90<br><sub>z −0.88</sub> |
-| 3 | **Wissam Ben Yedder** | 0.321 | 64 | 18 | 0.99/90<br><sub>z +1.85</sub> | 0.85/90<br><sub>z +0.15</sub> | 0.61/90<br><sub>z −0.71</sub> | 0.512/90<br><sub>z −1.61</sub> |
-| 4 | **Harry Kane** | 0.210 | 131 | 23 | 0.59/90<br><sub>z +0.44</sub> | 0.75/90<br><sub>z −0.05</sub> | 0.82/90<br><sub>z −0.14</sub> | 0.877/90<br><sub>z +0.69</sub> |
-| 5 | **Antoine Griezmann** | 0.186 | 73 | 23 | 0.21/90<br><sub>z −0.93</sub> | 2.22/90<br><sub>z +3.00</sub> | 0.71/90<br><sub>z −0.44</sub> | 0.494/90<br><sub>z −1.73</sub> |
-| 6 | **Erling Haaland** | 0.055 | 120 | 25 | 0.62/90<br><sub>z +0.53</sub> | 0.39/90<br><sub>z −0.80</sub> | 0.81/90<br><sub>z −0.15</sub> | 0.909/90<br><sub>z +0.89</sub> |
+| 1 | **Lautaro Martínez** | 2.024 | 132 | 32 | 1.01/90<br><sub>z +3.51</sub> | 1.38/90<br><sub>z +1.17</sub> | 1.76/90<br><sub>z +1.98</sub> | 0.583/90<br><sub>z +0.10</sub> |
+| 2 | **Neymar** | 0.730 | 119 | 71 | 0.60/90<br><sub>z +0.66</sub> | 1.38/90<br><sub>z +1.17</sub> | 1.32/90<br><sub>z +0.92</sub> | 0.537/90<br><sub>z −0.24</sub> |
+| 3 | **Álvaro Morata** | 0.649 | 99 | 42 | 0.55/90<br><sub>z +0.27</sub> | 1.06/90<br><sub>z +0.40</sub> | 1.94/90<br><sub>z +2.43</sub> | 0.493/90<br><sub>z −0.57</sub> |
+| 4 | **Alexandre Lacazette** | 0.618 | 160 | 33 | 0.43/90<br><sub>z −0.55</sub> | 1.43/90<br><sub>z +1.30</sub> | 1.83/90<br><sub>z +2.17</sub> | 0.551/90<br><sub>z −0.14</sub> |
+| 5 | **Gerard Moreno** | 0.325 | 121 | 33 | 0.47/90<br><sub>z −0.25</sub> | 1.47/90<br><sub>z +1.39</sub> | 1.31/90<br><sub>z +0.89</sub> | 0.406/90<br><sub>z −1.22</sub> |
 
-Seasons used: Lewandowski (19/20, 21/22, 20/21) · Lacazette (16/17, 22/23, 15/16) · Yedder (21/22, 20/21, 22/23) · Kane (25/26, 23/24, 17/18) · Griezmann (15/16, 23/24, 16/17) · Haaland (22/23, 20/21, 25/26)
+Coverage: Martínez (8 seasons, 18,687 min) · Neymar (8 seasons, 15,094 min) · Morata (10 seasons, 17,148 min) · Lacazette (9 seasons, 21,249 min) · Moreno (10 seasons, 22,375 min)
+
+Held out by position, with where each would have placed:
+
+- **Sadio Mané** would have been **#2** (0.732) — Listed as left midfielder and left winger — not a striker.
 
 
 ## OVERALL — closest to doing all four jobs
@@ -109,40 +117,33 @@ and the roles pull against each other, so the mean is structurally capped.
 
 | # | player | overall | target man | poacher | false nine | pressing | goals | assists |
 |---|---|---|---|---|---|---|---|---|
-| 1 | **Robert Lewandowski** | 0.580 | +0.876 | +0.869 | −0.423 | +0.997 | 143 | 22 |
-| 2 | **Lionel Messi** | 0.263 | −0.617 | −0.734 | +2.373 | +0.031 | 136 | 41 |
-| 3 | **Harry Kane** | 0.248 | +0.751 | +0.415 | −0.382 | +0.210 | 131 | 23 |
-| 4 | **Luis Suárez** | 0.163 | −0.157 | +0.587 | +0.244 | −0.021 | 105 | 46 |
-| 5 | **Erling Haaland** | 0.086 | +0.413 | +0.865 | −0.989 | +0.055 | 120 | 25 |
-| 6 | **Alexandre Lacazette** | 0.072 | −0.088 | −0.072 | −0.265 | +0.711 | 76 | 11 |
-| 7 | **Romelu Lukaku** | -0.054 | +0.997 | −0.207 | −0.561 | −0.445 | 76 | 19 |
-| 8 | **Karim Benzema** | -0.056 | −0.065 | −0.153 | +0.360 | −0.366 | 99 | 30 |
-| 9 | **Cristiano Ronaldo** | -0.061 | +0.722 | −0.264 | −0.096 | −0.608 | 129 | 34 |
-| 10 | **Antoine Griezmann** | -0.076 | −0.052 | −1.133 | +0.696 | +0.186 | 73 | 23 |
-| 11 | **Wissam Ben Yedder** | -0.128 | −0.386 | +0.035 | −0.484 | +0.321 | 64 | 18 |
-| 12 | **Ciro Immobile** | -0.230 | −0.156 | +0.047 | −0.477 | −0.335 | 92 | 20 |
-| 13 | **Pierre-Emerick Aubameyang** | -0.246 | +0.000 | +0.504 | −0.911 | −0.576 | 90 | 15 |
-| 14 | **Kylian Mbappé** | -0.249 | −0.978 | −0.053 | +0.239 | −0.204 | 115 | 22 |
-| 15 | **Mohamed Salah** | -0.311 | −1.260 | −0.706 | +0.678 | +0.044 | 105 | 51 |
+| 1 | **Neymar** | 0.480 | −0.196 | −0.962 | +2.347 | +0.730 | 119 | 71 |
+| 2 | **Lautaro Martínez** | 0.446 | +0.482 | −0.226 | −0.498 | +2.024 | 132 | 32 |
+| 3 | **Álvaro Morata** | 0.389 | +1.457 | +0.026 | −0.577 | +0.649 | 99 | 42 |
+| 4 | **Robert Lewandowski** | 0.341 | +0.627 | +1.019 | −0.606 | +0.323 | 304 | 49 |
+| 5 | **Serhou Guirassy** | 0.291 | +1.578 | +0.383 | −0.595 | −0.202 | 105 | 7 |
 
-## Where every player placed
+## Where every listed player placed
 
 | player | target man | poacher | false nine | pressing | lists reached |
 |---|---|---|---|---|---|
-| Robert Lewandowski | #2 | #1 | — | #1 | 3 |
+| Álvaro Morata | #2 | — | — | #3 | 2 |
+| Neymar | — | — | #2 | #2 | 2 |
+| Robert Lewandowski | #5 | #4 | — | — | 2 |
+| Serhou Guirassy | #1 | — | — | — | 1 |
+| Edinson Cavani | — | #1 | — | — | 1 |
 | Lionel Messi | — | — | #1 | — | 1 |
-| Harry Kane | #3 | #5 | — | #4 | 3 |
-| Luis Suárez | — | #3 | #5 | — | 2 |
-| Erling Haaland | #5 | #2 | — | #6 | 3 |
-| Alexandre Lacazette | — | — | — | #2 | 1 |
-| Romelu Lukaku | #1 | — | — | — | 1 |
-| Karim Benzema | — | — | #4 | — | 1 |
-| Cristiano Ronaldo | #4 | — | — | — | 1 |
-| Antoine Griezmann | — | — | #2 | #5 | 2 |
-| Wissam Ben Yedder | — | — | — | #3 | 1 |
-| Ciro Immobile | — | #6 | — | — | 1 |
-| Pierre-Emerick Aubameyang | #6 | #4 | — | — | 2 |
-| Kylian Mbappé | — | — | #6 | — | 1 |
-| Mohamed Salah | — | — | #3 | — | 1 |
+| Lautaro Martínez | — | — | — | #1 | 1 |
+| Erling Haaland | — | #2 | — | — | 1 |
+| Edin Džeko | #3 | — | — | — | 1 |
+| Luis Suárez | — | #3 | — | — | 1 |
+| Paulo Dybala | — | — | #3 | — | 1 |
+| Romelu Lukaku | #4 | — | — | — | 1 |
+| Antoine Griezmann | — | — | #4 | — | 1 |
+| Alexandre Lacazette | — | — | — | #4 | 1 |
+| Kylian Mbappé | — | #5 | — | — | 1 |
+| Iago Aspas | — | — | #5 | — | 1 |
+| Gerard Moreno | — | — | — | #5 | 1 |
 
-Nobody reaches all four. Three players reach three.
+3 players reach two of the four lists: Álvaro Morata, Neymar, Robert Lewandowski.
+14 players reach one of the four lists: Serhou Guirassy, Edinson Cavani, Lionel Messi, Lautaro Martínez, Erling Haaland, Edin Džeko, Luis Suárez, Paulo Dybala, Romelu Lukaku, Antoine Griezmann, Alexandre Lacazette, Kylian Mbappé, Iago Aspas, Gerard Moreno.
