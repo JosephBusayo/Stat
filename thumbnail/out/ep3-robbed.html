@@ -1,0 +1,90 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Satoshi;src:url('file:///home/user/Stat/thumbnail/fonts/Satoshi-Bold.ttf');font-weight:700}
+@font-face{font-family:Satoshi;src:url('file:///home/user/Stat/thumbnail/fonts/Satoshi-Black.ttf');font-weight:900}
+@font-face{font-family:Archivo;src:url('file:///home/user/Stat/thumbnail/fonts/Archivo-800.ttf');font-weight:800}
+@font-face{font-family:Archivo;src:url('file:///home/user/Stat/thumbnail/fonts/Archivo-700.ttf');font-weight:700}
+:root{--chalk:#EDF1EC;--paper:#FAFBF9;--ink:#15201C;--muted:#6E7D75;
+      --a1:#2F6F5E;--a2:#C2673F;--gold:#D9A520}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden}
+body{font-family:Archivo,sans-serif;color:var(--chalk);position:relative;background:var(--ink)}
+.grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;z-index:30;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E")}
+.mark{position:absolute;right:26px;bottom:20px;display:flex;align-items:center;gap:8px;z-index:28;
+ opacity:.72}
+.mark i{width:4px;height:17px;background:var(--a1);border-radius:3px;display:block}
+.mark span{font-size:17px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+.box{background:var(--a2);padding:0 .14em;border-radius:6px;
+ box-shadow:0 6px 0 rgba(0,0,0,.28)}
+
+.wrap{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
+.side{position:relative;overflow:hidden}
+.side.left{background:#101916}
+.side.right{background:#0D1512}
+
+/* the two, in colour, filling their half */
+.two{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
+.two div{background-size:cover;filter:contrast(1.06) saturate(.95)}
+.two div.m{background-position:50% 24%;filter:contrast(1.02) brightness(1.38) saturate(.95)}
+.two div.r{background-position:50% 14%}
+
+/* the ten, grey, 5 x 2 */
+.ten{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);
+ grid-template-rows:1fr 1fr;gap:3px}
+.ten div{background-size:cover;background-position:50% 16%;
+ filter:grayscale(1) contrast(1.14) brightness(1.55)}
+
+.veil{position:absolute;inset:0;z-index:4}
+.left .veil{background:linear-gradient(180deg,rgba(16,25,22,.2) 42%,rgba(16,25,22,.93) 76%)}
+.right .veil{background:linear-gradient(180deg,rgba(13,21,18,.34) 42%,rgba(13,21,18,.94) 76%)}
+
+.fig{position:absolute;left:0;right:0;top:16px;z-index:6;text-align:center;
+ font-family:Satoshi;font-weight:900;line-height:.8;letter-spacing:-.06em}
+.left .fig{font-size:268px;color:var(--gold);
+ text-shadow:0 0 34px rgba(0,0,0,.95),0 0 14px rgba(0,0,0,.9),0 7px 0 rgba(0,0,0,.35)}
+.right .fig{font-size:268px;color:var(--chalk);
+ text-shadow:0 0 34px rgba(0,0,0,.95),0 0 14px rgba(0,0,0,.9),0 7px 0 rgba(0,0,0,.35)}
+.cap{position:absolute;left:0;right:0;top:252px;z-index:6;text-align:center;
+ font-size:29px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.left .cap{color:var(--gold);text-shadow:0 0 16px rgba(0,0,0,.95)}
+.right .cap{color:rgba(237,241,236,.88);text-shadow:0 0 16px rgba(0,0,0,.95)}
+
+/* the numbers have to survive whatever face happens to sit behind them, so
+   each half gets its own band rather than relying on the photograph being
+   dark in the right place */
+.band{position:absolute;left:0;right:0;top:0;height:300px;z-index:5;
+ background:linear-gradient(180deg,rgba(10,17,15,.66) 0,rgba(10,17,15,.6) 50%,transparent)}
+.rule{position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;z-index:8;
+ background:linear-gradient(180deg,transparent,rgba(237,241,236,.3) 22%,rgba(237,241,236,.3) 70%,transparent)}
+
+h1{position:absolute;left:40px;right:40px;bottom:94px;z-index:20;text-align:center;
+ font-family:Satoshi;font-weight:900;font-size:94px;line-height:.9;letter-spacing:-.04em;white-space:nowrap;
+ text-shadow:0 5px 0 rgba(0,0,0,.45)}
+.sub{position:absolute;left:0;right:0;bottom:36px;z-index:20;text-align:center;
+ font-size:28px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+ color:rgba(237,241,236,.62)}
+</style>
+<div class="wrap">
+  <div class="side left">
+    <div class="two">
+      <div class="m" style="background-image:url('file:///home/user/Stat/assets/players/ep003/messi.jpg')"></div>
+      <div class="r" style="background-image:url('file:///home/user/Stat/assets/players/ep003/ronaldo.jpg')"></div>
+    </div>
+    <div class="veil"></div>
+    <div class="band"></div>
+    <div class="fig">13</div>
+    <div class="cap">Ballon d'Ors</div>
+  </div>
+  <div class="side right">
+    <div class="ten"><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/torres.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/xavi.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/iniesta.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/ribery.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/neuer.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/neymar.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/griezmann.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/vandijk.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/lewandowski.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/haaland.jpg')"></div></div>
+    <div class="veil"></div>
+    <div class="band"></div>
+    <div class="fig">0</div>
+    <div class="cap">For these ten</div>
+  </div>
+</div>
+<div class="rule"></div>
+<h1>THEY <span class="box">ROBBED</span> THESE 10</h1>
+<div class="sub">2008&ndash;2017 &middot; 10 in a row</div>
+<div class="mark"><i></i><span>Stat for Stat</span></div>
+<div class="grain"></div>

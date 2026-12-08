@@ -72,3 +72,80 @@ it costs nothing:
 > records, read 4 December 2026. Photograph credits below.
 
 Then the per-photograph credits from `CREDITS.md`, which the licences require.
+
+---
+
+# Second pass — 2026-12-08
+
+The owner brought eight reference thumbnails from their own YouTube feed and
+named the pattern in them. Written down because it is the brief for every
+episode from here, not just this one:
+
+> **The thumbnail makes the accusation. The title supplies the evidence — and
+> quietly walks the accusation back to something true.**
+
+"YOU ACTED LIKE KIDS" → *Dirk Nowitzki Confronts LeBron James About Disrespecting
+Him During The 2011 NBA Finals.* "10,000 STEPS IS DEAD" → *It's Tough, But Burns
+Fat 4x Faster Than 10K Steps/Day.* The image is the slap; the title is the
+who, the when and the caveat.
+
+Four mechanics run through all eight references:
+
+1. **Three to five words on the image.** Every one of the eight.
+2. **One phrase in the highlight box — never the whole line.** Always the verb
+   or the stakes: LIKE KIDS, SPEAKS HEBREW, IS DEAD, STAY.
+3. **A number only where the number IS the shock** (64 → 417,000). Never
+   decoration.
+4. **The title carries the word the image withheld** — why, who, how.
+
+## The figures, counted not remembered
+
+`thumbnail/make-thumbs-ep3-v2.mjs` reads these out of
+`data/documented/ballondor-seasons.json` at build time. A thumbnail is screen,
+and the one rule does not get a holiday there.
+
+| | |
+|---|---|
+| Years covered | **19** (2008–2026) |
+| Ballon d'Ors taken by Messi or Ronaldo | **13** |
+| Longest unbroken run | **10**, 2008–2017 |
+| Different players denied one | **10** |
+
+The ten: Torres, Xavi, Iniesta, Ribéry, Neuer, Neymar, Griezmann, van Dijk,
+Lewandowski, Haaland.
+
+## Design 1 — `thumbnail/out/ep3-robbed.png`
+
+The before/after number device, which two of the eight references use. Messi and
+Ronaldo under a gold **13**; the ten under a chalk **0**. Caption **THEY ROBBED
+THESE 10**, four words, ROBBED in the terracotta box.
+
+> **Title:** 10 Players Who Would Have Won The Ballon d'Or If Messi And Ronaldo
+> Never Existed
+
+## Design 2 — `thumbnail/out/ep3-ruined.png`
+
+The owner's own line. The ten grey behind, the two in colour and large on the
+right, **THEY RUINED THESE CAREERS**, RUINED in the box.
+
+> **Title:** Players that would have won the Ballon d'Or if Messi and Ronaldo
+> never existed
+
+**The reservation, recorded rather than acted on:** their careers were not
+ruined — Xavi and Iniesta won everything there was to win. On a channel whose
+whole asset is that the numbers are exact, an overclaim on the thumbnail is the
+same risk as an unsourced figure in a different costume. "Robbed" survives the
+comments section; "ruined" is the stronger click. The owner has both and the
+choice is theirs.
+
+## What was learned from looking at the renders
+
+- A photograph that works full-screen can be useless at 320px. The ten faces
+  turn to a crowd at feed size in both designs — which is acceptable, because
+  the crowd *is* the point, but it means no face in a grid can ever carry
+  meaning on its own.
+- Big type must be inset from the frame, not centred against it: the first cut
+  of design 1 clipped the "10" off the right edge at 112px and had to come down
+  to 94px with a 40px gutter.
+- Overlaid numbers cannot rely on the photograph behind them being dark in the
+  right place. Each half carries its own band.
