@@ -86,7 +86,8 @@ body{font-family:Archivo,sans-serif;color:var(--chalk);position:relative;backgro
 
 // =============================================================================
 // DESIGN 1 — the before/after number shock, two of the eight references' device
-//   13 against 0, both counted. Accusation in four words, ROBBED in the box.
+//   13 against 0, both counted. The accusation is split across the two halves
+//   so each phrase lands under the people it names.
 // =============================================================================
 const design1 = `<!doctype html><meta charset="utf-8"><style>${CSS}
 .wrap{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
@@ -129,9 +130,15 @@ const design1 = `<!doctype html><meta charset="utf-8"><style>${CSS}
 .rule{position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;z-index:8;
  background:linear-gradient(180deg,transparent,rgba(237,241,236,.3) 22%,rgba(237,241,236,.3) 70%,transparent)}
 
-h1{position:absolute;left:40px;right:40px;bottom:94px;z-index:20;text-align:center;
- font-family:Satoshi;font-weight:900;font-size:94px;line-height:.9;letter-spacing:-.04em;white-space:nowrap;
+/* The headline is split across the two halves so each phrase sits under the
+   people it names: "THEY RUINED" under Messi and Ronaldo, "THESE CAREERS"
+   under the ten. The owner rejected this wording in the single-column design
+   because "they ... these careers" could be read as the two men ruining their
+   OWN careers; here the layout does the pointing that a pronoun cannot. */
+h1{position:absolute;left:26px;right:26px;bottom:94px;z-index:20;display:flex;
+ font-family:Satoshi;font-weight:900;font-size:82px;line-height:.9;letter-spacing:-.04em;
  text-shadow:0 5px 0 rgba(0,0,0,.45)}
+h1 .half{flex:1 1 0;text-align:center;white-space:nowrap}
 .sub{position:absolute;left:0;right:0;bottom:36px;z-index:20;text-align:center;
  font-size:28px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
  color:rgba(237,241,236,.62)}
@@ -156,7 +163,7 @@ h1{position:absolute;left:40px;right:40px;bottom:94px;z-index:20;text-align:cent
   </div>
 </div>
 <div class="rule"></div>
-<h1>THEY <span class="box">ROBBED</span> THESE ${N_DENIED}</h1>
+<h1><span class="half">THEY <span class="box">RUINED</span></span><span class="half">THESE CAREERS</span></h1>
 <div class="sub">${bestRange[0]}&ndash;${bestRange[1]} &middot; ${best} in a row</div>
 <div class="mark"><i></i><span>Stat for Stat</span></div>
 <div class="grain"></div>`;
@@ -232,7 +239,7 @@ const browser = await chromium.launch({
 });
 const L = (...lines) => lines.map((x) => `<span class="l">${x}</span>`).join('');
 const SHEETS = [
-  ['ep3-robbed', design1],
+  ['ep3-split-ruined', design1],
   // a) the number carries the disambiguation: two men cannot own ten careers
   ['ep3-ruined-10', design2(
       L(`${N_DENIED} CAREERS`, `THEY <span class="box">RUINED</span>`))],

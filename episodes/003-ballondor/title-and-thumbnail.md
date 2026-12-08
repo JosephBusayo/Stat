@@ -114,41 +114,34 @@ and the one rule does not get a holiday there.
 The ten: Torres, Xavi, Iniesta, Ribéry, Neuer, Neymar, Griezmann, van Dijk,
 Lewandowski, Haaland.
 
-## Design 1 — `thumbnail/out/ep3-robbed.png`
+## The chosen design — `thumbnail/out/ep3-split-ruined.png`
+
+The owner's final call: **design 1's picture with design 2's words.**
 
 The before/after number device, which two of the eight references use. Messi and
-Ronaldo under a gold **13**; the ten under a chalk **0**. Caption **THEY ROBBED
-THESE 10**, four words, ROBBED in the terracotta box.
+Ronaldo under a gold **13**; the ten under a chalk **0**. Across the bottom,
+**THEY RUINED / THESE CAREERS** with RUINED in the terracotta box.
 
-> **Title:** 10 Players Who Would Have Won The Ballon d'Or If Messi And Ronaldo
-> Never Existed
+**Why this wording works here and did not in the single-column design.** The
+owner rejected "THEY RUINED THESE CAREERS" on the earlier layout because, with
+only Messi and Ronaldo pictured beside it, it reads as the two men ruining their
+*own* careers. In the split frame the headline is split too: "THEY RUINED" sits
+centred under Messi and Ronaldo, "THESE CAREERS" sits centred under the ten.
+**The layout does the pointing that a pronoun cannot** — which is the general
+lesson, and the same one the number taught in the rejected variants.
 
-## Design 2 — withdrawn, and why
+Alternates kept, same layout family:
 
-The first cut read **THEY RUINED THESE CAREERS**. The owner caught the fault on
-sight: with two faces on the card, *"they ... these careers"* reads as though
-Messi and Ronaldo ruined their **own** careers. The accusation has to point
-outwards with no punctuation doing the work, legibly to an eight-year-old.
-
-The fix in both replacements is the same and worth keeping: **a number
-disambiguates where a pronoun cannot.** Two men cannot own ten careers, so
-"they" can only be the perpetrators.
-
-## Design 2a — `thumbnail/out/ep3-ruined-10.png`
-
-**10 CAREERS / THEY RUINED**, RUINED in the terracotta box.
-
-## Design 2b — `thumbnail/out/ep3-robbed-by.png`
-
-**ROBBED BY / THESE TWO** — the passive makes the ten the subject, which is what
-the episode is actually about, and "these two" points straight at the two cards
-beside it.
+- `ep3-ruined-10.png` — **10 CAREERS / THEY RUINED**, single column. The number
+  disambiguates: two men cannot own ten careers.
+- `ep3-robbed-by.png` — **ROBBED BY / THESE TWO**, single column. The passive
+  makes the ten the subject.
 
 ## Titles
 
-The pattern says the title supplies what the image withheld. All three images
-withhold *who the ten are* and *on what basis*, so the title carries the award,
-the count and the counterfactual.
+The pattern says the title supplies what the image withheld. The image withholds
+*who the ten are* and *on what basis*, so the title carries the award, the count
+and the counterfactual.
 
 Measured against the owner's own reference screenshots, a title wraps to two
 lines at roughly 85 characters on their phone before it truncates — the Nowitzki
@@ -165,9 +158,8 @@ was assumed to be in the first pass.
 **The reservation on "ruined", recorded rather than acted on:** these careers
 were not ruined — Xavi and Iniesta won everything there was to win. On a channel
 whose whole asset is that the numbers are exact, an overclaim on the thumbnail
-is the same risk as an unsourced figure in a different costume. "Robbed"
-survives the comments section; "ruined" is the stronger click. The owner has
-both and the choice is theirs.
+is the same risk as an unsourced figure in a different costume. The owner has
+chosen "ruined" with that on the table.
 
 ## What was learned from looking at the renders
 
