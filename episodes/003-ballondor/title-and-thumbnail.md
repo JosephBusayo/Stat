@@ -161,6 +161,74 @@ whose whole asset is that the numbers are exact, an overclaim on the thumbnail
 is the same risk as an unsourced figure in a different costume. The owner has
 chosen "ruined" with that on the table.
 
+## SEO pass — 2026-12-08
+
+Checked against what is actually published on the topic rather than guessed.
+Two findings that change the title:
+
+**1. "Ballon d'Or without Messi and Ronaldo" is an established phrase.** Squawka
+runs it as a URL slug verbatim; LiveScore, Bluewin and Sportskeeda all use the
+construction. That is the phrase to lead with.
+
+**2. Our first-choice title was almost word-for-word an existing article.**
+Sportskeeda already publishes *"10 players who would have won the Ballon d'Or if
+not for Cristiano Ronaldo and Lionel Messi"*. Matching a proven query is good;
+being indistinguishable from the page already ranking for it is not.
+
+**3. "Ballon d'Or robbery / robbed" is its own established search lane** —
+FourFourTwo, Goal and PlanetFootball all run "biggest Ballon d'Or robberies"
+pieces. So "robbed" is both the defensible verb and the searched one.
+
+**What actually differentiates this episode**, and therefore what the title and
+description must carry:
+
+- **19 years, through 2026.** Every competing article stops between 2019 and
+  2023. Nobody else covers Rodri, Dembélé or Kane in this frame.
+- **It recounts the vote.** Van Dijk losing 686–679 is a number; the competing
+  pieces are opinion.
+
+### Title — recommended
+
+> **Ballon d'Or Without Messi And Ronaldo — The 10 Players They Robbed (2008–2026)**
+
+78 characters. The first 45 are the established query phrase, which is what
+survives truncation in search results.
+
+Alternates:
+
+| Title | Chars | Why |
+|---|---|---|
+| Who Would Have Won The Ballon d'Or Without Messi And Ronaldo? | 61 | Exact question-form query match. Cleanest, least distinctive. |
+| 10 Players Messi And Ronaldo Robbed Of A Ballon d'Or (2008–2026) | 64 | Leads with the "robbed" lane instead. |
+| 10 Players Who Would Have Won The Ballon d'Or If Not For Messi And Ronaldo | 74 | Collides with the existing Sportskeeda headline. |
+
+### Thumbnail text is NOT an SEO surface
+
+Thumbnail wording is not a ranking signal. It is optimised for the click and
+nothing else, so it stays **THEY RUINED / THESE CAREERS** — short, emotional,
+and doing the job the title cannot. Do not spend thumbnail words on keywords.
+
+### Upload filenames
+
+Weak-to-no ranking effect on YouTube, worth doing for our own filing:
+
+- `ballon-dor-without-messi-and-ronaldo-players-robbed.mp4`
+- `ballon-dor-without-messi-and-ronaldo-thumbnail.png`
+
+### Description — first two lines carry the weight
+
+The first ~150 characters appear in search. Open with the phrase, then the
+differentiator:
+
+> The Ballon d'Or without Messi and Ronaldo: 13 awards, 19 years, and the 10
+> players who finished behind them. Every pick traced to the published vote.
+
+### Tags
+
+ballon d'or, ballon dor without messi and ronaldo, ballon d'or robbed, messi
+ronaldo era, who deserved the ballon d'or, xavi ballon d'or, iniesta ballon
+d'or, ribery 2013, van dijk 2019, lewandowski 2020, football stats
+
 ## What was learned from looking at the renders
 
 - A photograph that works full-screen can be useless at 320px. The ten faces
