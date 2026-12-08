@@ -162,16 +162,29 @@ h1{position:absolute;left:40px;right:40px;bottom:94px;z-index:20;text-align:cent
 <div class="grain"></div>`;
 
 // =============================================================================
-// DESIGN 2 — the owner's line. The ten behind, the two in colour and large on
-//   the right, RUINED in the box. Four words, the maximum the references use.
+// DESIGN 2 — the owner's line, rebuilt.
+//
+//   "THEY RUINED THESE CAREERS" was dropped. The owner caught the fault: with
+//   two faces on the card, "THEY ... THESE CAREERS" reads as though Messi and
+//   Ronaldo ruined their OWN careers. The accusation has to point outwards
+//   without punctuation doing the work, legibly to an eight-year-old.
+//
+//   Two fixes, both tested here:
+//     a) "10 CAREERS THEY RUINED" - the number disambiguates. Two men cannot
+//        own ten careers, so "they" can only be the perpetrators.
+//     b) "ROBBED BY MESSI & RONALDO" - the passive names both sides outright
+//        and makes the ten the subject, which is what the episode is about.
+//
+//   The first cut was also cramped - three lines of 128px with nowhere to
+//   breathe. Two lines at 112px with real leading and a narrower column.
 // =============================================================================
-const design2 = `<!doctype html><meta charset="utf-8"><style>${CSS}
+const design2 = (headline, { eyebrow, sub } = {}) => `<!doctype html><meta charset="utf-8"><style>${CSS}
 .bg{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);
  grid-template-rows:1fr 1fr;gap:4px;z-index:1}
 .bg div{background-size:cover;background-position:50% 18%;
- filter:grayscale(1) contrast(1.1) brightness(.62)}
+ filter:grayscale(1) contrast(1.1) brightness(.66)}
 .bgveil{position:absolute;inset:0;z-index:2;
- background:linear-gradient(100deg,rgba(21,32,29,.95) 34%,rgba(21,32,29,.62) 58%,rgba(21,32,29,.3))}
+ background:linear-gradient(100deg,rgba(21,32,29,.96) 36%,rgba(21,32,29,.6) 60%,rgba(21,32,29,.26))}
 
 .two{position:absolute;right:52px;top:50%;transform:translateY(-50%);z-index:6;
  display:flex;gap:16px;align-items:center}
@@ -185,13 +198,18 @@ const design2 = `<!doctype html><meta charset="utf-8"><style>${CSS}
  font-size:21px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;text-align:center;
  background:linear-gradient(180deg,transparent,rgba(0,0,0,.82))}
 
-.copy{position:absolute;left:52px;top:50%;transform:translateY(-50%);z-index:10;width:700px}
-.eyebrow{font-size:27px;font-weight:800;letter-spacing:.19em;text-transform:uppercase;
- color:var(--gold);margin-bottom:20px}
-h1{font-family:Satoshi;font-weight:900;font-size:128px;line-height:.86;letter-spacing:-.05em;
+.copy{position:absolute;left:54px;top:50%;transform:translateY(-50%);z-index:10;width:672px}
+.eyebrow{font-size:25px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+ color:var(--gold);margin-bottom:26px;white-space:nowrap}
+h1{font-family:Satoshi;font-weight:900;font-size:94px;line-height:1.04;letter-spacing:-.045em;
  text-shadow:0 5px 0 rgba(0,0,0,.5)}
-.sub{margin-top:26px;font-size:27px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
- color:rgba(237,241,236,.6)}
+/* each line is its own block and never wraps: the first cut let "10 CAREERS"
+   wrap to two lines and the headline grew to four, which is what made it feel
+   cramped. If a line no longer fits, it is the WORDING that is too long. */
+h1 .l{display:block;white-space:nowrap}
+h1 .box{display:inline-block;margin:5px 0}
+.sub{margin-top:30px;font-size:26px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+ color:rgba(237,241,236,.58)}
 </style>
 <div class="bg">${FACES.map((n) => `<div style="background-image:url('${img(n)}')"></div>`).join('')}</div>
 <div class="bgveil"></div>
@@ -200,9 +218,9 @@ h1{font-family:Satoshi;font-weight:900;font-size:128px;line-height:.86;letter-sp
   <figure><img src="${img('ronaldo')}"><div class="name">Ronaldo</div></figure>
 </div>
 <div class="copy">
-  <div class="eyebrow">${N_TITLES} Ballon d'Ors &middot; ${N_DENIED} men denied</div>
-  <h1>THEY <span class="box">RUINED</span><br>THESE CAREERS</h1>
-  <div class="sub">${ys[0]}&ndash;${ys[ys.length - 1]}, recounted</div>
+  <div class="eyebrow">${eyebrow ?? `${N_TITLES} Ballon d'Ors &middot; ${N_DENIED} men denied`}</div>
+  <h1>${headline}</h1>
+  <div class="sub">${sub ?? `${ys[0]}&ndash;${ys[ys.length - 1]}, recounted`}</div>
 </div>
 <div class="mark"><i></i><span>Stat for Stat</span></div>
 <div class="grain"></div>`;
@@ -212,7 +230,18 @@ const browser = await chromium.launch({
   executablePath: '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell',
   args: ['--no-sandbox', '--headless'],
 });
-for (const [name, html] of [['ep3-robbed', design1], ['ep3-ruined', design2]]) {
+const L = (...lines) => lines.map((x) => `<span class="l">${x}</span>`).join('');
+const SHEETS = [
+  ['ep3-robbed', design1],
+  // a) the number carries the disambiguation: two men cannot own ten careers
+  ['ep3-ruined-10', design2(
+      L(`${N_DENIED} CAREERS`, `THEY <span class="box">RUINED</span>`))],
+  // b) the passive makes the ten the subject and points at the two cards
+  ['ep3-robbed-by', design2(
+      L(`<span class="box">ROBBED</span> BY`, `THESE TWO`),
+      { eyebrow: `${N_DENIED} men &middot; ${N_TITLES} Ballon d'Ors` })],
+];
+for (const [name, html] of SHEETS) {
   const file = path.join(OUT, `${name}.html`);
   fs.writeFileSync(file, html);
   const page = await browser.newPage({ viewport: { width: 1280, height: 720 }, deviceScaleFactor: 1 });

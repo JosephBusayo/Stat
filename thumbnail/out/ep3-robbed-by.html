@@ -20,9 +20,9 @@ body{font-family:Archivo,sans-serif;color:var(--chalk);position:relative;backgro
 .bg{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);
  grid-template-rows:1fr 1fr;gap:4px;z-index:1}
 .bg div{background-size:cover;background-position:50% 18%;
- filter:grayscale(1) contrast(1.1) brightness(.62)}
+ filter:grayscale(1) contrast(1.1) brightness(.66)}
 .bgveil{position:absolute;inset:0;z-index:2;
- background:linear-gradient(100deg,rgba(21,32,29,.95) 34%,rgba(21,32,29,.62) 58%,rgba(21,32,29,.3))}
+ background:linear-gradient(100deg,rgba(21,32,29,.96) 36%,rgba(21,32,29,.6) 60%,rgba(21,32,29,.26))}
 
 .two{position:absolute;right:52px;top:50%;transform:translateY(-50%);z-index:6;
  display:flex;gap:16px;align-items:center}
@@ -36,13 +36,18 @@ body{font-family:Archivo,sans-serif;color:var(--chalk);position:relative;backgro
  font-size:21px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;text-align:center;
  background:linear-gradient(180deg,transparent,rgba(0,0,0,.82))}
 
-.copy{position:absolute;left:52px;top:50%;transform:translateY(-50%);z-index:10;width:700px}
-.eyebrow{font-size:27px;font-weight:800;letter-spacing:.19em;text-transform:uppercase;
- color:var(--gold);margin-bottom:20px}
-h1{font-family:Satoshi;font-weight:900;font-size:128px;line-height:.86;letter-spacing:-.05em;
+.copy{position:absolute;left:54px;top:50%;transform:translateY(-50%);z-index:10;width:672px}
+.eyebrow{font-size:25px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+ color:var(--gold);margin-bottom:26px;white-space:nowrap}
+h1{font-family:Satoshi;font-weight:900;font-size:94px;line-height:1.04;letter-spacing:-.045em;
  text-shadow:0 5px 0 rgba(0,0,0,.5)}
-.sub{margin-top:26px;font-size:27px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
- color:rgba(237,241,236,.6)}
+/* each line is its own block and never wraps: the first cut let "10 CAREERS"
+   wrap to two lines and the headline grew to four, which is what made it feel
+   cramped. If a line no longer fits, it is the WORDING that is too long. */
+h1 .l{display:block;white-space:nowrap}
+h1 .box{display:inline-block;margin:5px 0}
+.sub{margin-top:30px;font-size:26px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;
+ color:rgba(237,241,236,.58)}
 </style>
 <div class="bg"><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/torres.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/xavi.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/iniesta.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/ribery.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/neuer.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/neymar.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/griezmann.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/vandijk.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/lewandowski.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep003/haaland.jpg')"></div></div>
 <div class="bgveil"></div>
@@ -51,8 +56,8 @@ h1{font-family:Satoshi;font-weight:900;font-size:128px;line-height:.86;letter-sp
   <figure><img src="file:///home/user/Stat/assets/players/ep003/ronaldo.jpg"><div class="name">Ronaldo</div></figure>
 </div>
 <div class="copy">
-  <div class="eyebrow">13 Ballon d'Ors &middot; 10 men denied</div>
-  <h1>THEY <span class="box">RUINED</span><br>THESE CAREERS</h1>
+  <div class="eyebrow">10 men &middot; 13 Ballon d'Ors</div>
+  <h1><span class="l"><span class="box">ROBBED</span> BY</span><span class="l">THESE TWO</span></h1>
   <div class="sub">2008&ndash;2026, recounted</div>
 </div>
 <div class="mark"><i></i><span>Stat for Stat</span></div>
