@@ -33,9 +33,9 @@ const hasFact = (re) => cies.facts.some((f) => re.test(f));
 const EDITORIAL = new Set([
   "s3-title", "s4-open", "s4-but", "s4-cause", "s4-pattern", "s5-comments",
   "s6-open", "s6-money", "s6-policy", "s7-open", "s7-search", "s7-tried",
-  "s7-point", "s8-open", "s8-point",
+  "s7-point",
   "s9-open", "s9-not", "s9-finish", "s9-term", "s9-poch", "s9-judge", "s9-owners",
-  "s10-short", "s10-plan", "s10-next", "s2-nofloor",
+  "s10-short", "s10-plan", "s10-ask", "s10-next", "s2-nofloor",
 ]);
 
 // The opinion lines above are the point of this cut, not a loophole. The owner
@@ -217,15 +217,6 @@ const CHECKS = {
       days === 160 && a.days === 160;
   },
 
-  // --- the academy ---
-  "s8-1937": () => D.academy.match_number === 4333 && /1937/.test(D.academy.record),
-  "s8-mainoo": () => /Kobbie Mainoo/.test(D.academy.what_happened) &&
-    /Tottenham/.test(D.academy.what_happened) &&
-    /only academy graduate/.test(D.academy.what_happened),
-  "s8-fletcher": () => /Jack Fletcher/.test(D.academy.what_happened) &&
-    /18-year-old/.test(D.academy.what_happened) &&
-    /yet to make his first-team debut/.test(D.academy.what_happened) &&
-    /unused substitute/.test(D.academy.what_happened),
 
   // --- the argument's two load-bearing numbers ---
   "s9-contrast": () => {
@@ -251,8 +242,17 @@ const CHECKS = {
   },
 
   // --- the way back ---
-  "s7-audit": () => D.corporate.nyse_listed === true &&
-    /New York Stock Exchange/.test(D.corporate.detail),
+  // The line now goes further than "listed on the NYSE": it says the club turns
+  // out to be one of the HARDEST in football to add up. So the check has to
+  // assert that too, or it launders the second half of the sentence.
+  "s7-audit": () => {
+    const ns = D.recruitment.net_spend;
+    return D.corporate.nyse_listed === true &&
+      /New York Stock Exchange/.test(D.corporate.detail) &&
+      /DO NOT PUT A SINGLE NET FIGURE/.test(ns.status) &&
+      ns.why_no_single_number.length >= 4 &&
+      Object.keys(ns.the_spread_itself).length >= 4;
+  },
 };
 
 let failed = 0, checked = 0, editorial = 0;

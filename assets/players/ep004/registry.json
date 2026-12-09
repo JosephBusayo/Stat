@@ -11,7 +11,8 @@
     "solskjaer.webp": "Commons file was 423x579, too small to crop for a full-frame portrait.",
     "ten-hag.avif": "Commons file was 432x629, too small.",
     "van-gaal.avif": "Commons file was 426x643, too small.",
-    "second_batch_2026_12_09": "Thirteen more: the seven managers missing from the churn sequence (Moyes, Giggs, Carrick, Rangnick, van Nistelrooy, Fletcher, Pochettino), two Mourinho registers, two Ferguson registers, the 2008 European Cup lift, and a neutral ten Hag. This completed the cast -- every one of the thirteen men who have managed the club since Ferguson now has a face, so no beat that names a person falls back to type."
+    "second_batch_2026_12_09": "Thirteen more: the seven managers missing from the churn sequence (Moyes, Giggs, Carrick, Rangnick, van Nistelrooy, Fletcher, Pochettino), two Mourinho registers, two Ferguson registers, the 2008 European Cup lift, and a neutral ten Hag. This completed the cast -- every one of the thirteen men who have managed the club since Ferguson now has a face, so no beat that names a person falls back to type.",
+    "third_batch_2026_12_09": "Five more, after the owner heard the rewritten narration: the 1999 treble parade, the September defeat to City, Zlatan Ibrahimovic, Omar Berrada and Dan Ashworth. These cover beats the first cut had to carry on type alone."
   },
   "files": [
     {
@@ -172,6 +173,49 @@
       "format": "JPEG",
       "register": "neutral — supplied as an alternative to the dejected frame",
       "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "treble-1999",
+      "name": "The 1999 treble parade",
+      "file": "treble-1999.jpg",
+      "px": "679x452",
+      "format": "JPEG",
+      "shows": "Open-top bus through Manchester with the three trophies",
+      "used": "s1-treble"
+    },
+    {
+      "slug": "city-defeat",
+      "name": "Old Trafford, defeat to Manchester City",
+      "file": "city-defeat.jpg",
+      "px": "590x393",
+      "format": "JPEG",
+      "shows": "Bruno Fernandes and United players after conceding to City",
+      "used": "s2-crowd, the 74,161 beat",
+      "note": "Smallest of the owner-supplied set. Soft at full frame; the beat is brief."
+    },
+    {
+      "slug": "ibrahimovic",
+      "name": "Zlatan Ibrahimovic",
+      "file": "ibrahimovic.jpg",
+      "px": "1200x1200",
+      "format": "JPEG",
+      "used": "s6-two, one of the two signings the 2022 audit rated a success"
+    },
+    {
+      "slug": "berrada",
+      "name": "Omar Berrada",
+      "file": "berrada.jpg",
+      "px": "678x452",
+      "format": "JPEG",
+      "used": "s7-berrada"
+    },
+    {
+      "slug": "ashworth",
+      "name": "Dan Ashworth",
+      "file": "ashworth.jpg",
+      "px": "640x401",
+      "format": "JPEG",
+      "used": "s7-ashworth and s7-160"
     }
   ],
   "_format_note": "AVIF and WEBP both render in Chromium, which is what both Remotion and the thumbnail script use, so no conversion is needed. Flagged only because every previous episode's assets were JPEG and a future script that assumes .jpg would miss these.",

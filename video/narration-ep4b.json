@@ -2,7 +2,7 @@
  {
   "id": "s1-open",
   "vo": "Start with what Manchester United actually were, because it is easy to forget. Nobody in England has won the league more times. Twenty titles, thirteen of them in the Premier League, which is also a record.",
-  "sub": "Nobody in England has won the league more times. 20 titles — 13 of them in the Premier League, also a record."
+  "sub": "Nobody in England has won the league more times. 20 titles. 13 of them in the Premier League, also a record."
  },
  {
   "id": "s1-fergie",
@@ -17,7 +17,7 @@
  {
   "id": "s1-treble",
   "vo": "In nineteen ninety-nine they won the league, the F A Cup and the European Cup in the same season, and went forty-five matches unbeaten in the middle of it.",
-  "sub": "In 1999 they won the league, the FA Cup and the European Cup in one season — and went 45 matches unbeaten in the middle of it."
+  "sub": "In 1999 they won the league, the FA Cup and the European Cup in one season, and went 45 matches unbeaten in the middle of it."
  },
  {
   "id": "s1-goals",
@@ -32,7 +32,7 @@
  {
   "id": "s1-last",
   "vo": "Then he won the league one more time, eighty-nine points, and walked away. May, two thousand and thirteen.",
-  "sub": "One more title. 89 points. Then he walked away — May 2013.",
+  "sub": "One more title. 89 points. Then he walked away. May 2013.",
   "gap": 1.3
  },
  {
@@ -48,12 +48,12 @@
  {
   "id": "s2-shape",
   "vo": "They have finished second twice, and that is the ceiling. Six times out of thirteen they made the top four. Seven times they did not, and for a club this size that is the number that should worry you.",
-  "sub": "Second twice — that's the ceiling. Top four in 6 of 13. Outside it in 7."
+  "sub": "Second twice, and that's the ceiling. Top four in 6 of 13. Outside it in 7."
  },
  {
   "id": "s2-bad",
   "vo": "And the floor keeps dropping. Eighth one year. Then fifteenth, on forty-two points, which is their worst finish of the entire thirteen seasons.",
-  "sub": "The floor keeps dropping. 8th. Then 15th, on 42 points — their worst finish of the 13."
+  "sub": "The floor keeps dropping. 8th. Then 15th, on 42 points. Their worst finish of the 13."
  },
  {
   "id": "s2-whiplash",
@@ -68,12 +68,12 @@
  {
   "id": "s2-crowd",
   "vo": "In September, the biggest crowd at any Premier League match all season, seventy-four thousand, one hundred and sixty-one people, watched them lose at home to City.",
-  "sub": "September: 74,161 — the biggest crowd in the league all season — watched them lose at home to City."
+  "sub": "September. 74,161, the biggest crowd in the league all season, watched them lose at home to City."
  },
  {
   "id": "s2-nofloor",
   "vo": "Champions, then fifteenth, then third, and now this. That is not a decline. A decline at least goes in one direction.",
-  "sub": "Champions. 15th. 3rd. And now this. That isn't a decline — a decline goes one way.",
+  "sub": "Champions. 15th. 3rd. And now this. That isn't a decline. A decline goes one way.",
   "gap": 2.0
  },
  {
@@ -90,12 +90,12 @@
  {
   "id": "s4-churn",
   "vo": "And they do. Moyes, van Gaal, Mourinho, Solskjaer, ten Hag, Amorim, Carrick, Pochettino. Eight permanent managers in thirteen years, five caretakers in the gaps. Thirteen men in that chair since Ferguson got up out of it.",
-  "sub": "Moyes. Van Gaal. Mourinho. Solskjær. Ten Hag. Amorim. Carrick. Pochettino. 8 permanent managers, 5 caretakers — 13 men in that chair."
+  "sub": "Moyes. Van Gaal. Mourinho. Solskjær. Ten Hag. Amorim. Carrick. Pochettino. 8 permanent managers, 5 caretakers. 13 men in that chair."
  },
  {
   "id": "s4-but",
-  "vo": "But I want to show you why that answer does not survive contact with the numbers.",
-  "sub": "But that answer does not survive contact with the numbers."
+  "vo": "But that might not actually be true.",
+  "sub": "But that might not actually be true."
  },
  {
   "id": "s4-fergie",
@@ -110,7 +110,7 @@
  {
   "id": "s4-gap",
   "vo": "That is a gap of one and a third percentage points. For two and a half years Manchester United had a manager winning at almost exactly Ferguson's rate, and not one thing about the club got better.",
-  "sub": "A gap of 1.34 points. Two and a half years at almost Ferguson's rate — and nothing about the club got better."
+  "sub": "A gap of 1.34 points. Two and a half years at almost Ferguson's rate, and nothing about the club got better."
  },
  {
   "id": "s4-cause",
@@ -172,12 +172,12 @@
  {
   "id": "s6-allten",
   "vo": "Every single one of them was bought after Ferguson left. All ten. Seven hundred and twenty-five million pounds on ten footballers, and not one of them has won a league title at this club.",
-  "sub": "All ten were bought after Ferguson left. £725.1m on ten players — and not one of them has won a league title here."
+  "sub": "All ten were bought after Ferguson left. £725.1m on ten players, and not one of them has won a league title here."
  },
  {
   "id": "s6-records",
   "vo": "They broke the British transfer record for Angel Di Maria, and again for Pogba. They paid a world record for a teenager to get Anthony Martial, and a world record for a defender to get Harry Maguire. United have not been outbid. They have been outthought.",
-  "sub": "British record for Di María, 2014. And for Pogba, 2016. World record for a teenager — Martial. World record for a defender — Maguire. United haven't been outbid. They've been outthought."
+  "sub": "British record for Di María, 2014. And for Pogba, 2016. World record for a teenager, Martial. World record for a defender, Maguire. United haven't been outbid. They've been outthought."
  },
  {
   "id": "s6-money",
@@ -187,7 +187,7 @@
  {
   "id": "s6-cies",
   "vo": "Across the ten years to twenty twenty-four, no club anywhere in world football had a worse transfer balance than Manchester United. One point three billion euros more going out than coming back in.",
-  "sub": "The ten years to 2024: no club in world football had a worse transfer balance. −€1.304bn."
+  "sub": "Worst transfer balance in world football over the decade to 2024. €1.304bn down."
  },
  {
   "id": "s6-second",
@@ -202,7 +202,7 @@
  {
   "id": "s6-madrid",
   "vo": "For scale: Real Madrid are twenty-fifth on that same list. Three hundred and four million. Roughly a quarter of United's figure, over exactly the same ten years, and they kept winning the Champions League while they did it.",
-  "sub": "Real Madrid: 25th, −€304m. A quarter of United's, same ten years — while winning the Champions League."
+  "sub": "Real Madrid: 25th, €304m down. A quarter of United's, over the same ten years, while winning the Champions League."
  },
  {
   "id": "s6-everyyear",
@@ -228,27 +228,27 @@
  {
   "id": "s7-gill",
   "vo": "Ferguson retired in the May. And David Gill, the chief executive who had run everything around him for a decade, left in the same summer. The man in the dugout and the man running the business, gone at the same moment.",
-  "sub": "Ferguson retired in May. David Gill — chief executive for a decade — left the same summer."
+  "sub": "Ferguson retired in May. David Gill, chief executive for a decade, left the same summer."
  },
  {
   "id": "s7-search",
   "vo": "What followed was thirteen years of looking for another Ferguson, carried out by people who had never had to find one.",
-  "sub": "Thirteen years of looking for another Ferguson — by people who had never had to find one."
+  "sub": "Thirteen years of looking for another Ferguson, by people who had never had to find one."
  },
  {
   "id": "s7-neville",
   "vo": "Neville again, and this is the part people skip past. If you recruit badly, he said, if your performance department is poor and your recruitment department is poor, and there is no strong leadership running right through the club, then you will fail. Whoever you put in charge.",
-  "sub": "“If you recruit badly, if your performance department is poor, your recruitment department is poor, and there's no strong leadership through the club — you will fail.”"
+  "sub": "“If you recruit badly, if your performance department is poor, your recruitment department is poor, and there's no strong leadership through the club, you will fail.”"
  },
  {
   "id": "s7-tried",
   "vo": "And in fairness to them, they did eventually go and try to fix exactly that.",
-  "sub": "In fairness — they did go and try to fix exactly that."
+  "sub": "In fairness, they did go and try to fix exactly that."
  },
  {
   "id": "s7-berrada",
   "vo": "They hired Omar Berrada as chief executive, straight out of Manchester City. Which is the right instinct. Go and take the person from the club that has got it right.",
-  "sub": "They hired Omar Berrada as chief executive — out of Manchester City. That is the right instinct."
+  "sub": "They hired Omar Berrada as chief executive, out of Manchester City. That is the right instinct."
  },
  {
   "id": "s7-ashworth",
@@ -277,45 +277,19 @@
  },
  {
   "id": "s7-audit",
-  "vo": "This is a club listed on the New York Stock Exchange. It should be one of the easiest in football to add up. It is one of the hardest.",
-  "sub": "Listed on the New York Stock Exchange. It should be the easiest club in football to add up.",
-  "gap": 1.3
- },
- {
-  "id": "s8-open",
-  "vo": "There is one part of this football club that still works, and what they are doing with it tells you everything.",
-  "sub": "One part of this club still works. What they're doing with it tells you everything."
- },
- {
-  "id": "s8-1937",
-  "vo": "United have named an academy player in every single matchday squad since nineteen thirty-seven. Four thousand, three hundred and thirty-three consecutive games. Nobody else in world football has anything like it.",
-  "sub": "An academy player in every matchday squad since 1937. 4,333 games in a row."
- },
- {
-  "id": "s8-mainoo",
-  "vo": "Last November, Kobbie Mainoo was the only academy graduate in the squad, and he picked up a knock and did not travel to Tottenham.",
-  "sub": "Last November Kobbie Mainoo — the only academy graduate in the squad — didn't travel to Spurs."
- },
- {
-  "id": "s8-fletcher",
-  "vo": "So they named Jack Fletcher instead. Eighteen years old, Darren's son, has never played a minute for the first team. He sat on the bench, did not come on, and the record survived.",
-  "sub": "So they named Jack Fletcher. 18, Darren's son, never played a minute. Unused sub. Record intact."
- },
- {
-  "id": "s8-point",
-  "vo": "Eighty-eight years of producing footballers, and it comes down to naming a boy who is not going to play so that a number stays alive. That is a club protecting the memory of a thing instead of doing the thing.",
-  "sub": "88 years of producing footballers — reduced to keeping a number alive.",
+  "vo": "This is a club listed on the New York Stock Exchange. It should be one of the easiest in football to add up, but it turns out to be one of the worst.",
+  "sub": "Listed on the New York Stock Exchange. It should be one of the easiest clubs in football to add up. It turns out to be one of the worst.",
   "gap": 1.3
  },
  {
   "id": "s9-open",
-  "vo": "So what would I actually do about it?",
-  "sub": "So what would I actually do?"
+  "vo": "So, what should Manchester United actually do?",
+  "sub": "So, what should Manchester United actually do?"
  },
  {
   "id": "s9-not",
   "vo": "Not appoint another manager. That is the one thing we have now proved does not work, thirteen times over.",
-  "sub": "Not another manager. That's the one thing we've proved doesn't work — thirteen times."
+  "sub": "Not another manager. That's the one thing we've proved doesn't work, thirteen times over."
  },
  {
   "id": "s9-finish",
@@ -361,11 +335,19 @@
  {
   "id": "s10-plan",
   "vo": "What they have been short of is a plan that outlived the person who came up with it.",
-  "sub": "Short of a plan that outlived the person who came up with it."
+  "sub": "Short of a plan that outlived the person who came up with it.",
+  "gap": 3.0
+ },
+ {
+  "id": "s10-ask",
+  "vo": "I would like to hear what you think. What should Manchester United actually do? What would it take?",
+  "sub": "What do you think Manchester United should do?",
+  "gap": 1.1
  },
  {
   "id": "s10-next",
-  "vo": "So, what would you like me to make next?",
-  "sub": "So — what would you like me to make next?"
+  "vo": "And if there is a video you would like me to make next, drop your ideas in the comments.",
+  "sub": "And if there's a video you'd like me to make next, drop your ideas in the comments.",
+  "gap": 0.8
  }
 ]
