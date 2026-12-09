@@ -1,0 +1,55 @@
+{
+ "total": 58.345,
+ "frames": 1750,
+ "lines": [
+  {
+   "id": "s4-open",
+   "vo": "Ask that anywhere and you get the same answer first. They keep changing the manager.",
+   "sub": "Ask anywhere and you get the same answer. They keep changing the manager.",
+   "start": 0.0,
+   "dur": 6.156
+  },
+  {
+   "id": "s4-churn",
+   "vo": "And they do. Eight permanent managers in thirteen years, with five caretakers in between, which is thirteen different men in that job since Ferguson left it.",
+   "sub": "And they do. 8 permanent managers, 5 caretakers \u2014 13 men in the job.",
+   "start": 6.156,
+   "dur": 10.465
+  },
+  {
+   "id": "s4-but",
+   "vo": "But I want to show you why that answer does not survive contact with the numbers.",
+   "sub": "But that answer does not survive contact with the numbers.",
+   "start": 16.621,
+   "dur": 5.687
+  },
+  {
+   "id": "s4-fergie",
+   "vo": "Ferguson won fifty-nine point seven percent of the matches he took charge of.",
+   "sub": "Ferguson won 59.7% of his matches.",
+   "start": 22.308,
+   "dur": 6.177
+  },
+  {
+   "id": "s4-mourinho",
+   "vo": "The best record of anyone who has followed him belongs to Jose Mourinho, at fifty-eight point three.",
+   "sub": "The best record since belongs to Jos\u00e9 Mourinho: 58.3%.",
+   "start": 28.485,
+   "dur": 7.308
+  },
+  {
+   "id": "s4-gap",
+   "vo": "That is a difference of one and a third percentage points. So for two and a half years, Manchester United had a manager winning at very nearly Ferguson's rate, and it changed nothing whatsoever.",
+   "sub": "A difference of 1.34 points. For two and a half years they had a manager at almost Ferguson's rate \u2014 and nothing changed.",
+   "start": 35.793,
+   "dur": 12.855
+  },
+  {
+   "id": "s4-cause",
+   "vo": "He was sacked anyway, which is what happens when a club cannot work out what is wrong with it. The manager is the one thing it knows how to replace.",
+   "sub": "He was sacked anyway. The manager is the one thing a club knows how to replace.",
+   "start": 48.648,
+   "dur": 9.697
+  }
+ ]
+}

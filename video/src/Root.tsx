@@ -12,6 +12,10 @@ import { ListEntry } from "./scenes/ListEntry";
 import { ENTRIES } from "./scenes/entries";
 import { Episode2, TOTAL as EP2_TOTAL } from "./ep2/Episode";
 import { Episode3, TOTAL as EP3_TOTAL } from "./ep3/Episode";
+import { DemoA } from "./demo/DemoA";
+import { DemoB } from "./demo/DemoB";
+import { DemoC } from "./demo/DemoC";
+import { AT as DEMO_AT } from "./demo/data";
 
 const entry = (id: string): React.FC<{ portrait?: boolean }> =>
   ({ portrait }) => <ListEntry d={ENTRIES[id]} portrait={portrait} />;
@@ -155,5 +159,16 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ portrait: true }} />
     <Composition id="Ep3-Landscape" component={Episode3}
       durationInFrames={EP3_TOTAL} fps={30} width={1920} height={1080} />
+
+    {/* Visual-direction demos: the same 58s of episode 004 narration, three
+        ways. Not part of any episode; delete the folder once a direction is
+        chosen. The audio is identical in all three so the only variable is
+        the picture. */}
+    {([["Demo-A-Current", DemoA], ["Demo-B-Cinematic", DemoB],
+       ["Demo-C-Instrument", DemoC]] as const).map(([id, Comp]) => (
+      <Composition key={id} id={id} durationInFrames={DEMO_AT.end}
+        fps={30} width={1920} height={1080}
+        component={() => (<><Comp /><Audio src={staticFile("demo/s4.wav")} /></>)} />
+    ))}
 </>
 );
