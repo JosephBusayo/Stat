@@ -216,6 +216,97 @@
      "second": "Real Madrid 25th at -304m, against United's -1.304bn, is the comparison that does the arguing. Madrid won the Champions League repeatedly across that span. Spending is not the complaint; spending that buys nothing is."
     }
    }
+  },
+  "record_fees_paid": {
+   "_source": "en.wikipedia.org, List of Manchester United F.C. records and statistics, read as raw wikitext via action=parse. Every row in the table carries a BBC Sport citation.",
+   "_read": "2026-12-09",
+   "_status": "CLEARED",
+   "_the_finding": "ALL TEN of the ten highest fees Manchester United have ever paid were paid AFTER Ferguson left in May 2013. Not most of them. All ten. This is arithmetic off a sourced table, not an estimate, and it is the single strongest recruitment line available.",
+   "sum_of_top_ten_gbp_m": 725.1,
+   "rows": [
+    [
+     1,
+     "Paul Pogba",
+     "Juventus",
+     89.3,
+     "August 2016",
+     "world record fee at the time"
+    ],
+    [
+     2,
+     "Antony",
+     "Ajax",
+     82.0,
+     "September 2022",
+     ""
+    ],
+    [
+     3,
+     "Harry Maguire",
+     "Leicester City",
+     80.0,
+     "August 2019",
+     "world record for a defender"
+    ],
+    [
+     4,
+     "Romelu Lukaku",
+     "Everton",
+     75.0,
+     "July 2017",
+     ""
+    ],
+    [
+     5,
+     "Jadon Sancho",
+     "Borussia Dortmund",
+     73.0,
+     "July 2021",
+     ""
+    ],
+    [
+     6,
+     "Rasmus Hojlund",
+     "Atalanta",
+     72.0,
+     "August 2023",
+     ""
+    ],
+    [
+     7,
+     "Benjamin Sesko",
+     "RB Leipzig",
+     66.3,
+     "August 2025",
+     ""
+    ],
+    [
+     8,
+     "Bryan Mbeumo",
+     "Brentford",
+     65.0,
+     "July 2025",
+     ""
+    ],
+    [
+     9,
+     "Matheus Cunha",
+     "Wolverhampton Wanderers",
+     62.5,
+     "June 2025",
+     ""
+    ],
+    [
+     10,
+     "Casemiro",
+     "Real Madrid",
+     60.0,
+     "August 2022",
+     ""
+    ]
+   ],
+   "also_verbatim": "The signing of Anthony Martial for £36 million in 2015 set a world record for the transfer of a teenager, and the £80 million paid for Harry Maguire in 2019 was a world record for a defender.",
+   "british_record_note": "Verbatim: 'Manchester United have broken the British transfer record three times since buying Veron, with the signings of Rio Ferdinand in July 2002, Angel Di Maria in August 2014 and Paul Pogba... in August 2016.'"
   }
  },
  "_method_note": "Figures below marked 'wikitext' were read from Wikipedia's action=parse API as raw wikitext and parsed here, NOT summarised by a model from a rendered page. That distinction matters: an earlier pass had a model extract the same tables from HTML and the numbers it returned happened to be right, but there was no way to know that. Anything that reaches a frame comes from the wikitext.",
@@ -689,6 +780,35 @@
    ],
    "_cross_check": "He said this after the 4-4 with Aston Villa on 8 November 2026 - the same match independently recorded in current_season_2026_27 as the joint highest-scoring match of the season. Two unrelated sources landing on the same date is the best confirmation available here.",
    "_caution": "'The ownership haven't got a clue' is his opinion, not a finding. If used, it is his line and must sound like one."
+  },
+  "football_leadership": {
+   "_what": "The people hired to be the structure, and how long they lasted.",
+   "_read": "2026-12-09",
+   "berrada": {
+    "name": "Omar Berrada",
+    "role": "Chief executive",
+    "from": "July 2024",
+    "came_from": "Manchester City, where he was chief operating officer; before that Barcelona",
+    "source": "en.wikipedia.org Omar Berrada, wikitext",
+    "status": "CLEARED"
+   },
+   "ashworth": {
+    "name": "Dan Ashworth",
+    "role": "Sporting director",
+    "term_start": "2024-07-01",
+    "term_end": "2024-12-08",
+    "days": 160,
+    "came_from": "Newcastle United, sporting director from February 2022",
+    "source": "en.wikipedia.org Dan Ashworth, infobox wikitext",
+    "status": "CLEARED",
+    "_the_point": "They did build the structure. The sporting director lasted five months and one week. The churn is not only in the dugout -- it reaches the people hired to stop the churn."
+   },
+   "wilcox": {
+    "name": "Jason Wilcox",
+    "role": "Technical director from April 2024, promoted to director of football June 2025, since departed",
+    "source": "trainingground.guru, via search summary only",
+    "status": "NOT CLEARED -- single secondhand source, and the departure date could not be pinned. Do not put a date on screen. Safe to say he was promoted and has since gone, or leave him out."
+   }
   }
  },
  "corporate": {
@@ -697,5 +817,22 @@
   "source": "SEC EDGAR company record; see data/sec/README.md for the access attempt",
   "read": "2026-12-09",
   "status": "CLEARED"
+ },
+ "academy": {
+  "_source": "ESPN, James Dielhenn, 'Ruben Amorim explains why Man United kept academy record alive', published 2025-11-08",
+  "_read": "2026-12-09",
+  "_status": "CLEARED - read verbatim from the article",
+  "record": "An academy player named in every matchday squad since 1937 - 88 years.",
+  "match_number": 4333,
+  "what_happened": "Kobbie Mainoo, the only academy graduate in the first-team squad, did not travel to Tottenham with a minor injury. Amorim named 18-year-old Jack Fletcher -- son of Darren Fletcher, yet to make his first-team debut -- who was an unused substitute. The record survived.",
+  "amorim_verbatim": [
+   "It's really important.",
+   "We are in a moment where if we [cut] corners to have success right away, it's the wrong thing.",
+   "There is something special in our club which has to be bullet proof.",
+   "We have that record, we won't break that record. And Jack is ready to help us.",
+   "We will show that our academy is our future. The players in our academy must be ready to help us."
+  ],
+  "_when_quoting": "Amorim managed the club from 11 November 2024 to 5 January 2026, so he WAS the manager when he said this in November 2025. He is not now. Say 'the manager at the time' or give the date -- calling him the manager flat would be false by the time this publishes.",
+  "_the_beat": "The one part of the club that still works is treated as a record to protect rather than a route into the team. A boy who has never played was named to keep a number intact."
  }
 }
