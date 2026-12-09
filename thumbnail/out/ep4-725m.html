@@ -27,8 +27,11 @@ body{font-family:Archivo,sans-serif;color:var(--chalk);position:relative;backgro
 .fig{position:absolute;left:50px;top:126px;z-index:20;font-family:Satoshi;font-weight:900;
  font-size:232px;line-height:.82;letter-spacing:-.06em;color:var(--chalk);
  text-shadow:0 0 34px rgba(0,0,0,.9),0 7px 0 rgba(0,0,0,.35)}
-h1{position:absolute;left:58px;bottom:132px;z-index:20;font-family:Satoshi;font-weight:900;
- font-size:86px;line-height:.94;letter-spacing:-.04em;text-shadow:0 5px 0 rgba(0,0,0,.45)}
+/* The box around LEAGUE TITLE is a painted background, so a display line
+   height that looks right on bare type closes the gap to nothing once the
+   box is drawn. The second line needs room for the box, not for the glyphs. */
+h1{position:absolute;left:58px;bottom:124px;z-index:20;font-family:Satoshi;font-weight:900;
+ font-size:86px;line-height:1.24;letter-spacing:-.04em;text-shadow:0 5px 0 rgba(0,0,0,.45)}
 .sub{position:absolute;left:60px;bottom:58px;z-index:20;font-size:27px;font-weight:800;
  letter-spacing:.1em;text-transform:uppercase;color:rgba(237,241,236,.66)}
 </style>
