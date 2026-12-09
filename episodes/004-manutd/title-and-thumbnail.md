@@ -107,24 +107,15 @@ search. Do not spend thumbnail words on keywords.
 
 ## Description
 
-First two lines carry search. The owner's standing rule is that we do not
-narrate our sources, so this stays to one short line rather than episode 003's
-full methodology note.
+Written to `episodes/004-manutd/description.txt` and timed off
+`durations-ep4b.json`, so the chapters cannot drift from the cut. First 150
+characters are what appears in search, so the three numbers open it.
 
-> Thirteen managers, £725 million on ten record signings, and not one league
-> title since Ferguson walked away in 2013. Here is what is actually wrong at
-> Manchester United, and why it is not the manager.
->
-> Every figure in this video is traced to the published record. Nothing is
-> estimated.
->
-> 0:00 The club they used to be
-> 1:07 May 2013
-> 2:16 So what is actually wrong?
-> 2:21 It is the managers (and why that is wrong)
-> 4:07 The signings
-> 5:25 The money
-> 6:25 The part nobody shows
-> 7:14 They did try to fix it
-> 8:21 What should actually happen
-> 9:47 Over to you
+The owner's standing rule is that we do not narrate our sources, so this
+carries one line about the record rather than episode 003's methodology note.
+
+No dashes anywhere, per the owner's instruction for this episode.
+
+YouTube's own rules for chapters, which this meets: the first must be 0:00,
+there must be at least three, and each must run at least ten seconds. The
+shortest here is "Over to you" at eleven.
