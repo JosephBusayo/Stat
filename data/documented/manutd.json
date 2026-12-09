@@ -79,11 +79,42 @@
   }
  },
  "club_records": {
-  "_status": "NOT CLEARED. These came from a model-generated summary of part of the Wikipedia page rather than verbatim text. Re-read the live page before any of them reaches a frame.",
-  "longest_unbeaten_all_comps": "45 matches, 26 Dec 1998 - 3 Oct 1999",
-  "longest_unbeaten_league": "29 matches (twice: 1998-99, and 2010-11)",
-  "most_points_season": "92 in 42 matches, 1993-94; 91 in 38 matches, 1999-2000",
-  "most_pl_goals_season": "97, 1999-2000"
+  "_source": "en.wikipedia.org List of Manchester United F.C. records and statistics, read as raw wikitext via action=parse",
+  "_read": "2026-12-09",
+  "_status": "CLEARED - re-read from wikitext, verbatim. The earlier NOT CLEARED note stood because these came from a model summary of a rendered page; the numbers were right but unverifiable. Now quoted.",
+  "longest_unbeaten_all_comps": {
+   "figure": "45 matches",
+   "dates": "26 December 1998 to 3 October 1999",
+   "verbatim": "Longest unbeaten run (all major competitions): '''45 matches''', 26 December 1998 to 3 October 1999"
+  },
+  "longest_unbeaten_league": {
+   "figure": "29 matches",
+   "dates": "26 December 1998 to 25 September 1999",
+   "verbatim": "Longest unbeaten run (League): '''29 matches''' ** 26 December 1998 to 25 September 1999"
+  },
+  "most_points_season": {
+   "figure": "92 in 42 matches",
+   "season": "1993-94",
+   "also": "91 in 38 matches, 1999-2000",
+   "verbatim": "Three points for a win: '''92''' in 42 matches, Premier League, 1993-94"
+  },
+  "most_pl_goals_season": {
+   "figure": 97,
+   "season": "1999-2000",
+   "verbatim": "Most Premier League goals scored in a season: '''97''' - 1999-2000"
+  },
+  "longest_streak_without_conceding_league": {
+   "figure": "14 matches",
+   "dates": "15 November 2008 to 18 February 2009",
+   "verbatim": "Longest streak without conceding a goal (League): '''14 matches''', 15 November 2008 to 18 February 2009",
+   "note": "Van der Sar. Sits immediately after the 2008 European Cup win, so it can follow that beat in the opener without a jump in time."
+  },
+  "longest_unbeaten_away_league": {
+   "figure": "29 matches",
+   "dates": "17 February 2020 to 16 October 2021",
+   "verbatim": "Longest unbeaten away run (League): '''29 matches''', 17 February 2020 to 16 October 2021",
+   "NOT_FOR_THE_OPENER": "This record was set under Solskjaer, NOT in the Ferguson era. Filed deliberately: it is a genuine complication to the decline story and must not be slipped into a golden-age montage, where it would be straightforwardly false by implication."
+  }
  },
  "ferguson": {
   "tenure": "6 November 1986 - 19 May 2013",
@@ -332,7 +363,30 @@
    }
   ],
   "THE_BEAT": "Mourinho's 58.33% is 1.34 points off Ferguson's 59.67%. By the only measure the job is scored on he was as effective as the most decorated manager in the game's history, and it changed nothing. That is the evidence the 'sack the manager' explanation has to answer.",
-  "_rows_expected": 13
+  "_rows_expected": 13,
+  "PERMANENT_COUNT": {
+   "permanent": 8,
+   "names": [
+    "David Moyes",
+    "Louis van Gaal",
+    "Jose Mourinho",
+    "Ole Gunnar Solskjaer",
+    "Erik ten Hag",
+    "Ruben Amorim",
+    "Michael Carrick",
+    "Mauricio Pochettino"
+   ],
+   "caretaker_or_interim": 5,
+   "caretaker_names": [
+    "Ryan Giggs (interim)",
+    "Michael Carrick (caretaker)",
+    "Ralf Rangnick (interim)",
+    "Ruud van Nistelrooy (interim)",
+    "Darren Fletcher (caretaker)"
+   ],
+   "total_men_in_charge": 13,
+   "_why_this_matters": "Neville's quoted line is 'eight managers in 12 years'. Our table has 13 rows. Both are right and the difference is caretakers: 8 permanent appointments, 5 interim or caretaker spells. A script that says 13 in one breath and quotes 'eight' in the next looks wrong even though it is not, so say BOTH numbers and say which is which. Michael Carrick appears twice: a 3-match caretaker spell in 2021 and a permanent appointment later."
+  }
  },
  "league_finishes": {
   "_source": "en.wikipedia.org List of Manchester United F.C. seasons, wikitext",
@@ -603,5 +657,38 @@
    "Erik ten Hag",
    "Joel Glazer"
   ]
+ },
+ "structure": {
+  "_what": "The post-2013 vacuum, kept to what is verifiable. The widely-reported claims about analytics, academy facilities and job cuts are all still unverified and must stay off screen.",
+  "gill": {
+   "role": "Chief executive of Manchester United from September 2003",
+   "departure": "On 20 February 2013 Manchester United announced Gill would leave his post as chief executive in the summer of 2013, remaining on the board as a director.",
+   "source": "en.wikipedia.org David Gill (football executive), wikitext",
+   "read": "2026-12-09",
+   "status": "CLEARED"
+  },
+  "THE_BEAT": "Ferguson retired in May 2013 and Gill left the same summer. The club lost the manager and the executive who appointed him at the same moment. Everything after was a search for a new Ferguson run by people who had never hired one. This is the explanatory section and it needs no unverified figure to land.",
+  "neville_november_2026": {
+   "source": "Gary Neville speaking on NBC, reported by Football365, 8 November 2026, after Manchester United 4-4 Aston Villa",
+   "url": "https://www.football365.com/news/gary-neville-michael-carrick-ownership-havent-clue",
+   "read": "2026-12-09, article body read verbatim",
+   "status": "CLEARED - verbatim",
+   "quote_churn": "You can keep changing the manager and thinking that's going to be the answer, but the reality is this has been proven over eight managers in 12 years, that's not the answer.",
+   "quote_bounce": "You can paper over the cracks and you can [have] a new manager bounce where a new manager comes in, everyone's happy for a couple of months and then all of a sudden, six months later it happens again.",
+   "quote_structure": "None of it has worked, because if you recruit badly, if you've got a poor performance department, you've got a poor recruitment department, you've not got leadership that's strong right through the spine of the football club, you will fail.",
+   "quote_ownership": "the ownership haven't got a clue what to do",
+   "the_eight_he_named": [
+    "Ruben Amorim",
+    "Erik ten Hag",
+    "Ole Gunnar Solskjaer",
+    "Michael Carrick",
+    "Jose Mourinho",
+    "Louis van Gaal",
+    "David Moyes",
+    "Ralf Rangnick"
+   ],
+   "_cross_check": "He said this after the 4-4 with Aston Villa on 8 November 2026 - the same match independently recorded in current_season_2026_27 as the joint highest-scoring match of the season. Two unrelated sources landing on the same date is the best confirmation available here.",
+   "_caution": "'The ownership haven't got a clue' is his opinion, not a finding. If used, it is his line and must sound like one."
+  }
  }
 }
