@@ -109,6 +109,43 @@
       "read": "2026-12-09",
       "status": "CLEARED as a report, with one hard caveat",
       "CAVEAT": "This is AUGUST 2022. It covers 2013-2022 and nothing since. It must never be worded as though it describes today's squad - four more transfer windows have happened. Say the year."
+    },
+    "net_spend": {
+      "_headline": "There is no clean net spend figure, and that IS the finding.",
+      "_read": "2026-12-09",
+      "status": "DO NOT PUT A SINGLE NET FIGURE ON SCREEN",
+      "why_no_single_number": [
+        "Different start dates: 2013 (Ferguson leaving), 2005 (the Glazer takeover) and 2000 are all in circulation.",
+        "Gross versus net, often unlabelled.",
+        "Fees are reported, not confirmed. Add-ons and contingent payments are included by some and not others.",
+        "Currency: figures appear in both GBP and EUR, converted at different dates.",
+        "Loan fees in or out."
+      ],
+      "direct_quote_from_a_source_that_went_looking": {
+        "text": "Nobody publishes a clean net figure that starts in 2013, so treat any you see as an estimate",
+        "source": "manchesterdivided.com",
+        "read": "2026-12-09"
+      },
+      "the_spread_itself": {
+        "gross_since_2013": "roughly GBP 2.1bn (Manchester Divided) to EUR 2.3bn (FootballTransfers season table)",
+        "transfermarkt_to_2022_23": "GBP 1.43bn, reported via Goal",
+        "footballtransfers_glazer_era_net_since_2005": "EUR 1.923bn in a Feb 2024 piece, EUR 1.806bn in a Mar 2026 piece - the same outlet, two figures",
+        "neville_2022_context": "more than GBP 1.25bn since 2013, as cited on Monday Night Football",
+        "goal_framing": "Como built a squad for 340m; United lost their way for 2.6bn"
+      },
+      "WHAT_TO_PUT_ON_SCREEN_INSTEAD": {
+        "principle": "A ranking survives where an absolute figure does not. Every method disagrees on the number and every method agrees on the position, so the position is the stronger claim AND the better line.",
+        "the_claim": "the most negative net transfer balance in world football over the decade",
+        "source": "CIES Football Observatory study, reported via TeamTalk",
+        "status": "VERIFY against the CIES study itself before use - currently secondhand",
+        "the_range": "If a figure is wanted, show it as a range and say out loud that the sources disagree. Roughly GBP 2.1-2.3bn gross since 2013.",
+        "the_beat": "The disagreement is not a gap in our research, it is a fact about the club. Nobody can say cleanly what Manchester United have spent. That belongs on screen."
+      },
+      "primary_sources_tried_and_why_they_failed": {
+        "sec_edgar": "Manchester United plc files 20-F annual reports and the accounts carry an audited 'purchase of players' registrations' line - the only genuinely authoritative number available. SEC requires a declared contact email in the User-Agent. Not pursued: it would mean sending the owner's personal email to an outside service without being asked, and inventing an address is worse. AVAILABLE IF THE OWNER SUPPLIES OR APPROVES A CONTACT ADDRESS - this is the one route to a figure nobody else on YouTube has.",
+        "transfermarkt": "Serves a CAPTCHA to automated requests. That is a refusal, same category as fbref, and per model/formats.md it is not worked around.",
+        "manutd_com": "403."
+      }
     }
   },
   "_method_note": "Figures below marked 'wikitext' were read from Wikipedia's action=parse API as raw wikitext and parsed here, NOT summarised by a model from a rendered page. That distinction matters: an earlier pass had a model extract the same tables from HTML and the numbers it returned happened to be right, but there was no way to know that. Anything that reaches a frame comes from the wikitext.",
