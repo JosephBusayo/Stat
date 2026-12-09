@@ -1,0 +1,25 @@
+{
+  "_what": "Photographs for episode 004, supplied by the channel owner on 2026-12-09 to cover the three people whose Commons files were unusable and to replace two that were too small.",
+  "_licensing": {
+    "position": "Owner-supplied press-style photographs with no licence attached, the same basis as episode 003. The owner settled that question on 2026-12-08 and it is not reopened here.",
+    "fallback_if_ever_needed": "data/documented/manutd.json lists a freely-licensed Commons file for ten of the thirteen cast members, with licence and attribution. Swapping to those is a registry change, not a re-render."
+  },
+  "_why_each_was_supplied": {
+    "joel-glazer.jpg": "Commons file was CC0 asserted by an unverified uploader AND only 415x415. This one is 639x480 and usable.",
+    "gary-neville.webp": "Commons file's licence conflicted with its own EXIF copyright notice. Unresolved, so it was not used.",
+    "amorim.jpg": "Commons file sat in 'License review needed' and had not been reviewed.",
+    "solskjaer.webp": "Commons file was 423x579, too small to crop for a full-frame portrait.",
+    "ten-hag.avif": "Commons file was 432x629, too small.",
+    "van-gaal.avif": "Commons file was 426x643, too small."
+  },
+  "files": [
+    { "slug": "joel-glazer",  "name": "Joel Glazer",          "file": "joel-glazer.jpg",   "px": "639x480",   "format": "JPEG" },
+    { "slug": "gary-neville", "name": "Gary Neville",         "file": "gary-neville.webp", "px": "1200x1200", "format": "WEBP" },
+    { "slug": "amorim",       "name": "Ruben Amorim",         "file": "amorim.jpg",        "px": "683x683",   "format": "JPEG" },
+    { "slug": "solskjaer",    "name": "Ole Gunnar Solskjaer", "file": "solskjaer.webp",    "px": "1200x1200", "format": "WEBP" },
+    { "slug": "ten-hag",      "name": "Erik ten Hag",         "file": "ten-hag.avif",      "px": "1200x900",  "format": "AVIF" },
+    { "slug": "van-gaal",     "name": "Louis van Gaal",       "file": "van-gaal.avif",     "px": "2048x1536", "format": "AVIF" }
+  ],
+  "_format_note": "AVIF and WEBP both render in Chromium, which is what both Remotion and the thumbnail script use, so no conversion is needed. Flagged only because every previous episode's assets were JPEG and a future script that assumes .jpg would miss these.",
+  "_still_from_commons": "Ferguson, Mourinho, Pochettino, Carrick, Ratcliffe and David Gill are all high-resolution and freely licensed. See data/documented/manutd.json for file names, licences and the attribution strings the licences require."
+}
