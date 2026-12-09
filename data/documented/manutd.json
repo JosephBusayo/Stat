@@ -113,7 +113,7 @@
   "net_spend": {
    "_headline": "There is no clean net spend figure, and that IS the finding.",
    "_read": "2026-12-09",
-   "status": "DO NOT PUT A SINGLE NET FIGURE ON SCREEN",
+   "status": "DO NOT PUT A SINGLE NET FIGURE ON SCREEN -- except a CIES figure WITH its window named; see CIES_PRIMARY",
    "why_no_single_number": [
     "Different start dates: 2013 (Ferguson leaving), 2005 (the Glazer takeover) and 2000 are all in circulation.",
     "Gross versus net, often unlabelled.",
@@ -145,6 +145,45 @@
     "sec_edgar": "Manchester United plc files 20-F annual reports and the accounts carry an audited 'purchase of players' registrations' line - the only genuinely authoritative number available. SEC requires a declared contact email in the User-Agent. Not pursued: it would mean sending the owner's personal email to an outside service without being asked, and inventing an address is worse. AVAILABLE IF THE OWNER SUPPLIES OR APPROVES A CONTACT ADDRESS - this is the one route to a figure nobody else on YouTube has.",
     "transfermarkt": "Serves a CAPTCHA to automated requests. That is a refusal, same category as fbref, and per model/formats.md it is not worked around.",
     "manutd_com": "403."
+   },
+   "CIES_PRIMARY": {
+    "_what": "Verified 2026-12-09 against CIES's own published reports, not an outlet reporting them. CIES (International Centre for Sports Studies, Neuchatel) is a research institute, so these are a stated method over a stated window -- not an aggregator's estimate of reported fees. This is the one place a transfer figure CAN go on screen, provided the window is named with it.",
+    "status": "CLEARED, with the window named on screen",
+    "monthly_report_97": {
+     "source": "CIES Football Observatory Monthly Report n.97, September 2024, 'Global economic analysis of the transfer market (2015-2024)'",
+     "url": "https://football-observatory.com/IMG/sites/mr/mr97/en/",
+     "read": "2026-12-09, page text read verbatim",
+     "window": "2015-2024, ten years",
+     "method_quote": "All sums have been converted into euros at the rate on the date of the transfer. Data on beneficiaries considers sell-on fees negotiated by previous clubs. In the case of player exchanges, only the eventual monetary balances have been taken into account.",
+     "facts": [
+      "Manchester United has the most negative net transfer balance in world football over the decade: -1.304 billion euros.",
+      "Chelsea second (-1.209bn), Paris St-Germain third (-991m).",
+      "Fourteen English clubs are among the twenty most negative.",
+      "Real Madrid are only 25th (-304m).",
+      "United recorded a deficit in EVERY ONE of the ten years analysed.",
+      "The deficit exceeded 100m euros on seven occasions, and in each of the last five years of the window.",
+      "Record low -234m in 2022.",
+      "Chelsea is the biggest gross spender (2.78bn), 42 percent more than the next two: Manchester City and Manchester United.",
+      "SL Benfica has the most positive balance (+816m)."
+     ]
+    },
+    "weekly_post_429": {
+     "source": "CIES Football Observatory Weekly Post n.429, 5 September 2023",
+     "url": "https://football-observatory.com/IMG/sites/b5wp/2023/wp429/en/",
+     "read": "2026-12-09",
+     "window": "2014-2023, ten years, 100 most active clubs",
+     "facts": [
+      "Manchester United has the most negative balance: -1.396 billion euros.",
+      "Chelsea and Paris St-Germain are the only two other clubs past -1bn.",
+      "SL Benfica has the best balance (+764m)."
+     ]
+    },
+    "_the_two_cies_figures_differ_and_that_is_fine": "-1.396bn over 2014-2023 and -1.304bn over 2015-2024. Same institute, same method, one year of window shifted. It is not a contradiction, and it is the clearest demonstration of why no transfer total belongs on screen without its window attached. Name the window or use the ranking.",
+    "_freshness": "MR97's window closes in 2024 and no later decade-wide CIES report exists as of 2026-12-09 (checked: their reports index, the 'Net transfer spending per club' page, which carries an older five-season post). So the figure is a decade ending 2024, said as such -- never as 'the last ten years'.",
+    "THE_BEAT": {
+     "line": "The strongest number in the section is not the total, it is the consistency: a deficit in every single one of the ten years. A club can explain one bad window. Ten is a policy.",
+     "second": "Real Madrid 25th at -304m, against United's -1.304bn, is the comparison that does the arguing. Madrid won the Champions League repeatedly across that span. Spending is not the complaint; spending that buys nothing is."
+    }
    }
   }
  },
