@@ -52,7 +52,8 @@
  {
   "id": "s1-last",
   "vo": "His final season ended with the title, and eighty-nine points.",
-  "sub": "His final season: champions, 89 points."
+  "sub": "His final season: champions, 89 points.",
+  "gap": 1.3
  },
  {
   "id": "s2-retire",
@@ -102,12 +103,14 @@
  {
   "id": "s2-nofloor",
   "vo": "Champions. Fifteenth. Third. That is not a decline. A decline has a direction.",
-  "sub": "Champions. 15th. 3rd. That is not a decline — a decline has a direction."
+  "sub": "Champions. 15th. 3rd. That is not a decline — a decline has a direction.",
+  "gap": 2.0
  },
  {
   "id": "s3-title",
   "vo": "So. Why is Manchester United so bad?",
-  "sub": "So — why is Manchester United so bad?"
+  "sub": "So — why is Manchester United so bad?",
+  "gap": 1.3
  },
  {
   "id": "s4-open",
@@ -162,12 +165,14 @@
  {
   "id": "s4-pattern",
   "vo": "Different managers. Same number. That is a pattern that does not live in the dugout.",
-  "sub": "Different managers. Same number. That pattern does not live in the dugout."
+  "sub": "Different managers. Same number. That pattern does not live in the dugout.",
+  "gap": 1.3
  },
  {
   "id": "s5-comments",
   "vo": "If you are a United fan, or you just watched all of this happen, when do you think it actually started? Put it in the comments.",
-  "sub": "United fan? When do you think it actually started? Tell me in the comments."
+  "sub": "United fan? When do you think it actually started? Tell me in the comments.",
+  "gap": 1.3
  },
  {
   "id": "s6-open",
@@ -242,7 +247,8 @@
  {
   "id": "s6-policy",
   "vo": "One bad year is bad luck. Ten is a policy.",
-  "sub": "One bad year is bad luck. Ten is a policy."
+  "sub": "One bad year is bad luck. Ten is a policy.",
+  "gap": 1.3
  },
  {
   "id": "s7-open",
@@ -292,7 +298,8 @@
  {
   "id": "s7-audit",
   "vo": "A club this size should be the easiest in the world to audit. It is one of the hardest.",
-  "sub": "A club this size should be the easiest to audit. It is one of the hardest."
+  "sub": "A club this size should be the easiest to audit. It is one of the hardest.",
+  "gap": 1.3
  },
  {
   "id": "s8-open",
@@ -317,7 +324,8 @@
  {
   "id": "s8-slow",
   "vo": "It is the slowest answer available. Which is probably why it keeps losing to the fast one.",
-  "sub": "It is the slowest answer available. Which is probably why it keeps losing."
+  "sub": "It is the slowest answer available. Which is probably why it keeps losing.",
+  "gap": 1.3
  },
  {
   "id": "s9-short",

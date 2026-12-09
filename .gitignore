@@ -46,3 +46,7 @@ episodes/003-ballondor/voice-preview-v3.mp3
 
 # Fetched SEC filings: large, and not ours to redistribute. See data/sec/README.md
 data/sec/cache/
+
+# Episode 004 narration preview: a render, not a source. Rebuild with
+# record-kokoro.mjs + the mix command in episodes/004-manutd/script.md.
+episodes/004-manutd/preview/
