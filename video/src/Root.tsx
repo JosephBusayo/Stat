@@ -12,6 +12,8 @@ import { ListEntry } from "./scenes/ListEntry";
 import { ENTRIES } from "./scenes/entries";
 import { Episode2, TOTAL as EP2_TOTAL } from "./ep2/Episode";
 import { Episode3, TOTAL as EP3_TOTAL } from "./ep3/Episode";
+import { Episode4 } from "./ep4/Episode";
+import { TOTAL as EP4_TOTAL } from "./ep4/cues";
 import { DemoA } from "./demo/DemoA";
 import { DemoB } from "./demo/DemoB";
 import { DemoC } from "./demo/DemoC";
@@ -159,6 +161,8 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ portrait: true }} />
     <Composition id="Ep3-Landscape" component={Episode3}
       durationInFrames={EP3_TOTAL} fps={30} width={1920} height={1080} />
+    <Composition id="Ep4-Landscape" component={Episode4}
+      durationInFrames={EP4_TOTAL} fps={30} width={1920} height={1080} />
 
     {/* Visual-direction demos: the same 58s of episode 004 narration, three
         ways. Not part of any episode; delete the folder once a direction is

@@ -133,3 +133,30 @@ the decline. That is honest, and it reads exactly the same on screen.
 - **The managers section** needs Mourinho before it can be built at all.
 - **The opening** needs Ferguson.
 - Everything else can be built now with type and the chart.
+
+---
+
+## Resolved, 2026-12-09
+
+The owner supplied thirteen photographs, which completed the cast. **Every one
+of the thirteen men who has managed the club since Ferguson now has a face**, so
+no beat that names a person falls back to type:
+
+Pochettino, Fletcher, van Nistelrooy, Rangnick, Carrick, Giggs, Moyes, a second
+ten Hag, two Mourinho registers (triumphant in a United shirt, and intense), two
+Ferguson registers (neutral trackside, and with the Premier League trophy), and
+the 2008 European Cup being lifted in Moscow.
+
+### Still not held, and how the episode handles each
+
+| Wanted | Where it would have gone | What is on screen instead |
+|---|---|---|
+| **David Gill** | `s7-gill`, the strongest beat in the episode | A named type card beside Ferguson's photograph. This turned out **better** than a photograph would have been: the empty half is the point of the line. |
+| **Old Trafford** | `s2-crowd` (the 74,161 beat) and the close | The number alone, full frame |
+| **FA Cup / Premier League trophy** as objects | punctuation in the treble beat | Type |
+| **Mourinho dejected** | `s4-cause`, "he was sacked anyway" | The intense photograph, labelled *sacked December 2018*. Honest, and it reads as defiance rather than defeat — arguably the better frame. |
+
+**Two supplied files are small** and are visibly softer than the rest when blown
+to full frame: `ucl-2008.jpg` at 630×487 and `pochettino.jpg` at 738×415. Both
+are brief. A larger copy of either would improve its frame, and nothing else
+needs replacing.

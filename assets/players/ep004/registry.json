@@ -10,16 +10,171 @@
     "amorim.jpg": "Commons file sat in 'License review needed' and had not been reviewed.",
     "solskjaer.webp": "Commons file was 423x579, too small to crop for a full-frame portrait.",
     "ten-hag.avif": "Commons file was 432x629, too small.",
-    "van-gaal.avif": "Commons file was 426x643, too small."
+    "van-gaal.avif": "Commons file was 426x643, too small.",
+    "second_batch_2026_12_09": "Thirteen more: the seven managers missing from the churn sequence (Moyes, Giggs, Carrick, Rangnick, van Nistelrooy, Fletcher, Pochettino), two Mourinho registers, two Ferguson registers, the 2008 European Cup lift, and a neutral ten Hag. This completed the cast -- every one of the thirteen men who have managed the club since Ferguson now has a face, so no beat that names a person falls back to type."
   },
   "files": [
-    { "slug": "joel-glazer",  "name": "Joel Glazer",          "file": "joel-glazer.jpg",   "px": "639x480",   "format": "JPEG" },
-    { "slug": "gary-neville", "name": "Gary Neville",         "file": "gary-neville.webp", "px": "1200x1200", "format": "WEBP" },
-    { "slug": "amorim",       "name": "Ruben Amorim",         "file": "amorim.jpg",        "px": "683x683",   "format": "JPEG" },
-    { "slug": "solskjaer",    "name": "Ole Gunnar Solskjaer", "file": "solskjaer.webp",    "px": "1200x1200", "format": "WEBP" },
-    { "slug": "ten-hag",      "name": "Erik ten Hag",         "file": "ten-hag.avif",      "px": "1200x900",  "format": "AVIF" },
-    { "slug": "van-gaal",     "name": "Louis van Gaal",       "file": "van-gaal.avif",     "px": "2048x1536", "format": "AVIF" }
+    {
+      "slug": "joel-glazer",
+      "name": "Joel Glazer",
+      "file": "joel-glazer.jpg",
+      "px": "639x480",
+      "format": "JPEG"
+    },
+    {
+      "slug": "gary-neville",
+      "name": "Gary Neville",
+      "file": "gary-neville.webp",
+      "px": "1200x1200",
+      "format": "WEBP"
+    },
+    {
+      "slug": "amorim",
+      "name": "Ruben Amorim",
+      "file": "amorim.jpg",
+      "px": "683x683",
+      "format": "JPEG"
+    },
+    {
+      "slug": "solskjaer",
+      "name": "Ole Gunnar Solskjaer",
+      "file": "solskjaer.webp",
+      "px": "1200x1200",
+      "format": "WEBP"
+    },
+    {
+      "slug": "ten-hag",
+      "name": "Erik ten Hag",
+      "file": "ten-hag.avif",
+      "px": "1200x900",
+      "format": "AVIF"
+    },
+    {
+      "slug": "van-gaal",
+      "name": "Louis van Gaal",
+      "file": "van-gaal.avif",
+      "px": "2048x1536",
+      "format": "AVIF"
+    },
+    {
+      "slug": "ferguson",
+      "name": "Alex Ferguson",
+      "file": "ferguson.jpg",
+      "px": "960x1280",
+      "format": "JPEG",
+      "register": "neutral, trackside",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "ferguson-trophy",
+      "name": "Alex Ferguson",
+      "file": "ferguson-trophy.jpg",
+      "px": "1920x1080",
+      "format": "JPEG",
+      "register": "triumphant, with the Premier League trophy",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "ucl-2008",
+      "name": "Manchester United, 2008",
+      "file": "ucl-2008.jpg",
+      "px": "630x487",
+      "format": "JPEG",
+      "register": "the European Cup lifted in Moscow",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "mourinho-intense",
+      "name": "Jose Mourinho",
+      "file": "mourinho-intense.jpg",
+      "px": "1920x1080",
+      "format": "JPEG",
+      "register": "intense, pointing",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "mourinho-united",
+      "name": "Jose Mourinho",
+      "file": "mourinho-united.jpg",
+      "px": "1920x1080",
+      "format": "JPEG",
+      "register": "triumphant, United era",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "moyes",
+      "name": "David Moyes",
+      "file": "moyes.jpg",
+      "px": "2048x1536",
+      "format": "JPEG",
+      "register": "celebrating",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "giggs",
+      "name": "Ryan Giggs",
+      "file": "giggs.jpg",
+      "px": "2560x1708",
+      "format": "JPEG",
+      "register": "neutral, applauding",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "carrick",
+      "name": "Michael Carrick",
+      "file": "carrick.jpg",
+      "px": "1920x1289",
+      "format": "JPEG",
+      "register": "neutral, applauding",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "rangnick",
+      "name": "Ralf Rangnick",
+      "file": "rangnick.jpg",
+      "px": "1600x900",
+      "format": "JPEG",
+      "register": "neutral",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "van-nistelrooy",
+      "name": "Ruud van Nistelrooy",
+      "file": "van-nistelrooy.jpg",
+      "px": "5032x3355",
+      "format": "JPEG",
+      "register": "neutral",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "fletcher",
+      "name": "Darren Fletcher",
+      "file": "fletcher.jpg",
+      "px": "2833x1889",
+      "format": "JPEG",
+      "register": "neutral, applauding",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "pochettino",
+      "name": "Mauricio Pochettino",
+      "file": "pochettino.jpg",
+      "px": "738x415",
+      "format": "JPEG",
+      "register": "neutral, press conference",
+      "supplied": "owner, 2026-12-09, second batch"
+    },
+    {
+      "slug": "ten-hag-neutral",
+      "name": "Erik ten Hag",
+      "file": "ten-hag-neutral.jpg",
+      "px": "495x619",
+      "format": "JPEG",
+      "register": "neutral — supplied as an alternative to the dejected frame",
+      "supplied": "owner, 2026-12-09, second batch"
+    }
   ],
   "_format_note": "AVIF and WEBP both render in Chromium, which is what both Remotion and the thumbnail script use, so no conversion is needed. Flagged only because every previous episode's assets were JPEG and a future script that assumes .jpg would miss these.",
-  "_still_from_commons": "Ferguson, Mourinho, Pochettino, Carrick, Ratcliffe and David Gill are all high-resolution and freely licensed. See data/documented/manutd.json for file names, licences and the attribution strings the licences require."
+  "_still_from_commons": "Ferguson, Mourinho, Pochettino, Carrick, Ratcliffe and David Gill are all high-resolution and freely licensed. See data/documented/manutd.json for file names, licences and the attribution strings the licences require.",
+  "_small_files_warning": "ucl-2008.jpg is 630x487 and pochettino.jpg is 738x415. Both are used full-bleed at 1920x1080, which is a 3x and 2.6x upscale, so they are visibly softer than the rest. Acceptable because both are brief, but a larger copy of either would improve the frame."
 }
