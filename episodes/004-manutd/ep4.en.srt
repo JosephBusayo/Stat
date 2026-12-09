@@ -1,335 +1,478 @@
 1
-00:00:00,000 --> 00:00:05,208
-No club has won the English league more
-often. 20 titles —
+00:00:00,000 --> 00:00:06,352
+Nobody in England has won the league more
+times. 20 titles.
 
 2
-00:00:05,208 --> 00:00:08,171
-13 of them in the Premier League.
+00:00:06,352 --> 00:00:11,520
+13 of them in the Premier League, also a
+record.
 
 3
-00:00:09,271 --> 00:00:20,151
-Most of it was built by one man. 26 years,
-1,500 matches, almost 60% won.
+00:00:12,620 --> 00:00:20,158
+Almost all of it was built by one man.
+1986. 26 years.
 
 4
-00:00:21,251 --> 00:00:26,008
-38 trophies. 13 league titles. 2 European
-Cups.
+00:00:20,158 --> 00:00:25,463
+1,500 matches, nearly 60% of them won.
 
 5
-00:00:27,108 --> 00:00:37,284
-In 1999 they won all three — and went 45
-matches unbeaten along the way.
+00:00:26,563 --> 00:00:31,256
+38 trophies. 13 league titles, 5 FA Cups,
+2 European Cups.
 
 6
-00:00:38,384 --> 00:00:44,336
-The next year: 97 league goals. Never
-matched since.
+00:00:32,356 --> 00:00:36,588
+In 1999 they won the league, the FA Cup
+and the European Cup
 
 7
-00:00:45,436 --> 00:00:50,633
-By 2008: champions of Europe again, the
-world's
+00:00:36,588 --> 00:00:41,103
+in one season, and went 45 matches
+unbeaten in the middle of it.
 
 8
-00:00:50,633 --> 00:00:56,273
-best player, and 14 league games without
-conceding.
+00:00:42,203 --> 00:00:48,134
+The next season: 97 league goals. No
+United team has got near it since.
 
 9
-00:00:57,373 --> 00:01:05,010
-Then one more title, and he retired. 89
-points. May 2013.
+00:00:49,234 --> 00:00:55,420
+2008: champions of Europe again. The best
+player in the world on the right.
 
 10
-00:01:06,310 --> 00:01:11,579
+00:00:55,420 --> 00:00:59,709
+A keeper who went 14 league games without
+conceding.
+
+11
+00:01:00,809 --> 00:01:06,526
+One more title. 89 points. Then he walked
+away. May 2013.
+
+12
+00:01:07,826 --> 00:01:12,733
 Everything so far happened before that
 May. None of it has happened since.
 
-11
-00:01:12,679 --> 00:01:18,119
-13 seasons since. No title in any of them.
-
-12
-00:01:19,219 --> 00:01:28,883
-Second twice — their closest. Top four in
-6 of 13 seasons. Outside it in 7.
-
 13
-00:01:29,983 --> 00:01:36,852
-The bad seasons were worse than people
-remember. 8th. Then 15th, on 42 points.
+00:01:13,833 --> 00:01:19,209
+13 seasons. No title in any of them.
 
 14
-00:01:37,952 --> 00:01:44,629
-And the season straight after finishing
-15th, they came third.
+00:01:20,309 --> 00:01:30,848
+Second twice, and that's the ceiling. Top
+four in 6 of 13. Outside it in 7.
 
 15
-00:01:45,729 --> 00:01:54,006
-Then this season: the division's longest
-winless run. 11 games.
+00:01:31,948 --> 00:01:37,172
+The floor keeps dropping. 8th. Then 15th,
+on 42 points.
 
 16
-00:01:55,106 --> 00:01:59,826
-September: the league's biggest crowd of
-the season,
+00:01:37,172 --> 00:01:39,927
+Their worst finish of the 13.
 
 17
-00:01:59,826 --> 00:02:03,639
-74,161, watched them lose at home to City.
+00:01:41,027 --> 00:01:46,830
+Then the part that makes no sense: the
+season straight after 15th, they came 3rd.
 
 18
-00:02:04,739 --> 00:02:12,718
-Champions. 15th. 3rd. Now this. That is
-not a decline — a decline goes one way.
+00:01:47,930 --> 00:01:56,357
+This season: the longest winless run in
+the whole division is United's. 11 games.
 
 19
-00:02:14,718 --> 00:02:18,067
+00:01:57,457 --> 00:01:58,420
+September.
+
+20
+00:01:58,420 --> 00:02:02,563
+74,161, the biggest crowd in the league
+all
+
+21
+00:02:02,563 --> 00:02:06,609
+season, watched them lose at home to City.
+
+22
+00:02:07,709 --> 00:02:14,706
+Champions. 15th. 3rd. And now this. That
+isn't a decline. A decline goes one way.
+
+23
+00:02:16,706 --> 00:02:19,735
 So what is actually wrong with Manchester
 United?
 
-20
-00:02:19,367 --> 00:02:24,423
-Ask anywhere and you get the same answer.
-They keep changing the manager.
-
-21
-00:02:25,523 --> 00:02:34,888
-And they do. 8 permanent managers, 5
-caretakers — 13 men in the job.
-
-22
-00:02:35,988 --> 00:02:40,575
-But that answer does not survive contact
-with the numbers.
-
-23
-00:02:41,675 --> 00:02:46,752
-Ferguson won 59.7% of his matches.
-
 24
-00:02:47,852 --> 00:02:54,060
-The best record since belongs to José
-Mourinho: 58.3%.
+00:02:21,035 --> 00:02:26,091
+Ask any United fan and the first answer is
+the same. They keep changing the manager.
 
 25
-00:02:55,160 --> 00:02:57,903
-A difference of 1.34 points.
+00:02:27,191 --> 00:02:34,422
+Moyes. Van Gaal. Mourinho. Solskjær. Ten
+Hag. Amorim. Carrick. Pochettino.
 
 26
-00:02:57,903 --> 00:03:06,915
-For two and a half years they had a
-manager at almost Ferguson's rate — and
-nothing changed.
+00:02:34,422 --> 00:02:39,991
+8 permanent managers, 5 caretakers. 13 men
+in that chair.
 
 27
-00:03:08,015 --> 00:03:16,612
-He was sacked anyway. The manager is the
-one thing a club knows how to replace.
+00:02:41,091 --> 00:02:43,395
+But that might not actually be true.
 
 28
-00:03:17,712 --> 00:03:24,502
-One of that treble team, last month:
-“eight managers
+00:02:44,495 --> 00:02:49,188
+Ferguson won 59.7% of his matches.
 
 29
-00:03:24,502 --> 00:03:30,640
-in 12 years have proved that's not the
-answer.”
+00:02:50,288 --> 00:02:56,112
+The best record of anyone since: José
+Mourinho. 58.3%.
 
 30
-00:03:31,740 --> 00:03:39,676
-The two worst records of the era both come
-from the last five seasons. 37.9%. 38.1%.
+00:02:57,212 --> 00:02:59,427
+A gap of 1.34 points.
 
 31
-00:03:40,776 --> 00:03:47,303
-Different managers, different methods, the
-same numbers.
+00:02:59,427 --> 00:03:03,751
+Two and a half years at almost Ferguson's
 
 32
-00:03:47,303 --> 00:03:51,848
-Whatever is wrong is not in the dugout.
+00:03:03,751 --> 00:03:08,391
+rate, and nothing about the club got
+better.
 
 33
-00:03:53,148 --> 00:04:02,983
-When do you think it actually started
-going wrong? Leave it in the comments.
+00:03:09,491 --> 00:03:16,723
+They sacked him anyway. The manager is the
+only thing a club knows how to change.
 
 34
-00:04:04,283 --> 00:04:07,760
-The second answer is the players they
-bought.
+00:03:17,823 --> 00:03:21,699
+Gary Neville, last month: “You can keep
+changing
 
 35
-00:04:08,860 --> 00:04:23,985
-In 2022, two ex-players went through all
-33 major signings since Ferguson — and
-sorted them.
+00:03:21,699 --> 00:03:25,171
+the manager and thinking that's the
+answer.
 
 36
-00:04:25,085 --> 00:04:30,034
-Two had worked. Ibrahimović and Bruno
-Fernandes.
+00:03:25,171 --> 00:03:29,450
+Eight managers in twelve years have proved
+it isn't.”
 
 37
-00:04:31,134 --> 00:04:34,462
-One called the club “a graveyard for
-football players”.
+00:03:30,550 --> 00:03:37,942
+The two lowest win rates of the period:
+Rangnick and Amorim. 38% each.
 
 38
-00:04:35,562 --> 00:04:43,263
-That was four years ago — it says nothing
-about anyone signed since.
+00:03:37,942 --> 00:03:41,110
+Both in the last five seasons.
 
 39
-00:04:44,363 --> 00:04:46,710
-Now look at what it cost.
+00:03:42,210 --> 00:03:48,402
+Different football. Different ideas. Same
+number.
 
 40
-00:04:47,810 --> 00:04:59,479
-The decade to 2024: the worst transfer
-balance of any club in world football.
-−€1.304bn.
+00:03:48,402 --> 00:03:55,479
+Whatever is wrong is not standing in the
+technical area.
 
 41
-00:05:00,579 --> 00:05:04,526
-Chelsea 2nd. Paris Saint-Germain 3rd.
+00:03:56,779 --> 00:04:05,803
+When do you think it actually started
+going wrong? Comments.
 
 42
-00:05:05,626 --> 00:05:14,693
-Only Chelsea spent more in total. This is
-not a club that refused to spend.
+00:04:07,103 --> 00:04:11,071
+The second answer: they bought the wrong
+players.
 
 43
-00:05:15,793 --> 00:05:23,591
-Real Madrid: 25th, −€304m. A quarter of
-United's figure —
+00:04:12,171 --> 00:04:18,179
+2022: Neville and Carragher went through
+every
 
 44
-00:05:23,591 --> 00:05:28,380
-while winning the Champions League.
+00:04:18,179 --> 00:04:24,971
+significant signing since Ferguson left.
+33 players.
 
 45
-00:05:29,480 --> 00:05:38,675
-And not one bad summer — a deficit in
-every one of those ten years.
+00:04:26,071 --> 00:04:32,322
+They found two that worked. Ibrahimović
+and Bruno Fernandes. Two out of 33.
 
 46
-00:05:39,775 --> 00:05:43,914
-One bad year is bad luck. Ten in a row is
-a way of working.
+00:04:33,422 --> 00:04:36,217
+Neville called the club “a graveyard for
+football players.”
 
 47
-00:05:45,214 --> 00:05:48,691
-Which brings us to the part that never
-makes the highlights.
+00:04:37,317 --> 00:04:41,816
+That was four years ago. It says nothing
+about anyone signed since.
 
 48
-00:05:49,791 --> 00:05:56,938
-In the summer of 2013 they did not lose
-one irreplaceable person. They lost two.
+00:04:41,816 --> 00:04:43,696
+But look what happened next.
 
 49
-00:05:58,038 --> 00:06:00,580
-Ferguson retired in May.
+00:04:44,796 --> 00:04:51,036
+The ten biggest fees in the club's entire
+history: Pogba, Antony,
 
 50
-00:06:00,580 --> 00:06:07,254
+00:04:51,036 --> 00:04:57,276
+Maguire, Lukaku, Sancho, Højlund, Šeško,
+Mbeumo, Cunha, Casemiro.
+
+51
+00:04:58,376 --> 00:05:02,216
+All ten were bought after Ferguson left.
+
+52
+00:05:02,216 --> 00:05:09,128
+£725.1m on ten players, and not one of
+them has won a league title here.
+
+53
+00:05:10,228 --> 00:05:14,567
+British record for Di María, 2014. And for
+Pogba, 2016.
+
+54
+00:05:14,567 --> 00:05:20,483
+World record for a teenager, Martial.
+World record for a defender, Maguire.
+
+55
+00:05:20,483 --> 00:05:24,585
+United haven't been outbid. They've been
+outthought.
+
+56
+00:05:25,685 --> 00:05:29,120
+Add the decade up and it is worse than
+people think.
+
+57
+00:05:30,220 --> 00:05:41,847
+Worst transfer balance in world football
+over the decade to 2024. €1.304bn down.
+
+58
+00:05:42,947 --> 00:05:46,574
+Chelsea second. PSG third.
+
+59
+00:05:47,674 --> 00:05:52,575
+Only one club on earth spent more in
+total: Chelsea.
+
+60
+00:05:52,575 --> 00:05:56,911
+This is not a club that won't open its
+wallet.
+
+61
+00:05:58,011 --> 00:06:01,262
+Real Madrid: 25th, €304m down.
+
+62
+00:06:01,262 --> 00:06:10,256
+A quarter of United's, over the same ten
+years, while winning the Champions League.
+
+63
+00:06:11,356 --> 00:06:19,612
+Not one bad summer. United lost money on
+transfers in every one of the ten years.
+
+64
+00:06:20,712 --> 00:06:24,616
+One bad window is bad luck. Ten in a row
+is a way of working.
+
+65
+00:06:25,916 --> 00:06:28,945
+Now the part that never gets a highlights
+package.
+
+66
+00:06:30,045 --> 00:06:36,317
+Summer 2013: United did not lose one
+irreplaceable person. They lost two.
+
+67
+00:06:37,417 --> 00:06:40,824
+Ferguson retired in May.
+
+68
+00:06:40,824 --> 00:06:49,769
 David Gill, chief executive for a decade,
 left the same summer.
 
-51
-00:06:08,354 --> 00:06:15,543
-The man in the dugout and the man running
-the business. Gone at the same moment.
-
-52
-00:06:16,643 --> 00:06:20,101
-What followed: 13 years of searching for
-another
-
-53
-00:06:20,101 --> 00:06:23,704
-Ferguson, by people who had never had to
-find one.
-
-54
-00:06:24,804 --> 00:06:32,682
-“If you recruit badly... a poor
-recruitment department...
-
-55
-00:06:32,682 --> 00:06:40,975
-no leadership through the spine of the
-club, you will fail.”
-
-56
-00:06:42,075 --> 00:06:50,182
-And nobody can tell you precisely what
-they have spent trying to fix it.
-
-57
-00:06:51,282 --> 00:07:01,885
-Published totals: £1.25bn to over £2.5bn,
-depending who is counting.
-
-58
-00:07:02,985 --> 00:07:08,911
-A club this size ought to be the easiest
-in football to add up.
-
-59
-00:07:08,911 --> 00:07:11,262
-It is one of the hardest.
-
-60
-00:07:12,562 --> 00:07:14,866
-So what would actually fix it?
-
-61
-00:07:15,966 --> 00:07:21,022
-Almost nobody close to it thinks the
-answer is another manager.
-
-62
-00:07:22,122 --> 00:07:27,155
-Build the thing underneath first: the
-people who find
-
-63
-00:07:27,155 --> 00:07:32,853
-the players, keep them fit, and decide
-what the club is for.
-
-64
-00:07:33,953 --> 00:07:37,598
-Then appoint a manager into a club that
-works —
-
-65
-00:07:37,598 --> 00:07:41,398
-instead of asking him to be the thing that
-works.
-
-66
-00:07:42,498 --> 00:07:49,623
-That is the slow answer. Sacking somebody
-takes an afternoon.
-
-67
-00:07:50,923 --> 00:07:56,598
-They have not been short of money,
-managers, or chances to start again.
-
-68
-00:07:57,698 --> 00:08:02,541
-What they have been short of is a plan
-that outlived the person who made it.
-
 69
-00:08:03,641 --> 00:08:06,158
-So — what would you like me to make next?
+00:06:50,869 --> 00:06:54,384
+Thirteen years of looking for another
+Ferguson,
+
+70
+00:06:54,384 --> 00:06:57,376
+by people who had never had to find one.
+
+71
+00:06:58,476 --> 00:07:05,495
+“If you recruit badly, if your performance
+department is poor, your recruitment
+
+72
+00:07:05,495 --> 00:07:09,138
+department is poor, and there's no strong
+
+73
+00:07:09,138 --> 00:07:13,047
+leadership through the club, you will
+fail.”
+
+74
+00:07:14,147 --> 00:07:18,563
+In fairness, they did go and try to fix
+exactly that.
+
+75
+00:07:19,663 --> 00:07:26,627
+They hired Omar Berrada as chief
+executive, out of Manchester City.
+
+76
+00:07:26,627 --> 00:07:29,434
+That is the right instinct.
+
+77
+00:07:30,534 --> 00:07:35,069
+And Dan Ashworth from Newcastle as
+sporting director.
+
+78
+00:07:35,069 --> 00:07:38,406
+For that job, about as good as it gets.
+
+79
+00:07:39,506 --> 00:07:46,375
+1 July 2024 → 8 December 2024. One hundred
+and sixty days.
+
+80
+00:07:47,475 --> 00:07:53,363
+They built the structure. Then they
+churned the structure.
+
+81
+00:07:54,463 --> 00:07:59,967
+Nobody can tell you what it has cost.
+
+82
+00:08:01,067 --> 00:08:11,072
+£1.25bn to £2.5bn+, depending who's
+counting.
+
+83
+00:08:12,172 --> 00:08:14,483
+Listed on the New York Stock Exchange.
+
+84
+00:08:14,483 --> 00:08:18,132
+It should be one of the easiest clubs in
+football to add up.
+
+85
+00:08:18,132 --> 00:08:20,321
+It turns out to be one of the worst.
+
+86
+00:08:21,621 --> 00:08:24,629
+So, what should Manchester United actually
+do?
+
+87
+00:08:25,729 --> 00:08:27,116
+Not another manager.
+
+88
+00:08:27,116 --> 00:08:31,830
+That's the one thing we've proved doesn't
+work, thirteen times over.
+
+89
+00:08:32,930 --> 00:08:40,077
+Nobody at Manchester United is allowed to
+finish anything.
+
+90
+00:08:41,177 --> 00:08:47,620
+Ferguson got 26 years. The man hired to
+rebuild what Ferguson knew got 160 days.
+
+91
+00:08:48,720 --> 00:08:56,839
+Ten record signings, each bought for a
+different idea of what this team is.
+
+92
+00:08:56,839 --> 00:09:00,411
+That's not a recruitment problem.
+
+93
+00:09:01,511 --> 00:09:13,202
+Stop appointing on results. Start
+appointing on terms.
+
+94
+00:09:14,302 --> 00:09:25,587
+And leave Pochettino alone. Sacking him in
+May just buys you a ninth answer.
+
+95
+00:09:26,687 --> 00:09:33,194
+Judge him on whether the team is being
+built the way the club decided to build
+it.
+
+96
+00:09:34,294 --> 00:09:46,027
+People who need next season to go well
+cannot stop sacking people.
+
+97
+00:09:47,327 --> 00:09:52,639
+Not short of money. Not short of managers.
+Not short of chances to start again.
+
+98
+00:09:53,739 --> 00:09:58,070
+Short of a plan that outlived the person
+who came up with it.
+
+99
+00:10:01,070 --> 00:10:06,211
+What do you think Manchester United should
+do?
+
+100
+00:10:07,311 --> 00:10:12,068
+And if there's a video you'd like me to
+make next, drop your ideas in the
+comments.
 

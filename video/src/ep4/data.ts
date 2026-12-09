@@ -67,3 +67,21 @@ export const AUDIT = (D as any).recruitment.neville_carragher_audit;
 export const NOW = (D as any).current_season_2026_27;
 export const RECORDS = (D as any).club_records;
 export const HONOURS = (D as any).honours;
+
+/** The ten highest fees in the club's history, and the people hired to be the
+ *  structure. Both are read here rather than typed into a scene, so a change to
+ *  the documented file moves the frames. */
+export const FEES = (D as any).recruitment.record_fees_paid;
+export const FEE_ROWS = FEES.rows as [number, string, string, number, string, string][];
+export const FEE_SUM = Number(FEE_ROWS.reduce((a, r) => a + r[3], 0).toFixed(1));
+if (FEE_SUM !== FEES.sum_of_top_ten_gbp_m)
+  throw new Error(`the ten fees sum to ${FEE_SUM}, the file says ${FEES.sum_of_top_ten_gbp_m}`);
+/** Every one of the ten was bought after Ferguson left: the line says "all ten",
+ *  so it is counted rather than trusted. */
+export const FEES_AFTER_2013 = FEE_ROWS.every(
+  (r) => Number(String(r[4]).match(/\d{4}/)![0]) > 2013);
+
+export const LEADERSHIP = (D as any).structure.football_leadership;
+export const ASHWORTH_DAYS = Math.round(
+  (new Date(LEADERSHIP.ashworth.term_end).getTime() -
+   new Date(LEADERSHIP.ashworth.term_start).getTime()) / 86400000);

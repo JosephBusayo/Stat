@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { theme } from "../theme";
 import { CHALK, DIM, Plate, TypePlate } from "./kit";
-import { SINCE, ord, MANAGERS, type Manager } from "./data";
+import { SINCE, ord, MANAGERS, SPEND, type Manager } from "./data";
 
 const PLOT = { x0: 210, x1: 1710, y0: 300, y1: 820 };
 const DEEPEST = 16; // one place below the worst finish, so the worst bar is not flush to the floor
@@ -71,8 +71,8 @@ export const Flash: React.FC<{ m: Manager; i: number }> = ({ m, i }) => (
       <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 92,
         letterSpacing: "-.035em", color: CHALK }}>{m.short}</div>
       <div style={{ fontSize: 34, color: "rgba(237,241,236,.6)", marginTop: 6 }}>
-        {m.from.slice(0, 4)}{m.to === "present" ? "–" : `–${m.to.slice(0, 4)}`}
-        {m.role ? `  ·  ${m.role}` : ""}
+        {m.from.slice(0, 4)}{m.to === "present" ? " to now" : ` to ${m.to.slice(0, 4)}`}
+        {m.role ? `  /  ${m.role}` : ""}
       </div>
     </div>
     <div style={{ position: "absolute", right: 120, bottom: 150,
@@ -118,26 +118,68 @@ export const Bars: React.FC<{ rows: { label: string; v: number; note?: string }[
   );
 };
 
-/** Ten years, each one a loss. The point is the absence of a single good one. */
-export const TenYears: React.FC<{ delay?: number }> = ({ delay = 0 }) => {
+/** Ten years of transfer deficits, drawn as a chart rather than a row of tiles.
+ *
+ *  Honesty note, because this is the one place in the episode where a chart
+ *  could invent data. CIES publish the decade total and three facts about its
+ *  shape -- a deficit in every one of the ten years, seven of them past 100m,
+ *  and 2022 the worst at 234m -- but NOT a figure for each year. So each bar is
+ *  drawn only as deep as the published floor for that year, and its bottom edge
+ *  dissolves instead of ending. A faded edge says "at least this far" without
+ *  putting a number behind it. 2022 is the one bar with a hard bottom, because
+ *  2022 is the one year with a published figure.
+ */
+export const Deficits: React.FC<{ delay?: number }> = ({ delay = 0 }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const years = ["15", "16", "17", "18", "19", "20", "21", "22", "23", "24"];
+  const S = SPEND.monthly_report_97.facts.join(" ");
+  const worst = Number(S.match(/Record low -(\d+)m in (\d{4})/)![1]);
+  const worstYear = S.match(/Record low -\d+m in (\d{4})/)![1];
+  const past100 = Number(S.match(/exceeded 100m euros on (\w+) occasions/)![1] === "seven" ? 7 : 0);
+  if (!worst || past100 !== 7) throw new Error("CIES shape facts no longer parse");
+
+  const YEARS = ["2015","2016","2017","2018","2019","2020","2021","2022","2023","2024"];
+  const LAST_FIVE = YEARS.slice(-5);
+  const H = 400;                       // pixels for the deepest published figure
+  // The drawn floor for each year. 2022 has a published figure; the other four
+  // of the last five are published as "past 100m"; the first five are published
+  // only as "a deficit", so they get the shallowest bar there is. Every bar
+  // except 2022 then dissolves at the bottom, which is the chart saying "at
+  // least this far" without putting a number behind it.
+  const floor = (y: string) =>
+    y === worstYear ? worst : LAST_FIVE.includes(y) ? 115 : 62;
+  const depth = (y: string) => (floor(y) / worst) * H;
+
   return (
-    <div style={{ display: "flex", gap: 26, justifyContent: "center" }}>
-      {years.map((y, i) => {
-        const p = spring({ frame: f - delay - i * 5, fps, config: theme.spring.snappy });
-        return (
-          <div key={y} style={{ textAlign: "center", opacity: p,
-            transform: `translateY(${interpolate(p, [0, 1], [26, 0])}px)` }}>
-            <div style={{ width: 118, height: 118, border: `2px solid ${theme.colors.accent}`,
-              borderRadius: 6, display: "flex", alignItems: "center", justifyContent: "center",
-              fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 60,
-              color: theme.colors.accent }}>–</div>
-            <div style={{ fontSize: 28, color: DIM, marginTop: 12 }}>{y}</div>
-          </div>
-        );
-      })}
+    <div style={{ width: 1480 }}>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline" }}>
+        <span style={{ fontSize: 30, color: DIM }}>0</span>
+        <span style={{ fontSize: 30, color: DIM }}>Transfer balance, year by year</span>
+      </div>
+      <div style={{ height: 3, background: "rgba(237,241,236,.45)", marginTop: 8 }} />
+      <div style={{ display: "flex", gap: 22, alignItems: "flex-start", height: H + 120 }}>
+        {YEARS.map((y, i) => {
+          const p = spring({ frame: f - delay - i * 6, fps, config: theme.spring.smooth });
+          const hard = y === worstYear;
+          return (
+            <div key={y} style={{ flex: 1, textAlign: "center" }}>
+              <div style={{ height: depth(y) * p, borderRadius: "0 0 4px 4px",
+                background: hard
+                  ? theme.colors.accent
+                  : `linear-gradient(180deg, ${theme.colors.accent} 0%, ${theme.colors.accent} 34%, rgba(194,103,63,.35) 72%, rgba(194,103,63,0) 100%)` }} />
+              <div style={{ fontSize: 26, color: hard ? theme.colors.accent : DIM, marginTop: 10 }}>
+                {y.slice(2)}
+              </div>
+              {hard && (
+                <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 32,
+                  color: theme.colors.accent, marginTop: 4, opacity: p }}>
+                  €{worst}m
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 };

@@ -10,8 +10,8 @@
 // while the running clock still advances by the full duration.
 import fs from "node:fs";
 
-const N = JSON.parse(fs.readFileSync("narration-ep4.json", "utf8"));
-const D = JSON.parse(fs.readFileSync("durations-ep4.json", "utf8"));
+const N = JSON.parse(fs.readFileSync("narration-ep4b.json", "utf8"));
+const D = JSON.parse(fs.readFileSync("durations-ep4b.json", "utf8"));
 
 // Episode 004 has no block structure: the pauses were set per line when the
 // narration was recorded, 1.1s as a rule and 1.3s where a section changes, with

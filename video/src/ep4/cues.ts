@@ -8,8 +8,8 @@
 //
 // Consequence worth knowing: re-recording any line moves every scene after it,
 // automatically and correctly. Nothing is typed, so nothing can drift.
-import narration from "../../narration-ep4.json";
-import durations from "../../durations-ep4.json";
+import narration from "../../narration-ep4b.json";
+import durations from "../../durations-ep4b.json";
 
 export const FPS = 30;
 

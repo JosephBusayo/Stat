@@ -10,9 +10,10 @@ import { theme } from "../theme";
 import { AT, LEN, TOTAL, SPOKEN_FRAMES, FPS } from "./cues";
 import { Dark, Plate, NoPlate, TypePlate, Slam, Big, Fade, Lower, Centre, Kicker, Note,
   Stat, CHALK, DIM, INK } from "./kit";
-import { Finishes, Flash, CHURN, Bars, TenYears } from "./charts";
+import { Finishes, Flash, CHURN, Bars, Deficits } from "./charts";
 import { FERGUSON_PCT, BEST_SINCE, WORST_TWO, GAP, SECONDS, TOP4, OUTSIDE4,
-  SEASONS_SINCE, PERMANENT, MANAGERS } from "./data";
+  SEASONS_SINCE, PERMANENT, MANAGERS, FEE_ROWS, FEE_SUM, FEES_AFTER_2013,
+  LEADERSHIP, ASHWORTH_DAYS } from "./data";
 
 const F = (id: string) => ({ from: AT[id], durationInFrames: LEN[id] });
 const Scene: React.FC<{ id: string; children: React.ReactNode }> = ({ id, children }) => (
@@ -25,7 +26,7 @@ const pct = (n: number) => n.toFixed(1);
 const Voice: React.FC = () => (
   <>{Object.keys(LEN).map((id) => (
     <Sequence key={id} {...F(id)}>
-      <Audio src={staticFile(`audio-ep4/${id}.wav`)} />
+      <Audio src={staticFile(`audio-ep4b/${id}.wav`)} />
     </Sequence>
   ))}</>
 );
@@ -39,12 +40,12 @@ export const Episode4: React.FC = () => (
       <Plate src="players/ep004/ferguson-trophy.jpg" name="Manchester United" focus="50% 40%" warm dim={0.46} />
       <Lower>
         <Slam lines={["TWENTY LEAGUE TITLES.", "NOBODY HAS MORE."]} size={104} hero={1} />
-        <Note delay={120}>Thirteen of them in the Premier League — also a record.</Note>
+        <Note delay={120}>Thirteen of them in the Premier League, also a record.</Note>
       </Lower>
     </Scene>
 
     <Scene id="s1-fergie">
-      <Plate src="players/ep004/ferguson.jpg" name="Alex Ferguson · 1986–2013" focus="50% 24%" warm />
+      <Plate src="players/ep004/ferguson.jpg" name="Alex Ferguson / 1986 to 2013" focus="50% 24%" warm />
       <Lower>
         <div style={{ display: "flex", gap: 120, alignItems: "flex-end" }}>
           <Stat label="Matches in charge" n="1,500" delay={20} size={180} />
@@ -63,16 +64,16 @@ export const Episode4: React.FC = () => (
         </Fade>
         <Fade delay={74}>
           <div style={{ fontSize: 40, color: "rgba(237,241,236,.72)", marginTop: 36 }}>
-            13 league titles · 5 FA Cups · 2 European Cups
+            13 league titles / 5 FA Cups / 2 European Cups
           </div>
         </Fade>
       </Centre>
     </Scene>
 
     <Scene id="s1-treble">
-      <NoPlate />
+      <Plate src="players/ep004/treble-1999.jpg" name="The treble parade, 1999" focus="50% 46%" warm dim={0.5} />
       <Lower>
-        <Kicker>1998–99</Kicker>
+        <Kicker>1998/99</Kicker>
         <Slam lines={["THE LEAGUE.", "THE FA CUP.", "THE EUROPEAN CUP."]} size={96} hero={2} delay={10} />
         <Note delay={190}>And forty-five matches without defeat along the way.</Note>
       </Lower>
@@ -81,13 +82,13 @@ export const Episode4: React.FC = () => (
     <Scene id="s1-goals">
       <NoPlate />
       <Lower>
-        <Stat label="1999–2000 · league goals" n="97" delay={6} colour={theme.colors.gold} />
+        <Stat label="1999 to 2000 / league goals" n="97" delay={6} colour={theme.colors.gold} />
         <Note delay={80}>No United side has scored as many since.</Note>
       </Lower>
     </Scene>
 
     <Scene id="s1-2008">
-      <Plate src="players/ep004/ucl-2008.jpg" name="Moscow · May 2008" focus="50% 42%" warm dim={0.38} />
+      <Plate src="players/ep004/ucl-2008.jpg" name="Moscow / May 2008" focus="50% 42%" warm dim={0.38} />
       <Lower>
         <Slam lines={["CHAMPIONS OF EUROPE."]} size={104} />
         <Fade delay={190}>
@@ -124,7 +125,7 @@ export const Episode4: React.FC = () => (
     <Scene id="s2-since">
       <NoPlate />
       <Centre>
-        <div style={{ display: "flex", gap: 160, alignItems: "flex-end" }}>
+        <div style={{ display: "flex", gap: 260, alignItems: "flex-end" }}>
           <Stat label="Seasons since" n={String(SEASONS_SINCE)} delay={4} />
           <Stat label="Titles" n="0" delay={44} colour={theme.colors.accent} />
         </div>
@@ -162,7 +163,7 @@ export const Episode4: React.FC = () => (
         <Fade delay={70}>
           <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 96,
             color: theme.colors.accent, letterSpacing: "-.04em" }}>15th</div>
-          <div style={{ fontSize: 34, color: DIM }}>42 points · 2024/25</div>
+          <div style={{ fontSize: 34, color: DIM }}>42 points / 2024/25</div>
         </Fade>
       </div>
     </Scene>
@@ -194,7 +195,7 @@ export const Episode4: React.FC = () => (
     </Scene>
 
     <Scene id="s2-crowd">
-      <NoPlate />
+      <Plate src="players/ep004/city-defeat.jpg" name="Old Trafford, September" focus="58% 34%" dim={0.62} zoom={1.1} />
       <Centre>
         <Big n="74,161" delay={6} size={210} />
         <Fade delay={60}>
@@ -231,7 +232,7 @@ export const Episode4: React.FC = () => (
 
     {/* ---------------------------------------------------------------- 4. the managers */}
     <Scene id="s4-open">
-      <Plate src="players/ep004/pochettino.jpg" name="Mauricio Pochettino · 2026–" focus="50% 26%" dim={0.5} />
+      <Plate src="players/ep004/pochettino.jpg" name="Mauricio Pochettino / 2026 onwards" focus="50% 26%" dim={0.5} />
       <Lower><Slam lines={["THEY KEEP CHANGING", "THE MANAGER."]} size={112} hero={1} /></Lower>
     </Scene>
 
@@ -252,7 +253,7 @@ export const Episode4: React.FC = () => (
             color: "rgba(237,241,236,.7)", marginTop: 10 }}>men in that job</div>
           <Fade delay={26}>
             <div style={{ fontSize: 32, color: DIM, marginTop: 18 }}>
-              {PERMANENT.permanent} permanent · {PERMANENT.caretaker_or_interim} caretaker or interim
+              {PERMANENT.permanent} permanent / {PERMANENT.caretaker_or_interim} caretaker or interim
             </div>
           </Fade>
         </AbsoluteFill>
@@ -261,19 +262,19 @@ export const Episode4: React.FC = () => (
 
     <Scene id="s4-but">
       <AbsoluteFill style={{ background: INK }} />
-      <Lower><Slam lines={["BUT THAT ANSWER", "DOES NOT HOLD."]} size={120} hero={1} delay={4} /></Lower>
+      <Lower><Slam lines={["BUT THAT MIGHT NOT", "ACTUALLY BE TRUE."]} size={112} hero={1} delay={4} /></Lower>
     </Scene>
 
     <Scene id="s4-fergie">
       <Plate src="players/ep004/ferguson.jpg" name="Alex Ferguson" focus="50% 24%" dim={0.5} />
       <Lower>
-        <Kicker>Ferguson · 1986–2013</Kicker>
+        <Kicker>Ferguson / 1986 to 2013</Kicker>
         <Big n={pct(FERGUSON_PCT)} unit="%" delay={10} colour={theme.colors.gold} />
       </Lower>
     </Scene>
 
     <Scene id="s4-mourinho">
-      <Plate src="players/ep004/mourinho-united.jpg" name="José Mourinho · 2016–2018" focus="50% 30%" dim={0.5} />
+      <Plate src="players/ep004/mourinho-united.jpg" name="José Mourinho / 2016 to 2018" focus="50% 30%" dim={0.5} />
       <Lower>
         <Kicker>Best record of anyone since</Kicker>
         <Big n={pct(BEST_SINCE.win_pct)} unit="%" delay={10} />
@@ -293,7 +294,7 @@ export const Episode4: React.FC = () => (
             style={{ textAlign: "center" }} />
           <Fade delay={130}>
             <div style={{ fontSize: 40, color: "rgba(237,241,236,.66)", marginTop: 24 }}>
-              Two and a half years at almost Ferguson's rate — and nothing changed.
+              Two and a half years at almost Ferguson's rate, and nothing changed.
             </div>
           </Fade>
         </div>
@@ -301,7 +302,7 @@ export const Episode4: React.FC = () => (
     </Scene>
 
     <Scene id="s4-cause">
-      <Plate src="players/ep004/mourinho-intense.jpg" name="José Mourinho · sacked December 2018"
+      <Plate src="players/ep004/mourinho-intense.jpg" name="José Mourinho / sacked December 2018"
         focus="50% 26%" dim={0.5} />
       <Lower>
         <Slam lines={["HE WAS SACKED", "ANYWAY."]} size={120} hero={1} />
@@ -310,7 +311,7 @@ export const Episode4: React.FC = () => (
     </Scene>
 
     <Scene id="s4-neville">
-      <Plate src="players/ep004/gary-neville.webp" name="Gary Neville · November 2026"
+      <Plate src="players/ep004/gary-neville.webp" name="Gary Neville / November 2026"
         focus="50% 24%" dim={0.56} />
       <Lower>
         <Fade delay={10}>
@@ -338,7 +339,7 @@ export const Episode4: React.FC = () => (
                   {m.win_pct.toFixed(0)}<span style={{ fontSize: 60 }}>%</span>
                 </div>
                 <div style={{ fontSize: 26, color: DIM, marginTop: 10 }}>
-                  {m.from.slice(0, 4)}–{m.to === "present" ? "" : m.to.slice(0, 4)}
+                  {m.from.slice(0, 4)}{m.to === "present" ? " to now" : ` to ${m.to.slice(0, 4)}`}
                 </div>
               </Fade>
             </div>
@@ -392,7 +393,7 @@ export const Episode4: React.FC = () => (
     <Scene id="s6-audit">
       <NoPlate />
       <Centre>
-        <Kicker>2022 · every significant signing since Ferguson, sorted</Kicker>
+        <Kicker>2022 / every significant signing since Ferguson, sorted</Kicker>
         <Big n="33" delay={40} size={260} />
         <Fade delay={70}>
           <div style={{ fontSize: 44, letterSpacing: ".16em", textTransform: "uppercase",
@@ -402,7 +403,7 @@ export const Episode4: React.FC = () => (
     </Scene>
 
     <Scene id="s6-two">
-      <AbsoluteFill style={{ background: INK }} />
+      <Plate src="players/ep004/ibrahimovic.jpg" name="Zlatan Ibrahimović" focus="50% 22%" dim={0.64} zoom={1.06} />
       <Centre>
         <Big n="2" delay={4} colour={theme.colors.gold} />
         <Fade delay={30}>
@@ -436,9 +437,74 @@ export const Episode4: React.FC = () => (
           </div>
         </Fade>
         <Note delay={60} width={1300}>
-          So it says nothing about anyone signed since — but it tells you where
+          So it says nothing about anyone signed since, but it tells you where
           the club already was by then.
         </Note>
+      </Centre>
+    </Scene>
+
+    {/* The ten biggest fees in the club's history, cut one per beat the way the
+        thirteen managers were. No photographs of these players are held, so the
+        card is the fee and the name -- a designed absence, never somebody
+        else's face. */}
+    <Scene id="s6-ten">
+      <AbsoluteFill style={{ background: INK }} />
+      <Centre>
+        <Kicker>The ten biggest fees in the club's history</Kicker>
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(5, 1fr)", gap: 20,
+          marginTop: 44, width: 1620 }}>
+          {FEE_ROWS.map((r, i) => (
+            <Fade key={r[1]} delay={8 + i * 9}>
+              <div style={{ border: "2px solid rgba(237,241,236,.18)", borderRadius: 8,
+                padding: "22px 16px", textAlign: "center" }}>
+                <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 44,
+                  color: theme.colors.gold, letterSpacing: "-.03em" }}>£{r[3]}m</div>
+                <div style={{ fontSize: 26, color: CHALK, marginTop: 8, lineHeight: 1.25 }}>{r[1]}</div>
+              </div>
+            </Fade>
+          ))}
+        </div>
+      </Centre>
+    </Scene>
+
+    <Scene id="s6-allten">
+      <AbsoluteFill style={{ background: INK }} />
+      <Centre>
+        <Kicker>Every one of them bought after Ferguson left</Kicker>
+        <div style={{ marginTop: 18 }}>
+          <Big n={`£${FEE_SUM}m`} delay={10} colour={theme.colors.gold} size={190} />
+        </div>
+        <Fade delay={110}>
+          <div style={{ fontSize: 48, color: CHALK, marginTop: 36, lineHeight: 1.4 }}>
+            {FEES_AFTER_2013 ? "All ten." : ""} Not one of them has won a league title here.
+          </div>
+        </Fade>
+      </Centre>
+    </Scene>
+
+    <Scene id="s6-records">
+      <AbsoluteFill style={{ background: INK }} />
+      <Centre>
+        <div style={{ textAlign: "left" }}>
+          {[["British record", "Ángel Di María, 2014"],
+            ["British record again", "Paul Pogba, 2016"],
+            ["World record for a teenager", "Anthony Martial"],
+            ["World record for a defender", "Harry Maguire"]].map(([k, v], i) => (
+            <Fade key={k} delay={10 + i * 42}>
+              <div style={{ display: "flex", gap: 36, alignItems: "baseline", marginBottom: 22 }}>
+                <span style={{ fontSize: 32, letterSpacing: ".12em", textTransform: "uppercase",
+                  color: theme.colors.primary, width: 520 }}>{k}</span>
+                <span style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 56,
+                  color: CHALK, letterSpacing: "-.02em" }}>{v}</span>
+              </div>
+            </Fade>
+          ))}
+        </div>
+        <Fade delay={200}>
+          <div style={{ fontSize: 46, color: theme.colors.gold, marginTop: 40 }}>
+            They have not been outbid. They have been outthought.
+          </div>
+        </Fade>
       </Centre>
     </Scene>
 
@@ -452,9 +518,9 @@ export const Episode4: React.FC = () => (
     <Scene id="s6-cies">
       <AbsoluteFill style={{ background: INK }} />
       <Centre>
-        <Kicker>Net transfer balance · the ten years to 2024</Kicker>
+        <Kicker>Transfer deficit / the ten years to 2024</Kicker>
         <div style={{ marginTop: 20 }}>
-          <Big n="−€1.304bn" delay={30} colour={theme.colors.accent} size={190} />
+          <Big n="€1.304bn" delay={30} colour={theme.colors.accent} size={190} />
         </div>
         <Fade delay={120}>
           <div style={{ fontSize: 46, color: CHALK, marginTop: 36, lineHeight: 1.4 }}>
@@ -467,12 +533,12 @@ export const Episode4: React.FC = () => (
     <Scene id="s6-second">
       <AbsoluteFill style={{ background: INK, justifyContent: "center", alignItems: "center" }}>
         <div style={{ position: "absolute", top: 230 }}>
-          <Kicker>Net transfer balance · the ten years to 2024</Kicker>
+          <Kicker>Transfer deficit / the ten years to 2024</Kicker>
         </div>
         <Bars max={1304} delay={4} rows={[
-          { label: "1 · Manchester United", v: -1304 },
-          { label: "2 · Chelsea", v: -1209 },
-          { label: "3 · Paris Saint-Germain", v: -991 },
+          { label: "1 / Manchester United", v: -1304 },
+          { label: "2 / Chelsea", v: -1209 },
+          { label: "3 / Paris Saint-Germain", v: -991 },
         ]} />
       </AbsoluteFill>
     </Scene>
@@ -499,11 +565,11 @@ export const Episode4: React.FC = () => (
     <Scene id="s6-madrid">
       <AbsoluteFill style={{ background: INK, justifyContent: "center", alignItems: "center" }}>
         <div style={{ position: "absolute", top: 230 }}>
-          <Kicker>Net transfer balance · the ten years to 2024</Kicker>
+          <Kicker>Transfer deficit / the ten years to 2024</Kicker>
         </div>
         <Bars max={1304} delay={10} rows={[
           { label: "Manchester United", v: -1304, note: "1st of every club in world football" },
-          { label: "Real Madrid", v: -304, note: "25th — while winning the Champions League" },
+          { label: "Real Madrid", v: -304, note: "25th, while winning the Champions League" },
         ]} />
       </AbsoluteFill>
     </Scene>
@@ -511,10 +577,9 @@ export const Episode4: React.FC = () => (
     <Scene id="s6-everyyear">
       <AbsoluteFill style={{ background: INK }} />
       <Centre>
-        <Kicker>Transfer balance, year by year</Kicker>
-        <div style={{ marginTop: 44 }}><TenYears delay={20} /></div>
-        <Fade delay={120}>
-          <div style={{ fontSize: 44, color: theme.colors.accent, marginTop: 46 }}>
+        <Deficits delay={10} />
+        <Fade delay={150}>
+          <div style={{ fontSize: 44, color: theme.colors.accent, marginTop: 34 }}>
             A loss in every single one of the ten.
           </div>
         </Fade>
@@ -549,57 +614,38 @@ export const Episode4: React.FC = () => (
       </Centre>
     </Scene>
 
+    {/* The owner supplied a photograph of the two men together, which replaces
+        the split card that paired Ferguson with a type plate. One frame of the
+        pair says "they lost two" better than two frames of one each. */}
     <Scene id="s7-gill">
-      <AbsoluteFill style={{ flexDirection: "row" }}>
-        <div style={{ flex: 1, position: "relative", overflow: "hidden" }}>
-          <Plate src="players/ep004/ferguson.jpg" name="Alex Ferguson" focus="50% 22%" dim={0.46} zoom={1.08} />
-          <div style={{ position: "absolute", left: 0, right: 0, bottom: 140, textAlign: "center" }}>
-            <Fade delay={10}>
+      <Plate src="players/ep004/ferguson-gill.jpg" name="Alex Ferguson and David Gill"
+        focus="50% 34%" dim={0.56} zoom={1.08} />
+      <Lower>
+        <div style={{ display: "flex", gap: 110 }}>
+          <Fade delay={10}>
+            <div>
               <div style={{ fontSize: 30, letterSpacing: ".18em", textTransform: "uppercase",
                 color: DIM }}>Manager, 26 years</div>
-              <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 56,
+              <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 58,
                 color: CHALK, marginTop: 10 }}>Retired, May 2013</div>
-            </Fade>
-          </div>
-        </div>
-        <div style={{ flex: 1, position: "relative", overflow: "hidden" }}>
-          <TypePlate name="David Gill" role="Chief executive, 2003–2013" />
-          <div style={{ position: "absolute", left: 0, right: 0, bottom: 140, textAlign: "center" }}>
-            <Fade delay={60}>
+            </div>
+          </Fade>
+          <Fade delay={70}>
+            <div>
               <div style={{ fontSize: 30, letterSpacing: ".18em", textTransform: "uppercase",
-                color: DIM }}>Ran everything around him</div>
-              <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 56,
-                color: CHALK, marginTop: 10 }}>Left, same summer</div>
-            </Fade>
-          </div>
+                color: DIM }}>Chief executive, 2003 to 2013</div>
+              <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 58,
+                color: theme.colors.gold, marginTop: 10 }}>Left the same summer</div>
+            </div>
+          </Fade>
         </div>
-      </AbsoluteFill>
-    </Scene>
-
-    <Scene id="s7-both">
-      <AbsoluteFill style={{ background: INK }} />
-      <Centre>
-        <div style={{ display: "flex", gap: 120 }}>
-          <Fade delay={6}><div style={{ textAlign: "center" }}>
-            <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 76,
-              color: CHALK }}>The dugout</div></div></Fade>
-          <Fade delay={30}><div style={{ fontSize: 76, color: DIM }}>+</div></Fade>
-          <Fade delay={54}><div style={{ textAlign: "center" }}>
-            <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 76,
-              color: CHALK }}>The business</div></div></Fade>
-        </div>
-        <Fade delay={120}>
-          <div style={{ fontSize: 46, color: theme.colors.gold, marginTop: 50 }}>
-            Both gone at the same moment.
-          </div>
-        </Fade>
-      </Centre>
+      </Lower>
     </Scene>
 
     <Scene id="s7-search">
       <AbsoluteFill style={{ background: INK }} />
       <Centre>
-        <Slam lines={["THIRTEEN YEARS LOOKING", "FOR ANOTHER FERGUSON —"]} size={88}
+        <Slam lines={["THIRTEEN YEARS LOOKING", "FOR ANOTHER FERGUSON , "]} size={88}
           style={{ textAlign: "center" }} />
         <Fade delay={120}>
           <div style={{ fontSize: 48, color: theme.colors.gold, marginTop: 40, lineHeight: 1.35 }}>
@@ -610,7 +656,7 @@ export const Episode4: React.FC = () => (
     </Scene>
 
     <Scene id="s7-neville">
-      <Plate src="players/ep004/gary-neville.webp" name="Gary Neville · November 2026"
+      <Plate src="players/ep004/gary-neville.webp" name="Gary Neville / November 2026"
         focus="50% 24%" dim={0.58} />
       <Lower>
         <Fade delay={10}>
@@ -622,6 +668,58 @@ export const Episode4: React.FC = () => (
           </div>
         </Fade>
       </Lower>
+    </Scene>
+
+    {/* They did build the structure. Then they churned the structure. */}
+    <Scene id="s7-tried">
+      <AbsoluteFill style={{ background: INK }} />
+      <Centre>
+        <Slam lines={["AND THEY DID GO", "AND TRY TO FIX IT."]} size={104}
+          style={{ textAlign: "center" }} />
+      </Centre>
+    </Scene>
+
+    <Scene id="s7-berrada">
+      <Plate src="players/ep004/berrada.jpg" name={LEADERSHIP.berrada.name} focus="50% 30%" dim={0.5} />
+      <Lower>
+        <Kicker>{LEADERSHIP.berrada.role}, from {LEADERSHIP.berrada.from}</Kicker>
+        <Slam lines={["OUT OF", "MANCHESTER CITY."]} size={96} hero={1} delay={16} />
+        <Note delay={130}>Take the person from the club that has done it best.</Note>
+      </Lower>
+    </Scene>
+
+    <Scene id="s7-ashworth">
+      <Plate src="players/ep004/ashworth.jpg" name={LEADERSHIP.ashworth.name} focus="50% 26%" dim={0.5} />
+      <Lower>
+        <Kicker>{LEADERSHIP.ashworth.role}, out of Newcastle</Kicker>
+        <Slam lines={["ABOUT AS GOOD", "AS IT GETS."]} size={96} delay={16} />
+      </Lower>
+    </Scene>
+
+    <Scene id="s7-160">
+      <Plate src="players/ep004/ashworth.jpg" name={LEADERSHIP.ashworth.name} focus="50% 26%" dim={0.74} zoom={1.2} />
+      <Centre>
+        <Fade delay={6}>
+          <div style={{ fontSize: 40, color: DIM, letterSpacing: ".06em" }}>
+            1 July 2024 to 8 December 2024
+          </div>
+        </Fade>
+        <div style={{ marginTop: 16 }}>
+          <Big n={String(ASHWORTH_DAYS)} delay={46} colour={theme.colors.accent} size={250} />
+        </div>
+        <Fade delay={96}>
+          <div style={{ fontSize: 46, letterSpacing: ".16em", textTransform: "uppercase",
+            color: DIM, marginTop: 14 }}>days</div>
+        </Fade>
+      </Centre>
+    </Scene>
+
+    <Scene id="s7-point">
+      <AbsoluteFill style={{ background: INK }} />
+      <Centre>
+        <Slam lines={["THEY BUILT THE STRUCTURE.", "THEN THEY CHURNED IT."]} size={92} hero={1}
+          style={{ textAlign: "center" }} />
+      </Centre>
     </Scene>
 
     <Scene id="s7-unknowable">
@@ -663,82 +761,149 @@ export const Episode4: React.FC = () => (
         <Fade delay={80}>
           <div style={{ fontSize: 46, color: "rgba(237,241,236,.78)", marginTop: 40,
             lineHeight: 1.4, maxWidth: 1300 }}>
-            One of the easiest clubs in football to add up.<br />
-            <span style={{ color: theme.colors.gold }}>It is one of the hardest.</span>
+            It should be one of the easiest clubs in football to add up.<br />
+            <span style={{ color: theme.colors.gold }}>It turns out to be one of the worst.</span>
           </div>
         </Fade>
       </Centre>
     </Scene>
 
-    {/* ---------------------------------------------------------------- 8. the way back */}
-    <Scene id="s8-open">
+    {/* ---------------------------------------------------------------- 9. what should happen */}
+    <Scene id="s9-open">
       <AbsoluteFill style={{ background: INK }} />
-      <Centre><Slam lines={["SO WHAT WOULD", "ACTUALLY FIX IT?"]} size={118} hero={1}
+      <Centre><Slam lines={["SO WHAT SHOULD", "THEY ACTUALLY DO?"]} size={118} hero={1}
         style={{ textAlign: "center" }} /></Centre>
     </Scene>
 
-    <Scene id="s8-notmanager">
+    <Scene id="s9-not">
       <AbsoluteFill style={{ background: INK }} />
       <Centre>
         <div style={{ position: "relative", display: "inline-block" }}>
-          <Slam lines={["ANOTHER MANAGER"]} size={104} style={{ textAlign: "center" }} />
-          <Fade delay={70}>
+          <Slam lines={["NOT ANOTHER MANAGER"]} size={100} style={{ textAlign: "center" }} />
+          <Fade delay={60}>
             <div style={{ position: "absolute", left: -20, right: -20, top: "40%", height: 8,
               background: theme.colors.accent }} />
           </Fade>
         </div>
-        <Note delay={110}>Almost nobody who has looked closely believes that is the answer.</Note>
+        <Note delay={110}>Thirteen times is enough of a sample.</Note>
       </Centre>
     </Scene>
 
-    <Scene id="s8-structure">
+    <Scene id="s9-finish">
       <AbsoluteFill style={{ background: INK }} />
       <Centre>
-        <Kicker>Build the thing underneath first</Kicker>
-        <div style={{ marginTop: 44, textAlign: "left" }}>
-          {["The people who find the players",
-            "The people who keep them fit",
-            "The people who decide what the club is for"].map((t, i) => (
-            <Fade key={t} delay={30 + i * 60}>
-              <div style={{ display: "flex", gap: 32, alignItems: "baseline", marginBottom: 26 }}>
-                <span style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 46,
-                  color: theme.colors.primary }}>{String(i + 1).padStart(2, "0")}</span>
-                <span style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 60,
-                  color: CHALK, letterSpacing: "-.02em" }}>{t}</span>
-              </div>
-            </Fade>
-          ))}
+        <Slam lines={["NOBODY AT THIS CLUB", "IS ALLOWED TO", "FINISH ANYTHING."]} size={104} hero={2}
+          style={{ textAlign: "center" }} />
+      </Centre>
+    </Scene>
+
+    {/* The whole argument in one frame: the two tenures beside each other. */}
+    <Scene id="s9-contrast">
+      <AbsoluteFill style={{ background: INK }} />
+      <Centre>
+        <div style={{ display: "flex", gap: 260, alignItems: "flex-end" }}>
+          <Fade delay={6}>
+            <div style={{ textAlign: "center" }}>
+              <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 190,
+                color: theme.colors.gold, letterSpacing: "-.05em", lineHeight: 1 }}>26</div>
+              <div style={{ fontSize: 38, letterSpacing: ".16em", textTransform: "uppercase",
+                color: DIM, marginTop: 14 }}>years</div>
+              <div style={{ fontSize: 36, color: CHALK, marginTop: 10 }}>Ferguson</div>
+            </div>
+          </Fade>
+          <Fade delay={80}>
+            <div style={{ textAlign: "center" }}>
+              <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 190,
+                color: theme.colors.accent, letterSpacing: "-.05em", lineHeight: 1 }}>
+                {ASHWORTH_DAYS}</div>
+              <div style={{ fontSize: 38, letterSpacing: ".16em", textTransform: "uppercase",
+                color: DIM, marginTop: 14 }}>days</div>
+              <div style={{ fontSize: 36, color: CHALK, marginTop: 10 }}>
+                {LEADERSHIP.ashworth.name}</div>
+            </div>
+          </Fade>
         </div>
       </Centre>
     </Scene>
 
-    <Scene id="s8-into">
+    <Scene id="s9-regimes">
       <AbsoluteFill style={{ background: INK }} />
       <Centre>
-        <Fade delay={6}>
-          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 66,
-            lineHeight: 1.34, color: CHALK, maxWidth: 1500, letterSpacing: "-.02em" }}>
-            Appoint a manager into a club that already works —
-            <span style={{ color: theme.colors.gold }}> instead of asking a manager
-            to be the thing that makes it work.</span>
+        <Kicker>The ten record signings, by the year they were bought</Kicker>
+        <div style={{ display: "flex", gap: 14, marginTop: 50 }}>
+          {FEE_ROWS.map((r, i) => (
+            <Fade key={r[1]} delay={6 + i * 7}>
+              <div style={{ width: 150, height: 150, borderRadius: 8,
+                border: "2px solid rgba(237,241,236,.16)", display: "flex", flexDirection: "column",
+                alignItems: "center", justifyContent: "center" }}>
+                <div style={{ fontSize: 24, color: DIM }}>{String(r[4]).match(/\d{4}/)![0]}</div>
+                <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 30,
+                  color: CHALK, marginTop: 8, textAlign: "center", lineHeight: 1.2 }}>
+                  {r[1].split(" ").slice(-1)[0]}</div>
+              </div>
+            </Fade>
+          ))}
+        </div>
+        <Fade delay={150}>
+          <div style={{ fontSize: 46, color: theme.colors.gold, marginTop: 50 }}>
+            That is not a plan. That is ten plans.
           </div>
         </Fade>
       </Centre>
     </Scene>
 
-    <Scene id="s8-slow">
+    <Scene id="s9-term">
       <AbsoluteFill style={{ background: INK }} />
       <Centre>
         <Fade delay={6}>
-          <div style={{ fontSize: 46, color: DIM }}>The slow answer keeps losing to the fast one.</div>
+          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 72,
+            lineHeight: 1.3, color: CHALK, maxWidth: 1560, letterSpacing: "-.02em",
+            textAlign: "center" }}>
+            Stop appointing people on results.
+            <span style={{ color: theme.colors.gold }}> Start appointing them on terms.</span>
+          </div>
         </Fade>
-        <Slam lines={["SACKING SOMEBODY", "TAKES AN AFTERNOON."]} size={100} hero={1} delay={90}
-          style={{ textAlign: "center", marginTop: 44 }} />
+        <Note delay={140} width={1400}>
+          A sporting director on a contract longer than any manager will get.
+        </Note>
       </Centre>
     </Scene>
 
-    {/* ---------------------------------------------------------------- 9. close */}
-    <Scene id="s9-short">
+    <Scene id="s9-poch">
+      <Plate src="players/ep004/pochettino.jpg" name="Mauricio Pochettino" focus="50% 24%" dim={0.56} />
+      <Lower>
+        <Slam lines={["AND LEAVE", "HIM ALONE."]} size={104} hero={1} />
+        <Note delay={120}>
+          The eighth answer to a question nobody there has finished asking.
+        </Note>
+      </Lower>
+    </Scene>
+
+    <Scene id="s9-judge">
+      <AbsoluteFill style={{ background: INK }} />
+      <Centre>
+        <Fade delay={6}>
+          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 66,
+            lineHeight: 1.34, color: CHALK, maxWidth: 1560, letterSpacing: "-.02em",
+            textAlign: "center" }}>
+            Judge him on whether the team is being built the way the club decided
+            to build it.<span style={{ color: theme.colors.gold }}> Not on where they
+            finish in May.</span>
+          </div>
+        </Fade>
+      </Centre>
+    </Scene>
+
+    <Scene id="s9-owners">
+      <Plate src="players/ep004/joel-glazer.jpg" name="Joel Glazer" focus="50% 28%" dim={0.62} zoom={1.1} />
+      <Lower>
+        <Slam lines={["PEOPLE WHO NEED NEXT SEASON", "TO GO WELL CANNOT", "STOP SACKING PEOPLE."]}
+          size={76} hero={2} />
+      </Lower>
+    </Scene>
+
+    {/* ---------------------------------------------------------------- 10. close */}
+    <Scene id="s10-short">
       <AbsoluteFill style={{ background: INK }} />
       <Centre>
         <div style={{ display: "flex", gap: 80 }}>
@@ -757,7 +922,7 @@ export const Episode4: React.FC = () => (
       </Centre>
     </Scene>
 
-    <Scene id="s9-plan">
+    <Scene id="s10-plan">
       <AbsoluteFill style={{ background: INK }} />
       <Centre>
         <Slam lines={["WHAT THEY LACK IS A PLAN", "THAT OUTLIVES ITS AUTHOR."]} size={92} hero={1}
@@ -765,15 +930,31 @@ export const Episode4: React.FC = () => (
       </Centre>
     </Scene>
 
-    <Scene id="s9-next">
+    {/* Three seconds of air sit at the end of s10-plan's wav, so this card
+        arrives after the silence rather than needing a gap of its own. */}
+    <Scene id="s10-ask">
       <AbsoluteFill style={{ background: INK }} />
       <Centre>
         <Fade delay={4}>
-          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 86,
-            lineHeight: 1.24, color: CHALK, letterSpacing: "-.03em" }}>
-            So — what would you like<br />me to make next?
+          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 90,
+            lineHeight: 1.26, color: CHALK, letterSpacing: "-.03em", textAlign: "center" }}>
+            What do you think<br />
+            <span style={{ color: theme.colors.gold }}>they should do?</span>
           </div>
         </Fade>
+      </Centre>
+    </Scene>
+
+    <Scene id="s10-next">
+      <AbsoluteFill style={{ background: INK }} />
+      <Centre>
+        <Fade delay={4}>
+          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 80,
+            lineHeight: 1.26, color: CHALK, letterSpacing: "-.03em", textAlign: "center" }}>
+            And what should I<br />make next?
+          </div>
+        </Fade>
+        <Note delay={90}>Drop your ideas in the comments.</Note>
       </Centre>
     </Scene>
 
