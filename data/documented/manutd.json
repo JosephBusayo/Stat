@@ -690,5 +690,12 @@
    "_cross_check": "He said this after the 4-4 with Aston Villa on 8 November 2026 - the same match independently recorded in current_season_2026_27 as the joint highest-scoring match of the season. Two unrelated sources landing on the same date is the best confirmation available here.",
    "_caution": "'The ownership haven't got a clue' is his opinion, not a finding. If used, it is his line and must sound like one."
   }
+ },
+ "corporate": {
+  "nyse_listed": true,
+  "detail": "Manchester United plc is listed on the New York Stock Exchange and files 20-F annual reports with the SEC. CIK 0001549107.",
+  "source": "SEC EDGAR company record; see data/sec/README.md for the access attempt",
+  "read": "2026-12-09",
+  "status": "CLEARED"
  }
 }

@@ -1,100 +1,101 @@
 # Episode 004 — Why is Manchester United so bad?
 
-**Script, draft 1. Written 2026-12-09. Not yet recorded.**
+**Script, draft 2. Rewritten 2026-12-09 after the owner heard draft 1 and rejected it.**
 
-Narration of record: `video/narration-ep4.json`.
-Proof of record: `node video/claims-ep4.mjs video/narration-ep4.json data/documented/manutd.json` — **43 checked, 24 editorial, 0 problems.**
+Narration of record: `video/narration-ep4.json`
+Proof: `node video/claims-ep4.mjs video/narration-ep4.json data/documented/manutd.json` — **36 checked, 20 editorial, 0 problems.**
 
-Every line below that asserts anything has a function in the claims file that
-must return true against `data/documented/manutd.json`. It is not decoration:
-writing this script, it caught two lines resting on a quote that was only ever
-secondhand, which sent me to find the quote properly. Both now carry a date and
-a verbatim source.
+56 lines, 1,263 spoken words, **8m07s** recorded.
 
-**Sources are kept, never narrated.** Per the owner's instruction of 2026-12-09,
-no line says where anything came from, and nothing says it was double-checked.
-Where a human opinion is quoted it is attributed loosely and once — "one of the
-men who played in that team" — because an opinion needs an owner and a
-statistic does not.
+---
 
-Runtime: 930 spoken words, ~5.3 min of speech. With the owner's silences
-(1.8s between year entries, 1.1s elsewhere, 1.3s at section changes, 2.0s before
-the premise line) that lands around **6m45s**.
+## What draft 1 got wrong, in the owner's words
+
+> "What the hell was seventh, sixth, fourth? ... It just sounds like you're plotting out
+> random numbers." · "It sounds too automated." · "It feels like a machine speaking to
+> another machine." · "Describing what Manchester United is and what they've achieved, and
+> when you moved into what the problem is, it's hardly noticeable."
+
+Four separate faults, and they had one cause: **the script was written as a list of
+assertions rather than as speech.** 67 short declarative fragments in a row, several of
+them one word long. Each line was individually true and individually checkable, which is
+exactly why the problem was invisible while writing it — the claims checker passes a
+sentence that nobody could follow.
+
+What changed in draft 2:
+
+1. **The ordinal rattle is gone.** Eleven league positions read aloud in sequence are
+   not a drumbeat, they are noise. Replaced with the shape of the record, aggregated and
+   computed from the table rather than written from memory: *second twice, and that is as
+   close as they have got; six times out of thirteen in the top four, which means seven
+   times they did not.* Those aggregates are now counted inside the claims file.
+2. **Sentences have joints.** Subordinate clauses, "and", "but", "which means", "what
+   makes it strange is". A text-to-speech voice reading a full sentence sounds like a
+   person; the same voice reading four fragments sounds like a machine reading fragments.
+   The fragments were the automation, not the voice.
+3. **There is a real transition.** `s2-hinge`: *"Everything I have just described
+   happened before that May. None of it has happened since."* One sentence that turns the
+   kingdom into the problem, where draft 1 just stopped talking about trophies.
+4. **Ferguson is never named, but his picture is on screen.** Owner's note: everyone
+   knows who it is, so saying it is redundant — but the face has to be there.
+   Non-negotiable in the storyboard, since the words deliberately do not carry it.
 
 ---
 
 ## 1. THE KINGDOM
 
-*Built from the owner's opener: how good they were, stated as records rather than adjectives.*
+*How good they were, as records rather than adjectives. Ferguson is never named: his picture carries it, per the owner, 2026-12-09.*
 
 **`s1-open`**  
-No club has won the English league more times than Manchester United.
-
-**`s1-titles`**  
-Twenty English league titles. Thirteen of them in the Premier League, which is still a record.
-
-**`s1-europe`**  
-Three European Cups. Sixty-eight. Ninety-nine. Two thousand and eight.
-
-**`s1-treble`**  
-In nineteen ninety-nine they won the league, the F A Cup and the European Cup in a single season.
-
-**`s1-unbeaten`**  
-That run included forty-five matches without defeat.
-
-**`s1-goals`**  
-The following season they scored ninety-seven league goals. No United side has beaten it since.
-
-**`s1-2008`**  
-In two thousand and eight they won Europe again, and the best player in the world was theirs.
-
-**`s1-cleansheets`**  
-Then they went fourteen league games without conceding a single goal.
+No club has won the English league more often than Manchester United. Twenty titles in all, and thirteen of them in the Premier League.
 
 **`s1-fergie`**  
-One man built most of it. Twenty-six years. Fifteen hundred matches. Thirty-eight trophies.
+Most of that was built by one man, who took the job in nineteen eighty-six and kept it for twenty-six years. Fifteen hundred matches, and he won almost sixty percent of them.
 
-**`s1-fergie-rate`**  
-He won almost sixty percent of every match he ever took charge of.
+**`s1-trophies`**  
+Thirty-eight trophies, including thirteen league titles and two European Cups.
 
-**`s1-last`**  
-His final season ended with the title, and eighty-nine points.
+**`s1-treble`**  
+In nineteen ninety-nine his team won the league, the F A Cup and the European Cup in the same season, and went forty-five matches without losing a game along the way.
+
+**`s1-goals`**  
+The following year they scored ninety-seven league goals, which no United side has managed since.
+
+**`s1-2008`**  
+And by two thousand and eight they were champions of Europe again, with the best player in the world in their team, and a goalkeeper who went fourteen league games without letting anybody score.
+
+**`s1-last`**  ·  *1.3s pause after*  
+Then he won the league one more time and retired. Eighty-nine points, and a trophy on the way out, in May two thousand and thirteen.
 
 ---
 
-## 2. THE FALL
+## 2. THE HINGE, AND THE FALL
 
-*The spine. No word like 'inconsistent' is asserted -- the finishes say it.*
+*s2-hinge is the transition the first cut did not have. The fall is now shape, not a list of ordinals.*
 
-**`s2-retire`**  
-That was two thousand and thirteen. He retired in May.
+**`s2-hinge`**  
+Everything I have just described happened before that May. None of it has happened since.
 
-**`s2-thirteen`**  
-Since then, Manchester United have appointed eight permanent managers. Thirteen men in total have taken charge.
+**`s2-since`**  
+Thirteen seasons have gone by, and Manchester United have not won the league in any of them.
 
-**`s2-never`**  
-They have not won the league again.
+**`s2-shape`**  
+They have come second twice, and that is as close as they have got. Six times out of thirteen they finished in the top four, which means seven times they did not.
 
-**`s2-rattle`**  
-Seventh. Fourth. Fifth. Sixth. Second. Sixth. Third. Second. Sixth. Third. Eighth.
+**`s2-bad`**  
+And the bad seasons were worse than people tend to remember. Eighth one year. Then fifteenth, on forty-two points.
 
-**`s2-fifteenth`**  
-Then fifteenth. Forty-two points.
-
-**`s2-third`**  
-The very next season, third. Seventy-one points.
+**`s2-whiplash`**  
+What makes it strange is what happened next, because the season straight after they finished fifteenth, they came third.
 
 **`s2-now`**  
-And this season, the longest run without a win in the entire division belongs to Manchester United. Eleven games.
+Then this season arrived, and the longest run without a win anywhere in the division belongs to Manchester United. Eleven games.
 
 **`s2-crowd`**  
-The biggest crowd anywhere in the league this season watched Manchester United lose at home to Manchester City.
+In September, the biggest crowd at any match in the league all season, seventy-four thousand people, watched them lose at home to Manchester City.
 
-**`s2-crowd2`**  
-Seventy-four thousand, one hundred and sixty-one people.
-
-**`s2-nofloor`**  
-Champions. Fifteenth. Third. That is not a decline. A decline has a direction.
+**`s2-nofloor`**  ·  *2.0s pause after*  
+Champions, then fifteenth, then third, and now this. That is not a club in decline. A decline at least goes in one direction.
 
 ---
 
@@ -102,143 +103,126 @@ Champions. Fifteenth. Third. That is not a decline. A decline has a direction.
 
 *Text jumps onto the screen.*
 
-**`s3-title`**  
-So. Why is Manchester United so bad?
+**`s3-title`**  ·  *1.3s pause after*  
+So what is actually wrong with Manchester United?
 
 ---
 
-## 4. THE ANSWER EVERYONE GIVES -- AND WHY IT IS WRONG
+## 4. THE ANSWER EVERYONE GIVES -- AND WHY IT FAILS
 
-*The inversion. Open on the explanation the viewer already holds, then take it apart with our own numbers before quoting anyone.*
+*Open on the explanation the viewer already holds, dismantle it with our own numbers, then quote someone.*
 
 **`s4-open`**  
-Everyone starts in the same place. The managers.
+Ask that anywhere and you get the same answer first. They keep changing the manager.
 
 **`s4-churn`**  
-Thirteen in thirteen years. The churn is real.
+And they do. Eight permanent managers in thirteen years, with five caretakers in between, which is thirteen different men in that job since Ferguson left it.
 
 **`s4-but`**  
-But look at what they actually did.
+But I want to show you why that answer does not survive contact with the numbers.
 
 **`s4-fergie`**  
-Ferguson won fifty-nine point seven percent of his matches.
+Ferguson won fifty-nine point seven percent of the matches he took charge of.
 
 **`s4-mourinho`**  
-Jose Mourinho won fifty-eight point three percent of his.
+The best record of anyone who has followed him belongs to Jose Mourinho, at fifty-eight point three.
 
 **`s4-gap`**  
-Those two numbers are one and a half points apart.
-
-**`s4-point`**  
-A manager performing at almost exactly Ferguson's rate changed nothing at all.
+That is a difference of one and a third percentage points. So for two and a half years, Manchester United had a manager winning at very nearly Ferguson's rate, and it changed nothing whatsoever.
 
 **`s4-cause`**  
-So the sackings are not the cause. They are what a club does when it cannot find the cause.
+He was sacked anyway, which is what happens when a club cannot work out what is wrong with it. The manager is the one thing it knows how to replace.
 
 **`s4-neville`**  
-One of the men who played in that team said it out loud this November. You can keep changing the manager and thinking that's going to be the answer. But over eight managers in twelve years, it has been proven that it isn't.
+One of the players from that treble team put it bluntly last month. You can keep changing the manager and thinking that is going to be the answer, he said, but eight managers across twelve years have proved that it isn't.
 
 **`s4-worst`**  
-And the two worst win rates of the whole period are the two most recent. Just under thirty-eight percent. And just over thirty-eight percent.
+And the two worst records of the entire period have both come in the last five seasons. Thirty-eight percent, and thirty-eight percent.
 
-**`s4-pattern`**  
-Different managers. Same number. That is a pattern that does not live in the dugout.
+**`s4-pattern`**  ·  *1.3s pause after*  
+Different managers, different reputations, completely different methods, and the numbers keep arriving in the same place. Which tells you that whatever is wrong is not standing in the dugout.
 
 ---
 
 ## 5. THE COMMENT PROMPT
 
-*~40% in: invested, but before the midpoint drop-off.*
+*~45% in.*
 
-**`s5-comments`**  
-If you are a United fan, or you just watched all of this happen, when do you think it actually started? Put it in the comments.
+**`s5-comments`**  ·  *1.3s pause after*  
+If you follow United, or you have just watched all of this from a distance, I would genuinely like to know when you think it started going wrong. Leave it in the comments.
 
 ---
 
-## 6. THE SIGNINGS
-
-*The near-unanimous explanation, and the money.*
+## 6. THE SIGNINGS, AND THE MONEY
 
 **`s6-open`**  
-The second answer is the players.
+The second answer you hear is the players they bought.
 
 **`s6-audit`**  
-In two thousand and twenty-two, two former players sat down and went through every major signing since Ferguson left. Thirty-three of them.
+Back in two thousand and twenty-two, two former Premier League players sat down and went through every significant signing United had made since Ferguson left. Thirty-three of them. Then they sorted them into the ones that had worked and the ones that hadn't.
 
 **`s6-two`**  
-They rated two as successes. Zlatan Ibrahimovic. And Bruno Fernandes.
-
-**`s6-outof`**  
-Two, out of thirty-three.
+They found two that had worked. Zlatan Ibrahimovic, and Bruno Fernandes.
 
 **`s6-graveyard`**  
-One of them called the club a graveyard for football players.
+One of them called the club a graveyard for footballers.
 
 **`s6-caveat`**  
-That was two thousand and twenty-two, so it does not cover a single player bought since.
+That was four years ago, so it says nothing at all about anyone signed since. But it tells you where the club already was by then.
 
 **`s6-money`**  
-So here is what has happened to the money.
+Now look at what all of it cost.
 
 **`s6-cies`**  
-Across the ten years to twenty twenty-four, no club on earth had a worse transfer balance than Manchester United. Minus one point three billion euros.
+Across the ten years to twenty twenty-four, no club anywhere in world football had a worse transfer balance than Manchester United. One point three billion euros more spent than recovered.
 
 **`s6-second`**  
-Chelsea were second. Paris Saint-Germain third.
+Chelsea were second on that list, and Paris Saint-Germain third.
 
 **`s6-gross`**  
-And one club spent more than United did. Chelsea. United were second.
-
-**`s6-notrefused`**  
-So this is not a club that refused to spend. It is a club that spent almost more than anyone, and finished fifteenth.
+And only one club in the world spent more in total than United did, which was Chelsea. So this is not a club that refused to open its wallet.
 
 **`s6-madrid`**  
-Real Madrid were twenty-fifth. Minus three hundred and four million.
-
-**`s6-madrid-point`**  
-A quarter of United's deficit. While winning the Champions League.
+For some sense of scale, Real Madrid come twenty-fifth on that same list, at three hundred and four million. Roughly a quarter of United's figure, over exactly the same ten years, while winning the Champions League.
 
 **`s6-everyyear`**  
-And United did not have one bad window. They ran a deficit in every single one of those ten years.
+And this was not one catastrophic summer dragging a decade down with it. United lost money on transfers in every single one of those ten years.
 
-**`s6-policy`**  
-One bad year is bad luck. Ten is a policy.
+**`s6-policy`**  ·  *1.3s pause after*  
+One bad year is bad luck. Ten in a row is a way of working.
 
 ---
 
-## 7. THE PART NOBODY FILMS
+## 7. THE PART THAT NEVER MAKES THE HIGHLIGHTS
 
 *The explanatory section. Not one unverified figure in it.*
 
 **`s7-open`**  
-Which brings us to the part nobody films.
+Which brings us to the part that never makes the highlights.
 
 **`s7-two`**  
-In the summer of two thousand and thirteen, Manchester United did not lose one man. They lost two.
+In the summer of two thousand and thirteen, Manchester United did not lose one irreplaceable person. They lost two.
 
 **`s7-gill`**  
-Ferguson retired. And David Gill, who had run the club as chief executive for a decade, left in the same summer.
+Ferguson retired in the May. And David Gill, who had been chief executive for a decade and had run everything around him, left in the same summer.
 
 **`s7-both`**  
-The manager, and the executive who had appointed him. Gone at once.
+So the club lost the man in the dugout and the man who ran the business, at the same moment, after both had been there for years.
 
 **`s7-search`**  
-Everything after that was a search for a new Ferguson, run by people who had never hired one.
+What followed was thirteen years of searching for another Ferguson, carried out by people who had never had to find one.
 
 **`s7-neville`**  
-His verdict was blunt. If you recruit badly, if you have a poor performance department, a poor recruitment department, and no leadership through the spine of the club, you will fail.
+That same player had a blunt explanation for why none of it worked. If you recruit badly, he said, if your performance department is poor and your recruitment department is poor, and there is no strong leadership running right through the club, then you will fail. Whoever you put in charge.
 
 **`s7-unknowable`**  
-And nobody can tell you exactly what they have spent trying.
+And here is the detail that tells you the most. Nobody can tell you precisely what Manchester United have spent trying to fix this.
 
 **`s7-spread`**  
-The published totals run from about one and a quarter billion pounds to more than two and a half.
+The published totals run from about one and a quarter billion pounds to well over two and a half, depending on which years you count and whether you subtract the players they sold.
 
-**`s7-why`**  
-Not because the money is hidden. Because nobody counts it the same way twice. Different years. Some include sales. Some don't.
-
-**`s7-audit`**  
-A club this size should be the easiest in the world to audit. It is one of the hardest.
+**`s7-audit`**  ·  *1.3s pause after*  
+A club this size, listed on the New York Stock Exchange, ought to be one of the easiest in football to add up. It is one of the hardest.
 
 ---
 
@@ -247,19 +231,19 @@ A club this size should be the easiest in the world to audit. It is one of the h
 *Opinion, and it sounds like opinion.*
 
 **`s8-open`**  
-So what would fix it?
+So what would actually fix it?
 
 **`s8-notmanager`**  
-Almost nobody who has looked at this closely says the answer is another manager.
+Almost nobody who has looked at this closely believes the answer is another manager.
 
 **`s8-structure`**  
-They say build the structure first. The recruitment department. The performance staff. The people who decide who to buy, and why.
+The argument is that you build the thing underneath first. The people who find the players, the people who keep them fit, and the people who decide what the club is actually trying to be.
 
 **`s8-into`**  
-Then appoint a manager into that, rather than instead of it.
+And then you appoint a manager into a club that already works, instead of asking a manager to be the thing that makes it work.
 
-**`s8-slow`**  
-It is the slowest answer available. Which is probably why it keeps losing to the fast one.
+**`s8-slow`**  ·  *1.3s pause after*  
+That is the slow answer, and the slow answer keeps losing to the fast one. Sacking somebody takes an afternoon.
 
 ---
 
@@ -268,58 +252,54 @@ It is the slowest answer available. Which is probably why it keeps losing to the
 *Ends on the question. Nothing after it.*
 
 **`s9-short`**  
-Manchester United have not been short of money, or managers, or chances to change direction.
+Manchester United have not been short of money, or managers, or chances to start again.
 
 **`s9-plan`**  
-They have been short of a plan that outlasted the person who made it.
+What they have been short of is a plan that outlived the person who came up with it.
 
 **`s9-next`**  
 So, what would you like me to make next?
 
 ---
 
-## The three things in here that could go wrong, and what was done about them
+## One false line draft 1 contained, and how it was caught
 
-**1. "Thirteen managers" against a quote saying "eight".** Both are correct and
-the difference is caretakers: 8 permanent appointments, 5 interim or caretaker
-spells, 13 men in the dugout. A script that says thirteen in one breath and
-quotes eight in the next reads as an error even though it is not — so the
-opener now says **both numbers and labels them**. Michael Carrick appears twice
-in the table, as a 3-match caretaker in 2021 and as a permanent appointment
-later; that is not a duplicate row.
+Draft 1 said the two worst win rates of the post-Ferguson era were **"the two most
+recent"**. They are not: ten Hag and Carrick both come after Rangnick. It survived the
+first claims pass because the check I wrote for it asserted something weaker than the
+sentence did — it confirmed the two worst names and then checked a list length, which
+proves nothing about recency.
 
-**2. The 2022 signings audit is 2022.** It covers 2013–2022 and nothing since.
-`s6-caveat` says the year out loud and says it covers nothing bought since. That
-line is not optional and must not be cut for time: without it the segment is
-simply false about the current squad.
+So the lesson is not "check your lines", which was already the rule. It is that **a check
+has to assert the same thing the sentence does**, or it launders the error instead of
+catching it. The line now reads *"both come in the last five seasons"*, and the check
+tests the start year of each.
 
-**3. The current table is not in here.** League position and points change
-weekly and the source page generates them, so there is no figure to read. The
-section instead uses a divisional superlative that is pinned — the longest
-winless run in the whole league, 11 games — plus the biggest crowd of the
-season. **If a live table position is wanted on screen, re-read it on the day of
-recording and put the date beside it.**
+## Still true from draft 1, and still load-bearing
+
+- **`s6-caveat` cannot be cut for time.** The signings audit is from 2022 and says
+  nothing about anyone bought since. Without that line the segment is false about the
+  current squad. The check now also verifies that "four years ago" is arithmetically
+  right against the current year, so it fails by itself if this ships late.
+- **The live league table is deliberately absent.** It regenerates weekly and there is no
+  figure in the source to read. The section uses pinned superlatives instead: the
+  division's longest winless run, and the biggest crowd of the season. If a table
+  position is wanted on screen, re-read it on the recording day and date it.
 
 ## Deliberately left out
 
-- **Ownership as its own section.** The honest version of the charge is about
-  structure and decision-making, so a separate section says the same thing
-  twice. It is folded into section 7, and Neville's "the ownership haven't got a
-  clue" is left out: it is his opinion, and the section is stronger making the
-  argument than borrowing an insult.
-- **The Ratcliffe material** — the Howe veto, rookies in senior posts. All
-  anonymously sourced.
-- **The analytics department, the academy block, the 250 job cuts.** Widely
-  reported, none verified. Section 7 is built without them and does not need
-  them.
-- **The 29-match away unbeaten run of 2020–21.** A real club record, but set
-  under Solskjær, not in the Ferguson era. In a golden-age montage it would be
-  false by implication. Filed in the documented file with that warning attached.
+- Ownership as its own section — folded into section 7, because the honest version of the
+  charge is about structure, and a separate section says the same thing twice.
+- "The ownership haven't got a clue" — his opinion, and the section is stronger making
+  the argument than borrowing an insult.
+- The analytics department, the academy block, the 250 job cuts: widely reported, none
+  verified.
+- The 29-match away unbeaten run of 2020–21 — a real club record, but set under
+  Solskjær. Inside a golden-age montage it would be false by implication.
 
-## Next, in order
+## Next
 
-1. Owner reads this script.
-2. Record with Kokoro `bf_lily`, pace 0.9.
-3. **Send the owner the narration as a single audio file** and wait. Established
-   on episode 003: the cheap moment to judge the read is before any scene exists.
-4. Only then build scenes, generate cue timings, render.
+1. Owner judges the read on `preview/narration-ep4.mp3`.
+2. Voice: `preview/voice-ab-lily-then-alice.mp3` is the same six lines in `bf_lily`
+   and then `bf_alice`, for a decision on the voice separately from the writing.
+3. Then scenes, cue timings, render. Not before.

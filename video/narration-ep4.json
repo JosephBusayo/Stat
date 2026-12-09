@@ -1,341 +1,286 @@
 [
  {
   "id": "s1-open",
-  "vo": "No club has won the English league more times than Manchester United.",
-  "sub": "No club has won the English league more times than Manchester United."
- },
- {
-  "id": "s1-titles",
-  "vo": "Twenty English league titles. Thirteen of them in the Premier League, which is still a record.",
-  "sub": "20 English league titles. 13 in the Premier League — still a record."
- },
- {
-  "id": "s1-europe",
-  "vo": "Three European Cups. Sixty-eight. Ninety-nine. Two thousand and eight.",
-  "sub": "3 European Cups. 1968. 1999. 2008."
- },
- {
-  "id": "s1-treble",
-  "vo": "In nineteen ninety-nine they won the league, the F A Cup and the European Cup in a single season.",
-  "sub": "In 1999 they won the league, the FA Cup and the European Cup in one season."
- },
- {
-  "id": "s1-unbeaten",
-  "vo": "That run included forty-five matches without defeat.",
-  "sub": "That run included 45 matches without defeat."
- },
- {
-  "id": "s1-goals",
-  "vo": "The following season they scored ninety-seven league goals. No United side has beaten it since.",
-  "sub": "The next season: 97 league goals. Never beaten since."
- },
- {
-  "id": "s1-2008",
-  "vo": "In two thousand and eight they won Europe again, and the best player in the world was theirs.",
-  "sub": "In 2008 they won Europe again — and had the best player in the world."
- },
- {
-  "id": "s1-cleansheets",
-  "vo": "Then they went fourteen league games without conceding a single goal.",
-  "sub": "Then: 14 league games without conceding."
+  "vo": "No club has won the English league more often than Manchester United. Twenty titles in all, and thirteen of them in the Premier League.",
+  "sub": "No club has won the English league more often. 20 titles — 13 of them in the Premier League."
  },
  {
   "id": "s1-fergie",
-  "vo": "One man built most of it. Twenty-six years. Fifteen hundred matches. Thirty-eight trophies.",
-  "sub": "One man built most of it. 26 years. 1,500 matches. 38 trophies."
+  "vo": "Most of that was built by one man, who took the job in nineteen eighty-six and kept it for twenty-six years. Fifteen hundred matches, and he won almost sixty percent of them.",
+  "sub": "Most of it was built by one man. 26 years, 1,500 matches, almost 60% won."
  },
  {
-  "id": "s1-fergie-rate",
-  "vo": "He won almost sixty percent of every match he ever took charge of.",
-  "sub": "He won almost 60% of every match he took charge of."
+  "id": "s1-trophies",
+  "vo": "Thirty-eight trophies, including thirteen league titles and two European Cups.",
+  "sub": "38 trophies. 13 league titles. 2 European Cups."
+ },
+ {
+  "id": "s1-treble",
+  "vo": "In nineteen ninety-nine his team won the league, the F A Cup and the European Cup in the same season, and went forty-five matches without losing a game along the way.",
+  "sub": "In 1999 they won all three — and went 45 matches unbeaten along the way."
+ },
+ {
+  "id": "s1-goals",
+  "vo": "The following year they scored ninety-seven league goals, which no United side has managed since.",
+  "sub": "The next year: 97 league goals. Never matched since."
+ },
+ {
+  "id": "s1-2008",
+  "vo": "And by two thousand and eight they were champions of Europe again, with the best player in the world in their team, and a goalkeeper who went fourteen league games without letting anybody score.",
+  "sub": "By 2008: champions of Europe again, the world's best player, and 14 league games without conceding."
  },
  {
   "id": "s1-last",
-  "vo": "His final season ended with the title, and eighty-nine points.",
-  "sub": "His final season: champions, 89 points.",
+  "vo": "Then he won the league one more time and retired. Eighty-nine points, and a trophy on the way out, in May two thousand and thirteen.",
+  "sub": "Then one more title, and he retired. 89 points. May 2013.",
   "gap": 1.3
  },
  {
-  "id": "s2-retire",
-  "vo": "That was two thousand and thirteen. He retired in May.",
-  "sub": "That was 2013. He retired in May."
+  "id": "s2-hinge",
+  "vo": "Everything I have just described happened before that May. None of it has happened since.",
+  "sub": "Everything so far happened before that May. None of it has happened since."
  },
  {
-  "id": "s2-thirteen",
-  "vo": "Since then, Manchester United have appointed eight permanent managers. Thirteen men in total have taken charge.",
-  "sub": "Since then: 8 permanent managers. 13 men in charge."
+  "id": "s2-since",
+  "vo": "Thirteen seasons have gone by, and Manchester United have not won the league in any of them.",
+  "sub": "13 seasons since. No title in any of them."
  },
  {
-  "id": "s2-never",
-  "vo": "They have not won the league again.",
-  "sub": "They have not won the league again."
+  "id": "s2-shape",
+  "vo": "They have come second twice, and that is as close as they have got. Six times out of thirteen they finished in the top four, which means seven times they did not.",
+  "sub": "Second twice — their closest. Top four in 6 of 13 seasons. Outside it in 7."
  },
  {
-  "id": "s2-rattle",
-  "vo": "Seventh. Fourth. Fifth. Sixth. Second. Sixth. Third. Second. Sixth. Third. Eighth.",
-  "sub": "7th. 4th. 5th. 6th. 2nd. 6th. 3rd. 2nd. 6th. 3rd. 8th."
+  "id": "s2-bad",
+  "vo": "And the bad seasons were worse than people tend to remember. Eighth one year. Then fifteenth, on forty-two points.",
+  "sub": "The bad seasons were worse than people remember. 8th. Then 15th, on 42 points."
  },
  {
-  "id": "s2-fifteenth",
-  "vo": "Then fifteenth. Forty-two points.",
-  "sub": "Then 15th. 42 points."
- },
- {
-  "id": "s2-third",
-  "vo": "The very next season, third. Seventy-one points.",
-  "sub": "The next season: 3rd. 71 points."
+  "id": "s2-whiplash",
+  "vo": "What makes it strange is what happened next, because the season straight after they finished fifteenth, they came third.",
+  "sub": "And the season straight after finishing 15th, they came third."
  },
  {
   "id": "s2-now",
-  "vo": "And this season, the longest run without a win in the entire division belongs to Manchester United. Eleven games.",
-  "sub": "This season: the division's longest winless run. 11 games."
+  "vo": "Then this season arrived, and the longest run without a win anywhere in the division belongs to Manchester United. Eleven games.",
+  "sub": "Then this season: the division's longest winless run. 11 games."
  },
  {
   "id": "s2-crowd",
-  "vo": "The biggest crowd anywhere in the league this season watched Manchester United lose at home to Manchester City.",
-  "sub": "The league's biggest crowd this season watched United lose at home to City."
- },
- {
-  "id": "s2-crowd2",
-  "vo": "Seventy-four thousand, one hundred and sixty-one people.",
-  "sub": "74,161 people."
+  "vo": "In September, the biggest crowd at any match in the league all season, seventy-four thousand people, watched them lose at home to Manchester City.",
+  "sub": "September: the league's biggest crowd of the season, 74,161, watched them lose at home to City."
  },
  {
   "id": "s2-nofloor",
-  "vo": "Champions. Fifteenth. Third. That is not a decline. A decline has a direction.",
-  "sub": "Champions. 15th. 3rd. That is not a decline — a decline has a direction.",
+  "vo": "Champions, then fifteenth, then third, and now this. That is not a club in decline. A decline at least goes in one direction.",
+  "sub": "Champions. 15th. 3rd. Now this. That is not a decline — a decline goes one way.",
   "gap": 2.0
  },
  {
   "id": "s3-title",
-  "vo": "So. Why is Manchester United so bad?",
-  "sub": "So — why is Manchester United so bad?",
+  "vo": "So what is actually wrong with Manchester United?",
+  "sub": "So what is actually wrong with Manchester United?",
   "gap": 1.3
  },
  {
   "id": "s4-open",
-  "vo": "Everyone starts in the same place. The managers.",
-  "sub": "Everyone starts in the same place. The managers."
+  "vo": "Ask that anywhere and you get the same answer first. They keep changing the manager.",
+  "sub": "Ask anywhere and you get the same answer. They keep changing the manager."
  },
  {
   "id": "s4-churn",
-  "vo": "Thirteen in thirteen years. The churn is real.",
-  "sub": "13 in 13 years. The churn is real."
+  "vo": "And they do. Eight permanent managers in thirteen years, with five caretakers in between, which is thirteen different men in that job since Ferguson left it.",
+  "sub": "And they do. 8 permanent managers, 5 caretakers — 13 men in the job."
  },
  {
   "id": "s4-but",
-  "vo": "But look at what they actually did.",
-  "sub": "But look at what they actually did."
+  "vo": "But I want to show you why that answer does not survive contact with the numbers.",
+  "sub": "But that answer does not survive contact with the numbers."
  },
  {
   "id": "s4-fergie",
-  "vo": "Ferguson won fifty-nine point seven percent of his matches.",
-  "sub": "Ferguson: 59.7% of his matches won."
+  "vo": "Ferguson won fifty-nine point seven percent of the matches he took charge of.",
+  "sub": "Ferguson won 59.7% of his matches."
  },
  {
   "id": "s4-mourinho",
-  "vo": "Jose Mourinho won fifty-eight point three percent of his.",
-  "sub": "José Mourinho: 58.3%."
+  "vo": "The best record of anyone who has followed him belongs to Jose Mourinho, at fifty-eight point three.",
+  "sub": "The best record since belongs to José Mourinho: 58.3%."
  },
  {
   "id": "s4-gap",
-  "vo": "Those two numbers are one and a half points apart.",
-  "sub": "1.4 points apart."
- },
- {
-  "id": "s4-point",
-  "vo": "A manager performing at almost exactly Ferguson's rate changed nothing at all.",
-  "sub": "A manager at almost exactly Ferguson's rate changed nothing."
+  "vo": "That is a difference of one and a third percentage points. So for two and a half years, Manchester United had a manager winning at very nearly Ferguson's rate, and it changed nothing whatsoever.",
+  "sub": "A difference of 1.34 points. For two and a half years they had a manager at almost Ferguson's rate — and nothing changed."
  },
  {
   "id": "s4-cause",
-  "vo": "So the sackings are not the cause. They are what a club does when it cannot find the cause.",
-  "sub": "The sackings are not the cause. They are what you do when you cannot find it."
+  "vo": "He was sacked anyway, which is what happens when a club cannot work out what is wrong with it. The manager is the one thing it knows how to replace.",
+  "sub": "He was sacked anyway. The manager is the one thing a club knows how to replace."
  },
  {
   "id": "s4-neville",
-  "vo": "One of the men who played in that team said it out loud this November. You can keep changing the manager and thinking that's going to be the answer. But over eight managers in twelve years, it has been proven that it isn't.",
-  "sub": "One of that team, this November: “You can keep changing the manager... over eight managers in 12 years, that's not the answer.”"
+  "vo": "One of the players from that treble team put it bluntly last month. You can keep changing the manager and thinking that is going to be the answer, he said, but eight managers across twelve years have proved that it isn't.",
+  "sub": "One of that treble team, last month: “eight managers in 12 years have proved that's not the answer.”"
  },
  {
   "id": "s4-worst",
-  "vo": "And the two worst win rates of the whole period are the two most recent. Just under thirty-eight percent. And just over thirty-eight percent.",
-  "sub": "The two worst win rates of the era are the two most recent. 37.9%. 38.1%."
+  "vo": "And the two worst records of the entire period have both come in the last five seasons. Thirty-eight percent, and thirty-eight percent.",
+  "sub": "The two worst records of the era both come from the last five seasons. 37.9%. 38.1%."
  },
  {
   "id": "s4-pattern",
-  "vo": "Different managers. Same number. That is a pattern that does not live in the dugout.",
-  "sub": "Different managers. Same number. That pattern does not live in the dugout.",
+  "vo": "Different managers, different reputations, completely different methods, and the numbers keep arriving in the same place. Which tells you that whatever is wrong is not standing in the dugout.",
+  "sub": "Different managers, different methods, the same numbers. Whatever is wrong is not in the dugout.",
   "gap": 1.3
  },
  {
   "id": "s5-comments",
-  "vo": "If you are a United fan, or you just watched all of this happen, when do you think it actually started? Put it in the comments.",
-  "sub": "United fan? When do you think it actually started? Tell me in the comments.",
+  "vo": "If you follow United, or you have just watched all of this from a distance, I would genuinely like to know when you think it started going wrong. Leave it in the comments.",
+  "sub": "When do you think it actually started going wrong? Leave it in the comments.",
   "gap": 1.3
  },
  {
   "id": "s6-open",
-  "vo": "The second answer is the players.",
-  "sub": "The second answer is the players."
+  "vo": "The second answer you hear is the players they bought.",
+  "sub": "The second answer is the players they bought."
  },
  {
   "id": "s6-audit",
-  "vo": "In two thousand and twenty-two, two former players sat down and went through every major signing since Ferguson left. Thirty-three of them.",
-  "sub": "In 2022, two ex-players went through every major signing since Ferguson. 33 of them."
+  "vo": "Back in two thousand and twenty-two, two former Premier League players sat down and went through every significant signing United had made since Ferguson left. Thirty-three of them. Then they sorted them into the ones that had worked and the ones that hadn't.",
+  "sub": "In 2022, two ex-players went through all 33 major signings since Ferguson — and sorted them."
  },
  {
   "id": "s6-two",
-  "vo": "They rated two as successes. Zlatan Ibrahimovic. And Bruno Fernandes.",
-  "sub": "They rated two as successes. Ibrahimović. Bruno Fernandes."
- },
- {
-  "id": "s6-outof",
-  "vo": "Two, out of thirty-three.",
-  "sub": "Two. Out of 33."
+  "vo": "They found two that had worked. Zlatan Ibrahimovic, and Bruno Fernandes.",
+  "sub": "Two had worked. Ibrahimović and Bruno Fernandes."
  },
  {
   "id": "s6-graveyard",
-  "vo": "One of them called the club a graveyard for football players.",
-  "sub": "One called the club \"a graveyard for football players\"."
+  "vo": "One of them called the club a graveyard for footballers.",
+  "sub": "One called the club “a graveyard for football players”."
  },
  {
   "id": "s6-caveat",
-  "vo": "That was two thousand and twenty-two, so it does not cover a single player bought since.",
-  "sub": "That was 2022 — it covers nothing bought since."
+  "vo": "That was four years ago, so it says nothing at all about anyone signed since. But it tells you where the club already was by then.",
+  "sub": "That was four years ago — it says nothing about anyone signed since."
  },
  {
   "id": "s6-money",
-  "vo": "So here is what has happened to the money.",
-  "sub": "So here is what happened to the money."
+  "vo": "Now look at what all of it cost.",
+  "sub": "Now look at what it cost."
  },
  {
   "id": "s6-cies",
-  "vo": "Across the ten years to twenty twenty-four, no club on earth had a worse transfer balance than Manchester United. Minus one point three billion euros.",
-  "sub": "The decade to 2024: the worst transfer balance of any club on earth. −€1.304bn."
+  "vo": "Across the ten years to twenty twenty-four, no club anywhere in world football had a worse transfer balance than Manchester United. One point three billion euros more spent than recovered.",
+  "sub": "The decade to 2024: the worst transfer balance of any club in world football. −€1.304bn."
  },
  {
   "id": "s6-second",
-  "vo": "Chelsea were second. Paris Saint-Germain third.",
+  "vo": "Chelsea were second on that list, and Paris Saint-Germain third.",
   "sub": "Chelsea 2nd. Paris Saint-Germain 3rd."
  },
  {
   "id": "s6-gross",
-  "vo": "And one club spent more than United did. Chelsea. United were second.",
-  "sub": "Only one club spent more than United: Chelsea. United were second."
- },
- {
-  "id": "s6-notrefused",
-  "vo": "So this is not a club that refused to spend. It is a club that spent almost more than anyone, and finished fifteenth.",
-  "sub": "This is not a club that refused to spend. It spent more than almost anyone — and finished 15th."
+  "vo": "And only one club in the world spent more in total than United did, which was Chelsea. So this is not a club that refused to open its wallet.",
+  "sub": "Only Chelsea spent more in total. This is not a club that refused to spend."
  },
  {
   "id": "s6-madrid",
-  "vo": "Real Madrid were twenty-fifth. Minus three hundred and four million.",
-  "sub": "Real Madrid: 25th. −€304m."
- },
- {
-  "id": "s6-madrid-point",
-  "vo": "A quarter of United's deficit. While winning the Champions League.",
-  "sub": "A quarter of United's deficit — while winning the Champions League."
+  "vo": "For some sense of scale, Real Madrid come twenty-fifth on that same list, at three hundred and four million. Roughly a quarter of United's figure, over exactly the same ten years, while winning the Champions League.",
+  "sub": "Real Madrid: 25th, −€304m. A quarter of United's figure — while winning the Champions League."
  },
  {
   "id": "s6-everyyear",
-  "vo": "And United did not have one bad window. They ran a deficit in every single one of those ten years.",
-  "sub": "And not one bad window — a deficit in all ten years."
+  "vo": "And this was not one catastrophic summer dragging a decade down with it. United lost money on transfers in every single one of those ten years.",
+  "sub": "And not one bad summer — a deficit in every one of those ten years."
  },
  {
   "id": "s6-policy",
-  "vo": "One bad year is bad luck. Ten is a policy.",
-  "sub": "One bad year is bad luck. Ten is a policy.",
+  "vo": "One bad year is bad luck. Ten in a row is a way of working.",
+  "sub": "One bad year is bad luck. Ten in a row is a way of working.",
   "gap": 1.3
  },
  {
   "id": "s7-open",
-  "vo": "Which brings us to the part nobody films.",
-  "sub": "Which brings us to the part nobody films."
+  "vo": "Which brings us to the part that never makes the highlights.",
+  "sub": "Which brings us to the part that never makes the highlights."
  },
  {
   "id": "s7-two",
-  "vo": "In the summer of two thousand and thirteen, Manchester United did not lose one man. They lost two.",
-  "sub": "In summer 2013 United did not lose one man. They lost two."
+  "vo": "In the summer of two thousand and thirteen, Manchester United did not lose one irreplaceable person. They lost two.",
+  "sub": "In the summer of 2013 they did not lose one irreplaceable person. They lost two."
  },
  {
   "id": "s7-gill",
-  "vo": "Ferguson retired. And David Gill, who had run the club as chief executive for a decade, left in the same summer.",
-  "sub": "Ferguson retired. David Gill, chief executive for a decade, left the same summer."
+  "vo": "Ferguson retired in the May. And David Gill, who had been chief executive for a decade and had run everything around him, left in the same summer.",
+  "sub": "Ferguson retired in May. David Gill, chief executive for a decade, left the same summer."
  },
  {
   "id": "s7-both",
-  "vo": "The manager, and the executive who had appointed him. Gone at once.",
-  "sub": "The manager, and the executive who appointed him. Gone at once."
+  "vo": "So the club lost the man in the dugout and the man who ran the business, at the same moment, after both had been there for years.",
+  "sub": "The man in the dugout and the man running the business. Gone at the same moment."
  },
  {
   "id": "s7-search",
-  "vo": "Everything after that was a search for a new Ferguson, run by people who had never hired one.",
-  "sub": "Everything after was a search for a new Ferguson, run by people who had never hired one."
+  "vo": "What followed was thirteen years of searching for another Ferguson, carried out by people who had never had to find one.",
+  "sub": "What followed: 13 years of searching for another Ferguson, by people who had never had to find one."
  },
  {
   "id": "s7-neville",
-  "vo": "His verdict was blunt. If you recruit badly, if you have a poor performance department, a poor recruitment department, and no leadership through the spine of the club, you will fail.",
+  "vo": "That same player had a blunt explanation for why none of it worked. If you recruit badly, he said, if your performance department is poor and your recruitment department is poor, and there is no strong leadership running right through the club, then you will fail. Whoever you put in charge.",
   "sub": "“If you recruit badly... a poor recruitment department... no leadership through the spine of the club, you will fail.”"
  },
  {
   "id": "s7-unknowable",
-  "vo": "And nobody can tell you exactly what they have spent trying.",
-  "sub": "And nobody can tell you exactly what they spent trying."
+  "vo": "And here is the detail that tells you the most. Nobody can tell you precisely what Manchester United have spent trying to fix this.",
+  "sub": "And nobody can tell you precisely what they have spent trying to fix it."
  },
  {
   "id": "s7-spread",
-  "vo": "The published totals run from about one and a quarter billion pounds to more than two and a half.",
-  "sub": "Published totals: from about £1.25bn to more than £2.5bn."
- },
- {
-  "id": "s7-why",
-  "vo": "Not because the money is hidden. Because nobody counts it the same way twice. Different years. Some include sales. Some don't.",
-  "sub": "Not because it is hidden — because nobody counts it the same way twice."
+  "vo": "The published totals run from about one and a quarter billion pounds to well over two and a half, depending on which years you count and whether you subtract the players they sold.",
+  "sub": "Published totals: £1.25bn to over £2.5bn, depending who is counting."
  },
  {
   "id": "s7-audit",
-  "vo": "A club this size should be the easiest in the world to audit. It is one of the hardest.",
-  "sub": "A club this size should be the easiest to audit. It is one of the hardest.",
+  "vo": "A club this size, listed on the New York Stock Exchange, ought to be one of the easiest in football to add up. It is one of the hardest.",
+  "sub": "A club this size ought to be the easiest in football to add up. It is one of the hardest.",
   "gap": 1.3
  },
  {
   "id": "s8-open",
-  "vo": "So what would fix it?",
-  "sub": "So what would fix it?"
+  "vo": "So what would actually fix it?",
+  "sub": "So what would actually fix it?"
  },
  {
   "id": "s8-notmanager",
-  "vo": "Almost nobody who has looked at this closely says the answer is another manager.",
-  "sub": "Almost nobody close to it says the answer is another manager."
+  "vo": "Almost nobody who has looked at this closely believes the answer is another manager.",
+  "sub": "Almost nobody close to it thinks the answer is another manager."
  },
  {
   "id": "s8-structure",
-  "vo": "They say build the structure first. The recruitment department. The performance staff. The people who decide who to buy, and why.",
-  "sub": "Build the structure first: recruitment, performance, the people who decide who to buy and why."
+  "vo": "The argument is that you build the thing underneath first. The people who find the players, the people who keep them fit, and the people who decide what the club is actually trying to be.",
+  "sub": "Build the thing underneath first: the people who find the players, keep them fit, and decide what the club is for."
  },
  {
   "id": "s8-into",
-  "vo": "Then appoint a manager into that, rather than instead of it.",
-  "sub": "Then appoint a manager into that — rather than instead of it."
+  "vo": "And then you appoint a manager into a club that already works, instead of asking a manager to be the thing that makes it work.",
+  "sub": "Then appoint a manager into a club that works — instead of asking him to be the thing that works."
  },
  {
   "id": "s8-slow",
-  "vo": "It is the slowest answer available. Which is probably why it keeps losing to the fast one.",
-  "sub": "It is the slowest answer available. Which is probably why it keeps losing.",
+  "vo": "That is the slow answer, and the slow answer keeps losing to the fast one. Sacking somebody takes an afternoon.",
+  "sub": "That is the slow answer. Sacking somebody takes an afternoon.",
   "gap": 1.3
  },
  {
   "id": "s9-short",
-  "vo": "Manchester United have not been short of money, or managers, or chances to change direction.",
-  "sub": "United have not been short of money, managers, or chances to change direction."
+  "vo": "Manchester United have not been short of money, or managers, or chances to start again.",
+  "sub": "They have not been short of money, managers, or chances to start again."
  },
  {
   "id": "s9-plan",
-  "vo": "They have been short of a plan that outlasted the person who made it.",
-  "sub": "They have been short of a plan that outlasted the person who made it."
+  "vo": "What they have been short of is a plan that outlived the person who came up with it.",
+  "sub": "What they have been short of is a plan that outlived the person who made it."
  },
  {
   "id": "s9-next",
