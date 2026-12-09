@@ -1,556 +1,568 @@
 {
-  "_what": "Tier 2 documented facts for episode 004. Every entry carries its source and the date it was read. Figures without a source block are NOT cleared for screen.",
-  "_read_on": "2026-12-09",
-  "_sourcing_note": "manutd.com returns 403 to automated requests, as fbref and footballwebpages do. Per model/formats.md that refusal is not worked around - no mirrors, no caches. The honours below come from the governing body for its own competition where possible, with Wikipedia as cross-check, which is better sourcing than a club marketing page anyway.",
-  "_editorial": "Sources are kept here and in the description, never narrated on screen. Owner's instruction, 2026-12-09.",
-  "honours": {
-    "european_cups": {
-      "count": 3,
-      "years": [
-        1968,
-        1999,
-        2008
-      ],
-      "runners_up": [
-        2009,
-        2011
-      ],
-      "source": "uefa.com club facts, Manchester United",
-      "source_note": "page states 'Last updated: Monday, August 1, 2022'",
-      "read": "2026-12-09",
-      "status": "CLEARED - awarding body, cross-checked against Wikipedia which labels the same finals by season (1967-68, 1998-99, 2007-08)"
-    },
-    "top_flight_titles": {
-      "count": 20,
-      "note": "the most in English football; 7 pre-1992 First Division + 13 Premier League",
-      "pre_1992": [
-        "1907-08",
-        "1910-11",
-        "1951-52",
-        "1955-56",
-        "1956-57",
-        "1964-65",
-        "1966-67"
-      ],
-      "source": "uefa.com club facts (count) and en.wikipedia.org List of Manchester United F.C. records and statistics (years)",
-      "read": "2026-12-09",
-      "status": "CLEARED - two independent sources agree on 20"
-    },
-    "premier_league_titles": {
-      "count": 13,
-      "note": "a record",
-      "years": [
-        "1992-93",
-        "1993-94",
-        "1995-96",
-        "1996-97",
-        "1998-99",
-        "1999-2000",
-        "2000-01",
-        "2002-03",
-        "2006-07",
-        "2007-08",
-        "2008-09",
-        "2010-11",
-        "2012-13"
-      ],
-      "source": "en.wikipedia.org List of Manchester United F.C. records and statistics",
-      "read": "2026-12-09",
-      "status": "SINGLE SOURCE - premierleague.com club stats page returned 404, so the awarding body could not be reached. Acceptable for a count this widely published, but re-check before it goes in a frame."
-    },
-    "fa_cups": {
-      "count": 13,
-      "source": "en.wikipedia.org (13, latest 2023-24)",
-      "read": "2026-12-09",
-      "DISCREPANCY": "uefa.com says 12, but that page was last updated August 2022 and so predates the 2023-24 win. The two are consistent once the dates are accounted for; 13 is current.",
-      "status": "CLEARED"
-    },
-    "league_cups": {
-      "count": 6,
-      "source": "uefa.com and en.wikipedia.org, both 6, latest 2022-23",
-      "read": "2026-12-09",
-      "status": "CLEARED"
-    },
-    "treble_1999": {
-      "claim": "Premier League, FA Cup and European Cup in the same season, 1998-99",
-      "source": "en.wikipedia.org honours list shows all three for 1998-99",
-      "read": "2026-12-09",
-      "status": "CLEARED as a fact. Note: neither page read uses the word 'treble'. The three wins are documented; the label is ours and is uncontroversial."
-    }
+ "_what": "Tier 2 documented facts for episode 004. Every entry carries its source and the date it was read. Figures without a source block are NOT cleared for screen.",
+ "_read_on": "2026-12-09",
+ "_sourcing_note": "manutd.com returns 403 to automated requests, as fbref and footballwebpages do. Per model/formats.md that refusal is not worked around - no mirrors, no caches. The honours below come from the governing body for its own competition where possible, with Wikipedia as cross-check, which is better sourcing than a club marketing page anyway.",
+ "_editorial": "Sources are kept here and in the description, never narrated on screen. Owner's instruction, 2026-12-09.",
+ "honours": {
+  "european_cups": {
+   "count": 3,
+   "years": [
+    1968,
+    1999,
+    2008
+   ],
+   "runners_up": [
+    2009,
+    2011
+   ],
+   "source": "uefa.com club facts, Manchester United",
+   "source_note": "page states 'Last updated: Monday, August 1, 2022'",
+   "read": "2026-12-09",
+   "status": "CLEARED - awarding body, cross-checked against Wikipedia which labels the same finals by season (1967-68, 1998-99, 2007-08)"
   },
-  "club_records": {
-    "_status": "NOT CLEARED. These came from a model-generated summary of part of the Wikipedia page rather than verbatim text. Re-read the live page before any of them reaches a frame.",
-    "longest_unbeaten_all_comps": "45 matches, 26 Dec 1998 - 3 Oct 1999",
-    "longest_unbeaten_league": "29 matches (twice: 1998-99, and 2010-11)",
-    "most_points_season": "92 in 42 matches, 1993-94; 91 in 38 matches, 1999-2000",
-    "most_pl_goals_season": "97, 1999-2000"
+  "top_flight_titles": {
+   "count": 20,
+   "note": "the most in English football; 7 pre-1992 First Division + 13 Premier League",
+   "pre_1992": [
+    "1907-08",
+    "1910-11",
+    "1951-52",
+    "1955-56",
+    "1956-57",
+    "1964-65",
+    "1966-67"
+   ],
+   "source": "uefa.com club facts (count) and en.wikipedia.org List of Manchester United F.C. records and statistics (years)",
+   "read": "2026-12-09",
+   "status": "CLEARED - two independent sources agree on 20"
   },
-  "ferguson": {
-    "tenure": "6 November 1986 - 19 May 2013",
-    "matches": 1500,
-    "won": 895,
-    "drawn": 338,
-    "lost": 267,
-    "win_pct": 59.67,
-    "trophies_quote": "won 38 trophies, including 13 Premier League titles, five FA Cups, and two UEFA Champions League titles",
-    "source": "en.wikipedia.org Alex Ferguson (lead, verbatim) and List of Manchester United F.C. managers (wikitext table)",
-    "table_correct_as_of": "5 December 2026",
-    "read": "2026-12-09",
-    "status": "CLEARED"
+  "premier_league_titles": {
+   "count": 13,
+   "note": "a record",
+   "years": [
+    "1992-93",
+    "1993-94",
+    "1995-96",
+    "1996-97",
+    "1998-99",
+    "1999-2000",
+    "2000-01",
+    "2002-03",
+    "2006-07",
+    "2007-08",
+    "2008-09",
+    "2010-11",
+    "2012-13"
+   ],
+   "source": "en.wikipedia.org List of Manchester United F.C. records and statistics",
+   "read": "2026-12-09",
+   "status": "SINGLE SOURCE - premierleague.com club stats page returned 404, so the awarding body could not be reached. Acceptable for a count this widely published, but re-check before it goes in a frame."
   },
-  "recruitment": {
-    "neville_carragher_audit": {
-      "claim": "Neville and Carragher sorted 33 major post-Ferguson signings with a colour-coded system and rated only two a success: Zlatan Ibrahimovic and Bruno Fernandes.",
-      "neville_quote": "75% have not worked, 20% are amber, only 4% or 5% have worked",
-      "neville_quote_2": "a graveyard for football players",
-      "when": "Sky Monday Night Football, August 2022",
-      "spend_context_at_the_time": "more than GBP 1.25bn since 2013",
-      "source": "SPORTbible, TeamTalk, SI FanNation and Extra.ie all report the same segment",
-      "read": "2026-12-09",
-      "status": "CLEARED as a report, with one hard caveat",
-      "CAVEAT": "This is AUGUST 2022. It covers 2013-2022 and nothing since. It must never be worded as though it describes today's squad - four more transfer windows have happened. Say the year."
-    },
-    "net_spend": {
-      "_headline": "There is no clean net spend figure, and that IS the finding.",
-      "_read": "2026-12-09",
-      "status": "DO NOT PUT A SINGLE NET FIGURE ON SCREEN",
-      "why_no_single_number": [
-        "Different start dates: 2013 (Ferguson leaving), 2005 (the Glazer takeover) and 2000 are all in circulation.",
-        "Gross versus net, often unlabelled.",
-        "Fees are reported, not confirmed. Add-ons and contingent payments are included by some and not others.",
-        "Currency: figures appear in both GBP and EUR, converted at different dates.",
-        "Loan fees in or out."
-      ],
-      "direct_quote_from_a_source_that_went_looking": {
-        "text": "Nobody publishes a clean net figure that starts in 2013, so treat any you see as an estimate",
-        "source": "manchesterdivided.com",
-        "read": "2026-12-09"
-      },
-      "the_spread_itself": {
-        "gross_since_2013": "roughly GBP 2.1bn (Manchester Divided) to EUR 2.3bn (FootballTransfers season table)",
-        "transfermarkt_to_2022_23": "GBP 1.43bn, reported via Goal",
-        "footballtransfers_glazer_era_net_since_2005": "EUR 1.923bn in a Feb 2024 piece, EUR 1.806bn in a Mar 2026 piece - the same outlet, two figures",
-        "neville_2022_context": "more than GBP 1.25bn since 2013, as cited on Monday Night Football",
-        "goal_framing": "Como built a squad for 340m; United lost their way for 2.6bn"
-      },
-      "WHAT_TO_PUT_ON_SCREEN_INSTEAD": {
-        "principle": "A ranking survives where an absolute figure does not. Every method disagrees on the number and every method agrees on the position, so the position is the stronger claim AND the better line.",
-        "the_claim": "the most negative net transfer balance in world football over the decade",
-        "source": "CIES Football Observatory study, reported via TeamTalk",
-        "status": "VERIFY against the CIES study itself before use - currently secondhand",
-        "the_range": "If a figure is wanted, show it as a range and say out loud that the sources disagree. Roughly GBP 2.1-2.3bn gross since 2013.",
-        "the_beat": "The disagreement is not a gap in our research, it is a fact about the club. Nobody can say cleanly what Manchester United have spent. That belongs on screen."
-      },
-      "primary_sources_tried_and_why_they_failed": {
-        "sec_edgar": "Manchester United plc files 20-F annual reports and the accounts carry an audited 'purchase of players' registrations' line - the only genuinely authoritative number available. SEC requires a declared contact email in the User-Agent. Not pursued: it would mean sending the owner's personal email to an outside service without being asked, and inventing an address is worse. AVAILABLE IF THE OWNER SUPPLIES OR APPROVES A CONTACT ADDRESS - this is the one route to a figure nobody else on YouTube has.",
-        "transfermarkt": "Serves a CAPTCHA to automated requests. That is a refusal, same category as fbref, and per model/formats.md it is not worked around.",
-        "manutd_com": "403."
-      }
-    }
+  "fa_cups": {
+   "count": 13,
+   "source": "en.wikipedia.org (13, latest 2023-24)",
+   "read": "2026-12-09",
+   "DISCREPANCY": "uefa.com says 12, but that page was last updated August 2022 and so predates the 2023-24 win. The two are consistent once the dates are accounted for; 13 is current.",
+   "status": "CLEARED"
   },
-  "_method_note": "Figures below marked 'wikitext' were read from Wikipedia's action=parse API as raw wikitext and parsed here, NOT summarised by a model from a rendered page. That distinction matters: an earlier pass had a model extract the same tables from HTML and the numbers it returned happened to be right, but there was no way to know that. Anything that reaches a frame comes from the wikitext.",
-  "managers_since_ferguson": {
-    "_source": "en.wikipedia.org List of Manchester United F.C. managers, wikitext",
-    "_correct_as_of": "5 December 2026",
-    "_read": "2026-12-09",
-    "_status": "CLEARED",
-    "_note": "Ralf Rangnick's row did not match the parser's name pattern and is NOT included below. Fill before use.",
-    "rows": [
-      {
-        "name": "David Moyes",
-        "from": "2013-07-01",
-        "to": "2014-04-22",
-        "M": 51,
-        "W": 27,
-        "D": 9,
-        "L": 15,
-        "win_pct": 52.94
-      },
-      {
-        "name": "Ryan Giggs",
-        "role": "interim",
-        "from": "2014-04-22",
-        "to": "2014-05-11",
-        "M": 4,
-        "W": 2,
-        "D": 1,
-        "L": 1,
-        "win_pct": 50.0
-      },
-      {
-        "name": "Louis van Gaal",
-        "from": "2014-07-16",
-        "to": "2016-05-23",
-        "M": 103,
-        "W": 54,
-        "D": 25,
-        "L": 24,
-        "win_pct": 52.43
-      },
-      {
-        "name": "Jose Mourinho",
-        "from": "2016-05-27",
-        "to": "2018-12-18",
-        "M": 144,
-        "W": 84,
-        "D": 32,
-        "L": 28,
-        "win_pct": 58.33
-      },
-      {
-        "name": "Ole Gunnar Solskjaer",
-        "from": "2018-12-19",
-        "to": "2021-11-21",
-        "M": 168,
-        "W": 91,
-        "D": 37,
-        "L": 40,
-        "win_pct": 54.17
-      },
-      {
-        "name": "Michael Carrick",
-        "role": "caretaker",
-        "from": "2021-11-21",
-        "to": "2021-12-02",
-        "M": 3,
-        "W": 2,
-        "D": 1,
-        "L": 0,
-        "win_pct": 66.67
-      },
-      {
-        "name": "Erik ten Hag",
-        "from": "2022-05-23",
-        "to": "2024-10-28",
-        "M": 128,
-        "W": 70,
-        "D": 23,
-        "L": 35,
-        "win_pct": 54.69
-      },
-      {
-        "name": "Ruud van Nistelrooy",
-        "role": "interim",
-        "from": "2024-10-28",
-        "to": "2024-11-10",
-        "M": 4,
-        "W": 3,
-        "D": 1,
-        "L": 0,
-        "win_pct": 75.0
-      },
-      {
-        "name": "Ruben Amorim",
-        "from": "2024-11-11",
-        "to": "2026-01-05",
-        "M": 63,
-        "W": 24,
-        "D": 18,
-        "L": 21,
-        "win_pct": 38.1
-      },
-      {
-        "name": "Darren Fletcher",
-        "role": "caretaker",
-        "from": "2026-01-05",
-        "to": "2026-01-13",
-        "M": 2,
-        "W": 0,
-        "D": 1,
-        "L": 1,
-        "win_pct": 0.0
-      },
-      {
-        "name": "Michael Carrick",
-        "from": "2026-01-13",
-        "to": "2026-11-12",
-        "M": 32,
-        "W": 15,
-        "D": 8,
-        "L": 9,
-        "win_pct": 46.88
-      },
-      {
-        "name": "Mauricio Pochettino",
-        "from": "2026-11-18",
-        "to": "present",
-        "M": 5,
-        "W": 1,
-        "D": 1,
-        "L": 3,
-        "win_pct": 20.0
-      }
-    ],
-    "THE_BEAT": "Mourinho's 58.33% is 1.34 points off Ferguson's 59.67%. By the only measure the job is scored on he was as effective as the most decorated manager in the game's history, and it changed nothing. That is the evidence the 'sack the manager' explanation has to answer."
+  "league_cups": {
+   "count": 6,
+   "source": "uefa.com and en.wikipedia.org, both 6, latest 2022-23",
+   "read": "2026-12-09",
+   "status": "CLEARED"
   },
-  "league_finishes": {
-    "_source": "en.wikipedia.org List of Manchester United F.C. seasons, wikitext",
-    "_read": "2026-12-09",
-    "_status": "CLEARED",
-    "_columns": "season, Pld, W, D, L, GF, GA, Pts, Pos",
-    "rows": [
-      [
-        "2012-13",
-        38,
-        28,
-        5,
-        5,
-        86,
-        43,
-        89,
-        "1st"
-      ],
-      [
-        "2013-14",
-        38,
-        19,
-        7,
-        12,
-        64,
-        43,
-        64,
-        "7th"
-      ],
-      [
-        "2014-15",
-        38,
-        20,
-        10,
-        8,
-        62,
-        37,
-        70,
-        "4th"
-      ],
-      [
-        "2015-16",
-        38,
-        19,
-        9,
-        10,
-        49,
-        35,
-        66,
-        "5th"
-      ],
-      [
-        "2016-17",
-        38,
-        18,
-        15,
-        5,
-        54,
-        29,
-        69,
-        "6th"
-      ],
-      [
-        "2017-18",
-        38,
-        25,
-        6,
-        7,
-        68,
-        28,
-        81,
-        "2nd"
-      ],
-      [
-        "2018-19",
-        38,
-        19,
-        9,
-        10,
-        65,
-        54,
-        66,
-        "6th"
-      ],
-      [
-        "2019-20",
-        38,
-        18,
-        12,
-        8,
-        66,
-        36,
-        66,
-        "3rd"
-      ],
-      [
-        "2020-21",
-        38,
-        21,
-        11,
-        6,
-        73,
-        44,
-        74,
-        "2nd"
-      ],
-      [
-        "2021-22",
-        38,
-        16,
-        10,
-        12,
-        57,
-        57,
-        58,
-        "6th"
-      ],
-      [
-        "2022-23",
-        38,
-        23,
-        6,
-        9,
-        58,
-        43,
-        75,
-        "3rd"
-      ],
-      [
-        "2023-24",
-        38,
-        18,
-        6,
-        14,
-        57,
-        58,
-        60,
-        "8th"
-      ],
-      [
-        "2024-25",
-        38,
-        11,
-        9,
-        18,
-        44,
-        54,
-        42,
-        "15th"
-      ],
-      [
-        "2025-26",
-        38,
-        20,
-        11,
-        7,
-        69,
-        50,
-        71,
-        "3rd"
-      ]
-    ],
-    "THE_SPINE": "Champions with 89 points in 2012-13. 15th with 42 in 2024-25. Third with 71 in 2025-26. Then this season. That is not a decline curve - it is a club with no floor and no ceiling, and the viewer can feel it without us asserting the word 'inconsistent'."
-  },
-  "current_season_2026_27": {
-    "_source": "en.wikipedia.org 2026-27 Premier League, wikitext infobox",
-    "_read": "2026-12-09",
-    "longest_winless_in_the_whole_division": "Manchester United, 11 games",
-    "joint_highest_scoring_match": "Manchester United 4-4 Aston Villa, 8 November 2026",
-    "highest_attendance_of_the_season": "74,161 - Manchester United 0-1 Manchester City, 13 September 2026",
-    "status": "CLEARED for these three facts",
-    "POSITION_AND_POINTS": {
-      "status": "NOT CLEARED, AND CANNOT BE",
-      "why": "The article's league table auto-generates standings from the match list, so no position or points figure exists in the wikitext to read. More importantly the table changes weekly, so whatever we pinned today would be stale by the recording date.",
-      "rule": "Re-read the table on the day of recording and put the date on screen with the figure."
-    }
-  },
-  "photographs": {
-    "_what": "Picture audit for episode 004, per the standing rule that images are audited before scenes are built.",
-    "_read": "2026-12-09",
-    "_headline": "All 13 of the core cast have a freely-licensed photograph. Three need action before use.",
-    "_no_crests": "Club crests are trademarks and are never used. This episode has no badge to fall back on, so faces carry the whole visual load.",
-    "available": {
-      "Alex Ferguson": {
-        "file": "File:Alex_Ferguson.jpg",
-        "licence": "CC BY 2.0",
-        "author": "Austin Osuide",
-        "px": "1440x1920",
-        "note": "2006, as United manager. Good size."
-      },
-      "David Moyes": {
-        "file": "File:David_Moyes_2025.jpg",
-        "licence": "CC BY 3.0 (YouTube licence)",
-        "author": "Toffee TV",
-        "px": "681x860",
-        "note": "Licence reviewed 18 Mar 2026."
-      },
-      "Louis van Gaal": {
-        "file": "File:Louis_van_Gaal_2014.jpg",
-        "licence": "CC BY-SA 2.0",
-        "author": "Congres in Beeld, Eindhoven",
-        "px": "426x643",
-        "note": "SMALL"
-      },
-      "Jose Mourinho": {
-        "file": "File:Jose_Mourinho_20250206_(1).jpg",
-        "licence": "CC BY 4.0",
-        "author": "Zafer",
-        "px": "5152x6468",
-        "note": "Excellent size. Personality-rights warning on Commons."
-      },
-      "Ole Gunnar Solskjaer": {
-        "file": "File:Ole_Gunnar_Solskjaer_Trondheim2011-1_crop.jpg",
-        "licence": "CC BY-SA 2.0",
-        "author": "Tor Atle Kleven",
-        "px": "423x579",
-        "note": "SMALL"
-      },
-      "Erik ten Hag": {
-        "file": "Ajax open training 2018 (Cyrillic filename)",
-        "licence": "CC BY-SA 4.0 with VRT ticket",
-        "author": "Olga Shcherbytska / TOV Dynamomania",
-        "px": "432x629",
-        "note": "SMALL; attribution string must be used exactly."
-      },
-      "Michael Carrick": {
-        "file": "File:Michael_Carrick_12042025_(5)_(cropped).jpg",
-        "licence": "CC0 1.0 public domain",
-        "author": "Timmy96",
-        "px": "1197x1630",
-        "note": "Cleanest licence of the set."
-      },
-      "Mauricio Pochettino": {
-        "file": "File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3_(cropped).jpg",
-        "licence": "CC BY-SA 4.0",
-        "author": "Bryan Berlin",
-        "px": "2801x3734",
-        "note": "Excellent size. Personality-rights warning."
-      },
-      "Jim Ratcliffe": {
-        "file": "File:Jim_Ratcliffe_PET_2013_03_25_DSC_0554.JPG",
-        "licence": "CC BY-SA 3.0",
-        "author": "Science History Institute",
-        "px": "3072x4608",
-        "note": "2013, not recent."
-      },
-      "David Gill": {
-        "file": "File:David_Gill_(ManUtd).jpg",
-        "licence": "CC BY 2.0",
-        "author": "Austin Osuide",
-        "px": "1161x1065",
-        "note": "2006, as United chief executive - the right era for the story."
-      }
-    },
-    "needs_action_before_use": {
-      "Ruben Amorim": "File:RubenAmorim4.png is tagged CC BY 3.0 from a YouTube upload but sits in 'License review needed' and has NOT been reviewed. Do not use until reviewed or replaced.",
-      "Gary Neville": "File:Gary_Neville_2014_(cropped).jpg is CC BY 2.0 on Commons, author University of Salford Press Office - but the embedded EXIF names Nick Harrison as copyright holder and says the image needs his prior permission. Conflict unresolved. Do not use until settled.",
-      "Joel Glazer": "File:Joel_Glazer.jpg is CC0, asserted by an uploader describing themselves as the subject's official business agent, with no reviewer note or permission ticket. Also only 415x416, too small for a video portrait regardless."
-    },
-    "owner_may_need_to_supply": [
-      "Ruben Amorim",
-      "Gary Neville",
-      "Joel Glazer"
-    ],
-    "small_and_may_not_crop_well": [
-      "Louis van Gaal",
-      "Ole Gunnar Solskjaer",
-      "Erik ten Hag",
-      "Joel Glazer"
-    ]
+  "treble_1999": {
+   "claim": "Premier League, FA Cup and European Cup in the same season, 1998-99",
+   "source": "en.wikipedia.org honours list shows all three for 1998-99",
+   "read": "2026-12-09",
+   "status": "CLEARED as a fact. Note: neither page read uses the word 'treble'. The three wins are documented; the label is ours and is uncontroversial."
   }
+ },
+ "club_records": {
+  "_status": "NOT CLEARED. These came from a model-generated summary of part of the Wikipedia page rather than verbatim text. Re-read the live page before any of them reaches a frame.",
+  "longest_unbeaten_all_comps": "45 matches, 26 Dec 1998 - 3 Oct 1999",
+  "longest_unbeaten_league": "29 matches (twice: 1998-99, and 2010-11)",
+  "most_points_season": "92 in 42 matches, 1993-94; 91 in 38 matches, 1999-2000",
+  "most_pl_goals_season": "97, 1999-2000"
+ },
+ "ferguson": {
+  "tenure": "6 November 1986 - 19 May 2013",
+  "matches": 1500,
+  "won": 895,
+  "drawn": 338,
+  "lost": 267,
+  "win_pct": 59.67,
+  "trophies_quote": "won 38 trophies, including 13 Premier League titles, five FA Cups, and two UEFA Champions League titles",
+  "source": "en.wikipedia.org Alex Ferguson (lead, verbatim) and List of Manchester United F.C. managers (wikitext table)",
+  "table_correct_as_of": "5 December 2026",
+  "read": "2026-12-09",
+  "status": "CLEARED"
+ },
+ "recruitment": {
+  "neville_carragher_audit": {
+   "claim": "Neville and Carragher sorted 33 major post-Ferguson signings with a colour-coded system and rated only two a success: Zlatan Ibrahimovic and Bruno Fernandes.",
+   "neville_quote": "75% have not worked, 20% are amber, only 4% or 5% have worked",
+   "neville_quote_2": "a graveyard for football players",
+   "when": "Sky Monday Night Football, August 2022",
+   "spend_context_at_the_time": "more than GBP 1.25bn since 2013",
+   "source": "SPORTbible, TeamTalk, SI FanNation and Extra.ie all report the same segment",
+   "read": "2026-12-09",
+   "status": "CLEARED as a report, with one hard caveat",
+   "CAVEAT": "This is AUGUST 2022. It covers 2013-2022 and nothing since. It must never be worded as though it describes today's squad - four more transfer windows have happened. Say the year."
+  },
+  "net_spend": {
+   "_headline": "There is no clean net spend figure, and that IS the finding.",
+   "_read": "2026-12-09",
+   "status": "DO NOT PUT A SINGLE NET FIGURE ON SCREEN",
+   "why_no_single_number": [
+    "Different start dates: 2013 (Ferguson leaving), 2005 (the Glazer takeover) and 2000 are all in circulation.",
+    "Gross versus net, often unlabelled.",
+    "Fees are reported, not confirmed. Add-ons and contingent payments are included by some and not others.",
+    "Currency: figures appear in both GBP and EUR, converted at different dates.",
+    "Loan fees in or out."
+   ],
+   "direct_quote_from_a_source_that_went_looking": {
+    "text": "Nobody publishes a clean net figure that starts in 2013, so treat any you see as an estimate",
+    "source": "manchesterdivided.com",
+    "read": "2026-12-09"
+   },
+   "the_spread_itself": {
+    "gross_since_2013": "roughly GBP 2.1bn (Manchester Divided) to EUR 2.3bn (FootballTransfers season table)",
+    "transfermarkt_to_2022_23": "GBP 1.43bn, reported via Goal",
+    "footballtransfers_glazer_era_net_since_2005": "EUR 1.923bn in a Feb 2024 piece, EUR 1.806bn in a Mar 2026 piece - the same outlet, two figures",
+    "neville_2022_context": "more than GBP 1.25bn since 2013, as cited on Monday Night Football",
+    "goal_framing": "Como built a squad for 340m; United lost their way for 2.6bn"
+   },
+   "WHAT_TO_PUT_ON_SCREEN_INSTEAD": {
+    "principle": "A ranking survives where an absolute figure does not. Every method disagrees on the number and every method agrees on the position, so the position is the stronger claim AND the better line.",
+    "the_claim": "the most negative net transfer balance in world football over the decade",
+    "source": "CIES Football Observatory study, reported via TeamTalk",
+    "status": "VERIFY against the CIES study itself before use - currently secondhand",
+    "the_range": "If a figure is wanted, show it as a range and say out loud that the sources disagree. Roughly GBP 2.1-2.3bn gross since 2013.",
+    "the_beat": "The disagreement is not a gap in our research, it is a fact about the club. Nobody can say cleanly what Manchester United have spent. That belongs on screen."
+   },
+   "primary_sources_tried_and_why_they_failed": {
+    "sec_edgar": "Manchester United plc files 20-F annual reports and the accounts carry an audited 'purchase of players' registrations' line - the only genuinely authoritative number available. SEC requires a declared contact email in the User-Agent. Not pursued: it would mean sending the owner's personal email to an outside service without being asked, and inventing an address is worse. AVAILABLE IF THE OWNER SUPPLIES OR APPROVES A CONTACT ADDRESS - this is the one route to a figure nobody else on YouTube has.",
+    "transfermarkt": "Serves a CAPTCHA to automated requests. That is a refusal, same category as fbref, and per model/formats.md it is not worked around.",
+    "manutd_com": "403."
+   }
+  }
+ },
+ "_method_note": "Figures below marked 'wikitext' were read from Wikipedia's action=parse API as raw wikitext and parsed here, NOT summarised by a model from a rendered page. That distinction matters: an earlier pass had a model extract the same tables from HTML and the numbers it returned happened to be right, but there was no way to know that. Anything that reaches a frame comes from the wikitext.",
+ "managers_since_ferguson": {
+  "_source": "en.wikipedia.org List of Manchester United F.C. managers, wikitext",
+  "_correct_as_of": "5 December 2026",
+  "_read": "2026-12-09",
+  "_status": "CLEARED",
+  "_note": "Ralf Rangnick's row did not match the parser's name pattern and is NOT included below. Fill before use. | 2026-12-09: Rangnick's row was missing from the first pass. The wikitext names him with {{sortname|Ralf|Rangnick}} rather than a wikilink, so the extractor's name pattern did not match and he was dropped SILENTLY. Added from the same table: 29 matches, 11-10-8, 37.93%. Lesson for any future table parse: a row count must be asserted against the table, because a pattern that misses a row looks identical to a table that never had it.",
+  "rows": [
+   {
+    "name": "David Moyes",
+    "from": "2013-07-01",
+    "to": "2014-04-22",
+    "M": 51,
+    "W": 27,
+    "D": 9,
+    "L": 15,
+    "win_pct": 52.94
+   },
+   {
+    "name": "Ryan Giggs",
+    "role": "interim",
+    "from": "2014-04-22",
+    "to": "2014-05-11",
+    "M": 4,
+    "W": 2,
+    "D": 1,
+    "L": 1,
+    "win_pct": 50.0
+   },
+   {
+    "name": "Louis van Gaal",
+    "from": "2014-07-16",
+    "to": "2016-05-23",
+    "M": 103,
+    "W": 54,
+    "D": 25,
+    "L": 24,
+    "win_pct": 52.43
+   },
+   {
+    "name": "Jose Mourinho",
+    "from": "2016-05-27",
+    "to": "2018-12-18",
+    "M": 144,
+    "W": 84,
+    "D": 32,
+    "L": 28,
+    "win_pct": 58.33
+   },
+   {
+    "name": "Ole Gunnar Solskjaer",
+    "from": "2018-12-19",
+    "to": "2021-11-21",
+    "M": 168,
+    "W": 91,
+    "D": 37,
+    "L": 40,
+    "win_pct": 54.17
+   },
+   {
+    "name": "Michael Carrick",
+    "role": "caretaker",
+    "from": "2021-11-21",
+    "to": "2021-12-02",
+    "M": 3,
+    "W": 2,
+    "D": 1,
+    "L": 0,
+    "win_pct": 66.67
+   },
+   {
+    "name": "Ralf Rangnick",
+    "role": "interim",
+    "from": "2021-12-03",
+    "to": "2022-05-22",
+    "M": 29,
+    "W": 11,
+    "D": 10,
+    "L": 8,
+    "win_pct": 37.93
+   },
+   {
+    "name": "Erik ten Hag",
+    "from": "2022-05-23",
+    "to": "2024-10-28",
+    "M": 128,
+    "W": 70,
+    "D": 23,
+    "L": 35,
+    "win_pct": 54.69
+   },
+   {
+    "name": "Ruud van Nistelrooy",
+    "role": "interim",
+    "from": "2024-10-28",
+    "to": "2024-11-10",
+    "M": 4,
+    "W": 3,
+    "D": 1,
+    "L": 0,
+    "win_pct": 75.0
+   },
+   {
+    "name": "Ruben Amorim",
+    "from": "2024-11-11",
+    "to": "2026-01-05",
+    "M": 63,
+    "W": 24,
+    "D": 18,
+    "L": 21,
+    "win_pct": 38.1
+   },
+   {
+    "name": "Darren Fletcher",
+    "role": "caretaker",
+    "from": "2026-01-05",
+    "to": "2026-01-13",
+    "M": 2,
+    "W": 0,
+    "D": 1,
+    "L": 1,
+    "win_pct": 0.0
+   },
+   {
+    "name": "Michael Carrick",
+    "from": "2026-01-13",
+    "to": "2026-11-12",
+    "M": 32,
+    "W": 15,
+    "D": 8,
+    "L": 9,
+    "win_pct": 46.88
+   },
+   {
+    "name": "Mauricio Pochettino",
+    "from": "2026-11-18",
+    "to": "present",
+    "M": 5,
+    "W": 1,
+    "D": 1,
+    "L": 3,
+    "win_pct": 20.0
+   }
+  ],
+  "THE_BEAT": "Mourinho's 58.33% is 1.34 points off Ferguson's 59.67%. By the only measure the job is scored on he was as effective as the most decorated manager in the game's history, and it changed nothing. That is the evidence the 'sack the manager' explanation has to answer.",
+  "_rows_expected": 13
+ },
+ "league_finishes": {
+  "_source": "en.wikipedia.org List of Manchester United F.C. seasons, wikitext",
+  "_read": "2026-12-09",
+  "_status": "CLEARED",
+  "_columns": "season, Pld, W, D, L, GF, GA, Pts, Pos",
+  "rows": [
+   [
+    "2012-13",
+    38,
+    28,
+    5,
+    5,
+    86,
+    43,
+    89,
+    "1st"
+   ],
+   [
+    "2013-14",
+    38,
+    19,
+    7,
+    12,
+    64,
+    43,
+    64,
+    "7th"
+   ],
+   [
+    "2014-15",
+    38,
+    20,
+    10,
+    8,
+    62,
+    37,
+    70,
+    "4th"
+   ],
+   [
+    "2015-16",
+    38,
+    19,
+    9,
+    10,
+    49,
+    35,
+    66,
+    "5th"
+   ],
+   [
+    "2016-17",
+    38,
+    18,
+    15,
+    5,
+    54,
+    29,
+    69,
+    "6th"
+   ],
+   [
+    "2017-18",
+    38,
+    25,
+    6,
+    7,
+    68,
+    28,
+    81,
+    "2nd"
+   ],
+   [
+    "2018-19",
+    38,
+    19,
+    9,
+    10,
+    65,
+    54,
+    66,
+    "6th"
+   ],
+   [
+    "2019-20",
+    38,
+    18,
+    12,
+    8,
+    66,
+    36,
+    66,
+    "3rd"
+   ],
+   [
+    "2020-21",
+    38,
+    21,
+    11,
+    6,
+    73,
+    44,
+    74,
+    "2nd"
+   ],
+   [
+    "2021-22",
+    38,
+    16,
+    10,
+    12,
+    57,
+    57,
+    58,
+    "6th"
+   ],
+   [
+    "2022-23",
+    38,
+    23,
+    6,
+    9,
+    58,
+    43,
+    75,
+    "3rd"
+   ],
+   [
+    "2023-24",
+    38,
+    18,
+    6,
+    14,
+    57,
+    58,
+    60,
+    "8th"
+   ],
+   [
+    "2024-25",
+    38,
+    11,
+    9,
+    18,
+    44,
+    54,
+    42,
+    "15th"
+   ],
+   [
+    "2025-26",
+    38,
+    20,
+    11,
+    7,
+    69,
+    50,
+    71,
+    "3rd"
+   ]
+  ],
+  "THE_SPINE": "Champions with 89 points in 2012-13. 15th with 42 in 2024-25. Third with 71 in 2025-26. Then this season. That is not a decline curve - it is a club with no floor and no ceiling, and the viewer can feel it without us asserting the word 'inconsistent'."
+ },
+ "current_season_2026_27": {
+  "_source": "en.wikipedia.org 2026-27 Premier League, wikitext infobox",
+  "_read": "2026-12-09",
+  "longest_winless_in_the_whole_division": "Manchester United, 11 games",
+  "joint_highest_scoring_match": "Manchester United 4-4 Aston Villa, 8 November 2026",
+  "highest_attendance_of_the_season": "74,161 - Manchester United 0-1 Manchester City, 13 September 2026",
+  "status": "CLEARED for these three facts",
+  "POSITION_AND_POINTS": {
+   "status": "NOT CLEARED, AND CANNOT BE",
+   "why": "The article's league table auto-generates standings from the match list, so no position or points figure exists in the wikitext to read. More importantly the table changes weekly, so whatever we pinned today would be stale by the recording date.",
+   "rule": "Re-read the table on the day of recording and put the date on screen with the figure."
+  }
+ },
+ "photographs": {
+  "_what": "Picture audit for episode 004, per the standing rule that images are audited before scenes are built.",
+  "_read": "2026-12-09",
+  "_headline": "All 13 of the core cast have a freely-licensed photograph. Three need action before use.",
+  "_no_crests": "Club crests are trademarks and are never used. This episode has no badge to fall back on, so faces carry the whole visual load.",
+  "available": {
+   "Alex Ferguson": {
+    "file": "File:Alex_Ferguson.jpg",
+    "licence": "CC BY 2.0",
+    "author": "Austin Osuide",
+    "px": "1440x1920",
+    "note": "2006, as United manager. Good size."
+   },
+   "David Moyes": {
+    "file": "File:David_Moyes_2025.jpg",
+    "licence": "CC BY 3.0 (YouTube licence)",
+    "author": "Toffee TV",
+    "px": "681x860",
+    "note": "Licence reviewed 18 Mar 2026."
+   },
+   "Louis van Gaal": {
+    "file": "File:Louis_van_Gaal_2014.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Congres in Beeld, Eindhoven",
+    "px": "426x643",
+    "note": "SMALL"
+   },
+   "Jose Mourinho": {
+    "file": "File:Jose_Mourinho_20250206_(1).jpg",
+    "licence": "CC BY 4.0",
+    "author": "Zafer",
+    "px": "5152x6468",
+    "note": "Excellent size. Personality-rights warning on Commons."
+   },
+   "Ole Gunnar Solskjaer": {
+    "file": "File:Ole_Gunnar_Solskjaer_Trondheim2011-1_crop.jpg",
+    "licence": "CC BY-SA 2.0",
+    "author": "Tor Atle Kleven",
+    "px": "423x579",
+    "note": "SMALL"
+   },
+   "Erik ten Hag": {
+    "file": "Ajax open training 2018 (Cyrillic filename)",
+    "licence": "CC BY-SA 4.0 with VRT ticket",
+    "author": "Olga Shcherbytska / TOV Dynamomania",
+    "px": "432x629",
+    "note": "SMALL; attribution string must be used exactly."
+   },
+   "Michael Carrick": {
+    "file": "File:Michael_Carrick_12042025_(5)_(cropped).jpg",
+    "licence": "CC0 1.0 public domain",
+    "author": "Timmy96",
+    "px": "1197x1630",
+    "note": "Cleanest licence of the set."
+   },
+   "Mauricio Pochettino": {
+    "file": "File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-3_(cropped).jpg",
+    "licence": "CC BY-SA 4.0",
+    "author": "Bryan Berlin",
+    "px": "2801x3734",
+    "note": "Excellent size. Personality-rights warning."
+   },
+   "Jim Ratcliffe": {
+    "file": "File:Jim_Ratcliffe_PET_2013_03_25_DSC_0554.JPG",
+    "licence": "CC BY-SA 3.0",
+    "author": "Science History Institute",
+    "px": "3072x4608",
+    "note": "2013, not recent."
+   },
+   "David Gill": {
+    "file": "File:David_Gill_(ManUtd).jpg",
+    "licence": "CC BY 2.0",
+    "author": "Austin Osuide",
+    "px": "1161x1065",
+    "note": "2006, as United chief executive - the right era for the story."
+   }
+  },
+  "needs_action_before_use": {
+   "Ruben Amorim": "File:RubenAmorim4.png is tagged CC BY 3.0 from a YouTube upload but sits in 'License review needed' and has NOT been reviewed. Do not use until reviewed or replaced.",
+   "Gary Neville": "File:Gary_Neville_2014_(cropped).jpg is CC BY 2.0 on Commons, author University of Salford Press Office - but the embedded EXIF names Nick Harrison as copyright holder and says the image needs his prior permission. Conflict unresolved. Do not use until settled.",
+   "Joel Glazer": "File:Joel_Glazer.jpg is CC0, asserted by an uploader describing themselves as the subject's official business agent, with no reviewer note or permission ticket. Also only 415x416, too small for a video portrait regardless."
+  },
+  "owner_may_need_to_supply": [
+   "Ruben Amorim",
+   "Gary Neville",
+   "Joel Glazer"
+  ],
+  "small_and_may_not_crop_well": [
+   "Louis van Gaal",
+   "Ole Gunnar Solskjaer",
+   "Erik ten Hag",
+   "Joel Glazer"
+  ]
+ }
 }
