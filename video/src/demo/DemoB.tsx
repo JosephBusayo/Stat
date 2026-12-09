@@ -34,9 +34,16 @@ const Dark: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   </AbsoluteFill>
 );
 
-/** Full-frame photograph, graded to one look and always moving. */
-const Plate: React.FC<{ src: string; focus?: string; zoom?: number; dim?: number }> =
-({ src, focus = "50% 28%", zoom = 1.12, dim = 0.42 }) => {
+/** Full-frame photograph, graded to one look and always moving.
+ *
+ *  `name` is REQUIRED and is always drawn. The first cut of this demo showed
+ *  ten Hag and van Gaal while the narration said "Mourinho", because the
+ *  photograph was chosen as decoration rather than as evidence. A face on
+ *  screen is a claim about who is being discussed, and an unlabelled face is
+ *  an unsourced claim. If there is no photograph of the person being named,
+ *  the frame carries type instead -- never somebody else. */
+const Plate: React.FC<{ src: string; name: string; focus?: string; zoom?: number; dim?: number }> =
+({ src, name, focus = "50% 28%", zoom = 1.12, dim = 0.42 }) => {
   const f = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const s = interpolate(f, [0, durationInFrames], [1, zoom], { easing: theme.ease.inOut });
@@ -49,6 +56,24 @@ const Plate: React.FC<{ src: string; focus?: string; zoom?: number; dim?: number
       }} />
       <AbsoluteFill style={{ background: theme.colors.primary, mixBlendMode: "color", opacity: 0.3 }} />
       <AbsoluteFill style={{ background: `linear-gradient(100deg, rgba(11,16,14,${dim + 0.4}) 8%, rgba(11,16,14,${dim}) 46%, rgba(11,16,14,.2) 100%)` }} />
+      <div style={{ position: "absolute", right: 120, top: 120, fontSize: 26,
+        letterSpacing: ".18em", textTransform: "uppercase",
+        color: "rgba(237,241,236,.62)", textAlign: "right" }}>{name}</div>
+    </AbsoluteFill>
+  );
+};
+
+/** The frame used when we have no photograph of the person being named.
+ *  A designed absence, not a placeholder. */
+const NoPlate: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <AbsoluteFill style={{ background: INK }}>
+      <AbsoluteFill style={{ opacity: .5, background:
+        `repeating-linear-gradient(118deg, rgba(47,111,94,.14) 0 2px, transparent 2px 22px)`,
+        transform: `translateX(${Math.sin(f / 90) * 14}px)` }} />
+      <AbsoluteFill style={{ background:
+        `radial-gradient(ellipse at 62% 42%, rgba(47,111,94,.22), transparent 62%)` }} />
     </AbsoluteFill>
   );
 };
@@ -94,6 +119,13 @@ const Big: React.FC<{ n: string; unit?: string; delay?: number; colour?: string 
   );
 };
 
+const Fade: React.FC<{ delay: number; children: React.ReactNode }> = ({ delay, children }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const p = spring({ frame: f - delay, fps, config: theme.spring.smooth });
+  return <div style={{ opacity: p, transform: `translateY(${interpolate(p, [0, 1], [18, 0])}px)` }}>{children}</div>;
+};
+
 const Lower: React.FC<{ children: React.ReactNode }> = ({ children }) => (
   <div style={{ position: "absolute", left: 120, bottom: 118, right: 120 }}>{children}</div>
 );
@@ -104,7 +136,7 @@ const Flash: React.FC<{ i: number }> = ({ i }) => {
   return (
     <AbsoluteFill>
       {r.img
-        ? <Plate src={r.img} zoom={1.06} dim={0.3} />
+        ? <Plate src={r.img} name={r.name} zoom={1.06} dim={0.3} />
         : <AbsoluteFill style={{ background: i % 2 ? "#101713" : "#0E1411" }} />}
       <div style={{ position: "absolute", left: 120, bottom: 150 }}>
         <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 92,
@@ -126,7 +158,7 @@ export const DemoB: React.FC = () => {
   return (
     <Dark>
       <Sequence from={AT.open} durationInFrames={AT.churn - AT.open}>
-        <Plate src="players/ep004/amorim.jpg" focus="50% 22%" dim={0.5} />
+        <Plate src="players/ep004/amorim.jpg" name="Rúben Amorim · 2024–2026" focus="50% 22%" dim={0.5} />
         <Lower>
           <Slam lines={["THEY KEEP CHANGING", "THE MANAGER."]} size={112} hero={1} />
         </Lower>
@@ -162,7 +194,7 @@ export const DemoB: React.FC = () => {
       </Sequence>
 
       <Sequence from={AT.mourinho} durationInFrames={AT.gap - AT.mourinho}>
-        <Plate src="players/ep004/van-gaal.avif" focus="50% 20%" dim={0.5} />
+        <NoPlate />
         <Lower>
           <div style={{ fontSize: 38, letterSpacing: ".18em", textTransform: "uppercase",
             color: "rgba(237,241,236,.55)", marginBottom: 6 }}>Best since · Mourinho · 2016–2018</div>
@@ -180,19 +212,20 @@ export const DemoB: React.FC = () => {
               letterSpacing: ".16em", textTransform: "uppercase" }}>Mourinho</div>
               <Big n="58.3" unit="%" delay={10} /></div>
           </div>
-          <Sequence from={56}>
-            <div style={{ marginTop: 56, textAlign: "center" }}>
-              <Slam lines={["1.34 POINTS APART"]} size={86} hero={0} />
-              <div style={{ fontSize: 40, color: "rgba(237,241,236,.66)", marginTop: 22 }}>
+          <div style={{ marginTop: 64, textAlign: "center", width: 1500 }}>
+            <Slam lines={["1.34 POINTS APART"]} size={86} hero={0} delay={56}
+              style={{ textAlign: "center" }} />
+            <Fade delay={78}>
+              <div style={{ fontSize: 40, color: "rgba(237,241,236,.66)", marginTop: 24 }}>
                 Two and a half years at almost Ferguson's rate — and nothing changed.
               </div>
-            </div>
-          </Sequence>
+            </Fade>
+          </div>
         </AbsoluteFill>
       </Sequence>
 
       <Sequence from={AT.cause} durationInFrames={AT.end - AT.cause}>
-        <Plate src="players/ep004/ten-hag.avif" focus="50% 18%" dim={0.52} />
+        <NoPlate />
         <Lower>
           <Slam lines={["HE WAS SACKED", "ANYWAY."]} size={120} hero={1} />
           <div style={{ fontSize: 40, color: "rgba(237,241,236,.7)", marginTop: 28, maxWidth: 1150 }}>
