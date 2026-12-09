@@ -19,7 +19,7 @@ const Kicker: React.FC<{ children: React.ReactNode }> = ({ children }) => (
 
 const Card: React.FC<{ label: string; value: number; sub: string; delay: number; hero?: boolean }> =
 ({ label, value, sub, delay, hero }) => (
-  <Entrance delay={delay} style={{ flex: 1 }}>
+  <Entrance delay={delay} exitAt={1e6} style={{ flex: 1 }}>
     <div style={{ background: theme.colors.bgAlt, borderRadius: 6, padding: "40px 42px",
       border: `1px solid ${theme.colors.line}`, boxShadow: "0 24px 60px -30px rgba(21,32,29,.22)" }}>
       <div style={{ fontSize: 24, letterSpacing: ".14em", textTransform: "uppercase",
@@ -66,19 +66,19 @@ export const DemoA: React.FC = () => (
 
     <Sequence from={AT.fergie} durationInFrames={AT.cause - AT.fergie}><SceneExit><Pad>
       <Kicker>Win rate, all matches</Kicker>
+      {/* Delays, not nested Sequences. A Sequence renders an AbsoluteFill, so
+          nesting one inside a flex row pulls its child out of the row and
+          parks it in the top-left corner -- which is exactly what the first
+          render of this demo did. */}
       <div style={{ display: "flex", gap: 46 }}>
         <Card label="Ferguson" value={FERGUSON.pct} sub="1986–2013" delay={0} hero />
-        <Sequence from={AT.mourinho - AT.fergie}>
-          <Card label="Mourinho" value={58.33} sub="2016–2018" delay={0} />
-        </Sequence>
+        <Card label="Mourinho" value={58.33} sub="2016–2018" delay={AT.mourinho - AT.fergie} />
       </div>
-      <Sequence from={AT.gap - AT.fergie}>
-        <Entrance delay={8}>
-          <div style={{ marginTop: 50, fontSize: 44, fontWeight: 600 }}>
-            A difference of <span style={{ color: theme.colors.accent }}>1.34</span> percentage points.
-          </div>
-        </Entrance>
-      </Sequence>
+      <Entrance delay={AT.gap - AT.fergie + 8}>
+        <div style={{ marginTop: 50, fontSize: 44, fontWeight: 600 }}>
+          A difference of <span style={{ color: theme.colors.accent }}>1.34</span> percentage points.
+        </div>
+      </Entrance>
     </Pad></SceneExit></Sequence>
 
     <Sequence from={AT.cause} durationInFrames={AT.end - AT.cause}><SceneExit><Pad>
