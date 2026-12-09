@@ -32,6 +32,10 @@ curl -sS --max-time 60 -H "User-Agent: $UA" --compressed \
 if ! head -c 1 "$OUT/submissions.json" | grep -q '{'; then
   echo "SEC did not return JSON. First line:" >&2
   head -2 "$OUT/submissions.json" >&2
+  # Delete it rather than leave it on disk. A refusal page saved as
+  # submissions.json is worse than no file: the name says data, the
+  # contents are an error, and a later reader or script trusts the name.
+  rm -f "$OUT/submissions.json"
   exit 1
 fi
 

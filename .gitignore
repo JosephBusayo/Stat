@@ -43,3 +43,6 @@ episodes/003-ballondor/ep3-upload.mp4
 episodes/003-ballondor/voice-preview-lily.mp3
 episodes/003-ballondor/voice-preview-v2.mp3
 episodes/003-ballondor/voice-preview-v3.mp3
+
+# Fetched SEC filings: large, and not ours to redistribute. See data/sec/README.md
+data/sec/cache/
