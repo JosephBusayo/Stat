@@ -1,0 +1,83 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Satoshi;src:url('file:///home/user/Stat/thumbnail/fonts/Satoshi-Bold.ttf');font-weight:700}
+@font-face{font-family:Satoshi;src:url('file:///home/user/Stat/thumbnail/fonts/Satoshi-Black.ttf');font-weight:900}
+@font-face{font-family:Archivo;src:url('file:///home/user/Stat/thumbnail/fonts/Archivo-800.ttf');font-weight:800}
+@font-face{font-family:Archivo;src:url('file:///home/user/Stat/thumbnail/fonts/Archivo-700.ttf');font-weight:700}
+:root{--chalk:#EDF1EC;--ink:#15201C;--a1:#2F6F5E;--a2:#C2673F;--gold:#D9A520}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden}
+body{font-family:Archivo,sans-serif;color:var(--chalk);position:relative;background:var(--ink)}
+.grain{position:absolute;inset:0;opacity:.07;mix-blend-mode:overlay;z-index:30;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E")}
+.mark{position:absolute;right:26px;bottom:20px;display:flex;align-items:center;gap:8px;z-index:28;opacity:.72}
+.mark i{width:4px;height:17px;background:var(--a1);border-radius:3px;display:block}
+.mark span{font-size:17px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+.box{background:var(--a2);padding:0 .14em;border-radius:6px;box-shadow:0 6px 0 rgba(0,0,0,.28)}
+
+.wrap{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
+.side{position:relative;overflow:hidden}
+.side.left{background:#101916}
+.side.right{background:#0D1512}
+
+.one{position:absolute;inset:0;background-size:cover;background-position:50% 30%;
+ filter:contrast(1.05) saturate(1.02)}
+
+/* the thirteen, grey, so the colour sits with the man who won things */
+.many{position:absolute;left:0;right:0;top:0;bottom:22%;display:grid;
+ grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(3,1fr);gap:3px;
+ background:#0D1512;
+ -webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
+.many div{background-size:cover;background-position:50% 18%;
+ filter:grayscale(1) contrast(1.12) brightness(1.5)}
+
+.veil{position:absolute;inset:0;z-index:4}
+.left .veil{background:linear-gradient(180deg,rgba(16,25,22,.2) 42%,rgba(16,25,22,.93) 76%)}
+.right .veil{background:linear-gradient(180deg,rgba(13,21,18,.34) 42%,rgba(13,21,18,.94) 76%)}
+
+/* each half carries its own band: the figure must survive whatever face
+   happens to land behind it */
+.band{position:absolute;left:0;right:0;top:0;height:300px;z-index:5;
+ background:linear-gradient(180deg,rgba(10,17,15,.68) 0,rgba(10,17,15,.62) 50%,transparent)}
+
+.fig{position:absolute;left:0;right:0;top:16px;z-index:6;text-align:center;
+ font-family:Satoshi;font-weight:900;line-height:.8;letter-spacing:-.06em;font-size:268px;
+ text-shadow:0 0 34px rgba(0,0,0,.95),0 0 14px rgba(0,0,0,.9),0 7px 0 rgba(0,0,0,.35)}
+.left .fig{color:var(--gold)}
+.right .fig{color:var(--chalk)}
+.cap{position:absolute;left:0;right:0;top:252px;z-index:6;text-align:center;
+ font-size:29px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+ text-shadow:0 0 16px rgba(0,0,0,.95)}
+.left .cap{color:var(--gold)}
+.right .cap{color:rgba(237,241,236,.88)}
+
+.rule{position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;z-index:8;
+ background:linear-gradient(180deg,transparent,rgba(237,241,236,.3) 22%,rgba(237,241,236,.3) 70%,transparent)}
+
+/* split across the halves so each phrase sits under the people it names */
+h1{position:absolute;left:26px;right:26px;bottom:94px;z-index:20;display:flex;
+ font-family:Satoshi;font-weight:900;font-size:78px;line-height:.9;letter-spacing:-.04em;
+ text-shadow:0 5px 0 rgba(0,0,0,.45)}
+h1 .half{flex:1 1 0;text-align:center;white-space:nowrap}
+.sub{position:absolute;left:0;right:0;bottom:36px;z-index:20;text-align:center;
+ font-size:28px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
+ color:rgba(237,241,236,.62)}
+</style>
+<div class="wrap">
+  <div class="side left">
+    <div class="one" style="background-image:url('file:///home/user/Stat/assets/players/ep004/ferguson-trophy.jpg')"></div>
+    <div class="veil"></div><div class="band"></div>
+    <div class="fig">38</div>
+    <div class="cap">Trophies / one man</div>
+  </div>
+  <div class="side right">
+    <div class="many"><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/moyes.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/giggs.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/van-gaal.avif')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/mourinho-united.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/solskjaer.webp')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/carrick.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/rangnick.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/ten-hag.avif')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/van-nistelrooy.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/amorim.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/fletcher.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/carrick.jpg')"></div><div style="background-image:url('file:///home/user/Stat/assets/players/ep004/pochettino.jpg')"></div></div>
+    <div class="veil"></div><div class="band"></div>
+    <div class="fig">0</div>
+    <div class="cap">Titles / 13 men</div>
+  </div>
+</div>
+<div class="rule"></div>
+<h1><span class="half">THEY <span class="box">REPLACED</span> HIM</span><span class="half">13 TIMES</span></h1>
+<div class="sub">13 seasons / &pound;725m spent / nothing won</div>
+<div class="mark"><i></i><span>Stat for Stat</span></div>
+<div class="grain"></div>
