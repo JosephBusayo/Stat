@@ -31,14 +31,14 @@
  },
  {
   "id": "s4-churn",
-  "vo": "And they do. Moyes, van Gaal, Mourinho, Solskjaer, ten Hag, Amorim, Carrick, Pochettino. Eight permanent managers in thirteen years, five caretakers in the gaps. Thirteen men in that chair since Ferguson got up out of it.",
-  "sub": "Moyes. Van Gaal. Mourinho. Solskjær. Ten Hag. Amorim. Carrick. Pochettino. 8 permanent managers, 5 caretakers. 13 men in that chair.",
+  "vo": "And they do. Eight permanent managers in thirteen years, five caretakers in the gaps. Thirteen men in that chair since Ferguson got up out of it.",
+  "sub": "8 permanent managers, 5 caretakers. 13 men in that chair.",
   "gap": 0.45
  },
  {
   "id": "s4-but",
-  "vo": "But that might not actually be true.",
-  "sub": "But that might not actually be true.",
+  "vo": "But that is not why they are bad. Look at what the records actually say.",
+  "sub": "But that is not why they are bad.",
   "gap": 0.45
  },
  {
@@ -66,9 +66,21 @@
   "gap": 0.7
  },
  {
+  "id": "s4-neville",
+  "vo": "Gary Neville put it plainly. You can keep changing the manager and thinking that is going to be the answer, he said, but eight managers across twelve years have proved that it isn't.",
+  "sub": "“You can keep changing the manager and thinking that's going to be the answer. It isn't.”",
+  "gap": 0.7
+ },
+ {
+  "id": "s6-graveyard",
+  "vo": "Neville called the club a graveyard for footballers.",
+  "sub": "Neville called the club “a graveyard for footballers.”",
+  "gap": 0.45
+ },
+ {
   "id": "s6-ten",
-  "vo": "These are the ten biggest transfer fees Manchester United have ever paid. Not of the last decade. Of their entire history. Pogba. Antony. Maguire. Lukaku. Sancho. Hojlund. Sesko. Mbeumo. Cunha. Casemiro.",
-  "sub": "The ten biggest fees in the club's entire history: Pogba, Antony, Maguire, Lukaku, Sancho, Højlund, Šeško, Mbeumo, Cunha, Casemiro.",
+  "vo": "These are the ten biggest transfer fees Manchester United have ever paid. Not of the last decade. Of their entire history.",
+  "sub": "The ten biggest fees in the club's history. Not of the decade. Ever.",
   "gap": 0.45
  },
  {
@@ -87,6 +99,12 @@
   "id": "sx-tried",
   "vo": "They did eventually try to fix the thing underneath.",
   "sub": "They did eventually try to fix the thing underneath.",
+  "gap": 0.45
+ },
+ {
+  "id": "s7-berrada",
+  "vo": "They hired Omar Berrada as chief executive, straight out of Manchester City.",
+  "sub": "Omar Berrada, chief executive, out of Manchester City.",
   "gap": 0.45
  },
  {

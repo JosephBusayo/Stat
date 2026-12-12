@@ -211,7 +211,9 @@ export const Ep4Short: React.FC = () => (
     </Scene>
 
     <Scene id="s4-but">
-      <Band><Head lines={["BUT THAT", "MIGHT NOT BE", "TRUE."]} size={124} hero={2} /></Band>
+      <Band>
+        <Head lines={["BUT THAT IS", "NOT WHY", "THEY ARE BAD."]} size={112} hero={2} />
+      </Band>
     </Scene>
 
     <Scene id="s4-fergie">
@@ -258,6 +260,26 @@ export const Ep4Short: React.FC = () => (
       <Band><Head lines={["SACKED", "ANYWAY."]} size={150} hero={1} /></Band>
     </Scene>
 
+    <Scene id="s4-neville">
+      <Shot src="players/ep004/gary-neville.webp" name="Gary Neville" focus="50% 22%" dim={0.62} />
+      <Band>
+        <Fade delay={6}>
+          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 62,
+            lineHeight: 1.26, color: CHALK, letterSpacing: "-.02em" }}>
+            “You can keep changing the manager and thinking that's going to be the answer.
+            <span style={{ color: theme.colors.gold }}> It isn't.”</span>
+          </div>
+        </Fade>
+      </Band>
+    </Scene>
+
+    <Scene id="s6-graveyard">
+      <Band>
+        <Head lines={["“A GRAVEYARD", "FOR", "FOOTBALLERS.”"]} size={112} hero={2} />
+        <Say delay={86} colour={DIM}>Gary Neville</Say>
+      </Band>
+    </Scene>
+
     <Scene id="s6-ten">
       <div style={{ position: "absolute", top: 300, height: 1140, left: 64, right: 64,
         display: "grid", gridTemplateColumns: "1fr 1fr",
@@ -298,6 +320,14 @@ export const Ep4Short: React.FC = () => (
 
     <Scene id="sx-tried">
       <Band><Head lines={["THEY DID", "TRY TO", "FIX IT."]} size={128} hero={2} /></Band>
+    </Scene>
+
+    <Scene id="s7-berrada">
+      <Shot src="players/ep004/berrada.jpg" name={LEADERSHIP.berrada.name} focus="50% 30%" dim={0.54} />
+      <Band>
+        <Head lines={["CHIEF", "EXECUTIVE."]} size={112} />
+        <Say delay={80}>Straight out of Manchester City.</Say>
+      </Band>
     </Scene>
 
     <Scene id="s7-ashworth">
