@@ -14,6 +14,8 @@ import { Episode2, TOTAL as EP2_TOTAL } from "./ep2/Episode";
 import { Episode3, TOTAL as EP3_TOTAL } from "./ep3/Episode";
 import { Episode4 } from "./ep4/Episode";
 import { TOTAL as EP4_TOTAL } from "./ep4/cues";
+import { Ep4Short } from "./ep4/Short";
+import { TOTAL as EP4S_TOTAL } from "./ep4/short-cues";
 import { DemoA } from "./demo/DemoA";
 import { DemoB } from "./demo/DemoB";
 import { DemoC } from "./demo/DemoC";
@@ -163,6 +165,10 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={EP3_TOTAL} fps={30} width={1920} height={1080} />
     <Composition id="Ep4-Landscape" component={Episode4}
       durationInFrames={EP4_TOTAL} fps={30} width={1920} height={1080} />
+    {/* The vertical cut. Portrait-native, not a crop: short-cues.ts refuses to
+        build if it runs past the three minutes YouTube allows a Short. */}
+    <Composition id="Ep4-Short" component={Ep4Short}
+      durationInFrames={EP4S_TOTAL} fps={30} width={1080} height={1920} />
 
     {/* Visual-direction demos: the same 58s of episode 004 narration, three
         ways. Not part of any episode; delete the folder once a direction is

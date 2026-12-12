@@ -1,0 +1,134 @@
+[
+ {
+  "id": "s2-since",
+  "vo": "Thirteen seasons have been and gone, and Manchester United have not won the league in any of them.",
+  "sub": "13 seasons. No title in any of them.",
+  "gap": 0.45
+ },
+ {
+  "id": "s2-bad",
+  "vo": "And the floor keeps dropping. Eighth one year. Then fifteenth, on forty-two points, which is their worst finish of the entire thirteen seasons.",
+  "sub": "The floor keeps dropping. 8th. Then 15th, on 42 points. Their worst finish of the 13.",
+  "gap": 0.45
+ },
+ {
+  "id": "s2-now",
+  "vo": "This season, the longest run without a win anywhere in the division belongs to Manchester United. Eleven games.",
+  "sub": "The longest winless run in the division. 11 games.",
+  "gap": 0.45
+ },
+ {
+  "id": "s3-title",
+  "vo": "So what is actually wrong with Manchester United?",
+  "sub": "So what is actually wrong with Manchester United?",
+  "gap": 0.7
+ },
+ {
+  "id": "s4-open",
+  "vo": "Ask any United fan and you get the same answer first. They keep changing the manager.",
+  "sub": "Ask any United fan and the first answer is the same. They keep changing the manager.",
+  "gap": 0.45
+ },
+ {
+  "id": "s4-churn",
+  "vo": "And they do. Moyes, van Gaal, Mourinho, Solskjaer, ten Hag, Amorim, Carrick, Pochettino. Eight permanent managers in thirteen years, five caretakers in the gaps. Thirteen men in that chair since Ferguson got up out of it.",
+  "sub": "Moyes. Van Gaal. Mourinho. Solskjær. Ten Hag. Amorim. Carrick. Pochettino. 8 permanent managers, 5 caretakers. 13 men in that chair.",
+  "gap": 0.45
+ },
+ {
+  "id": "s4-but",
+  "vo": "But that might not actually be true.",
+  "sub": "But that might not actually be true.",
+  "gap": 0.45
+ },
+ {
+  "id": "s4-fergie",
+  "vo": "Ferguson won fifty-nine point seven percent of the matches he took charge of.",
+  "sub": "Ferguson won 59.7% of his matches.",
+  "gap": 0.45
+ },
+ {
+  "id": "s4-mourinho",
+  "vo": "The best record of anybody who has followed him belongs to Jose Mourinho. Fifty-eight point three.",
+  "sub": "The best record of anyone since: José Mourinho. 58.3%.",
+  "gap": 0.45
+ },
+ {
+  "id": "s4-gap",
+  "vo": "That is a gap of one and a third percentage points. For two and a half years Manchester United had a manager winning at almost exactly Ferguson's rate, and not one thing about the club got better.",
+  "sub": "A gap of 1.34 points. Two and a half years at almost Ferguson's rate, and nothing about the club got better.",
+  "gap": 0.45
+ },
+ {
+  "id": "s4-cause",
+  "vo": "They sacked him anyway. Because when a club cannot work out what is wrong with it, the manager is the only thing it knows how to change.",
+  "sub": "They sacked him anyway. The manager is the only thing a club knows how to change.",
+  "gap": 0.7
+ },
+ {
+  "id": "s6-ten",
+  "vo": "These are the ten biggest transfer fees Manchester United have ever paid. Not of the last decade. Of their entire history. Pogba. Antony. Maguire. Lukaku. Sancho. Hojlund. Sesko. Mbeumo. Cunha. Casemiro.",
+  "sub": "The ten biggest fees in the club's entire history: Pogba, Antony, Maguire, Lukaku, Sancho, Højlund, Šeško, Mbeumo, Cunha, Casemiro.",
+  "gap": 0.45
+ },
+ {
+  "id": "s6-allten",
+  "vo": "Every single one of them was bought after Ferguson left. All ten. Seven hundred and twenty-five million pounds on ten footballers, and not one of them has won a league title at this club.",
+  "sub": "All ten were bought after Ferguson left. £725.1m on ten players, and not one of them has won a league title here.",
+  "gap": 0.45
+ },
+ {
+  "id": "s6-cies",
+  "vo": "Across the ten years to twenty twenty-four, no club anywhere in world football had a worse transfer balance than Manchester United. One point three billion euros more going out than coming back in.",
+  "sub": "Worst transfer balance in world football over the decade to 2024. €1.304bn down.",
+  "gap": 0.7
+ },
+ {
+  "id": "sx-tried",
+  "vo": "They did eventually try to fix the thing underneath.",
+  "sub": "They did eventually try to fix the thing underneath.",
+  "gap": 0.45
+ },
+ {
+  "id": "s7-ashworth",
+  "vo": "They hired Dan Ashworth from Newcastle as sporting director. In this country, for that job, Ashworth is about as good as it gets.",
+  "sub": "Dan Ashworth, sporting director, out of Newcastle.",
+  "gap": 0.45
+ },
+ {
+  "id": "s7-160",
+  "vo": "He started on the first of July, twenty twenty-four. He was gone by the eighth of December. A hundred and sixty days.",
+  "sub": "1 July 2024 → 8 December 2024. One hundred and sixty days.",
+  "gap": 0.45
+ },
+ {
+  "id": "s7-point",
+  "vo": "They built the structure, and then they churned the structure.",
+  "sub": "They built the structure. Then they churned it.",
+  "gap": 0.7
+ },
+ {
+  "id": "s9-finish",
+  "vo": "Here is what I think is really wrong, underneath all of it. Nobody at Manchester United is allowed to finish anything.",
+  "sub": "Nobody at Manchester United is allowed to finish anything.",
+  "gap": 0.45
+ },
+ {
+  "id": "s9-contrast",
+  "vo": "Ferguson got twenty-six years. The man they hired to rebuild what Ferguson knew got a hundred and sixty days.",
+  "sub": "Ferguson got 26 years. The man hired to rebuild what Ferguson knew got 160 days.",
+  "gap": 0.7
+ },
+ {
+  "id": "s10-ask",
+  "vo": "I would like to hear what you think. What should Manchester United actually do? What would it take?",
+  "sub": "What do you think Manchester United should do?",
+  "gap": 0.45
+ },
+ {
+  "id": "s10-next",
+  "vo": "And if there is a video you would like me to make next, drop your ideas in the comments.",
+  "sub": "And if there's a video you'd like me to make next, drop your ideas in the comments.",
+  "gap": 0.6
+ }
+]

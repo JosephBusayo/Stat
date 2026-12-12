@@ -36,6 +36,8 @@ const EDITORIAL = new Set([
   "s7-point",
   "s9-open", "s9-not", "s9-finish", "s9-term", "s9-poch", "s9-judge", "s9-owners",
   "s10-short", "s10-plan", "s10-ask", "s10-next", "s2-nofloor",
+  // the Short reuses these ids; its one new line asserts nothing checkable
+  "sx-tried",
 ]);
 
 // The opinion lines above are the point of this cut, not a loophole. The owner
@@ -274,12 +276,21 @@ for (const line of lines) {
 }
 // A check with no line is as bad as a line with no check: it means the script
 // was reworded and the proof was left behind pointing at nothing.
-for (const id of Object.keys(CHECKS)) {
-  if (id.endsWith("-adjacency")) continue;
-  if (!lines.some((l) => l.id === id)) {
-    console.error(`ORPHAN CHECK  ${id} has no narration line`);
-    failed++;
-  }
+//
+// --subset turns that into information rather than a failure, and is ONLY for
+// a cut-down version of this same script (the vertical Short). It does not
+// weaken anything: every line present is still proved, and a line with no
+// check still fails above. It only stops a deliberately shorter edit from
+// being reported as 30 broken proofs.
+const SUBSET = process.argv.includes("--subset");
+const orphans = Object.keys(CHECKS).filter(
+  (id) => !id.endsWith("-adjacency") && !lines.some((l) => l.id === id));
+for (const id of orphans) {
+  if (SUBSET) continue;
+  console.error(`ORPHAN CHECK  ${id} has no narration line`);
+  failed++;
 }
+if (SUBSET && orphans.length)
+  console.log(`subset: ${orphans.length} check(s) belong to lines this cut leaves out`);
 console.log(`\n${checked} checked, ${editorial} editorial, ${failed} problem(s).`);
 process.exit(failed ? 1 : 0);
