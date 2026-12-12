@@ -1,0 +1,107 @@
+{
+  "_what": "Episode 001 figures, lifted from episodes/001-de-bruyne/fact-check.md and video/src/scenes/entries.ts so that one file can be queried rather than prose re-read. Every entry carries where it came from. Written 2026-12-12 for the vertical cut; the landscape episode shipped on these same numbers.",
+  "_rule": "A figure here is quotable on screen. A figure not here is not.",
+
+  "city": {
+    "appearances": 422,
+    "goals": 108,
+    "seasons": 10,
+    "premier_league_titles": 6,
+    "champions_leagues": 1,
+    "source": "Manchester City official legends page; consistent across club and league sources",
+    "status": "CLEARED"
+  },
+
+  "premier_league_career": {
+    "assists": 119,
+    "assists_rank_all_time": 2,
+    "ahead_of_him": { "name": "Ryan Giggs", "assists": 162 },
+    "chances_created": 830,
+    "chances_created_rank_since_2003_04": 2,
+    "ahead_on_chances": { "name": "Cesc Fabregas", "chances_created": 846 },
+    "source": "Premier League official player page (119 assists); Premier League news 4277915 (830 chances, only Fabregas higher since Opta records began in 2003/04)",
+    "status": "CLEARED"
+  },
+
+  "peak_season": {
+    "season": "2019/20",
+    "competition": "Premier League",
+    "goals": 13,
+    "assists": 20,
+    "chances_created": 136,
+    "big_chances_created": 33,
+    "key_passes": 137,
+    "appearances": 35,
+    "starts": 32,
+    "minutes": 2798,
+    "pass_completion_pct": 81.5,
+    "passes_attempted": 1907,
+    "accurate_long_balls": 121,
+    "long_ball_pct": 72.0,
+    "chances_created_note": "136 is Opta via the Premier League, which also states it was the most in Europe's big five leagues in a single season until Fernandes 2025/26. StatMuse reports 134. One provider per comparison.",
+    "key_passes_note": "137 is SportsAPIPro and is used ONLY inside SportsAPIPro comparisons (against Ozil's 147 and Fernandes's 137). It is never shown beside the Opta 136, which is the same concept from a different provider.",
+    "source": "Manchester City official season stats; Premier League news 4615664; SportsAPIPro /players/70996/tournament/17/season/23776/statistics",
+    "status": "CLEARED"
+  },
+
+  "assist_record": {
+    "held_by": "Thierry Henry",
+    "set": "2002/03",
+    "value": 20,
+    "equalled_by_de_bruyne": "2019/20",
+    "years_it_then_stood": 6,
+    "broken_by": { "name": "Bruno Fernandes", "season": "2025/26", "assists": 21 },
+    "source": "Premier League news 4615664; ESPN 48862153; Manchester United official",
+    "status": "CLEARED"
+  },
+
+  "awards_2019_20": {
+    "premier_league_player_of_the_season": true,
+    "pfa_players_player_of_the_year": true,
+    "league_cup_won": true,
+    "source": "Manchester City official; SI; The National; 2020 EFL Cup final",
+    "status": "CLEARED"
+  },
+
+  "comparison": {
+    "_what": "The five seasons closest to De Bruyne 2019/20 on raw totals. Ranked on assists, big chances created and key passes, position ignored. Figures are SportsAPIPro pooled season data, the same provider as the reference season's 33 and 137, so every bar is like for like.",
+    "reference": { "assists": 20, "big_chances": 33, "key_passes": 137 },
+    "ranked_on": ["assists", "big_chances_created", "key_passes"],
+    "rows": [
+      { "rank": 5, "name": "Thomas Muller", "display": "Thomas Müller", "club": "Bayern München",
+        "season": "2019/20", "role": "Second striker",
+        "assists": 21, "big_chances": 31, "key_passes": 85 },
+      { "rank": 4, "name": "Federico Dimarco", "display": "Federico Dimarco", "club": "Inter",
+        "season": "2025/26", "role": "Left wing back",
+        "assists": 17, "big_chances": 33, "key_passes": 96 },
+      { "rank": 3, "name": "Angel Di Maria", "display": "Ángel Di María", "club": "Paris Saint-Germain",
+        "season": "2015/16", "role": "Winger",
+        "assists": 18, "big_chances": 31, "key_passes": 104 },
+      { "rank": 2, "name": "Mesut Ozil", "display": "Mesut Özil", "club": "Arsenal",
+        "season": "2015/16", "role": "Attacking midfielder",
+        "assists": 19, "big_chances": 28, "key_passes": 147, "goals": 6 },
+      { "rank": 1, "name": "Bruno Fernandes", "display": "Bruno Fernandes", "club": "Manchester United",
+        "season": "2025/26", "role": "Attacking midfielder",
+        "assists": 21, "big_chances": 33, "key_passes": 137, "appearances": 35 }
+    ],
+    "status": "CLEARED"
+  },
+
+  "career": {
+    "_what": "Across Europe's major competitions, from the career comparison run for episode 001.",
+    "de_bruyne": { "seasons": 14, "games": 458, "goals": 96, "assists": 164 },
+    "closest": { "name": "Angel Di Maria", "display": "Ángel Di María", "seasons": 15, "assists": 161 },
+    "then": ["Bruno Fernandes", "Hakan Calhanoglu", "Dimitri Payet", "Thomas Müller"],
+    "source": "data/career.mjs over the project's cached competition-season data; shipped in episode 001",
+    "status": "CLEARED"
+  },
+
+  "not_cleared": {
+    "_what": "Figures deliberately kept off screen. Listed so a later session does not reach for them.",
+    "city_assists_total": "Contested: Opta 170, Squawka 177, The Analyst and the Premier League 169. The episode says more than a hundred and seventy and shows 170, sourced to Opta, the same provider as 422/108.",
+    "career_senior_appearances": "Aggregators range from 661/176 to 818/205. A 160-appearance spread. Not usable.",
+    "belgium_caps": "One source gives 117 caps as of June 2026, unconfirmed against a second. No number on screen.",
+    "all_competitions_2019_20": "16 goals and 22 assists in 48 games traces only to a fan wiki. Removed.",
+    "normalised_twist": "The landscape episode carries a beat built on elite multiples: De Bruyne 2.00x his league's elite assist level against Fernandes's 3.00x. It is a real computed result (findings.md) but the pooled rows it came from are not saved as a file, so it cannot be re-queried today. It is therefore CUT from the vertical cut rather than restated from prose."
+  }
+}

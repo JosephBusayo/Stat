@@ -1,0 +1,116 @@
+[
+  {
+    "id": "s01-hook",
+    "vo": "Which player could actually replace Kevin De Bruyne?",
+    "sub": "Who could replace Kevin De Bruyne?",
+    "gap": 0.7
+  },
+  {
+    "id": "s04-assists",
+    "vo": "Ten years at Manchester City. A hundred and nineteen Premier League assists. Second on the all time list, behind only Ryan Giggs.",
+    "sub": "119 Premier League assists. 2nd all time.",
+    "gap": 0.45
+  },
+  {
+    "id": "s05-chances",
+    "vo": "Eight hundred and thirty chances created. In more than twenty years of records, exactly one player has created more.",
+    "sub": "830 chances created. Only one man has created more.",
+    "gap": 0.7
+  },
+  {
+    "id": "s06-season",
+    "vo": "To see how hard he is to replace, go back to one season.",
+    "sub": "To see how hard that is, go back to one season.",
+    "gap": 0.45
+  },
+  {
+    "id": "s07-peak",
+    "vo": "Twenty nineteen, twenty twenty. Thirteen goals. Twenty assists. A hundred and thirty six chances created. More than anyone in Europe's big five leagues had managed in a season.",
+    "sub": "2019/20. 13 goals. 20 assists. 136 chances created.",
+    "gap": 0.45
+  },
+  {
+    "id": "s07b-creation",
+    "vo": "Thirty three times that season he created what the data calls a big chance. A clear sight of goal.",
+    "sub": "33 big chances. A clear sight of goal, 33 times.",
+    "gap": 0.45
+  },
+  {
+    "id": "s08-record",
+    "vo": "Those twenty assists equalled Thierry Henry's record. It then stood for another six years.",
+    "sub": "Equalled Thierry Henry's record. It stood six more years.",
+    "gap": 0.7
+  },
+  {
+    "id": "s20-list-intro",
+    "vo": "So. The five seasons closest to his, ranked on raw totals. Assists, big chances, key passes. Position ignored, because twenty assists is twenty assists.",
+    "sub": "The five closest seasons. Ranked on raw totals.",
+    "gap": 0.7
+  },
+  {
+    "id": "s21-five",
+    "vo": "Number five. Thomas Müller, the very same season. Twenty one assists. Same output, different job. Eighty five key passes, to De Bruyne's hundred and thirty seven.",
+    "sub": "5. Thomas Müller, Bayern, 2019/20.",
+    "gap": 0.45
+  },
+  {
+    "id": "s22-four",
+    "vo": "Number four, and the strangest name here. Federico Dimarco is a left wing back. A defender. And he created thirty three big chances. Exactly as many as De Bruyne.",
+    "sub": "4. Federico Dimarco, Inter. A wing back.",
+    "gap": 0.45
+  },
+  {
+    "id": "s23-three",
+    "vo": "Number three. Ángel Di María, for Paris. Eighteen assists, thirty one big chances, a hundred and four key passes.",
+    "sub": "3. Ángel Di María, Paris, 2015/16.",
+    "gap": 0.45
+  },
+  {
+    "id": "s24-two",
+    "vo": "Number two. Mesut Özil at Arsenal. A hundred and forty seven key passes, ten more than De Bruyne managed. Where it breaks is goals. Özil scored six. De Bruyne thirteen.",
+    "sub": "2. Mesut Özil, Arsenal, 2015/16.",
+    "gap": 0.45
+  },
+  {
+    "id": "s25-one",
+    "vo": "And number one. Bruno Fernandes, last season. Thirty three big chances. A hundred and thirty seven key passes. Thirty five appearances.",
+    "sub": "1. Bruno Fernandes, Manchester United, 2025/26.",
+    "gap": 0.45
+  },
+  {
+    "id": "s25-one-b",
+    "vo": "Every one of those numbers is identical to De Bruyne's. Twenty one assists, to twenty. He did not just break the record. He produced the same season.",
+    "sub": "Identical. He produced the same season.",
+    "gap": 0.7
+  },
+  {
+    "id": "s30-career",
+    "vo": "Then the other question. Not one season, but a whole career. Fourteen seasons. Four hundred and fifty eight games. A hundred and sixty four assists.",
+    "sub": "A whole career: 14 seasons, 458 games, 164 assists.",
+    "gap": 0.45
+  },
+  {
+    "id": "s30-dimaria",
+    "vo": "The closest career to that belongs to Ángel Di María. A hundred and sixty one assists, in one more season. Three short.",
+    "sub": "Closest career: Ángel Di María. 161 assists.",
+    "gap": 0.7
+  },
+  {
+    "id": "s27-caveat",
+    "vo": "One honest caveat. Numbers can tell you who created as many chances. They cannot tell you how many of those passes nobody else could see.",
+    "sub": "The model knows what a player did. Not how hard it was.",
+    "gap": 0.7
+  },
+  {
+    "id": "s29-close",
+    "vo": "So, is anyone Kevin De Bruyne? No. But one man produced the same season, and one has built almost the same career.",
+    "sub": "Is anyone Kevin De Bruyne? No.",
+    "gap": 0.45
+  },
+  {
+    "id": "s29-ask",
+    "vo": "Which player would you like me to run next? Drop it in the comments.",
+    "sub": "Which player should I run next?",
+    "gap": 0.6
+  }
+]
