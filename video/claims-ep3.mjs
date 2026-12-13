@@ -14,14 +14,18 @@
 // It cannot check that the JSON matches Wikipedia. That is what the recorded
 // source URL and read date are for.
 //
-//   node video/claims-ep3.mjs
+//   node video/claims-ep3.mjs [narration.json]
 
 import { readFileSync } from "node:fs";
 
 const S = JSON.parse(readFileSync("data/documented/ballondor-seasons.json", "utf8")).years;
 const TWO = JSON.parse(readFileSync("data/documented/the-two.json", "utf8"));
 const BD = JSON.parse(readFileSync("data/documented/ballondor.json", "utf8"));
-const script = JSON.parse(readFileSync("video/narration-ep3.json", "utf8"));
+// The narration file is an argument, defaulting to the landscape cut. It was
+// hardcoded, which meant passing a different file silently checked the
+// landscape script instead and reported a pass for a cut nobody had checked.
+const scriptFile = process.argv[2] ?? "video/narration-ep3.json";
+const script = JSON.parse(readFileSync(scriptFile, "utf8"));
 
 const byId = Object.fromEntries(script.map((l) => [l.id, l]));
 const sub = (id) => byId[id]?.sub ?? "";
@@ -36,6 +40,8 @@ const shows = (id, n) => {
   return new RegExp(`(^|[^\\d.,])(${plain}|${grouped})([^\\d]|$)`).test(sub(id));
 };
 const says = (id, re) => re.test(both(id));
+/** Accents stripped, so a correctly spelled name still matches an ASCII one. */
+const flat = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 
 // Years whose card deliberately leads with a provider metric instead of a goal
 // count, because the pick is not a forward and his goal total is not the thing
@@ -58,6 +64,9 @@ const CLAIMS = {
       // and combined assists must not appear at all
       && !/assist/i.test(both("s02-honours"));
   },
+  "s01-open": () =>
+    !/\d/.test(sub("s01-open")) ||
+    shows("s01-open", TWO.combined_safe_for_screen.ballon_dor),
   "s03-question": () => /Ballon d'Or/.test(both("s03-question")),
   "s04-method": () => shows("s04-method", 2008) && Object.keys(S).includes("2008"),
 
@@ -68,7 +77,9 @@ const CLAIMS = {
     return [[id, () => {
       // the pick's surname and the goal figure must both be on screen
       const surname = rec.pick.split(" ").pop().replace(/[^A-Za-z]/g, "");
-      if (!new RegExp(surname, "i").test(both(id))) return `does not name ${rec.pick}`;
+      // The stored picks are ASCII; the script spells them properly. Compare
+      // with the accents stripped, or "Ribery" never matches "Ribery".
+      if (!new RegExp(surname, "i").test(flat(both(id)))) return `does not name ${rec.pick}`;
       // 2014 is a goalkeeper on zero goals: the line must say so instead
       if (rec.goals_all === 0) return /goalkeeper/i.test(both(id)) || "zero-goal entry must name the position";
       if (LEADS_WITH_PROVIDER.has(year)) {
@@ -89,7 +100,7 @@ const CLAIMS = {
     return shows("y2019", m["Lionel Messi"]) && shows("y2019", m["Virgil van Dijk"])
       && shows("y2019", m.gap) && m["Lionel Messi"] - m["Virgil van Dijk"] === m.gap;
   },
-  "y2021": () => shows("y2021", 41) && /49|forty-nine/.test(both("y2021")),
+  "y2021": () => shows("y2021", 41) && /49|forty[ -]nine/.test(both("y2021")),
   "y2022": () => {
     const t = S["2022"].the_two;
     return /not nominated/i.test(both("y2022")) && /nominated/i.test(t["Lionel Messi"])
@@ -168,7 +179,23 @@ const CLAIMS = {
     const n = Object.values(S).filter((v) => /Barcelona/.test(v.club)).length;
     return n === 6 && shows("s32-barca", n) && shows("s32-barca", 19);
   },
-  "s33-close": () => shows("s33-close", TWO.combined_safe_for_screen.ballon_dor),
+  // The 13 is the easy half. The hard half is a count of the players left
+  // without one, which a vertical draft of this line got wrong: it said
+  // fifteen, which is the number of DIFFERENT players in the list, and five of
+  // those fifteen won the award themselves. A check that proves only the 13
+  // would have passed it.
+  "s33-close": () => {
+    if (!shows("s33-close", TWO.combined_safe_for_screen.ballon_dor)) return "13 not on screen";
+    const t = both("s33-close");
+    const m = t.match(/(\d+|fifteen|fourteen|thirteen|twelve|eleven|ten)\s+(other\s+)?players?[^.]*\bnever\b/i);
+    if (!m) return true;                       // the line makes no such count
+    const WORD = { ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15 };
+    const claimed = Number(m[1]) || WORD[m[1].toLowerCase()];
+    const neverWon = new Set(
+      Object.values(S).filter((r) => r.placed !== "WON IT").map((r) => r.pick)).size;
+    return claimed === neverWon
+      || `the line says ${claimed} players never got one; ${neverWon} of the picks never did`;
+  },
 };
 
 // ---- provider figures -------------------------------------------------
@@ -206,13 +233,20 @@ for (const [year, pairs] of Object.entries(PROVIDER_FIGURES)) {
     const r = prev ? prev() : true;
     if (r !== true) return r;
     if (!S[year].provider) return "no provider block stored";
+    let onScreen = 0;
     for (const [path, shown, mode] of pairs) {
       const v = dig(year, path);
       if (v === undefined) return `provider path ${path} is missing`;
       const got = mode === "round" ? Math.round(Number(v)) : Number(v);
       if (got !== Number(shown)) return `${path} returned ${v}, script quotes ${shown}`;
-      if (!shows(id, shown)) return `${shown} (${path}) is not on screen`;
+      if (shows(id, shown)) onScreen++;
     }
+    // Only the years that LEAD with a provider metric have to put one on
+    // screen. Everywhere else goals_all is the card's traceable figure and the
+    // generic rule above already requires it; demanding a second one would be
+    // the check dictating content rather than verifying it.
+    if (LEADS_WITH_PROVIDER.has(String(year)) && !onScreen)
+      return `none of this year's provider figures (${pairs.map((p) => p[1]).join(", ")}) is on screen`;
     return true;
   };
 }
@@ -301,8 +335,14 @@ for (const [year, pairs] of Object.entries(PROVIDER_FIGURES)) {
     for (const k of ["goals", "shotsOnTarget", "goalsAssistsSum"]) {
       if (!/^1st/.test(ranks[k] ?? "")) return `${k} is ${ranks[k] ?? "unranked"}, not 1st`;
     }
-    if (!/nobody .* scored more/i.test(both("y2025"))) return "must claim he led for goals";
-    if (!/hit the target|shots on target/i.test(both("y2025"))) return "must claim he led for shots on target";
+    // The landscape cut's exact wording used to be the requirement, which made
+    // this a style rule rather than a proof. What matters is that a claim the
+    // line DOES make is supported, and that it claims a lead of some kind.
+    const t = both("y2025");
+    const leads = /nobody .* scored more|top scorer|led .* for goals|most goals/i.test(t);
+    if (!leads) return "must claim he led Ligue 1 for goals, which is what the ranks support";
+    if (/shots on target|hit the target/i.test(t) && !/^1st/.test(ranks.shotsOnTarget ?? ""))
+      return "claims a shots-on-target lead the ranks do not support";
     return true;
   };
 }
@@ -337,7 +377,7 @@ const SHOPTALK = /\bthe provider\b|\b(entry|entries|episode|sourced|unsourced|Ti
 // Lines that assert nothing checkable. Named, so a new line cannot slip through
 // unlisted and unchecked.
 // s34-next is the call to action; the end card that follows it is silent.
-const EDITORIAL = new Set(["s01-open", "s34-next"]);
+const EDITORIAL = new Set(["s34-next"]);
 
 // Anything numeric or superlative in a line not covered above is a failure, not
 // a pass. This is the guard that catches a line added later.
