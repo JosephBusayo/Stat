@@ -45,7 +45,7 @@ const Fade: React.FC<{ delay?: number; children: React.ReactNode;
 };
 
 const Head: React.FC<{ lines: string[]; size?: number; hero?: number; delay?: number }> =
-({ lines, size = 96, hero = -1, delay = 0 }) => {
+({ lines, size = 92, hero = -1, delay = 0 }) => {
   const longest = Math.max(...lines.map((l) => l.length), 1);
   const fit = Math.min(size, 952 / (longest * 0.52));
   return (
@@ -87,7 +87,7 @@ const Year: React.FC<{ c: Card }> = ({ c }) => {
     <AbsoluteFill>
       <div style={{ position: "absolute", top: 336, left: 0, right: 0, textAlign: "center" }}>
         <Fade delay={0}>
-          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 132,
+          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 128,
             lineHeight: .9, letterSpacing: "-.05em",
             color: c.wonIt ? theme.colors.gold : CHALK }}>{c.year}</div>
         </Fade>
@@ -103,7 +103,7 @@ const Year: React.FC<{ c: Card }> = ({ c }) => {
           "linear-gradient(180deg,rgba(11,16,14,.06) 46%,rgba(11,16,14,.9) 100%)" }} />
         <Fade delay={8}>
           <div style={{ position: "absolute", left: 30, right: 30, bottom: 22, textAlign: "left" }}>
-            <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 56,
+            <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 52,
               letterSpacing: "-.03em", color: CHALK, lineHeight: 1 }}>{c.name}</div>
             <div style={{ fontSize: 28, color: DIM, marginTop: 8 }}>{c.club}</div>
           </div>
@@ -126,9 +126,9 @@ export const Ep3Short: React.FC = () => (
 
     <Scene id="s01-open">
       <Band>
-        <Head lines={["MESSI AND", "RONALDO TOOK"]} size={96} />
+        <Head lines={["MESSI AND", "RONALDO TOOK"]} size={92} />
         <Fade delay={34}>
-          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 300,
+          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 296,
             lineHeight: 1, color: theme.colors.gold, letterSpacing: "-.06em",
             marginTop: 20 }}>13</div>
           <div style={{ fontSize: 40, letterSpacing: ".15em", textTransform: "uppercase",
@@ -138,16 +138,7 @@ export const Ep3Short: React.FC = () => (
     </Scene>
 
     <Scene id="s03-question">
-      <Band><Head lines={["SO WHO", "WOULD HAVE", "WON INSTEAD?"]} size={126} hero={2} /></Band>
-    </Scene>
-
-    <Scene id="s04-method">
-      <Band>
-        <Head lines={["NOTHING", "PROJECTED."]} size={126} />
-        <Say delay={66} colour={DIM}>
-          Every season on this list actually happened.
-        </Say>
-      </Band>
+      <Band><Head lines={["SO WHO", "WOULD HAVE", "WON INSTEAD?"]} size={122} hero={2} /></Band>
     </Scene>
 
     {CARDS.map((c) => (
@@ -157,13 +148,13 @@ export const Ep3Short: React.FC = () => (
     <Scene id="s30-count">
       <Band>
         <Fade delay={2}>
-          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 230,
+          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 226,
             lineHeight: 1, color: CHALK, letterSpacing: "-.05em" }}>{N_YEARS}</div>
           <div style={{ fontSize: 36, letterSpacing: ".15em", textTransform: "uppercase",
             color: DIM }}>years</div>
         </Fade>
         <Fade delay={44}>
-          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 230,
+          <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 226,
             lineHeight: 1, color: theme.colors.gold, letterSpacing: "-.05em",
             marginTop: 30 }}>{N_PLAYERS}</div>
           <div style={{ fontSize: 36, letterSpacing: ".15em", textTransform: "uppercase",
@@ -174,7 +165,7 @@ export const Ep3Short: React.FC = () => (
 
     <Scene id="s31-finding">
       <Band>
-        <Head lines={[`${8} OF ${N_YEARS}`, "ARE NOT", "FORWARDS."]} size={126} hero={2} />
+        <Head lines={[`${8} OF ${N_YEARS}`, "ARE NOT", "FORWARDS."]} size={122} hero={2} />
         <Say delay={78} colour={DIM}>
           A goalkeeper, a defender, six midfielders.
         </Say>
@@ -183,13 +174,13 @@ export const Ep3Short: React.FC = () => (
 
     <Scene id="s32-barca">
       <Band>
-        <Head lines={[`${N_BARCA} OF ${N_YEARS}`, "GO TO A", "BARCELONA PLAYER."]} size={112} hero={2} />
+        <Head lines={[`${N_BARCA} OF ${N_YEARS}`, "GO TO A", "BARCELONA PLAYER."]} size={108} hero={2} />
       </Band>
     </Scene>
 
     <Scene id="s33-close">
       <Band>
-        <Head lines={["13 AWARDS.", "TWO MEN.", "ONE GENERATION."]} size={108} hero={2} />
+        <Head lines={["13 AWARDS.", "TWO MEN.", "ONE GENERATION."]} size={104} hero={2} />
         <Say delay={104}>
           It also means {N_PLAYERS} other players never got one.
         </Say>
@@ -198,7 +189,7 @@ export const Ep3Short: React.FC = () => (
 
     <Scene id="s34-ask">
       <Band>
-        <Head lines={["WHICH VIDEO", "SHOULD I", "MAKE NEXT?"]} size={116} hero={2} />
+        <Head lines={["WHICH VIDEO", "SHOULD I", "MAKE NEXT?"]} size={112} hero={2} />
         <Say delay={86}>Drop it in the comments.</Say>
       </Band>
     </Scene>

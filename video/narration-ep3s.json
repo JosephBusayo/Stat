@@ -1,147 +1,141 @@
 [
   {
     "id": "s01-open",
-    "vo": "Lionel Messi and Cristiano Ronaldo took thirteen Ballon d'Ors between them.",
-    "sub": "Messi and Ronaldo: 13 Ballon d'Ors.",
-    "gap": 0.6
+    "vo": "Lionel Messi and Cristiano Ronaldo. Between them, thirteen Ballon d'Ors. And more than nineteen hundred goals.",
+    "sub": "Between them: 13 Ballon d'Ors. More than 1,900 goals.",
+    "gap": 0.7
   },
   {
     "id": "s03-question",
     "vo": "For fifteen years they did not just win it, they occupied it. So who would have won instead?",
     "sub": "Who would have won the Ballon d'Or instead?",
-    "gap": 0.6
-  },
-  {
-    "id": "s04-method",
-    "vo": "We went back to two thousand and eight and took the best season left standing each year. Nothing projected. These all actually happened.",
-    "sub": "From 2008 on. Nothing projected. Every season really happened.",
-    "gap": 0.7
+    "gap": 1.0
   },
   {
     "id": "y2008",
-    "vo": "Fernando Torres. Thirty three goals, twenty four of them in the league, and the winner in the Euro final.",
-    "sub": "2008 Fernando Torres, Liverpool. 33 goals, 24 in the league.",
-    "gap": 0.35
+    "vo": "Two thousand and eight. Fernando Torres, Liverpool. Thirty three goals.",
+    "sub": "2008 Fernando Torres, Liverpool. 33 goals, 24 in the league. Euro 2008.",
+    "gap": 1.0
   },
   {
     "id": "y2009",
-    "vo": "Xavi, and he is not a striker. Twenty eight assists, more than anyone in La Liga, and a treble.",
+    "vo": "Two thousand and nine. Xavi, Barcelona. Twenty eight assists, the most in La Liga.",
     "sub": "2009 Xavi, Barcelona. 10 goals. 28 assists, the most in La Liga.",
-    "gap": 0.35
+    "gap": 1.0
   },
   {
     "id": "y2010",
-    "vo": "Andrés Iniesta. One goal all season. Then the only goal of the World Cup final.",
-    "sub": "2010 Andrés Iniesta, Barcelona. 1 goal. The World Cup final winner.",
-    "gap": 0.35
+    "vo": "Two thousand and ten. Andrés Iniesta, Barcelona. The World Cup final winner.",
+    "sub": "2010 Andrés Iniesta, Barcelona. 490 completed passes in Europe. 5 league assists.",
+    "gap": 1.0
   },
   {
     "id": "y2011",
-    "vo": "Xavi again. Twelve hundred and forty four completed passes in Europe, and a second European Cup.",
-    "sub": "2011 Xavi, Barcelona. 1244 completed passes in Europe.",
-    "gap": 0.35
+    "vo": "Two thousand and eleven. Xavi again. More than twelve hundred completed passes in Europe.",
+    "sub": "2011 Xavi, Barcelona. 1244 completed passes in Europe. 7 league assists.",
+    "gap": 1.0
   },
   {
     "id": "y2012",
-    "vo": "Iniesta again. Nine league assists, ninety per cent of his passes completed, and player of the Euros.",
+    "vo": "Two thousand and twelve. Iniesta again. Nine league assists.",
     "sub": "2012 Andrés Iniesta, Barcelona. 9 league assists. 90% of passes completed.",
-    "gap": 0.35
+    "gap": 1.0
   },
   {
     "id": "y2013",
-    "vo": "Franck Ribéry. Eleven goals, a treble with Bayern, and best player in Europe.",
-    "sub": "2013 Franck Ribéry, Bayern Munich. 11 goals.",
-    "gap": 0.35
+    "vo": "Two thousand and thirteen. Franck Ribéry, Bayern Munich. The treble.",
+    "sub": "2013 Franck Ribéry, Bayern Munich. 11 goals, 10 in the league. A treble.",
+    "gap": 1.0
   },
   {
     "id": "y2014",
-    "vo": "Manuel Neuer. A goalkeeper. Thirty one saves in Europe, a World Cup, and the golden glove.",
-    "sub": "2014 Manuel Neuer, Bayern Munich. A goalkeeper. 31 saves in Europe.",
-    "gap": 0.35
+    "vo": "Two thousand and fourteen. Manuel Neuer, Bayern Munich. A goalkeeper, and a World Cup.",
+    "sub": "2014 Manuel Neuer, Bayern Munich. A goalkeeper. 31 saves in Europe, 4 clean sheets.",
+    "gap": 1.0
   },
   {
     "id": "y2015",
-    "vo": "Neymar. Thirty nine goals, a treble, and joint top scorer in the Champions League.",
-    "sub": "2015 Neymar, Barcelona. 39 goals.",
-    "gap": 0.35
+    "vo": "Two thousand and fifteen. Neymar, Barcelona. Thirty nine goals.",
+    "sub": "2015 Neymar, Barcelona. 39 goals, 22 in the league. A treble.",
+    "gap": 1.0
   },
   {
     "id": "y2016",
-    "vo": "Antoine Griezmann. Thirty two goals, and he won nothing. Two finals, two defeats.",
-    "sub": "2016 Antoine Griezmann, Atlético Madrid. 32 goals. Won nothing.",
-    "gap": 0.35
+    "vo": "Two thousand and sixteen. Antoine Griezmann, Atlético Madrid. He won nothing.",
+    "sub": "2016 Antoine Griezmann, Atlético Madrid. 32 goals, 22 in the league. Won nothing.",
+    "gap": 1.0
   },
   {
     "id": "y2017",
-    "vo": "Neymar again. Twenty goals, ninety four key passes, and then the world record move to Paris.",
+    "vo": "Two thousand and seventeen. Neymar again. The world record move to Paris.",
     "sub": "2017 Neymar, Barcelona. 20 goals. 94 key passes.",
-    "gap": 0.35
+    "gap": 1.0
   },
   {
     "id": "y2018",
-    "vo": "Luka Modrić won it, so here we do not have to remove anybody. Ronaldo second, Messi fifth.",
-    "sub": "2018 Luka Modrić, Real Madrid. 2 goals. He won it. Ronaldo 2nd, Messi 5th.",
-    "gap": 0.35
+    "vo": "Two thousand and eighteen. Luka Modrić. He won it. Ronaldo second, Messi fifth.",
+    "sub": "2018 Luka Modrić, Real Madrid. 2 goals, 1390 completed passes. He won it.",
+    "gap": 1.0
   },
   {
     "id": "y2019",
-    "vo": "Virgil van Dijk. Twenty clean sheets, and not dribbled past once all season. He lost the vote by seven points. Six hundred and eighty six, to six hundred and seventy nine.",
+    "vo": "Two thousand and nineteen. Virgil van Dijk, Liverpool. Never dribbled past. He lost the vote by seven points.",
     "sub": "2019 Virgil van Dijk, Liverpool. 20 clean sheets. Never dribbled past. Lost 686 to 679, a gap of 7.",
-    "gap": 0.35
+    "gap": 1.0
   },
   {
     "id": "y2020",
-    "vo": "Robert Lewandowski. Fifty five goals, and the one year the award was never given. He took FIFA's The Best instead.",
-    "sub": "2020 Robert Lewandowski, Bayern Munich. 55 goals. No award that year.",
-    "gap": 0.35
+    "vo": "Two thousand and twenty. Robert Lewandowski, Bayern Munich. Fifty five goals. No award that year. He took FIFA's The Best.",
+    "sub": "2020 Robert Lewandowski, Bayern Munich. 55 goals, 34 in the league. No award that year.",
+    "gap": 1.0
   },
   {
     "id": "y2021",
-    "vo": "Lewandowski again. Forty one league goals, breaking a record that had stood forty nine years.",
+    "vo": "Two thousand and twenty one. Lewandowski again. Forty one league goals, a forty nine year record.",
     "sub": "2021 Robert Lewandowski, Bayern Munich. 48 goals, 41 in the league.",
-    "gap": 0.35
+    "gap": 1.0
   },
   {
     "id": "y2022",
-    "vo": "Karim Benzema won it. Forty four goals, the league and the European Cup. Messi was not nominated, and Ronaldo finished twentieth on zero points.",
+    "vo": "Two thousand and twenty two. Karim Benzema. He won it. Forty four goals. Messi not nominated, Ronaldo twentieth.",
     "sub": "2022 Karim Benzema, Real Madrid. 44 goals. He won it. Messi not nominated, Ronaldo 20th on 0 points.",
-    "gap": 0.35
+    "gap": 1.0
   },
   {
     "id": "y2023",
-    "vo": "Erling Haaland. Fifty two goals, thirty six in the league. Nobody has ever scored more in a Premier League season.",
+    "vo": "Two thousand and twenty three. Erling Haaland, Manchester City. Fifty two goals, a record.",
     "sub": "2023 Erling Haaland, Manchester City. 52 goals, 36 in the league. A record.",
-    "gap": 0.35
+    "gap": 1.0
   },
   {
     "id": "y2024",
-    "vo": "Rodri won it, and he is a defensive midfielder. Fifty league games unbeaten. Neither Messi nor Ronaldo was nominated.",
-    "sub": "2024 Rodri, Manchester City. 9 goals. He won it. 50 league games unbeaten.",
-    "gap": 0.35
+    "vo": "Two thousand and twenty four. Rodri, Manchester City. He won it. Neither Messi nor Ronaldo was nominated.",
+    "sub": "2024 Rodri, Manchester City, a defensive midfielder. 9 goals. 50 league games unbeaten.",
+    "gap": 1.0
   },
   {
     "id": "y2025",
-    "vo": "Ousmane Dembélé won it. Thirty five goals, a treble, and Ligue 1's top scorer. Again, neither Messi nor Ronaldo was nominated.",
-    "sub": "2025 Ousmane Dembélé, PSG. 35 goals, 21 in the league. He won it.",
-    "gap": 0.35
+    "vo": "Two thousand and twenty five. Ousmane Dembélé. He won it. Thirty five goals, Ligue 1's top scorer. Neither Messi nor Ronaldo was nominated.",
+    "sub": "2025 Ousmane Dembélé, PSG. 35 goals, 21 in the league. A treble. He won it.",
+    "gap": 1.0
   },
   {
     "id": "y2026",
-    "vo": "Harry Kane won it. Sixty one goals in fifty one games. Messi finished fifth, and Ronaldo was not nominated.",
-    "sub": "2026 Harry Kane, Bayern Munich. 61 goals, 36 in the league. He won it. Messi 5th.",
-    "gap": 0.7
+    "vo": "And two thousand and twenty six. Harry Kane. He won it. Sixty one goals. Messi fifth, Ronaldo not nominated.",
+    "sub": "2026 Harry Kane, Bayern Munich. 61 goals in 51 games, 36 in the league. He won it.",
+    "gap": 1.0
   },
   {
     "id": "s30-count",
     "vo": "Nineteen years. Fifteen different players.",
     "sub": "19 years. 15 different players.",
-    "gap": 0.5
+    "gap": 0.6
   },
   {
     "id": "s31-finding",
-    "vo": "Eight of those nineteen do not go to a forward at all. A goalkeeper, a centre-back, and six midfielders.",
+    "vo": "Eight of those nineteen are not forwards. A goalkeeper, a centre-back, and six midfielders.",
     "sub": "8 of 19 are not forwards. A goalkeeper, a defender, six midfielders.",
-    "gap": 0.5
+    "gap": 0.6
   },
   {
     "id": "s32-barca",
@@ -151,9 +145,9 @@
   },
   {
     "id": "s33-close",
-    "vo": "Thirteen Ballon d'Ors, between two men, in a single generation. We tend to say that means they were the best. What the voting shows is how many careers were spent finishing second.",
-    "sub": "13 awards, two men, one generation. How many careers were spent finishing second?",
-    "gap": 0.5
+    "vo": "Thirteen Ballon d'Ors, two men, one generation. How many careers were spent finishing second?",
+    "sub": "13 awards, two men, one generation.",
+    "gap": 0.6
   },
   {
     "id": "s34-ask",
