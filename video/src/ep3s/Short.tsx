@@ -7,11 +7,12 @@
 // Photographs are shown in a bounded panel, not full bleed. Most of this set is
 // between 479 and 682 pixels wide; stretched to 1080x1920 they fall apart.
 import React from "react";
+import { FontFaces } from "../components/Fonts";
 import { AbsoluteFill, Audio, Img, Sequence, staticFile, interpolate, spring,
   useCurrentFrame, useVideoConfig } from "remotion";
 import { theme } from "../theme";
 import { AT, LEN, TOTAL, SPOKEN_FRAMES } from "./short-cues";
-import { CARDS, N_YEARS, N_PLAYERS, N_BARCA, type Card } from "./data";
+import { CARDS, N_YEARS, N_PLAYERS, type Card } from "./data";
 
 const INK = "#0B100E";
 const CHALK = "#EDF1EC";
@@ -19,7 +20,15 @@ const DIM = "rgba(237,241,236,.62)";
 const SAFE_TOP = 300;
 const SAFE_BOTTOM = 430;
 
-const F = (id: string) => ({ from: AT[id], durationInFrames: LEN[id] });
+/** An id with no recorded line yields {from: undefined, durationInFrames:
+ *  undefined}, and Remotion renders such a Sequence across the WHOLE
+ *  composition rather than failing. That is how three deleted outro cards came
+ *  to print on top of every year card. An unknown id is a build error now. */
+const F = (id: string) => {
+  if (AT[id] === undefined || LEN[id] === undefined)
+    throw new Error(`scene "${id}" has no line in narration-ep3s.json`);
+  return { from: AT[id], durationInFrames: LEN[id] };
+};
 const Scene: React.FC<{ id: string; children: React.ReactNode }> = ({ id, children }) => (
   <Sequence {...F(id)} name={id}>{children}</Sequence>
 );
@@ -81,6 +90,23 @@ const Mark: React.FC = () => (
  *
  *  The year is gold where the player actually won the award, which is the one
  *  distinction the episode turns on: five of the nineteen need nobody removed. */
+const STAT_TOP = 1120;
+const STAT_W = 1080 - 128;
+const STAT_H = 1920 - STAT_TOP - SAFE_BOTTOM;
+
+/** Largest size at which the block still fits STAT_W x STAT_H. Characters are
+ *  about 0.5em wide at this weight, so chars-per-line is width/(size*0.5) and
+ *  height is lines * size * 1.32. Measured against the rendered frames, not
+ *  assumed: 42px holds for everything up to about 150 characters. */
+const statSize = (text: string) => {
+  for (let size = 42; size > 26; size -= 2) {
+    const perLine = Math.floor(STAT_W / (size * 0.5));
+    const lines = Math.ceil(text.length / perLine);
+    if (lines * size * 1.32 <= STAT_H) return size;
+  }
+  return 26;
+};
+
 const Year: React.FC<{ c: Card }> = ({ c }) => {
   const f = useCurrentFrame();
   return (
@@ -111,8 +137,14 @@ const Year: React.FC<{ c: Card }> = ({ c }) => {
       </div>
 
       <Fade delay={22}>
-        <div style={{ position: "absolute", top: 1120, left: 64, right: 64, textAlign: "center",
-          fontSize: 42, lineHeight: 1.32, color: CHALK }}>{c.stat}</div>
+        {/* The stat block is now the whole record, not one line, and it varies
+            from 70 to 180 characters across the nineteen cards. A fixed size
+            would overflow the safe band on the longest ones, so it shrinks to
+            the space available: 952px wide by 370px tall, between the photo
+            panel and the band YouTube's interface covers. */}
+        <div style={{ position: "absolute", top: STAT_TOP, left: 64, right: 64,
+          textAlign: "center", fontSize: statSize(c.stat), lineHeight: 1.32,
+          color: CHALK }}>{c.stat}</div>
       </Fade>
     </AbsoluteFill>
   );
@@ -121,7 +153,8 @@ const Year: React.FC<{ c: Card }> = ({ c }) => {
 const byYear = Object.fromEntries(CARDS.map((c) => [c.year, c]));
 
 export const Ep3Short: React.FC = () => (
-  <AbsoluteFill style={{ background: INK }}>
+  <AbsoluteFill style={{ background: INK, fontFamily: theme.fonts.body }}>
+    <FontFaces />
     <Voice />
 
     <Scene id="s01-open">
@@ -163,34 +196,9 @@ export const Ep3Short: React.FC = () => (
       </Band>
     </Scene>
 
-    <Scene id="s31-finding">
+<Scene id="s34-ask">
       <Band>
-        <Head lines={[`${8} OF ${N_YEARS}`, "ARE NOT", "FORWARDS."]} size={122} hero={2} />
-        <Say delay={78} colour={DIM}>
-          A goalkeeper, a defender, six midfielders.
-        </Say>
-      </Band>
-    </Scene>
-
-    <Scene id="s32-barca">
-      <Band>
-        <Head lines={[`${N_BARCA} OF ${N_YEARS}`, "GO TO A", "BARCELONA PLAYER."]} size={108} hero={2} />
-      </Band>
-    </Scene>
-
-    <Scene id="s33-close">
-      <Band>
-        <Head lines={["13 AWARDS.", "TWO MEN.", "ONE GENERATION."]} size={104} hero={2} />
-        <Say delay={104}>
-          It also means {N_PLAYERS} other players never got one.
-        </Say>
-      </Band>
-    </Scene>
-
-    <Scene id="s34-ask">
-      <Band>
-        <Head lines={["WHICH VIDEO", "SHOULD I", "MAKE NEXT?"]} size={112} hero={2} />
-        <Say delay={86}>Drop it in the comments.</Say>
+        <Head lines={["WHICH PLAYER", "WINS THE 2027", "BALLON D'OR?"]} size={104} hero={2} />
       </Band>
     </Scene>
 

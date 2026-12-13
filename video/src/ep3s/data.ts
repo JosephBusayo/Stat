@@ -17,14 +17,16 @@ const sub: Record<string, string> =
 /** The caption, minus the "2008 Fernando Torres, Liverpool." it opens with.
  *  What is left is the card's stat line, which is therefore the same text the
  *  checker reads. */
-const tail = (id: string) => {
-  const s = sub[id] ?? "";
-  // Everything up to and including the first full stop is "2008 Fernando
-  // Torres, Liverpool." Matching the stored spelling instead failed silently on
-  // every accented name and printed the player twice, so this throws instead.
-  const m = s.match(/^\d{4}[^.]*\.\s*(.+)$/);
-  if (!m) throw new Error(`caption for ${id} does not open with "<year> <name>, <club>."`);
-  return m[1].trim();
+const screen: Record<string, string> = Object.fromEntries(
+  (N as { id: string; screen?: string }[]).filter((l) => l.screen).map((l) => [l.id, l.screen!]));
+
+/** The card's stat block. It is its own field on the narration line, not the
+ *  caption: the voice now says only the year, the name and the club, so the
+ *  caption and the screen carry different text and cannot share one string. */
+const stat = (id: string) => {
+  const s = screen[id];
+  if (!s) throw new Error(`no on-screen stat block for ${id}`);
+  return s;
 };
 
 export type Card = {
@@ -60,8 +62,10 @@ export const CARDS: Card[] = (N as { id: string }[])
     return {
       year,
       name: DISPLAY[rec.pick] ?? rec.pick,
-      club: rec.club.replace("Barcelona, then Paris Saint-Germain", "Barcelona"),
-      stat: tail(l.id),
+      club: rec.club
+        .replace("Barcelona, then Paris Saint-Germain", "Barcelona")
+        .replace("Paris Saint-Germain", "PSG"),
+      stat: stat(l.id),
       slug,
       wonIt: rec.placed === "WON IT",
     };

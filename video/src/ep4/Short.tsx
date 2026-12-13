@@ -8,6 +8,7 @@
 // Short (title, channel, description) and down the right edge (the buttons).
 // Everything that has to be read lives between SAFE_TOP and SAFE_BOTTOM.
 import React from "react";
+import { FontFaces } from "../components/Fonts";
 import { AbsoluteFill, Audio, Img, Sequence, staticFile, interpolate, spring,
   useCurrentFrame, useVideoConfig } from "remotion";
 import { theme } from "../theme";
@@ -128,7 +129,8 @@ const facePath = (slug: string) => `players/ep004/${slug}.${EXT[slug] ?? "jpg"}`
 const WORST_FINISH = ord(WORST[8]);
 
 export const Ep4Short: React.FC = () => (
-  <AbsoluteFill style={{ background: INK }}>
+  <AbsoluteFill style={{ background: INK, fontFamily: theme.fonts.body }}>
+    <FontFaces />
     <Voice />
     <Mark />
 

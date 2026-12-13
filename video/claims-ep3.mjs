@@ -29,15 +29,21 @@ const script = JSON.parse(readFileSync(scriptFile, "utf8"));
 
 const byId = Object.fromEntries(script.map((l) => [l.id, l]));
 const sub = (id) => byId[id]?.sub ?? "";
+// The vertical cut says only the year, the name and the club; every figure
+// lives in the card's own stat block. "On screen" therefore means that block
+// as well as the caption, and a check that read only the caption would pass a
+// card whose numbers nobody had verified.
+const screen = (id) => byId[id]?.screen ?? "";
+const shown = (id) => `${screen(id)} ${sub(id)}`;
 const vo = (id) => byId[id]?.vo ?? "";
-const both = (id) => `${vo(id)} ${sub(id)}`;
+const both = (id) => `${vo(id)} ${sub(id)} ${screen(id)}`;
 
 // A figure is "shown" if it appears in the subtitle as digits, with or without
 // a thousands comma. Spoken-word forms are checked separately where they matter.
 const shows = (id, n) => {
   const plain = String(n);
   const grouped = Number(n).toLocaleString("en-US");
-  return new RegExp(`(^|[^\\d.,])(${plain}|${grouped})([^\\d]|$)`).test(sub(id));
+  return new RegExp(`(^|[^\\d.,])(${plain}|${grouped})([^\\d]|$)`).test(shown(id));
 };
 const says = (id, re) => re.test(both(id));
 /** Accents stripped, so a correctly spelled name still matches an ASCII one. */
@@ -383,6 +389,16 @@ const SHOPTALK = /\bthe provider\b|\b(entry|entries|episode|sourced|unsourced|Ti
 // Lines that assert nothing checkable. Named, so a new line cannot slip through
 // unlisted and unchecked.
 // s34-next is the call to action; the end card that follows it is silent.
+// The closing question names the next award year. That is a claim: if 2027
+// ever lands in the documented table, the question is asking about a result we
+// already hold, so it is checked rather than exempted.
+CLAIMS["s34-ask"] = () => {
+  const latest = Math.max(...Object.keys(S).map(Number));
+  if (latest !== 2026) return `the table now runs to ${latest}`;
+  if (!shows("s34-ask", latest + 1)) return `must ask about ${latest + 1}`;
+  return true;
+};
+
 const EDITORIAL = new Set(["s34-next"]);
 
 // Anything numeric or superlative in a line not covered above is a failure, not

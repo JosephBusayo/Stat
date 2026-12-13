@@ -7,6 +7,7 @@
 // YouTube's own interface sits over the bottom of a Short and down its right
 // edge. Everything that has to be read lives between SAFE_TOP and SAFE_BOTTOM.
 import React from "react";
+import { FontFaces } from "../components/Fonts";
 import { AbsoluteFill, Audio, Img, Sequence, staticFile, interpolate, spring,
   useCurrentFrame, useVideoConfig } from "remotion";
 import { theme } from "../theme";
@@ -201,7 +202,8 @@ const Same: React.FC<{ label: string; value: number; delay: number }> =
 );
 
 export const Ep1Short: React.FC = () => (
-  <AbsoluteFill style={{ background: INK }}>
+  <AbsoluteFill style={{ background: INK, fontFamily: theme.fonts.body }}>
+    <FontFaces />
     <Voice />
 
     <Scene id="s01-hook">
