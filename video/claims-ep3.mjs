@@ -49,7 +49,7 @@ const flat = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 // required below to carry a provider block, and PROVIDER_FIGURES then asserts
 // the exact figure against the API return. The rule is "every year card carries
 // a figure traceable to the data", not "every year card carries goals".
-const LEADS_WITH_PROVIDER = new Set(["2011", "2012", "2019"]);
+const LEADS_WITH_PROVIDER = new Set(["2010", "2011", "2012", "2019"]);
 
 const CLAIMS = {
   // ---- opening: every figure must match the-two.json exactly -------------
@@ -82,18 +82,21 @@ const CLAIMS = {
       if (!new RegExp(surname, "i").test(flat(both(id)))) return `does not name ${rec.pick}`;
       // 2014 is a goalkeeper on zero goals: the line must say so instead
       if (rec.goals_all === 0) return /goalkeeper/i.test(both(id)) || "zero-goal entry must name the position";
-      if (LEADS_WITH_PROVIDER.has(year)) {
-        if (!rec.provider) return "leads with a provider metric but stores no provider block";
-      } else if (!shows(id, rec.goals_all)) {
-        return `goals ${rec.goals_all} not on screen`;
-      }
-      return true;
+      if (shows(id, rec.goals_all)) return true;
+      // No goal total on the card. That is allowed only where the year stores
+      // provider figures to lead with instead, and one of them is on screen.
+      if (!rec.provider)
+        return `goals ${rec.goals_all} not on screen, and no provider figures to lead with`;
+      return true;   // PROVIDER_FIGURES below enforces that one of them shows
     }]];
   })),
 
   // ---- the specific beats, each against its stored figure ---------------
-  "y2010": () => S["2010"].goals_all === 1 && shows("y2010", 1)
-    && /World Cup final/i.test(both("y2010")),
+  // The stored goal total must still be 1 -- if that ever changes, a line
+  // built on "he scored once" is gone and so is the reason to lead elsewhere.
+  // Whether the 1 is shown is now the script's choice; PROVIDER_FIGURES below
+  // requires one of his passing figures on the card instead.
+  "y2010": () => S["2010"].goals_all === 1 && /World Cup final/i.test(both("y2010")),
   "y2016": () => S["2016"].won.length === 0 && /won nothing|no trophy/i.test(both("y2016")),
   "y2019": () => {
     const m = S["2019"].margin;
@@ -209,7 +212,10 @@ const CLAIMS = {
 const dig = (year, path) => path.split(".").reduce((o, k) => o?.[k], S[year]);
 const PROVIDER_FIGURES = {
   2008: [["provider.fields.goals", 24]],
-  2011: [["provider.fields.ucl.accuratePasses", 1244]],
+  2010: [["provider.fields.ucl.accuratePasses", 490],
+         ["provider.fields.la_liga.assists", 5]],
+  2011: [["provider.fields.ucl.accuratePasses", 1244],
+         ["provider.fields.la_liga.assists", 7]],
   2012: [["provider.fields.la_liga.assists", 9],
          ["provider.fields.ucl.accuratePassesPercentage", 90, "round"]],
   2014: [["provider.fields.ucl.saves", 31], ["provider.fields.ucl.cleanSheet", 4],
@@ -241,11 +247,11 @@ for (const [year, pairs] of Object.entries(PROVIDER_FIGURES)) {
       if (got !== Number(shown)) return `${path} returned ${v}, script quotes ${shown}`;
       if (shows(id, shown)) onScreen++;
     }
-    // Only the years that LEAD with a provider metric have to put one on
-    // screen. Everywhere else goals_all is the card's traceable figure and the
-    // generic rule above already requires it; demanding a second one would be
-    // the check dictating content rather than verifying it.
-    if (LEADS_WITH_PROVIDER.has(String(year)) && !onScreen)
+    // A card that already shows the goal total has its traceable figure; one
+    // that does not must show one of these instead. Demanding every provider
+    // figure on every card would be the check dictating content rather than
+    // verifying it, and demanding none would let a card carry no figure at all.
+    if (!shows(id, S[year].goals_all) && !onScreen)
       return `none of this year's provider figures (${pairs.map((p) => p[1]).join(", ")}) is on screen`;
     return true;
   };
