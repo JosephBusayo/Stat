@@ -1,0 +1,316 @@
+{
+ "_what": "The published Ballon d'Or podium, 2008 to 2026: first, second and third with the voting figure each received.",
+ "_method": "Parsed from the winners table of the Ballon d'Or article wikitext, fetched from the MediaWiki API and parsed here. Not read off a rendered page and not from a model summary.",
+ "_source": "https://en.wikipedia.org/wiki/Ballon_d%27Or",
+ "_read_on": "2026-12-14",
+ "_units": "2008, 2009 and 2016 onward are POINTS. 2010 to 2015 inclusive are a PERCENTAGE of the vote, because the award was the FIFA Ballon d'Or in those years and was reported that way. The two cannot be compared and must never be put on the same axis.",
+ "_2020": "There was no 2020 award. It was cancelled. The year is absent from this file rather than empty, so nothing can read a zero out of it.",
+ "podium": {
+  "2008": [
+   {
+    "pts": "446",
+    "who": "Cristiano Ronaldo",
+    "club": "Manchester United"
+   },
+   {
+    "pts": "281",
+    "who": "Lionel Messi",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "179",
+    "who": "Fernando Torres",
+    "club": "Liverpool"
+   }
+  ],
+  "2009": [
+   {
+    "pts": "473",
+    "who": "Lionel Messi",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "233",
+    "who": "Cristiano Ronaldo",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "170",
+    "who": "Xavi",
+    "club": "Barcelona"
+   }
+  ],
+  "2010": [
+   {
+    "pts": "22.65%",
+    "who": "Lionel Messi",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "17.36%",
+    "who": "Andrés Iniesta",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "16.48%",
+    "who": "Xavi",
+    "club": "Barcelona"
+   }
+  ],
+  "2011": [
+   {
+    "pts": "47.88%",
+    "who": "Lionel Messi",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "21.60%",
+    "who": "Cristiano Ronaldo",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "9.23%",
+    "who": "Xavi",
+    "club": "Barcelona"
+   }
+  ],
+  "2012": [
+   {
+    "pts": "41.60%",
+    "who": "Lionel Messi",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "23.68%",
+    "who": "Cristiano Ronaldo",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "10.91%",
+    "who": "Andrés Iniesta",
+    "club": "Barcelona"
+   }
+  ],
+  "2013": [
+   {
+    "pts": "27.99%",
+    "who": "Cristiano Ronaldo",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "24.72%",
+    "who": "Lionel Messi",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "23.36%",
+    "who": "Franck Ribéry",
+    "club": "Bayern Munich"
+   }
+  ],
+  "2014": [
+   {
+    "pts": "37.66%",
+    "who": "Cristiano Ronaldo",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "15.76%",
+    "who": "Lionel Messi",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "15.72%",
+    "who": "Manuel Neuer",
+    "club": "Bayern Munich"
+   }
+  ],
+  "2015": [
+   {
+    "pts": "41.33%",
+    "who": "Lionel Messi",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "27.76%",
+    "who": "Cristiano Ronaldo",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "7.86%",
+    "who": "Neymar",
+    "club": "Barcelona"
+   }
+  ],
+  "2016": [
+   {
+    "pts": "745",
+    "who": "Cristiano Ronaldo",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "316",
+    "who": "Lionel Messi",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "198",
+    "who": "Antoine Griezmann",
+    "club": "Atlético Madrid"
+   }
+  ],
+  "2017": [
+   {
+    "pts": "946",
+    "who": "Cristiano Ronaldo",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "670",
+    "who": "Lionel Messi",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "361",
+    "who": "Neymar",
+    "club": "Paris Saint-Germain"
+   }
+  ],
+  "2018": [
+   {
+    "pts": "753",
+    "who": "Luka Modrić",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "476",
+    "who": "Cristiano Ronaldo",
+    "club": "Juventus"
+   },
+   {
+    "pts": "414",
+    "who": "Antoine Griezmann",
+    "club": "Atlético Madrid"
+   }
+  ],
+  "2019": [
+   {
+    "pts": "686",
+    "who": "Lionel Messi",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "679",
+    "who": "Virgil van Dijk",
+    "club": "Liverpool"
+   },
+   {
+    "pts": "476",
+    "who": "Cristiano Ronaldo",
+    "club": "Juventus"
+   }
+  ],
+  "2021": [
+   {
+    "pts": "613",
+    "who": "Lionel Messi",
+    "club": "Paris Saint-Germain"
+   },
+   {
+    "pts": "580",
+    "who": "Robert Lewandowski",
+    "club": "Bayern Munich"
+   },
+   {
+    "pts": "460",
+    "who": "Jorginho",
+    "club": "Chelsea"
+   }
+  ],
+  "2022": [
+   {
+    "pts": "549",
+    "who": "Karim Benzema",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "193",
+    "who": "Sadio Mané",
+    "club": "Bayern Munich"
+   },
+   {
+    "pts": "175",
+    "who": "Kevin De Bruyne",
+    "club": "Manchester City"
+   }
+  ],
+  "2023": [
+   {
+    "pts": "462",
+    "who": "Lionel Messi",
+    "club": "Inter Miami"
+   },
+   {
+    "pts": "357",
+    "who": "Erling Haaland",
+    "club": "Manchester City"
+   },
+   {
+    "pts": "270",
+    "who": "Kylian Mbappé",
+    "club": "Paris Saint-Germain"
+   }
+  ],
+  "2024": [
+   {
+    "pts": "1170",
+    "who": "Rodri",
+    "club": "Manchester City"
+   },
+   {
+    "pts": "1129",
+    "who": "Vinícius Júnior",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "917",
+    "who": "Jude Bellingham",
+    "club": "Real Madrid"
+   }
+  ],
+  "2025": [
+   {
+    "pts": "1380",
+    "who": "Ousmane Dembélé",
+    "club": "Paris Saint-Germain"
+   },
+   {
+    "pts": "1059",
+    "who": "Lamine Yamal",
+    "club": "Barcelona"
+   },
+   {
+    "pts": "703",
+    "who": "Vitinha",
+    "club": "Paris Saint-Germain"
+   }
+  ],
+  "2026": [
+   {
+    "pts": "1055",
+    "who": "Harry Kane",
+    "club": "Bayern Munich"
+   },
+   {
+    "pts": "1027",
+    "who": "Kylian Mbappé",
+    "club": "Real Madrid"
+   },
+   {
+    "pts": "881",
+    "who": "Lamine Yamal",
+    "club": "Barcelona"
+   }
+  ]
+ }
+}
