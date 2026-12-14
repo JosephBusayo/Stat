@@ -1,0 +1,84 @@
+{
+  "_what": "Marco van Basten, banked for a future episode. Tier 2 (documented) plus one provider probe.",
+  "_read_on": "2026-12-14",
+  "_source": "https://en.wikipedia.org/wiki/Marco_van_Basten",
+  "_method": "Article wikitext fetched from the MediaWiki API and parsed here, not read off a rendered page.",
+
+  "identity": {
+    "name": "Marco van Basten",
+    "born": "31 October 1964",
+    "position": "striker",
+    "clubs": "Ajax, then AC Milan",
+    "country": "Netherlands"
+  },
+
+  "the_retirement": {
+    "last_match_age": 28,
+    "last_match": "the 1993 Champions League final, Milan 0 Marseille 1. He came off in the 86th minute.",
+    "retirement_announced": "17 August 1995",
+    "retirement_age": 30,
+    "cause": "a recurring ankle injury",
+    "verbatim": "played his last game at the age of 28, followed by an early retirement at just 30, due to a recurring ankle injury",
+    "verbatim_2": "He finally conceded defeat in his battle to recover on 17 August 1995, when he announced his retirement as a player after two whole years on the sidelines.",
+    "THE_TRAP": "Both 28 and 30 are correct and they describe different events, which is why the internet says both. 26 is wrong. He was 27 when he won his third Ballon d'Or. Any script must say which event it means.",
+    "missed": "He sat out the whole of 1993-94 and so played no part in Milan's 1993-94 European Cup or Serie A wins."
+  },
+
+  "honours_as_published": {
+    "ballon_dor": ["1988", "1989", "1992"],
+    "fifa_world_player_of_the_year": ["1992"],
+    "uefa_best_player_of_the_year": ["1989", "1990", "1992"],
+    "eredivisie": ["1981-82", "1982-83", "1984-85"],
+    "knvb_cup": ["1982-83", "1985-86", "1986-87"],
+    "cup_winners_cup": ["1986-87"],
+    "serie_a": ["1987-88", "1991-92", "1992-93", "1993-94"],
+    "european_cup": ["1988-89", "1989-90"],
+    "supercoppa_italiana": ["1988", "1992"],
+    "european_super_cup": ["1989", "1990"],
+    "intercontinental_cup": ["1989", "1990"],
+    "euros": ["1988"],
+    "european_cup_top_scorer": ["1988-89"],
+    "capocannoniere": ["1989-90", "1991-92"],
+    "eredivisie_top_scorer": ["1983-84", "1984-85", "1985-86", "1986-87"],
+    "european_golden_boot": ["1985-86"],
+    "world_golden_boot": ["1985-86"],
+    "european_silver_boot": ["1983-84"],
+    "dutch_footballer_of_the_year": ["1985"],
+    "bravo_award": ["1987"]
+  },
+
+  "the_viral_card": {
+    "_what": "A widely shared post, about 13,000 likes, that the owner sent on 2026-12-14. Four of its eight lines do not match the published record. Worth keeping because it is a candidate episode in itself.",
+    "claims_and_truth": {
+      "3x Ballon d'Or": "CORRECT",
+      "1x Euro Champion": "CORRECT",
+      "4x Dutch League Champion": "WRONG, it is 3. He may be being credited with his 3 KNVB Cups by mistake.",
+      "5x Italian League Champion": "WRONG, it is 4.",
+      "3x Champions League": "WRONG, it is 2. Milan won a third in 1993-94, a season he missed entirely, and he is not credited with it.",
+      "3x Golden Boots": "DOES NOT MATCH ANY CLEAN READING. One European Golden Boot (1985-86), one World Golden Boot (1985-86), one European SILVER Boot (1983-84). Separately four Eredivisie top scorer awards and two Capocannoniere.",
+      "308 Goals & 91 Assists in 431 Matches": "NOT SOURCED. His article asserts only 'over 300 goals at the highest club and international levels'. No match total and no assists total appears. Do not repeat these three figures."
+    }
+  },
+
+  "provider": {
+    "_probe": "Two requests on 2026-12-14 to find out whether the provider reaches his era at all, before anyone plans an episode on the assumption that it does not.",
+    "player_id": 1421142,
+    "finding": "It does reach it. Serie A season ids run back to 1965-66, and the pooled top-50 lists return real data for 1991-92.",
+    "depth": "5 categories only: goals, scoringFrequency, assists, yellowCards, redCards. No duels, no heading, no box location, no passing.",
+    "serie_a_1991_92": {
+      "goals": 25,
+      "assists": 9,
+      "appearances": 31,
+      "scoringFrequency": 106.72,
+      "rank_goals": "1st of 50, which matches his Capocannoniere that season"
+    },
+    "ASSISTS_WARNING": "The pre-2015 assists category exists but is NOT reliable. The provider returned assists=0 for Ribery's 2012-13 Bundesliga season, a season in which the published record names him the league's top assist provider. So a pre-2015 assists figure may be real, may be partial, and cannot be told apart from the outside. Corroborate any such figure against a published one before it reaches a frame.",
+    "NOT_YET_CHECKED": "Whether the Eredivisie is in the provider's competition list at all, and whether 1980s Dutch seasons return anything. His Ajax years (1981-1987) are where the goals-per-game story lives."
+  },
+
+  "episode_angles": {
+    "the_card_is_wrong": "Take the viral post apart line by line. The errors are real, checkable and in our own lane, and the strongest version is not scolding but showing that the true record needs no inflation.",
+    "the_career_that_stopped": "Three Ballon d'Ors by 27, last match at 28, retired at 30. The question is what the back half would have looked like, which is Tier 4 and must carry no projected number.",
+    "WARNING": "The second angle is exactly the speculation-wearing-statistics trap in CLAUDE.md. Speculate in words, never in a figure or a bar."
+  }
+}
