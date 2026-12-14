@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 470" width="420" height="470">
+  <defs>
+    <path id="head" d="M210 62 C262 62 300 102 302 162
+             C303 200 297 238 287 264 C275 302 246 332 210 332
+             C174 332 145 302 133 264 C123 238 117 200 118 162
+             C120 102 158 62 210 62 Z"/>
+    <clipPath id="hc"><use href="#head"/></clipPath>
+  </defs>
+
+  <!-- shirt -->
+  <path d="M78 470 C80 404 124 374 176 360 L244 360 C296 374 340 404 342 470 Z" fill="#EDF1EC"/>
+  <path d="M176 360 L210 408 L244 360 L231 355 L210 388 L189 355 Z" fill="#D9A520"/>
+  <!-- neck -->
+  <path d="M186 296 L234 296 L234 350 C234 361 223 367 210 367 C197 367 186 361 186 350 Z" fill="#79492C"/>
+
+  <!-- ears -->
+  <ellipse cx="117" cy="202" rx="13" ry="22" fill="#8A5234"/>
+  <ellipse cx="303" cy="202" rx="13" ry="22" fill="#8A5234"/>
+
+  <!-- head -->
+  <use href="#head" fill="#99603B"/>
+  <g clip-path="url(#hc)">
+    <path d="M118 262 C150 312 182 332 210 332 C238 332 270 312 302 262 L302 340 L118 340 Z"
+          fill="#7E4A2C" opacity=".35"/>
+  </g>
+
+  <!-- close cropped hair, squared hairline -->
+  <path d="M210 56 C268 56 307 100 304 170 C301 150 295 133 285 125
+           C265 111 238 107 210 107 C182 107 155 111 135 125
+           C125 133 119 150 116 170 C113 100 152 56 210 56 Z" fill="#15201C"/>
+
+  <!-- brows -->
+  <path d="M147 177 C166 167 190 168 202 175 L200 186 C188 181 167 181 149 189 Z" fill="#15201C"/>
+  <path d="M273 177 C254 167 230 168 218 175 L220 186 C232 181 253 181 271 189 Z" fill="#15201C"/>
+
+  <!-- eyes -->
+  <ellipse cx="174" cy="200" rx="19" ry="11" fill="#EDF1EC"/>
+  <ellipse cx="246" cy="200" rx="19" ry="11" fill="#EDF1EC"/>
+  <circle cx="176" cy="200" r="7.5" fill="#15201C"/>
+  <circle cx="244" cy="200" r="7.5" fill="#15201C"/>
+
+  <!-- nose -->
+  <path d="M209 206 L204 244" stroke="#7E4A2C" stroke-width="9" stroke-linecap="round" opacity=".45" fill="none"/>
+  <path d="M198 250 C204 258 216 258 222 250" stroke="#6E4027" stroke-width="5"
+        stroke-linecap="round" fill="none"/>
+
+  <!-- moustache -->
+  <path d="M171 275 C180 266 198 263 210 268 C222 263 240 266 249 275
+           C239 279 222 277 210 277 C198 277 181 279 171 275 Z" fill="#15201C"/>
+  <!-- mouth -->
+  <path d="M190 289 C200 294 220 294 230 289" stroke="#5E3621" stroke-width="4.5"
+        stroke-linecap="round" fill="none"/>
+  <!-- chin beard -->
+  <path d="M197 297 C204 294 216 294 223 297 C229 307 227 323 210 327
+           C193 323 191 307 197 297 Z" fill="#15201C"/>
+
+  <!-- tribal mark, his left cheek -->
+  <g stroke="#6B3E24" stroke-width="5.5" stroke-linecap="round" opacity=".9">
+    <path d="M268 214 L262 243"/>
+    <path d="M283 212 L278 239"/>
+  </g>
+</svg>
