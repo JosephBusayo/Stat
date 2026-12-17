@@ -11,34 +11,119 @@
 //     than typed, so the receipts beat cannot drift from the source and the
 //     claims checker can read exactly what the card will render.
 import fs from "node:fs";
+import { noDash } from "./nodash.mjs";
 
 const OLD = JSON.parse(fs.readFileSync("video/narration-ep3s.json", "utf8"));
 const VOTE = JSON.parse(fs.readFileSync("data/documented/ballondor-vote.json", "utf8"));
 const byId = Object.fromEntries(OLD.map((l) => [l.id, l]));
 
-// Trimmed stat blocks. Every figure here already appears in the untrimmed block
-// that shipped, so nothing new is asserted; this only drops the weakest facts.
-const STAT = {
-  2008: "33 goals, 24 in the league. 3 assists in 33 games.",
-  2009: "6 league goals, 10 in all. 28 assists, the most in La Liga. 92% of passes completed in Europe.",
-  2010: "1 goal, 5 league assists. 490 completed passes in Europe. He scored the World Cup final winner.",
-  2011: "3 league goals, 7 assists. 1244 completed passes in Europe, more than anyone.",
-  2012: "2 league goals, 9 assists. 90% of passes completed in Europe.",
-  2013: "11 goals, 10 in the league. 29 dribbles and 21 key passes in Europe.",
-  2014: "A goalkeeper. 31 saves in Europe, 4 clean sheets, 1 penalty saved. 25 runs out, all successful.",
-  2015: "39 goals, 22 in the league in 33 games.",
-  2016: "32 goals, 22 in the league. 5 assists in 38 games. He won nothing.",
-  2017: "20 goals, 13 in the league. 11 assists, 94 key passes, 168 dribbles.",
-  2018: "He won it. 1 league goal, 6 assists. 1390 completed passes at 89.9%.",
-  2019: "4 league goals. Never dribbled past, all season. 181 aerial duels won. 20 clean sheets.",
-  2020: "55 goals, 34 in the league. A goal every 81 minutes.",
-  2021: "48 goals, 41 in the league, a 49 year Bundesliga record broken.",
-  2022: "He won it. 44 goals, 27 in the league. 12 assists, 15 big chances created.",
-  2023: "52 goals, 36 in the league, a Premier League record. A goal every 77 minutes.",
-  2024: "He won it. A defensive midfielder. 8 goals, 9 assists. 3359 passes at 92.5%. 50 league games unbeaten.",
-  2025: "He won it. 35 goals, 21 in the league, Ligue 1's top scorer. 51 shots on target.",
-  2026: "He won it. 61 goals, 36 in the league in 31 games. 5 assists.",
+// The card now has six timed beats and roughly eleven seconds, so the block is
+// split in two rather than trimmed: output first, then the deeper numbers.
+// Every figure below already appeared in the single block that shipped, so
+// nothing new is asserted here.
+const TAIL = {
+  2008: "He scored the winner in the Euro 2008 final against Germany, and was man of the match.",
+  2009: "He made more assists than anyone else in Spain, and was the best rated player in the whole of Europe.",
+  2010: "He scored the only goal of the World Cup final, in the 116th minute.",
+  2011: "A second European Cup, Barcelona beating Manchester United three one in the final.",
+  2012: "Player of the Tournament at Euro 2012, and UEFA Best Player in Europe.",
+  2013: "A treble, the Bundesliga's top assist provider, and UEFA Best Player in Europe.",
+  2014: "World Cup winner, and Golden Glove as the tournament's best goalkeeper.",
+  2015: "A treble, and joint top scorer in the Champions League, level with Messi and Ronaldo.",
+  2016: "Golden Boot and Player of the Tournament at Euro 2016, and runner up in both the Champions League and the Euros.",
+  2017: "He left for Paris in a world record 222 million euro transfer, still the largest ever paid.",
+  2018: "A third straight European Cup, a World Cup final, and the Golden Ball as its best player.",
+  2019: "He is still the only defender ever to be named UEFA Men's Player of the Year.",
+  2020: "This was the one year the award was never given.",
+  2021: "He broke a record of Gerd Muller's that had stood forty nine years.",
+  2022: "The league, the European Cup, and the Champions League's top scorer.",
+  2023: "The most goals anyone has scored in a Premier League season, and a treble, in his first year in England.",
+  2024: "Fifty consecutive Premier League games without defeat, and Player of the Tournament at the Euros.",
+  2025: "A treble, Ligue 1's top scorer, and Champions League Player of the Season.",
+  2026: "A domestic double, and a first Ballon d'Or.",
 };
+const STAT_A = {
+  2008: "33 goals, 24 in the league.",
+  2009: "6 league goals, 10 in all. 28 assists in all competitions, and the most in La Liga.",
+  2010: "1 goal, 5 league assists. The World Cup final winner.",
+  2011: "3 league goals, 7 assists.",
+  2012: "2 league goals, 9 assists.",
+  2013: "11 goals, 10 in the league.",
+  2014: "A goalkeeper. 31 saves in Europe, 4 clean sheets.",
+  2015: "39 goals, 22 in the league in 33 games.",
+  2016: "32 goals, 22 in the league. 5 assists in 38 games.",
+  2017: "20 goals, 13 in the league. 11 assists.",
+  2018: "He won it. 1 league goal, 6 assists.",
+  2019: "4 league goals. Never dribbled past, all season.",
+  2020: "55 goals, 34 in the league.",
+  2021: "48 goals, 41 in the league.",
+  2022: "He won it. 44 goals, 27 in the league.",
+  2023: "52 goals, 36 in the league, a Premier League record.",
+  2024: "He won it. A defensive midfielder. 8 league goals, 9 assists.",
+  2025: "He won it. 35 goals, 21 in the league, Ligue 1's top scorer.",
+  2026: "He won it. 61 goals, 36 in the league in 31 games.",
+};
+const STAT_B = {
+  2008: "3 assists in 33 games.",
+  2009: "92% of passes completed in Europe, 41 key passes.",
+  2010: "490 completed passes in Europe at 88.1%.",
+  2011: "1244 completed passes in Europe. 6 big chances created.",
+  2012: "90% of passes completed in Europe.",
+  2013: "29 dribbles and 21 key passes in Europe.",
+  2014: "1 penalty saved. 25 runs out, all successful.",
+  2015: null,
+  2016: "Rated 7.33. He won nothing.",
+  2017: "94 key passes, 168 dribbles. Rated 8.04.",
+  2018: "1390 completed passes at 89.9%. 8 big chances created.",
+  2019: "181 aerial duels won, 74.2%. 20 clean sheets, 199 clearances.",
+  2020: "A goal every 81 minutes.",
+  2021: "A 49 year Bundesliga record broken.",
+  2022: "12 assists, 15 big chances created.",
+  2023: "8 assists, a goal every 77 minutes.",
+  2024: "3359 completed passes at 92.5%. 50 league games unbeaten.",
+  2025: "51 shots on target.",
+  2026: "5 assists.",
+};
+
+/** A spoken narrative tail for each year, so the voice carries the story while
+ *  the screen carries the figures. These are REWORDINGS of the documented
+ *  record, not free prose: every number and every proper noun in a tail must
+ *  appear in that year's own entry, or the build stops. Rewording is allowed;
+ *  inventing a fact is not, and the difference is exactly the numbers and the
+ *  names. */
+const STOP = new Set(["He","She","They","A","An","The","This","That","And","But","It","In","On","At","Of","For","With","Golden","Player","Boot","Glove","Ball","Best","Most","Fifty","One"]);
+const supported = (year) => {
+  const rec = SEASONS[String(year)];
+  const h = rec?.provider?.headline ?? {};
+  const blob = noDash([rec?.beat, rec?.note, rec?.verbatim, h.stat, h.context, ...(rec?.won ?? [])]
+    .filter(Boolean).join(" ")).toLowerCase().replace(/[\u2018\u2019]/g, "'");
+  const tail = TAIL[year];
+  if (!tail) throw new Error(`${year}: no narrative tail`);
+  const words = tail.split(/\s+/);
+  for (let k = 0; k < words.length; k++) {
+    const raw = words[k];
+    const w = raw.replace(/[^A-Za-z0-9']/g, "");
+    if (!w) continue;
+    const isNumber = /[0-9]/.test(w);
+    const isProper = k > 0 && /^[A-Z]/.test(w) && !STOP.has(w);
+    if (!isNumber && !isProper) continue;
+    if (!blob.includes(w.toLowerCase())) {
+      throw new Error(`${year}: "${w}" is in the spoken tail but not in the documented record`);
+    }
+  }
+  return tail;
+};
+
+/** The spoken form of the tail. Kokoro reads digits badly, so a figure that
+ *  only appears in a tail is spelled out; everything else is read as written. */
+const SAY = {
+  "Euro 2008": "Euro two thousand and eight",
+  "Euro 2012": "Euro twenty twelve",
+  "Euro 2016": "Euro twenty sixteen",
+  "116th": "one hundred and sixteenth",
+  "222 million": "two hundred and twenty two million",
+};
+const sayable = (t) => Object.entries(SAY).reduce((s, [a, b]) => s.split(a).join(b), t);
 
 // Surnames, so the receipts beat reads at a glance in a feed. Full names are
 // already on the card above it.
@@ -103,16 +188,47 @@ const voteFor = (year) => {
 const year = (y) => {
   const src = byId[`y${y}`];
   if (!src) throw new Error(`no source line for y${y}`);
-  if (!STAT[y]) throw new Error(`no trimmed stat block for ${y}`);
+  if (!STAT_A[y]) throw new Error(`no stat block for ${y}`);
+  const tail = supported(y);
   const { vote, voteGap, voteNote } = voteFor(y);
-  return { id: src.id, vo: src.vo, sub: src.sub, screen: STAT[y],
-           vote, voteGap: voteGap ?? null, voteNote, gap: 3.2 };
+  return {
+    id: src.id,
+    vo: `${src.vo} ${sayable(tail)}`,
+    sub: `${src.sub} ${tail}`,
+    screen: STAT_A[y],
+    screen2: STAT_B[y] ?? null,
+    vote, voteGap: voteGap ?? null, voteNote,
+    gap: 1.6,
+  };
 };
 
+const TWO = JSON.parse(fs.readFileSync("data/documented/the-two.json", "utf8"));
+const C = TWO.combined_safe_for_screen;
+
+// The opening belongs in BOTH parts. Part two is watched on its own as often
+// as not, and without this it opens on a name with no premise behind it.
+// Career goals go on screen as "more than 1900": the documented file flags
+// that one Ronaldo page gives 985 rather than 987, so the exact pair is
+// available if challenged but the round figure is what cannot be wrong.
+const intro = (tag) => [
+  { id: `${tag}-two`,
+    vo: "Lionel Messi. Cristiano Ronaldo.",
+    sub: "Lionel Messi. Cristiano Ronaldo.",
+    screen: "The two best players of a generation.", two: true, gap: 1.3 },
+  { id: `${tag}-honours`,
+    vo: `Between them, ${C.ballon_dor === 13 ? "thirteen" : String(C.ballon_dor)} Ballon d'Ors. Ten of them in a row. `
+      + "Nine European Cups, twenty league titles, and more than nineteen hundred career goals.",
+    sub: `${C.ballon_dor} Ballon d'Ors. 10 in a row.`,
+    screen: `${C.champions_league_titles} European Cups.  ${C.league_titles} league titles.  `
+      + `More than 1900 career goals.`,
+    two: true, gap: 1.6 },
+];
+
 const P1 = [
+  ...intro("p1"),
   { id: "p1-open",
-    vo: "Thirteen Ballon d'Ors went to two men. These are the players who would have won them.",
-    sub: "13 Ballon d'Ors went to 2 men.", gap: 1.2 },
+    vo: "Take those two out, and these are the players who would have been Ballon d'Or winners.",
+    sub: "Without them, these are the winners.", gap: 1.8 },
   ...[2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016].map(year),
   { id: "p1-next",
     vo: "That is two thousand and eight to two thousand and sixteen. Part two has the other ten.",
@@ -120,9 +236,11 @@ const P1 = [
 ];
 
 const P2 = [
+  ...intro("p2"),
   { id: "p2-open",
-    vo: "Part one covered two thousand and eight to two thousand and sixteen. Here is the rest.",
-    sub: "Part one covered 2008 to 2016. Here is the rest.", gap: 1.2 },
+    vo: "Part one covered two thousand and eight to two thousand and sixteen. "
+      + "These are the rest of the players who would have been Ballon d'Or winners.",
+    sub: "Part one covered 2008 to 2016. Here is the rest.", gap: 1.8 },
   ...[2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026].map(year),
   { ...byId["s30-count"], gap: 1.3 },
   { ...byId["s34-ask"], gap: 1.0 },
@@ -133,7 +251,7 @@ const P2 = [
 const DASH = /[\u2010-\u2015\u2212\u00B7\u2022-]/;
 for (const [name, lines] of [["part 1", P1], ["part 2", P2]]) {
   for (const l of lines) {
-    const onScreen = [l.sub, l.screen, l.voteGap, l.voteNote, ...(l.vote ?? [])].filter(Boolean).join(" ");
+    const onScreen = [l.sub, l.screen, l.screen2, l.voteGap, l.voteNote, ...(l.vote ?? [])].filter(Boolean).join(" ");
     if (DASH.test(onScreen)) throw new Error(`${name} ${l.id}: a dash reaches the screen: ${onScreen}`);
   }
 }

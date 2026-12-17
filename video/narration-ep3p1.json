@@ -1,15 +1,32 @@
 [
   {
+    "id": "p1-two",
+    "vo": "Lionel Messi. Cristiano Ronaldo.",
+    "sub": "Lionel Messi. Cristiano Ronaldo.",
+    "screen": "The two best players of a generation.",
+    "two": true,
+    "gap": 1.3
+  },
+  {
+    "id": "p1-honours",
+    "vo": "Between them, thirteen Ballon d'Ors. Ten of them in a row. Nine European Cups, twenty league titles, and more than nineteen hundred career goals.",
+    "sub": "13 Ballon d'Ors. 10 in a row.",
+    "screen": "9 European Cups.  20 league titles.  More than 1900 career goals.",
+    "two": true,
+    "gap": 1.6
+  },
+  {
     "id": "p1-open",
-    "vo": "Thirteen Ballon d'Ors went to two men. These are the players who would have won them.",
-    "sub": "13 Ballon d'Ors went to 2 men.",
-    "gap": 1.2
+    "vo": "Take those two out, and these are the players who would have been Ballon d'Or winners.",
+    "sub": "Without them, these are the winners.",
+    "gap": 1.8
   },
   {
     "id": "y2008",
-    "vo": "Two thousand and eight. Torres, Liverpool.",
-    "sub": "2008 Torres, Liverpool.",
-    "screen": "33 goals, 24 in the league. 3 assists in 33 games.",
+    "vo": "Two thousand and eight. Torres, Liverpool. He scored the winner in the Euro two thousand and eight final against Germany, and was man of the match.",
+    "sub": "2008 Torres, Liverpool. He scored the winner in the Euro 2008 final against Germany, and was man of the match.",
+    "screen": "33 goals, 24 in the league.",
+    "screen2": "3 assists in 33 games.",
     "vote": [
       "1  Ronaldo  446",
       "2  Messi  281",
@@ -17,13 +34,14 @@
     ],
     "voteGap": "267 points behind the winner.",
     "voteNote": null,
-    "gap": 3.2
+    "gap": 1.6
   },
   {
     "id": "y2009",
-    "vo": "Two thousand and nine. Xavi, Barcelona.",
-    "sub": "2009 Xavi, Barcelona.",
-    "screen": "6 league goals, 10 in all. 28 assists, the most in La Liga. 92% of passes completed in Europe.",
+    "vo": "Two thousand and nine. Xavi, Barcelona. He made more assists than anyone else in Spain, and was the best rated player in the whole of Europe.",
+    "sub": "2009 Xavi, Barcelona. He made more assists than anyone else in Spain, and was the best rated player in the whole of Europe.",
+    "screen": "6 league goals, 10 in all. 28 assists in all competitions, and the most in La Liga.",
+    "screen2": "92% of passes completed in Europe, 41 key passes.",
     "vote": [
       "1  Messi  473",
       "2  Ronaldo  233",
@@ -31,13 +49,14 @@
     ],
     "voteGap": "303 points behind the winner.",
     "voteNote": null,
-    "gap": 3.2
+    "gap": 1.6
   },
   {
     "id": "y2010",
-    "vo": "Two thousand and ten. Iniesta, Barcelona.",
-    "sub": "2010 Iniesta, Barcelona.",
-    "screen": "1 goal, 5 league assists. 490 completed passes in Europe. He scored the World Cup final winner.",
+    "vo": "Two thousand and ten. Iniesta, Barcelona. He scored the only goal of the World Cup final, in the one hundred and sixteenth minute.",
+    "sub": "2010 Iniesta, Barcelona. He scored the only goal of the World Cup final, in the 116th minute.",
+    "screen": "1 goal, 5 league assists. The World Cup final winner.",
+    "screen2": "490 completed passes in Europe at 88.1%.",
     "vote": [
       "1  Messi  22.65%",
       "2  Iniesta  17.36%",
@@ -45,13 +64,14 @@
     ],
     "voteGap": "5.29 percentage points behind the winner.",
     "voteNote": null,
-    "gap": 3.2
+    "gap": 1.6
   },
   {
     "id": "y2011",
-    "vo": "Two thousand and eleven. Xavi, Barcelona.",
-    "sub": "2011 Xavi, Barcelona.",
-    "screen": "3 league goals, 7 assists. 1244 completed passes in Europe, more than anyone.",
+    "vo": "Two thousand and eleven. Xavi, Barcelona. A second European Cup, Barcelona beating Manchester United three one in the final.",
+    "sub": "2011 Xavi, Barcelona. A second European Cup, Barcelona beating Manchester United three one in the final.",
+    "screen": "3 league goals, 7 assists.",
+    "screen2": "1244 completed passes in Europe. 6 big chances created.",
     "vote": [
       "1  Messi  47.88%",
       "2  Ronaldo  21.60%",
@@ -59,13 +79,14 @@
     ],
     "voteGap": "38.65 percentage points behind the winner.",
     "voteNote": null,
-    "gap": 3.2
+    "gap": 1.6
   },
   {
     "id": "y2012",
-    "vo": "Two thousand and twelve. Iniesta, Barcelona.",
-    "sub": "2012 Iniesta, Barcelona.",
-    "screen": "2 league goals, 9 assists. 90% of passes completed in Europe.",
+    "vo": "Two thousand and twelve. Iniesta, Barcelona. Player of the Tournament at Euro twenty twelve, and UEFA Best Player in Europe.",
+    "sub": "2012 Iniesta, Barcelona. Player of the Tournament at Euro 2012, and UEFA Best Player in Europe.",
+    "screen": "2 league goals, 9 assists.",
+    "screen2": "90% of passes completed in Europe.",
     "vote": [
       "1  Messi  41.60%",
       "2  Ronaldo  23.68%",
@@ -73,13 +94,14 @@
     ],
     "voteGap": "30.69 percentage points behind the winner.",
     "voteNote": null,
-    "gap": 3.2
+    "gap": 1.6
   },
   {
     "id": "y2013",
-    "vo": "Two thousand and thirteen. Ribéry, Bayern Munich.",
-    "sub": "2013 Ribéry, Bayern Munich.",
-    "screen": "11 goals, 10 in the league. 29 dribbles and 21 key passes in Europe.",
+    "vo": "Two thousand and thirteen. Ribéry, Bayern Munich. A treble, the Bundesliga's top assist provider, and UEFA Best Player in Europe.",
+    "sub": "2013 Ribéry, Bayern Munich. A treble, the Bundesliga's top assist provider, and UEFA Best Player in Europe.",
+    "screen": "11 goals, 10 in the league.",
+    "screen2": "29 dribbles and 21 key passes in Europe.",
     "vote": [
       "1  Ronaldo  27.99%",
       "2  Messi  24.72%",
@@ -87,13 +109,14 @@
     ],
     "voteGap": null,
     "voteNote": null,
-    "gap": 3.2
+    "gap": 1.6
   },
   {
     "id": "y2014",
-    "vo": "Two thousand and fourteen. Neuer, Bayern Munich.",
-    "sub": "2014 Neuer, Bayern Munich.",
-    "screen": "A goalkeeper. 31 saves in Europe, 4 clean sheets, 1 penalty saved. 25 runs out, all successful.",
+    "vo": "Two thousand and fourteen. Neuer, Bayern Munich. World Cup winner, and Golden Glove as the tournament's best goalkeeper.",
+    "sub": "2014 Neuer, Bayern Munich. World Cup winner, and Golden Glove as the tournament's best goalkeeper.",
+    "screen": "A goalkeeper. 31 saves in Europe, 4 clean sheets.",
+    "screen2": "1 penalty saved. 25 runs out, all successful.",
     "vote": [
       "1  Ronaldo  37.66%",
       "2  Messi  15.76%",
@@ -101,13 +124,14 @@
     ],
     "voteGap": "21.94 percentage points behind the winner.",
     "voteNote": null,
-    "gap": 3.2
+    "gap": 1.6
   },
   {
     "id": "y2015",
-    "vo": "Two thousand and fifteen. Neymar, Barcelona.",
-    "sub": "2015 Neymar, Barcelona.",
+    "vo": "Two thousand and fifteen. Neymar, Barcelona. A treble, and joint top scorer in the Champions League, level with Messi and Ronaldo.",
+    "sub": "2015 Neymar, Barcelona. A treble, and joint top scorer in the Champions League, level with Messi and Ronaldo.",
     "screen": "39 goals, 22 in the league in 33 games.",
+    "screen2": null,
     "vote": [
       "1  Messi  41.33%",
       "2  Ronaldo  27.76%",
@@ -115,13 +139,14 @@
     ],
     "voteGap": "33.47 percentage points behind the winner.",
     "voteNote": null,
-    "gap": 3.2
+    "gap": 1.6
   },
   {
     "id": "y2016",
-    "vo": "Two thousand and sixteen. Griezmann, Atlético Madrid.",
-    "sub": "2016 Griezmann, Atlético Madrid.",
-    "screen": "32 goals, 22 in the league. 5 assists in 38 games. He won nothing.",
+    "vo": "Two thousand and sixteen. Griezmann, Atlético Madrid. Golden Boot and Player of the Tournament at Euro twenty sixteen, and runner up in both the Champions League and the Euros.",
+    "sub": "2016 Griezmann, Atlético Madrid. Golden Boot and Player of the Tournament at Euro 2016, and runner up in both the Champions League and the Euros.",
+    "screen": "32 goals, 22 in the league. 5 assists in 38 games.",
+    "screen2": "Rated 7.33. He won nothing.",
     "vote": [
       "1  Ronaldo  745",
       "2  Messi  316",
@@ -129,7 +154,7 @@
     ],
     "voteGap": "547 points behind the winner.",
     "voteNote": null,
-    "gap": 3.2
+    "gap": 1.6
   },
   {
     "id": "p1-next",

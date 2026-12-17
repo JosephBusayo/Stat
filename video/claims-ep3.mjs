@@ -20,6 +20,7 @@ import { readFileSync } from "node:fs";
 
 const S = JSON.parse(readFileSync("data/documented/ballondor-seasons.json", "utf8")).years;
 const TWO = JSON.parse(readFileSync("data/documented/the-two.json", "utf8"));
+const VOTE = JSON.parse(readFileSync("data/documented/ballondor-vote.json", "utf8"));
 const BD = JSON.parse(readFileSync("data/documented/ballondor.json", "utf8"));
 // The narration file is an argument, defaulting to the landscape cut. It was
 // hardcoded, which meant passing a different file silently checked the
@@ -33,7 +34,10 @@ const sub = (id) => byId[id]?.sub ?? "";
 // lives in the card's own stat block. "On screen" therefore means that block
 // as well as the caption, and a check that read only the caption would pass a
 // card whose numbers nobody had verified.
-const screen = (id) => byId[id]?.screen ?? "";
+// The card prints the block in two beats now, so both halves are what the
+// viewer sees. Checking only the first would let a figure onto the screen
+// unverified purely because it landed in the second half.
+const screen = (id) => `${byId[id]?.screen ?? ""} ${byId[id]?.screen2 ?? ""}`.trim();
 // The part cuts add a fourth beat to each card: the published podium, derived
 // from ballondor-vote.json rather than typed. It is on screen, so the checker
 // has to see it - otherwise a figure the card displays would go unverified, and
@@ -88,12 +92,34 @@ const CLAIMS = {
   // ---- the two part cuts -------------------------------------------------
   // Each part opens cold and part one points at part two. Both lines carry
   // counts, so both are checked against the table rather than excused.
-  "p1-open": () => {
-    const n = TWO.combined_safe_for_screen.ballon_dor;
-    if (!shows("p1-open", n)) return `must show the ${n} combined Ballon d'Ors`;
-    if (!/\btwo men\b/i.test(vo("p1-open"))) return "must say the awards went to two men";
-    return n === 13 || `the-two.json now says ${n}, not 13`;
-  },
+  // The opening pair of lines, in both parts. The honours line is the one
+  // carrying figures, so it is the one that has to prove them; the premise
+  // line after it asserts nothing and is listed as editorial.
+  ...Object.fromEntries(["p1", "p2"].flatMap((tag) => [
+    [`${tag}-honours`, () => {
+      const c = TWO.combined_safe_for_screen;
+      const id = `${tag}-honours`;
+      if (!shows(id, c.ballon_dor)) return `must show the ${c.ballon_dor} combined Ballon d'Ors`;
+      if (!shows(id, c.champions_league_titles)) return `must show the ${c.champions_league_titles} European Cups`;
+      if (!shows(id, c.league_titles)) return `must show the ${c.league_titles} league titles`;
+      // Ten in a row is computed from the vote table, not asserted from memory:
+      // the winners from 2008 to 2017 must all be one of the two.
+      const run = [];
+      for (let y = 2008; y <= 2017; y++) {
+        const w = VOTE.podium[String(y)]?.[0]?.who ?? "";
+        if (/Messi|Ronaldo/.test(w)) run.push(y); else break;
+      }
+      if (run.length !== 10) return `the vote table gives a run of ${run.length}, not 10`;
+      if (!/\bten\b/i.test(vo(id)) || !/in a row/i.test(vo(id)))
+        return "must say ten in a row";
+      // Career goals: the documented file says one Ronaldo page gives 985, so
+      // the round figure is what goes up, never the exact 1,924.
+      if (shows(id, c.career_goals)) return "must not print the exact combined goal total";
+      if (!/1900|nineteen hundred/i.test(`${vo(id)} ${screen(id)}`))
+        return "must give the career goals as more than 1900";
+      return c.career_goals > 1900 || "the documented total is no longer above 1900";
+    }],
+  ])),
   "p1-next": () => {
     const here = script.filter((l) => /^y\d{4}$/.test(l.id)).map((l) => Number(l.id.slice(1)));
     const total = Object.keys(S).length;
@@ -438,7 +464,7 @@ CLAIMS["s34-ask"] = () => {
   return true;
 };
 
-const EDITORIAL = new Set(["s34-next"]);
+const EDITORIAL = new Set(["s34-next", "p1-two", "p2-two", "p1-open", "p2-open-premise"]);
 
 // Anything numeric or superlative in a line not covered above is a failure, not
 // a pass. This is the guard that catches a line added later.

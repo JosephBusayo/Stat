@@ -33,7 +33,7 @@ const LOWER_W = 1080 - 128;
 const LOWER_H = 1920 - LOWER_TOP - SAFE_BOTTOM;
 
 /** Where each beat starts, as a fraction of the card. */
-const B_NAME = 0.16, B_STAT = 0.30, B_VOTE = 0.62;
+const B_NAME = 0.12, B_STAT = 0.26, B_STAT2 = 0.44, B_VOTE = 0.62;
 
 /** Every scene that is not a year card, keyed by its narration id. Passing a
  *  map rather than an Open and a Close keeps the two parts honest: makeShort
@@ -103,7 +103,12 @@ export const makeShort = (cues: Cues, cards: Card[], audioDir: string,
           </div>
         )}
 
-        {at(B_STAT) && !at(B_VOTE) && <Lower key="stat"><Stat text={c.stat} /></Lower>}
+        {at(B_STAT) && !at(B_VOTE) && (
+          <Lower key="stat">
+            <Stat text={c.stat} />
+            {c.stat2 && at(B_STAT2) && <Stat text={c.stat2} plain />}
+          </Lower>
+        )}
         {at(B_VOTE) && <Lower key="vote"><Vote c={c} /></Lower>}
       </AbsoluteFill>
     );
@@ -177,19 +182,23 @@ const fitSize = (text: string, max: number, h: number) => {
 };
 
 /** One accent per beat: the first figure in the block, in gold. Picking the
- *  leading number rather than a word keeps it automatic and keeps it on the
- *  thing the card is actually about. */
-const Stat: React.FC<{ text: string }> = ({ text }) => {
-  const m = text.match(/\d[\d,.%]*/);
-  const size = fitSize(text, 42, LOWER_H);
-  if (!m) return <div style={{ fontSize: size, lineHeight: 1.32, color: CHALK }}>{text}</div>;
-  const i = m.index!;
+ *  first keeps it to one highlight however many figures the block carries.
+ *  A second block on the same beat is set plain, so the accent stays single. */
+const Stat: React.FC<{ text: string; plain?: boolean }> = ({ text, plain }) => {
+  const m = plain ? null : text.match(/[\d.,]+%?/);
+  const i = m ? text.indexOf(m[0]) : -1;
   return (
-    <div style={{ fontSize: size, lineHeight: 1.32, color: CHALK }}>
-      {text.slice(0, i)}
-      <span style={{ color: theme.colors.gold, fontWeight: 700 }}>{m[0]}</span>
-      {text.slice(i + m[0].length)}
-    </div>
+    <Fade>
+      <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: plain ? 40 : 46,
+        lineHeight: 1.3, letterSpacing: "-.02em", color: plain ? DIM : CHALK,
+        marginTop: plain ? 16 : 0 }}>
+        {i < 0 ? text : <>
+          {text.slice(0, i)}
+          <span style={{ color: theme.colors.gold, fontWeight: 700 }}>{m![0]}</span>
+          {text.slice(i + m![0].length)}
+        </>}
+      </div>
+    </Fade>
   );
 };
 

@@ -11,11 +11,11 @@ const YEARS = (S as { years: Record<string, Rec> }).years;
 
 export type Line = {
   id: string; vo: string; sub: string;
-  screen?: string; vote?: string[] | null; voteGap?: string | null; voteNote?: string | null;
+  screen?: string; screen2?: string | null; vote?: string[] | null; voteGap?: string | null; voteNote?: string | null;
 };
 
 export type Card = {
-  year: string; name: string; club: string; stat: string;
+  year: string; name: string; club: string; stat: string; stat2: string | null;
   slug: string; wonIt: boolean;
   trophies: string[];
   vote: string[] | null; voteGap: string | null; voteNote: string | null;
@@ -56,6 +56,7 @@ export const makeCards = (narration: Line[]): Card[] =>
       name: DISPLAY[rec.pick] ?? rec.pick,
       club: noDash(rec.club.replace("Barcelona, then Paris Saint-Germain", "Barcelona")),
       stat: l.screen,
+      stat2: l.screen2 ?? null,
       slug,
       wonIt: rec.placed === "WON IT",
       // The trophies are the record's own list, so a card cannot credit a

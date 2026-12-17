@@ -4,6 +4,7 @@ import React from "react";
 import { makeCues } from "./cues";
 import { makeCards, type Line } from "./cards";
 import { makeShort, Band, Head, Fade, DIM } from "./Part";
+import { Img, staticFile } from "remotion";
 import { theme } from "../theme";
 
 import n1 from "../../narration-ep3p1.json";
@@ -26,20 +27,81 @@ const Big: React.FC<{ n: string; label: string; colour?: string; delay?: number 
   </Fade>
 );
 
+/** The opening pair. Both parts carry it: part two is watched on its own as
+ *  often as not, and without the premise it starts on a name and no reason. */
+const Face: React.FC<{ slug: string; name: string }> = ({ slug, name }) => (
+  <div style={{ flex: 1 }}>
+    <div style={{ height: 480, borderRadius: 10, overflow: "hidden", background: "#121A17",
+      position: "relative" }}>
+      <Img src={staticFile(`players/ep003/${slug}.jpg`)}
+        style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: "50% 20%" }} />
+      <div style={{ position: "absolute", inset: 0, background:
+        "linear-gradient(180deg,rgba(11,16,14,.04) 52%,rgba(11,16,14,.92) 100%)" }} />
+    </div>
+    <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 40,
+      letterSpacing: "-.03em", color: "#EDF1EC", marginTop: 14 }}>{name}</div>
+  </div>
+);
+
+const Faces: React.FC<{ delay?: number }> = ({ delay = 0 }) => (
+  <Fade delay={delay}>
+    <div style={{ display: "flex", gap: 18, width: 1080 - 128 }}>
+      <Face slug="messi" name="Lionel Messi" />
+      <Face slug="ronaldo" name="Cristiano Ronaldo" />
+    </div>
+  </Fade>
+);
+
+/** The honours rows come from the narration line the claims checker reads, so
+ *  the frame cannot carry a figure the check has not seen. */
+const rows = (lines: Line[], id: string) => {
+  const l = lines.find((x) => x.id === id);
+  if (!l?.screen) throw new Error(`no screen text for ${id}`);
+  return l.screen.split(/\s{2,}/).filter(Boolean);
+};
+
+const Honours: React.FC<{ lines: Line[]; id: string }> = ({ lines, id }) => (
+  <Band>
+    <Faces />
+    <Fade delay={16}>
+      <div style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 96,
+        letterSpacing: "-.05em", color: theme.colors.gold, marginTop: 26, lineHeight: 1 }}>
+        13 BALLON D'ORS
+      </div>
+      <div style={{ fontSize: 40, color: DIM, marginTop: 6 }}>Ten of them in a row.</div>
+    </Fade>
+    <Fade delay={40}>
+      <div style={{ marginTop: 26 }}>
+        {rows(lines, id).map((r) => (
+          <div key={r} style={{ fontFamily: theme.fonts.display, fontWeight: 700, fontSize: 44,
+            lineHeight: 1.34, letterSpacing: "-.02em", color: "#EDF1EC" }}>{r}</div>
+        ))}
+      </div>
+    </Fade>
+  </Band>
+);
+
+const Opening: React.FC = () => (
+  <Band>
+    <Faces />
+    <Fade delay={18}>
+      <div style={{ fontSize: 40, color: DIM, marginTop: 30 }}>The two best players of a generation.</div>
+    </Fade>
+  </Band>
+);
+
 const range = (cards: { year: string }[]) =>
   `${cards[0].year} to ${cards[cards.length - 1].year}`;
 
 export const Ep3Part1 = makeShort(cues1, cards1, "audio-ep3p1", {
+  "p1-two": <Opening />,
+  "p1-honours": <Honours lines={n1 as Line[]} id="p1-honours" />,
   // Cold open: the premise in one card, then straight into 2008. No method, no
   // "in this video" - the reference channel opens mid-sentence and we were
   // spending fifteen seconds before the first fact.
   "p1-open": (
     <Band>
-      <Head lines={["THEY TOOK"]} size={92} />
-      <Big n="13" label="Ballon d'Ors" colour={theme.colors.gold} delay={20} />
-      <Fade delay={44}>
-        <div style={{ fontSize: 40, color: DIM, marginTop: 18 }}>These are the players who would have won them.</div>
-      </Fade>
+      <Head lines={["WITHOUT THEM,", "THESE ARE", "THE WINNERS"]} size={96} hero={2} />
     </Band>
   ),
   "p1-next": (
@@ -55,6 +117,8 @@ export const Ep3Part1 = makeShort(cues1, cards1, "audio-ep3p1", {
 });
 
 export const Ep3Part2 = makeShort(cues2, cards2, "audio-ep3p2", {
+  "p2-two": <Opening />,
+  "p2-honours": <Honours lines={n2 as Line[]} id="p2-honours" />,
   // Part two names part one rather than restating the premise: the reference
   // channel's second video opens "the Sendai top tiers we just talked about",
   // which pulls the viewer back through the catalogue for the cost of a clause.
