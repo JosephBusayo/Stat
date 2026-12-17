@@ -34,9 +34,19 @@ const sub = (id) => byId[id]?.sub ?? "";
 // as well as the caption, and a check that read only the caption would pass a
 // card whose numbers nobody had verified.
 const screen = (id) => byId[id]?.screen ?? "";
-const shown = (id) => `${screen(id)} ${sub(id)}`;
+// The part cuts add a fourth beat to each card: the published podium, derived
+// from ballondor-vote.json rather than typed. It is on screen, so the checker
+// has to see it - otherwise a figure the card displays would go unverified, and
+// a check that asserts less than the card shows is how a false line gets
+// through. Absent on the single-cut script, where these fields do not exist.
+const voteText = (id) => {
+  const l = byId[id];
+  if (!l) return "";
+  return [l.voteNote ?? "", l.voteGap ?? "", ...(l.vote ?? [])].join(" ");
+};
+const shown = (id) => `${screen(id)} ${sub(id)} ${voteText(id)}`;
 const vo = (id) => byId[id]?.vo ?? "";
-const both = (id) => `${vo(id)} ${sub(id)} ${screen(id)}`;
+const both = (id) => `${vo(id)} ${sub(id)} ${screen(id)} ${voteText(id)}`;
 
 // A figure is "shown" if it appears in the subtitle as digits, with or without
 // a thousands comma. Spoken-word forms are checked separately where they matter.
@@ -74,6 +84,35 @@ const CLAIMS = {
     !/\d/.test(sub("s01-open")) ||
     shows("s01-open", TWO.combined_safe_for_screen.ballon_dor),
   "s03-question": () => /Ballon d'Or/.test(both("s03-question")),
+
+  // ---- the two part cuts -------------------------------------------------
+  // Each part opens cold and part one points at part two. Both lines carry
+  // counts, so both are checked against the table rather than excused.
+  "p1-open": () => {
+    const n = TWO.combined_safe_for_screen.ballon_dor;
+    if (!shows("p1-open", n)) return `must show the ${n} combined Ballon d'Ors`;
+    if (!/\btwo men\b/i.test(vo("p1-open"))) return "must say the awards went to two men";
+    return n === 13 || `the-two.json now says ${n}, not 13`;
+  },
+  "p1-next": () => {
+    const here = script.filter((l) => /^y\d{4}$/.test(l.id)).map((l) => Number(l.id.slice(1)));
+    const total = Object.keys(S).length;
+    const rest = total - here.length;
+    if (!shows("p1-next", rest)) return `part two has ${rest} years, which the line must state`;
+    if (!shows("p1-next", Math.min(...here)) || !shows("p1-next", Math.max(...here)))
+      return `the line must name this part's range, ${Math.min(...here)} to ${Math.max(...here)}`;
+    return true;
+  },
+  "p2-open": () => {
+    // part two names part one's range, so it has to match the years part two
+    // does NOT carry. Computed from the table, not from the other file.
+    const here = new Set(script.filter((l) => /^y\d{4}$/.test(l.id)).map((l) => l.id.slice(1)));
+    const theirs = Object.keys(S).filter((y) => !here.has(y)).map(Number);
+    if (!theirs.length) return "part two carries every year; there is no part one to refer to";
+    if (!shows("p2-open", Math.min(...theirs)) || !shows("p2-open", Math.max(...theirs)))
+      return `part one ran ${Math.min(...theirs)} to ${Math.max(...theirs)}; the line must say so`;
+    return /part one/i.test(vo("p2-open")) || "must name part one";
+  },
   "s04-method": () => shows("s04-method", 2008) && Object.keys(S).includes("2008"),
 
   // ---- per-year lines: goals and club must match the table --------------

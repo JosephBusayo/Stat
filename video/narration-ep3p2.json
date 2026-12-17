@@ -1,0 +1,156 @@
+[
+  {
+    "id": "p2-open",
+    "vo": "Part one covered two thousand and eight to two thousand and sixteen. Here is the rest.",
+    "sub": "Part one covered 2008 to 2016. Here is the rest.",
+    "gap": 1.2
+  },
+  {
+    "id": "y2017",
+    "vo": "Two thousand and seventeen. Neymar, Barcelona.",
+    "sub": "2017 Neymar, Barcelona.",
+    "screen": "20 goals, 13 in the league. 11 assists, 94 key passes, 168 dribbles.",
+    "vote": [
+      "1  Ronaldo  946",
+      "2  Messi  670",
+      "3  Neymar  361"
+    ],
+    "voteGap": "585 points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2018",
+    "vo": "Two thousand and eighteen. Modrić, Real Madrid.",
+    "sub": "2018 Modrić, Real Madrid.",
+    "screen": "He won it. 1 league goal, 6 assists. 1390 completed passes at 89.9%.",
+    "vote": [
+      "1  Modrić  753",
+      "2  Ronaldo  476",
+      "3  Griezmann  414"
+    ],
+    "voteGap": null,
+    "voteNote": "Ronaldo 2nd on 476 points.  Messi 5th on 280 points.",
+    "gap": 3.2
+  },
+  {
+    "id": "y2019",
+    "vo": "Two thousand and nineteen. Van Dijk, Liverpool.",
+    "sub": "2019 Van Dijk, Liverpool.",
+    "screen": "4 league goals. Never dribbled past, all season. 181 aerial duels won. 20 clean sheets.",
+    "vote": [
+      "1  Messi  686",
+      "2  Van Dijk  679",
+      "3  Ronaldo  476"
+    ],
+    "voteGap": "7 points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2020",
+    "vo": "Two thousand and twenty. Lewandowski, Bayern Munich.",
+    "sub": "2020 Lewandowski, Bayern Munich.",
+    "screen": "55 goals, 34 in the league. A goal every 81 minutes.",
+    "vote": null,
+    "voteGap": null,
+    "voteNote": "There was no award in 2020. It was cancelled. He took FIFA's The Best.",
+    "gap": 3.2
+  },
+  {
+    "id": "y2021",
+    "vo": "Two thousand and twenty one. Lewandowski, Bayern Munich.",
+    "sub": "2021 Lewandowski, Bayern Munich.",
+    "screen": "48 goals, 41 in the league, a 49 year Bundesliga record broken.",
+    "vote": [
+      "1  Messi  613",
+      "2  Lewandowski  580",
+      "3  Jorginho  460"
+    ],
+    "voteGap": "33 points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2022",
+    "vo": "Two thousand and twenty two. Benzema, Real Madrid.",
+    "sub": "2022 Benzema, Real Madrid.",
+    "screen": "He won it. 44 goals, 27 in the league. 12 assists, 15 big chances created.",
+    "vote": [
+      "1  Benzema  549",
+      "2  Mané  193",
+      "3  De Bruyne  175"
+    ],
+    "voteGap": null,
+    "voteNote": "Messi not nominated.  Ronaldo 20th on 0 points.",
+    "gap": 3.2
+  },
+  {
+    "id": "y2023",
+    "vo": "Two thousand and twenty three. Haaland, Manchester City.",
+    "sub": "2023 Haaland, Manchester City.",
+    "screen": "52 goals, 36 in the league, a Premier League record. A goal every 77 minutes.",
+    "vote": [
+      "1  Messi  462",
+      "2  Haaland  357",
+      "3  Mbappé  270"
+    ],
+    "voteGap": "105 points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2024",
+    "vo": "Two thousand and twenty four. Rodri, Manchester City.",
+    "sub": "2024 Rodri, Manchester City.",
+    "screen": "He won it. A defensive midfielder. 8 goals, 9 assists. 3359 passes at 92.5%. 50 league games unbeaten.",
+    "vote": [
+      "1  Rodri  1170",
+      "2  Vinícius  1129",
+      "3  Bellingham  917"
+    ],
+    "voteGap": null,
+    "voteNote": "Messi not nominated.  Ronaldo not nominated.",
+    "gap": 3.2
+  },
+  {
+    "id": "y2025",
+    "vo": "Two thousand and twenty five. Dembélé, Paris Saint-Germain.",
+    "sub": "2025 Dembélé, PSG.",
+    "screen": "He won it. 35 goals, 21 in the league, Ligue 1's top scorer. 51 shots on target.",
+    "vote": [
+      "1  Dembélé  1380",
+      "2  Yamal  1059",
+      "3  Vitinha  703"
+    ],
+    "voteGap": null,
+    "voteNote": "Messi not nominated.  Ronaldo not nominated.",
+    "gap": 3.2
+  },
+  {
+    "id": "y2026",
+    "vo": "And two thousand and twenty six. Kane, Bayern Munich.",
+    "sub": "2026 Kane, Bayern Munich.",
+    "screen": "He won it. 61 goals, 36 in the league in 31 games. 5 assists.",
+    "vote": [
+      "1  Kane  1055",
+      "2  Mbappé  1027",
+      "3  Yamal  881"
+    ],
+    "voteGap": null,
+    "voteNote": "Messi 5th on 612 points.  Ronaldo not nominated.",
+    "gap": 3.2
+  },
+  {
+    "id": "s30-count",
+    "vo": "Nineteen years. Fifteen different players.",
+    "sub": "19 years. 15 different players.",
+    "gap": 1.3
+  },
+  {
+    "id": "s34-ask",
+    "vo": "So, which player do you think will win the twenty twenty seven Ballon d'Or?",
+    "sub": "Which player wins the 2027 Ballon d'Or?",
+    "gap": 1
+  }
+]

@@ -50,3 +50,4 @@ data/sec/cache/
 # Episode 004 narration preview: a render, not a source. Rebuild with
 # record-kokoro.mjs + the mix command in episodes/004-manutd/script.md.
 episodes/004-manutd/preview/
+episodes/003-ballondor/preview/*.mp4

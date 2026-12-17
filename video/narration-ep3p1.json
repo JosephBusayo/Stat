@@ -1,0 +1,140 @@
+[
+  {
+    "id": "p1-open",
+    "vo": "Thirteen Ballon d'Ors went to two men. These are the players who would have won them.",
+    "sub": "13 Ballon d'Ors went to 2 men.",
+    "gap": 1.2
+  },
+  {
+    "id": "y2008",
+    "vo": "Two thousand and eight. Torres, Liverpool.",
+    "sub": "2008 Torres, Liverpool.",
+    "screen": "33 goals, 24 in the league. 3 assists in 33 games.",
+    "vote": [
+      "1  Ronaldo  446",
+      "2  Messi  281",
+      "3  Torres  179"
+    ],
+    "voteGap": "267 points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2009",
+    "vo": "Two thousand and nine. Xavi, Barcelona.",
+    "sub": "2009 Xavi, Barcelona.",
+    "screen": "6 league goals, 10 in all. 28 assists, the most in La Liga. 92% of passes completed in Europe.",
+    "vote": [
+      "1  Messi  473",
+      "2  Ronaldo  233",
+      "3  Xavi  170"
+    ],
+    "voteGap": "303 points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2010",
+    "vo": "Two thousand and ten. Iniesta, Barcelona.",
+    "sub": "2010 Iniesta, Barcelona.",
+    "screen": "1 goal, 5 league assists. 490 completed passes in Europe. He scored the World Cup final winner.",
+    "vote": [
+      "1  Messi  22.65%",
+      "2  Iniesta  17.36%",
+      "3  Xavi  16.48%"
+    ],
+    "voteGap": "5.29 percentage points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2011",
+    "vo": "Two thousand and eleven. Xavi, Barcelona.",
+    "sub": "2011 Xavi, Barcelona.",
+    "screen": "3 league goals, 7 assists. 1244 completed passes in Europe, more than anyone.",
+    "vote": [
+      "1  Messi  47.88%",
+      "2  Ronaldo  21.60%",
+      "3  Xavi  9.23%"
+    ],
+    "voteGap": "38.65 percentage points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2012",
+    "vo": "Two thousand and twelve. Iniesta, Barcelona.",
+    "sub": "2012 Iniesta, Barcelona.",
+    "screen": "2 league goals, 9 assists. 90% of passes completed in Europe.",
+    "vote": [
+      "1  Messi  41.60%",
+      "2  Ronaldo  23.68%",
+      "3  Iniesta  10.91%"
+    ],
+    "voteGap": "30.69 percentage points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2013",
+    "vo": "Two thousand and thirteen. Ribéry, Bayern Munich.",
+    "sub": "2013 Ribéry, Bayern Munich.",
+    "screen": "11 goals, 10 in the league. 29 dribbles and 21 key passes in Europe.",
+    "vote": [
+      "1  Ronaldo  27.99%",
+      "2  Messi  24.72%",
+      "3  Ribéry  23.36%"
+    ],
+    "voteGap": null,
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2014",
+    "vo": "Two thousand and fourteen. Neuer, Bayern Munich.",
+    "sub": "2014 Neuer, Bayern Munich.",
+    "screen": "A goalkeeper. 31 saves in Europe, 4 clean sheets, 1 penalty saved. 25 runs out, all successful.",
+    "vote": [
+      "1  Ronaldo  37.66%",
+      "2  Messi  15.76%",
+      "3  Neuer  15.72%"
+    ],
+    "voteGap": "21.94 percentage points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2015",
+    "vo": "Two thousand and fifteen. Neymar, Barcelona.",
+    "sub": "2015 Neymar, Barcelona.",
+    "screen": "39 goals, 22 in the league in 33 games.",
+    "vote": [
+      "1  Messi  41.33%",
+      "2  Ronaldo  27.76%",
+      "3  Neymar  7.86%"
+    ],
+    "voteGap": "33.47 percentage points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "y2016",
+    "vo": "Two thousand and sixteen. Griezmann, Atlético Madrid.",
+    "sub": "2016 Griezmann, Atlético Madrid.",
+    "screen": "32 goals, 22 in the league. 5 assists in 38 games. He won nothing.",
+    "vote": [
+      "1  Ronaldo  745",
+      "2  Messi  316",
+      "3  Griezmann  198"
+    ],
+    "voteGap": "547 points behind the winner.",
+    "voteNote": null,
+    "gap": 3.2
+  },
+  {
+    "id": "p1-next",
+    "vo": "That is two thousand and eight to two thousand and sixteen. Part two has the other ten.",
+    "sub": "2008 to 2016. Part two has the other 10.",
+    "gap": 1
+  }
+]

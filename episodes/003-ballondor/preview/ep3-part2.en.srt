@@ -1,0 +1,53 @@
+1
+00:00:00,000 --> 00:00:05,077
+Part one covered 2008 to 2016. Here is the
+rest.
+
+2
+00:00:06,277 --> 00:00:10,517
+2017 Neymar, Barcelona.
+
+3
+00:00:13,717 --> 00:00:17,893
+2018 Modrić, Real Madrid.
+
+4
+00:00:21,093 --> 00:00:25,248
+2019 Van Dijk, Liverpool.
+
+5
+00:00:28,448 --> 00:00:33,029
+2020 Lewandowski, Bayern Munich.
+
+6
+00:00:36,229 --> 00:00:41,024
+2021 Lewandowski, Bayern Munich.
+
+7
+00:00:44,224 --> 00:00:48,656
+2022 Benzema, Real Madrid.
+
+8
+00:00:51,856 --> 00:00:56,523
+2023 Haaland, Manchester City.
+
+9
+00:00:59,723 --> 00:01:04,262
+2024 Rodri, Manchester City.
+
+10
+00:01:07,462 --> 00:01:12,321
+2025 Dembélé, PSG.
+
+11
+00:01:15,521 --> 00:01:19,804
+2026 Kane, Bayern Munich.
+
+12
+00:01:23,004 --> 00:01:26,860
+19 years. 15 different players.
+
+13
+00:01:28,160 --> 00:01:32,192
+Which player wins the 2027 Ballon d'Or?
+

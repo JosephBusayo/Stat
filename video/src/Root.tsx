@@ -14,6 +14,7 @@ import { Episode2, TOTAL as EP2_TOTAL } from "./ep2/Episode";
 import { Episode3, TOTAL as EP3_TOTAL } from "./ep3/Episode";
 import { Episode4 } from "./ep4/Episode";
 import { TOTAL as EP4_TOTAL } from "./ep4/cues";
+import { Ep3Part1, Ep3Part2, P1_FRAMES, P2_FRAMES } from "./ep3s/parts";
 import { Ep3Short } from "./ep3s/Short";
 import { TOTAL as EP3S_TOTAL } from "./ep3s/short-cues";
 import { Ep1Short } from "./ep1/Short";
@@ -173,6 +174,13 @@ export const RemotionRoot: React.FC = () => (
         build if it runs past the three minutes YouTube allows a Short. */}
     <Composition id="Ep3-Short" component={Ep3Short}
       durationInFrames={EP3S_TOTAL} fps={30} width={1080} height={1920} />
+    {/* The same episode as two parts, which is what ships. One list of nineteen
+        under the three-minute cap had to run every card at a pace the owner
+        found rushed; split, each card gets its four beats. */}
+    <Composition id="Ep3-Part1" component={Ep3Part1}
+      durationInFrames={P1_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="Ep3-Part2" component={Ep3Part2}
+      durationInFrames={P2_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Ep1-Short" component={Ep1Short}
       durationInFrames={EP1S_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="Ep4-Short" component={Ep4Short}
