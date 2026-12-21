@@ -1,0 +1,501 @@
+{
+ "_what": "Episode 005. Clubs in a Big 5 top flight in 2026/27 that have never won a major trophy. Tier 2 (documented): every row read from the club's own Wikipedia article or the competition's winners list, 2026-12-21.",
+ "_scope": {
+  "title_counts": "League title, domestic cup, or European trophy. Second tier and below, regional cups, youth and reserve titles, and friendly tournaments do not count.",
+  "eligibility": "A club in the top flight of England, Spain, Italy, Germany or France in 2026/27. 96 clubs.",
+  "decided_by": "The owner, 2026-12-21, in answer to a scope question."
+ },
+ "_method": {
+  "step1": "Club lists read from the five 2026/27 season articles: Premier League 20, La Liga 20, Serie A 20, Bundesliga 18, Ligue 1 18 = 96.",
+  "step2": "17 competition winners lists parsed (5 top divisions, 7 domestic cups, 5 European). 64 clubs matched a winners list.",
+  "step3": "The remaining 32 were each checked against their own article's Honours section. This is the safeguard: step 2 matched clubs by NAME NORMALISATION, and a wrong match would either credit a club with a trophy it never won or accuse one that did.",
+  "known_alias": "Deportivo de A Coruña (club list) and Deportivo de La Coruña (winners lists) are the same club. Spelling only, not a judgement about trophies.",
+  "not_measured": "Number of top-flight seasons per club. Not read this session, so no club is ranked on how long it has been at the top level."
+ },
+ "_counts": {
+  "eligible": 96,
+  "matched_a_winners_list": 64,
+  "checked_individually": 32,
+  "excluded_on_review": 1,
+  "needs_a_decision": 2,
+  "clean": 29
+ },
+ "clubs": {
+  "Fulham F.C.": {
+   "league": "Premier League",
+   "founded": 1879,
+   "years_without": 147,
+   "ground": "Craven Cottage",
+   "capacity": "28,107",
+   "status": "CLEAN",
+   "reason": "UEFA Intertoto Cup winners 2002.",
+   "severity": "low",
+   "second_opinion": null,
+   "near_misses": [
+    "FA Cup: Runners-up: 1974–75",
+    "UEFA Europa League: Runners-up: 2009–10"
+   ],
+   "images_on_article": 11,
+   "stadium_image_candidate": "Craven-cottage view.JPG"
+  },
+  "Brighton & Hove Albion F.C.": {
+   "league": "Premier League",
+   "founded": 1901,
+   "years_without": 125,
+   "ground": "Falmer Stadium",
+   "capacity": "32,176",
+   "status": "NEEDS A DECISION",
+   "reason": "FA Charity Shield winners 1910, as Southern League champions. A national trophy, and the direct ancestor of the Community Shield.",
+   "severity": "decide",
+   "second_opinion": null,
+   "near_misses": [
+    "FA Cup: Runners-up: 1982–83"
+   ],
+   "images_on_article": 4,
+   "stadium_image_candidate": "Falmer Stadium - League debut 2.jpg"
+  },
+  "Udinese Calcio": {
+   "league": "Serie A",
+   "founded": 1896,
+   "years_without": 130,
+   "ground": "Bluenergy Stadium - Stadio Friuli",
+   "capacity": "25,132",
+   "status": "CLEAN",
+   "reason": "UEFA Intertoto Cup winners 2000, Mitropa Cup winners 1979–80, Anglo-Italian Cup winners 1978.",
+   "severity": "medium",
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 10,
+   "stadium_image_candidate": "Stadio Friuli.JPG"
+  },
+  "Levante UD": {
+   "league": "La Liga",
+   "founded": 1909,
+   "years_without": 117,
+   "ground": "Estadi Ciutat de València",
+   "capacity": "26,354",
+   "status": "NEEDS A DECISION",
+   "reason": "Copa del Rey listed as Winners (1) 1937. This is the Copa de la España Libre, played in Republican Spain during the civil war. The club claims it; the RFEF has never recognised it.",
+   "severity": "decide",
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 6,
+   "stadium_image_candidate": "Estadi Ciutat de València - nocturna.jpg"
+  },
+  "AFC Bournemouth": {
+   "league": "Premier League",
+   "founded": 1899,
+   "years_without": 127,
+   "ground": "Dean Court",
+   "capacity": "12,357",
+   "status": "CLEAN",
+   "reason": "Associate Members' Cup (Football League Trophy) winners 1983–84.",
+   "severity": "low",
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 1,
+   "stadium_image_candidate": "Deancourt 14092013 vblackpool.jpg"
+  },
+  "Brentford F.C.": {
+   "league": "Premier League",
+   "founded": 1889,
+   "years_without": 137,
+   "ground": "Brentford Community Stadium",
+   "capacity": "17,250",
+   "status": "CLEAN",
+   "reason": "London Senior Cup, London Challenge Cup and a 1941–42 London War Cup.",
+   "severity": "low",
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 2,
+   "stadium_image_candidate": "Brentford Community Stadium 2020.jpg"
+  },
+  "Hull City A.F.C.": {
+   "league": "Premier League",
+   "founded": 1904,
+   "years_without": 122,
+   "ground": "MKM Stadium",
+   "capacity": "24,983",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [
+    "FA Cup: Runners-up: 2013–14"
+   ],
+   "images_on_article": 18,
+   "stadium_image_candidate": "FA Cup Final 2014 Wembley stadium.jpg"
+  },
+  "Málaga CF": {
+   "league": "La Liga",
+   "founded": 1948,
+   "years_without": 78,
+   "ground": "La Rosaleda",
+   "capacity": "30,044",
+   "status": "CLEAN",
+   "reason": "UEFA Intertoto Cup winners 2002.",
+   "severity": "low",
+   "second_opinion": null,
+   "near_misses": [
+    "UEFA Champions League: Quarter-finals (1): 2012–13",
+    "UEFA Europa League: Quarter-finals (1): 2002–03"
+   ],
+   "images_on_article": 3,
+   "stadium_image_candidate": "Estado de la Rosaleda (Málaga C.F.).jpg"
+  },
+  "CA Osasuna": {
+   "league": "La Liga",
+   "founded": 1920,
+   "years_without": 106,
+   "ground": "Estadio El Sadar",
+   "capacity": "23,516",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [
+    "Copa del Rey: Runners-up (2): 2004–05, 2022–23"
+   ],
+   "images_on_article": 2,
+   "stadium_image_candidate": "Estadio El Sadar.jpg"
+  },
+  "Getafe CF": {
+   "league": "La Liga",
+   "founded": 1983,
+   "years_without": 43,
+   "ground": "Estadio Coliseum",
+   "capacity": "16,500",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 6,
+   "stadium_image_candidate": "Panorámica Coliseum Alfonso Perez.jpg"
+  },
+  "Deportivo Alavés": {
+   "league": "La Liga",
+   "founded": 1921,
+   "years_without": 105,
+   "ground": "Mendizorroza",
+   "capacity": "19,840",
+   "status": "CLEAN",
+   "reason": "Copa Federación de España winners 1945–46.",
+   "severity": "low",
+   "second_opinion": null,
+   "near_misses": [
+    "Copa del Rey: Runners-up: 2016–17",
+    "UEFA Cup: Runners-up: 2000–01"
+   ],
+   "images_on_article": 5,
+   "stadium_image_candidate": "Mendizorrotza.jpg"
+  },
+  "Rayo Vallecano": {
+   "league": "La Liga",
+   "founded": 1924,
+   "years_without": 102,
+   "ground": "Vallecas Stadium",
+   "capacity": "14,708",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 8,
+   "stadium_image_candidate": "Estadio de Vallecas.jpg"
+  },
+  "US Lecce": {
+   "league": "Serie A",
+   "founded": 1908,
+   "years_without": 118,
+   "ground": "Stadio Via del mare",
+   "capacity": "31,533",
+   "status": "CLEAN",
+   "reason": "Anglo-Italian Semiprofessional Cup winners 1976–77.",
+   "severity": "low",
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 4,
+   "stadium_image_candidate": "The Via Del Mare stadium in Lecce during a Serie A match between Lecce and SPAL Ferrara in February 2020.jpg"
+  },
+  "SC Freiburg": {
+   "league": "Bundesliga",
+   "founded": 1904,
+   "years_without": 122,
+   "ground": "Europa-Park Stadion",
+   "capacity": "34,700",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [
+    "DFB-Pokal: Runners-up: 2021–22",
+    "UEFA Europa League: Runners-up: 2025–26"
+   ],
+   "images_on_article": 5,
+   "stadium_image_candidate": "Badenova-Stadion 2011.jpg"
+  },
+  "1. FSV Mainz 05": {
+   "league": "Bundesliga",
+   "founded": 1905,
+   "years_without": 121,
+   "ground": "MEWA Arena",
+   "capacity": "33,305",
+   "status": "CLEAN",
+   "reason": "German amateur champions 1982.",
+   "severity": "low",
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 2,
+   "stadium_image_candidate": "CofaceArenaInnen.jpg"
+  },
+  "SC Paderborn 07": {
+   "league": "Bundesliga",
+   "founded": 1907,
+   "years_without": 119,
+   "ground": "Home Deluxe Arena",
+   "capacity": "15,000",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": "de.wikipedia SC Paderborn 07 Erfolge: promotions plus Westfalenpokal (regional cup) only.",
+   "near_misses": [],
+   "images_on_article": 2,
+   "stadium_image_candidate": null
+  },
+  "Le Mans FC": {
+   "league": "Ligue 1",
+   "founded": 1985,
+   "years_without": 41,
+   "ground": "Stade Marie-Marvingt",
+   "capacity": "25,064",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 3,
+   "stadium_image_candidate": null
+  },
+  "ES Troyes AC": {
+   "league": "Ligue 1",
+   "founded": 1986,
+   "years_without": 40,
+   "ground": "Stade de l'Aube",
+   "capacity": "20,400",
+   "status": "CLEAN",
+   "reason": "UEFA Intertoto Cup winners 2001.",
+   "severity": "low",
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 2,
+   "stadium_image_candidate": "Stade de l'Aube.jpg"
+  },
+  "Paris FC": {
+   "league": "Ligue 1",
+   "founded": 1969,
+   "years_without": 57,
+   "ground": "Stade Jean-Bouin",
+   "capacity": "20,000",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 6,
+   "stadium_image_candidate": "Paris Stade Jean-Bouin (cropped).jpg"
+  },
+  "Elche CF": {
+   "league": "La Liga",
+   "founded": 1923,
+   "years_without": 103,
+   "ground": "Estadio Martínez Valero",
+   "capacity": "33,732",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 2,
+   "stadium_image_candidate": "Panórámica del Estadio Martínez Valero.jpg"
+  },
+  "Como 1907": {
+   "league": "Serie A",
+   "founded": 1907,
+   "years_without": 119,
+   "ground": "Stadio Giuseppe Sinigaglia",
+   "capacity": "13,602",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 8,
+   "stadium_image_candidate": "Stadio Sinigaglia Como 16-07-2025.jpg"
+  },
+  "AC Monza": {
+   "league": "Serie A",
+   "founded": 1912,
+   "years_without": 114,
+   "ground": "Stadio Brianteo",
+   "capacity": "17,102",
+   "status": "CLEAN",
+   "reason": "Anglo-Italian Cup winners 1976.",
+   "severity": "low",
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 15,
+   "stadium_image_candidate": "Stadio Brianteo 2024 (cropped).jpg"
+  },
+  "Frosinone Calcio": {
+   "league": "Serie A",
+   "founded": 1906,
+   "years_without": 120,
+   "ground": "Stadio Benito Stirpe",
+   "capacity": "16,227",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 9,
+   "stadium_image_candidate": "Benito Stirpe cesena main imbrunire.jpg"
+  },
+  "US Sassuolo Calcio": {
+   "league": "Serie A",
+   "founded": 1920,
+   "years_without": 106,
+   "ground": "Mapei Stadium – Città del Tricolore",
+   "capacity": "21,584",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 5,
+   "stadium_image_candidate": "Das Mapei Stadium von Reggio nell`Emilia (2026).jpg"
+  },
+  "FC Augsburg": {
+   "league": "Bundesliga",
+   "founded": 1907,
+   "years_without": 119,
+   "ground": "WWK Arena",
+   "capacity": "30,660",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [
+    "DFB-Pokal: Semi-finals: 2009–10"
+   ],
+   "images_on_article": 4,
+   "stadium_image_candidate": "Panorama Impuls Arena vor NIG-JAP.jpg"
+  },
+  "SV Elversberg": {
+   "league": "Bundesliga",
+   "founded": 1907,
+   "years_without": 119,
+   "ground": "Ursapharm-Arena",
+   "capacity": "14,221",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 0,
+   "stadium_image_candidate": null
+  },
+  "TSG 1899 Hoffenheim": {
+   "league": "Bundesliga",
+   "founded": 1899,
+   "years_without": 127,
+   "ground": "SNP Arena",
+   "capacity": "30,150",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [],
+   "images_on_article": 2,
+   "stadium_image_candidate": "Rhein-Neckar-Arena Sinsheim.JPG"
+  },
+  "Stade Brestois 29": {
+   "league": "Ligue 1",
+   "founded": 1903,
+   "years_without": 123,
+   "ground": "Stade Francis-Le Blé",
+   "capacity": "15,220",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [
+    "Coupe de France: Quarter-finalist: (2) 1982–83, 2014–15"
+   ],
+   "images_on_article": 1,
+   "stadium_image_candidate": null
+  },
+  "Angers SCO": {
+   "league": "Ligue 1",
+   "founded": 1919,
+   "years_without": 107,
+   "ground": "Stade Raymond Kopa",
+   "capacity": "18,752",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": "fr.wikipedia Angers Sporting Club de l'Ouest: palmarès national = Championnat de France D2 (2); palmarès international is empty.",
+   "near_misses": [],
+   "images_on_article": 2,
+   "stadium_image_candidate": "Tribune et supporters JB.jpg"
+  },
+  "1. FC Union Berlin": {
+   "league": "Bundesliga",
+   "founded": 1966,
+   "years_without": 60,
+   "ground": "Stadion An der Alten Försterei",
+   "capacity": "22,012",
+   "status": "EXCLUDED",
+   "reason": "FDGB-Pokal (East German Cup) winners 1967–68. A sovereign state's national cup.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [
+    "DFB-Pokal: Runners-up: 2000–01"
+   ],
+   "images_on_article": 16,
+   "stadium_image_candidate": "Stadion an der Alten Försterei.png"
+  },
+  "Racing de Santander": {
+   "league": "La Liga",
+   "founded": 1913,
+   "years_without": 113,
+   "ground": "El Sardinero",
+   "capacity": "22,222",
+   "status": "CLEAN",
+   "reason": "No major honour in its own Honours section: league titles are second tier or lower, cups are regional, youth or reserve.",
+   "severity": null,
+   "second_opinion": null,
+   "near_misses": [
+    "La Liga: Runners-up (1): 1930–31"
+   ],
+   "images_on_article": 5,
+   "stadium_image_candidate": "Estadio El Sardinero.jpg"
+  },
+  "RC Celta de Vigo": {
+   "league": "La Liga",
+   "founded": 1923,
+   "years_without": 103,
+   "ground": "Balaídos",
+   "capacity": "24,870",
+   "status": "CLEAN",
+   "reason": "UEFA Intertoto Cup winners 2000.",
+   "severity": "low",
+   "second_opinion": null,
+   "near_misses": [
+    "Copa del Rey: Runners-up: 1947–48, 1993–94, 2000–01"
+   ],
+   "images_on_article": 7,
+   "stadium_image_candidate": null
+  }
+ }
+}
