@@ -261,9 +261,15 @@ edge for a full-frame vertical beat is about 1000 px.
   for 24 of the 32 clubs, which is indistinguishable from a club having none;
   `batchcomplete` was absent and a continuation token was waiting. Following
   it gave every club images. Never read an absent list as an empty one.
-- **No stadium photograph found for five clubs** on their own articles; the
-  Commons search for those names was still being throttled when this pack was
-  written, so they are NEED rather than confirmed absent.
+- **No stadium photograph found for five clubs** on their own articles, and
+  the Commons search that would have filled the gap could not be run. First
+  query returned genuine JSON with zero files, which was the query's fault:
+  `filetype:bitmap` plus accent-stripped spellings searched for names that do
+  not exist. The corrected query (Balaídos, Benteler-Arena, Stade Francis-Le
+  Blé) was refused six times in a row at increasing backoff, so this container
+  is blocked at Commons rather than merely slowed. **Not retried further.**
+  Those five are NEED, not confirmed absent: Commons very likely holds photos
+  of all five grounds and a later session on a different address should look.
 - **Top-flight seasons per club were not collected.** So no club is ranked on
   how long it has spent at the top level, only on its founding year. That is a
   real limit on the "fairest comparison" angle and it is why the ranking is
