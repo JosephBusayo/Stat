@@ -34,13 +34,25 @@ what each may show: `model/formats.md`.
 ## Pipeline
 
 ```
-data  →  model  →  script  →  voice  →  render  →  mix  →  deliver
+1 research  →  2 RESOURCE PACK  →  3 script  →  4 audio  →  5 video  →  6 mix and deliver
+                      ↑                ↑            ↑
+                 owner approves   owner approves  owner hears it
 ```
 
 Work in that order. Every stage has a failure mode that only shows up later, and the
-later it shows up the more expensive it is.
+later it shows up the more expensive it is — which is the whole reason the gates
+exist where they do.
 
-### 1. Data — `data/`
+**Nothing is built before the owner has approved the resource pack.** No scene, no
+component, no render, no thumbnail. **Nothing is recorded before the owner has
+approved the script.** These two are gates, not suggestions: the work stops and
+waits. See "The order of work" under the standing rules for why, and
+`episodes/RESOURCE-PACK.md` for what a pack has to contain.
+
+The data, model, script, voice and render *mechanics* are unchanged and are
+documented stage by stage below; what changed is when the owner sees them.
+
+### 1a. Research: data — `data/`
 
 Cache-first. The SportsAPIPro free tier allows **100 requests a day**; historical
 figures never change, so every response is hashed by endpoint and kept forever in
@@ -106,7 +118,7 @@ era-correlated and would flatter whoever played most recently.
 Never score a player on a metric that did not exist in their era; rank separately
 across tiers and say so once, on screen.
 
-### 2. Model — `model/methodology.md`, `data/similar.mjs`, `data/career.mjs`
+### 1b. Research: model — `model/methodology.md`, `data/similar.mjs`, `data/career.mjs`
 
 Similarity is **distance from the reference**, not rank in the population. Ranking is
 on **raw totals** — league normalisation exists (`normalise-season.mjs`) but is for
@@ -129,6 +141,17 @@ the minutes its own field was observed over. Not an average of per-season rates
 Champions League rows are excluded here, because European coverage across the
 pool runs from ten seasons to none and pooling it measures different players in
 different competitions.
+
+### 2. Resource pack — `episodes/<id>/RESOURCES.md`
+
+The gate. Written before a word of script, from the template at
+`episodes/RESOURCE-PACK.md`. Six sections: subject and angle, every figure with
+its source and the date read, the conflicts and traps, an image plan with one
+row per intended frame, the ask, and what could not be got. An unsourced row in
+the pack is a defect, not a draft — the one rule applies to the pack itself.
+
+Present the strongest three or four facts, the traps and the ask in chat, send
+the file, then stop. Do not start the script in the same turn.
 
 ### 3. Script — `episodes/<id>/script.md`, `video/narration.json`
 
@@ -157,7 +180,7 @@ sentence describing it was wrong, which is invisible on re-reading because the
 sentence is plausible and the numbers around it check out. Do not describe a
 list you have not just queried.
 
-### 4. Voice — `video/scripts/record-kokoro.mjs`
+### 4. Audio: voice — `video/scripts/record-kokoro.mjs`
 
 **Kokoro-82M, Apache-2.0, running locally. Free and unmetered — there is no
 character budget and no API key.** The owner moved off ElevenLabs on 2026-12-04.
@@ -187,7 +210,7 @@ delete the audio directory and reset durations to `{}`.
 Per-line pace varies: the recorder prints wpm per line and flags anything
 outside 150–210.
 
-### 5. Render — `video/`
+### 5. Video: render — `video/`
 
 Remotion. Composition `Episode-Landscape` (there is a `-Portrait` too; it is not
 currently delivered).
@@ -243,36 +266,40 @@ These are process, not preference. Skipping one means redoing work.
 **Cadence: two comparison episodes a week, plus one side topic.** Comparisons
 are the spine. The side topic comes from the formats in `model/formats.md`.
 
-**Ask for the intro before building anything.** Every episode. The owner
-supplies a rough opener — the framing, and the specific things they want said —
-and the script is built around it rather than written first and adjusted. The
-one time a script was written without this it was rejected outright ("script is
-very terrible"), and the rewrite started from the owner's own opener. Ask, wait,
-then build.
+**The order of work.** Research, then the resource pack, then the script, then
+the audio, then the video. Each arrow in the pipeline above is a place the work
+stops and the owner looks at it. Three separate rules used to say pieces of
+this — ask for the intro, audit the pictures, record before building — and a
+session could read one without the others. They are one rule now.
 
-*To confirm when next relevant:* the owner has said they would "record it" for
-the intro. If that means their own voice on the opener rather than Alice, that
-is worth knowing early — it changes the scene structure and it does not spend
-ElevenLabs characters.
+*Ask for the intro first.* Every episode. The owner supplies a rough opener —
+the framing, and the specific things they want said — and the script is built
+around it rather than written first and adjusted. The one time a script was
+written without this it was rejected outright ("script is very terrible"), and
+the rewrite started from the owner's own opener. Ask, wait, then build.
 
-**Audit player pictures before building, not during.** Work out which players
-the episode needs, check which have a usable freely-licensed image, and give
-the owner the list of the ones we cannot get so they can supply them. Doing
-this late means a scene is built and then has no face to put in it.
+*Then the resource pack, before a word of script.* `episodes/<id>/RESOURCES.md`:
+every figure the episode could use with its source and the date it was read,
+every conflict and trap, an image plan with one row per intended frame, and a
+short plain list of what the owner has to supply. Present the headline facts
+and the ask in chat, send the file, and stop. The pack is also where pictures
+get audited, which is the part that keeps being learned the expensive way: a
+scene built with no face to put in it, or a real photograph from the wrong year
+under a caption that names a different one.
 
-As of 2026-12-04 `assets/players/` holds **De Bruyne-era images only** — De
-Bruyne, Bruno Fernandes, Özil, Di María, Dimarco, Müller. **No strikers at all,
-and nobody from the Ballon d'Or era.** Every image needs a free licence and a
-credit in `CREDITS.md` and `registry.json`; the credit is burned into the frame
-and goes in the description.
+*Then record, then build.* Send the owner the narration as an audio file before
+any scene exists. He hears the pacing and the read while changing them is still
+free. Once cue timings are generated, every re-record shifts every frame after
+it.
 
-**Record the voice before building the video.** Established on episode 003 and
-it is now the order of work: script, then record, then send the owner the
-narration as an audio file, then build scenes. The owner hears the pacing and
-the read while changing them is still free. Once cue timings are generated,
-every re-record shifts every frame after it — so the cheap moment to judge the
-voice is before a single scene exists. This is a reordering of the pipeline's
-voice and render stages, not an extra step.
+Every image needs a free licence or the owner's own rights, and a credit in
+`CREDITS.md` and `registry.json`; the credit is burned into the frame and goes
+in the description. `video/public/players/ep003/` holds the fifteen Ballon d'Or
+picks plus Messi and Ronaldo, supplied by the owner.
+`data/documented/ballondor-photos.json` holds a freely-licensed alternative for
+each of those seventeen — but most are the wrong year and club, so they are a
+fallback, not a second angle. `assets/players/` holds the De Bruyne-era images.
+`video/public/players/ep004/` holds the Manchester United cast.
 
 **The owner's music bed is the background of every episode unless they say
 otherwise.** `video/public/music/bed.mp3`. It goes under the narration in the
