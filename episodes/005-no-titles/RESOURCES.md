@@ -261,15 +261,18 @@ edge for a full-frame vertical beat is about 1000 px.
   for 24 of the 32 clubs, which is indistinguishable from a club having none;
   `batchcomplete` was absent and a continuation token was waiting. Following
   it gave every club images. Never read an absent list as an empty one.
-- **No stadium photograph found for five clubs** on their own articles, and
-  the Commons search that would have filled the gap could not be run. First
-  query returned genuine JSON with zero files, which was the query's fault:
-  `filetype:bitmap` plus accent-stripped spellings searched for names that do
-  not exist. The corrected query (Balaídos, Benteler-Arena, Stade Francis-Le
-  Blé) was refused six times in a row at increasing backoff, so this container
-  is blocked at Commons rather than merely slowed. **Not retried further.**
-  Those five are NEED, not confirmed absent: Commons very likely holds photos
-  of all five grounds and a later session on a different address should look.
+- **Commons is reachable; its SEARCH index is not.** This was diagnosed wrong
+  once and the correction matters. Six refusals in a row to a `generator=search`
+  query read as "this container is blocked at Commons". It is not: `action=query`
+  with `list=categorymembers` answers normally, and a later search returned
+  `cirrussearch-too-busy-error`, which is Wikimedia's own load, not a limit on
+  us. **Use categories, not search.** A search query also returned genuine JSON
+  with zero files earlier, which was the query's fault rather than Commons':
+  `filetype:bitmap` plus accent-stripped spellings looked for names that do not
+  exist.
+- **The rate limit is about one request a minute from this address**, and it is
+  shared, so spacing of a few seconds fails. Pace at roughly 55 seconds and
+  retry on the body.
 - **Top-flight seasons per club were not collected.** So no club is ranked on
   how long it has spent at the top level, only on its founding year. That is a
   real limit on the "fairest comparison" angle and it is why the ranking is
