@@ -1,0 +1,94 @@
+{
+  "_what": "Episode 005, the five clubs the owner chose, 2026-12-22. Every line below is read from the club's own Wikipedia article (wikitext via the MediaWiki API) on 2026-12-21/22. Quotes are verbatim.",
+  "_format": "Countdown, five cards, Top6-Ranks style: a persistent numbered list over full bleed footage. The numbers are POSITIONS IN A COUNTDOWN, not a measured ranking. Nothing on screen may say 'ranked by' or imply the order was computed.",
+  "_crests": "Club crests are NOT used. Owner's decision, 2026-12-22, keeping the standing rule. Each club is carried by its ground, its fans, a named player and its colours.",
+  "clubs": {
+    "Fulham": {
+      "league": "Premier League",
+      "founded": 1879,
+      "founded_note": "Infobox reads '1879 (as St Andrews Cricket & Football Club)'. Say the year, not 'founded as Fulham in 1879'.",
+      "ground": "Craven Cottage",
+      "capacity": "28,107",
+      "colours": "all white shirts, black shorts",
+      "colours_source": "The club's first recorded all-white club kit came in 1903, and ever since then the club has been playing in all-white shirts and black shorts",
+      "finals_lost": ["FA Cup runners-up 1974/75", "UEFA Europa League runners-up 2009/10"],
+      "star": {
+        "name": "Johnny Haynes",
+        "facts": [
+          "signed as a schoolboy in 1950, debut Boxing Day 1951/52",
+          "657 appearances",
+          "last appearance 17 January 1970",
+          "never played for another team in Britain",
+          "missed England's 1966 World Cup win after a 1962 car accident in Blackpool"
+        ],
+        "verbatim": "Possibly the single most influential character in Fulham's history is Johnny Haynes. 'Mr. Fulham' or 'The Maestro' ... notching 657 appearances ... his last appearance for Fulham coming on 17 January 1970",
+        "image_on_article": "Fulham FC 1958.jpg, captioned 'Fulham FC in 1958 with Johnny Haynes, player number two from right in the front line'"
+      },
+      "trap": "Won the UEFA Intertoto Cup in 2002. Say 'no league title, no domestic cup, no European trophy', never 'never won anything'.",
+      "do_not_say": "George Cohen. He is not in the club's article at all; the 1966 link there is Haynes MISSING the tournament, not a Fulham player winning it."
+    },
+    "Brighton & Hove Albion": {
+      "league": "Premier League",
+      "founded": 1901,
+      "ground": "Falmer Stadium",
+      "capacity": "32,176",
+      "colours": "blue and white striped shirts",
+      "colours_source": "have played in blue-and-white striped shirts for most of their history",
+      "nickname": "the Seagulls",
+      "finals_lost": ["FA Cup runners-up 1982/83"],
+      "star": {
+        "name": "Alexis Mac Allister",
+        "facts": ["won the 2022 World Cup with Argentina as a Brighton player", "started and assisted in the final"],
+        "verbatim": "Brighton midfielder Alexis Mac Allister played an important role in Argentina's victory in the tournament including starting and assisting in the final"
+      },
+      "best_beat": {
+        "name": "and Smith must score",
+        "verbatim": "The final featured an infamous 'miss' by Gordon Smith with the last kick of the game in extra time, prompting the BBC commentator Peter Jones to utter the well-known phrase '...and Smith must score'. Smith's kick was saved by the Manchester United goalkeeper, Gary Bailey. In the replay, Manchester United won 4-0.",
+        "on_screen": "Scorelines carry no dash: write 'four nil', not '4-0'."
+      },
+      "RULING_NEEDED": "Brighton won the FA Charity Shield in 1910 as Southern League champions. It is a national trophy and the ancestor of the Community Shield. A line saying Brighton have never won a trophy is contradicted by it. Either swap Brighton out, or name the Shield on screen."
+    },
+    "Brentford": {
+      "league": "Premier League",
+      "founded": 1889,
+      "ground": "Brentford Community Stadium",
+      "capacity": "17,250",
+      "finals_lost": ["Football League Trophy runners-up 1985, 2001, 2011", "play-off finals lost 1997, 2002, 2013, 2020"],
+      "verbatim": "Brentford have a poor record in finals, finishing as runners-up in three Associate Members' Cup/Football League Trophy finals (1985, 2001 and 2011) and losing four play-off finals",
+      "trap": "They WON the 2021 Championship play-off final, which is how they reached the Premier League. Never say they have lost every final.",
+      "trap2": "A play-off final and a Football League Trophy final are not major finals. They belong in the story as near misses, never counted beside an FA Cup final."
+    },
+    "Celta Vigo": {
+      "league": "La Liga",
+      "founded": 1923,
+      "ground": "Balaidos",
+      "capacity": "24,870",
+      "colours": "sky blue shirts, white shorts",
+      "nickname": "Os Celestes, the Sky Blues",
+      "verbatim": "Celta have never won La Liga or the Copa del Rey, although they finished fourth in the league in both 1947-48 and 2002-03, their highest-ever league positions, and reached the Copa del Rey final on three occasions, in 1948, 1994 and 2001.",
+      "finals_lost": ["Copa del Rey runners-up 1948, 1994, 2001"],
+      "star": {
+        "name": "Iago Aspas",
+        "facts": [
+          "519 league appearances, a club record",
+          "203 league goals, a club record",
+          "169 La Liga goals, a club record",
+          "2008 to 2013 and 2015 to the present"
+        ],
+        "as_of": "club records section, as of 5 December 2026"
+      },
+      "trap": "Won the UEFA Intertoto Cup in 2000. Same wording rule as Fulham."
+    },
+    "Freiburg": {
+      "league": "Bundesliga",
+      "founded": 1904,
+      "ground": "Europa-Park Stadion",
+      "capacity": "34,700",
+      "finals_lost": ["DFB-Pokal runners-up 2021/22", "UEFA Europa League runners-up 2025/26"],
+      "verbatim": "In Schuster's second season, the club reached the Europa League final, the first European final in the club's history. In the final in Istanbul, they however lost 3-0 to English Aston Villa.",
+      "best_beat": "The club that beat them in that final, Aston Villa, had not won a major trophy for 30 years either. BBC headline on the match report: 'Aston Villa have new heroes as they win first major trophy for 30 years'.",
+      "on_screen": "The scoreline is written 'three nil'. The competition is written 'DFB Pokal', no dash.",
+      "image_trap": "The only Freiburg ground photo we hold is Badenova-Stadion 2011, which is the stadium they LEFT in 2021. Unusable for a present day frame."
+    }
+  }
+}

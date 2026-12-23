@@ -9,6 +9,54 @@ The machine-readable record is `data/documented/no-titles.json`.
 
 ---
 
+## A0. What the episode is, decided 2026-12-22
+
+**A five card countdown in the Top6-Ranks style** the owner referenced: a
+persistent numbered list over full bleed footage, cutting to each club's own
+pictures as it is named.
+
+**The numbers are positions in a countdown, not a measured ranking.** The owner
+chose the five on recognition rather than on a computed order, so nothing on
+screen may say "ranked by" or imply the order was calculated. This is the one
+place this format can quietly break the channel's rule, because a viewer reads
+a number one as "the most".
+
+**Club crests are not used.** The owner asked for logos and emblems, then ruled
+to keep the standing rule when the trademark position was put to him. Each club
+is carried by its ground, its fans, a named player and its colours.
+
+### The five
+
+| # | Club | League | Founded | Ground | Carried by |
+|---|---|---|---|---|---|
+| 1 | Fulham | Premier League | 1879 | Craven Cottage | Johnny Haynes |
+| 2 | Brighton & Hove Albion | Premier League | 1901 | Falmer Stadium | Alexis Mac Allister |
+| 3 | Brentford | Premier League | 1889 | Brentford Community Stadium | the finals lost |
+| 4 | Celta Vigo | La Liga | 1923 | Balaidos | Iago Aspas |
+| 5 | Freiburg | Bundesliga | 1904 | Europa-Park Stadion | the finals lost |
+
+### The line each card is built on
+
+**Fulham.** Possibly the single most influential character in Fulham's history is Johnny Haynes. 'Mr. Fulham' or 'The Maestro' ... notching 657 appearances ... his last appearance for Fulham coming on 17 January 1970
+
+**Brighton & Hove Albion.** Brighton midfielder Alexis Mac Allister played an important role in Argentina's victory in the tournament including starting and assisting in the final
+
+**Brentford.** Brentford have a poor record in finals, finishing as runners-up in three Associate Members' Cup/Football League Trophy finals (1985, 2001 and 2011) and losing four play-off finals
+
+**Celta Vigo.** Celta have never won La Liga or the Copa del Rey, although they finished fourth in the league in both 1947-48 and 2002-03, their highest-ever league positions, and reached the Copa del Rey final on three occasions, in 1948, 1994 and 2001.
+
+**Freiburg.** In Schuster's second season, the club reached the Europa League final, the first European final in the club's history. In the final in Istanbul, they however lost 3-0 to English Aston Villa.
+
+### Traps carried into this format
+
+- **Fulham** — Won the UEFA Intertoto Cup in 2002. Say 'no league title, no domestic cup, no European trophy', never 'never won anything'. George Cohen. He is not in the club's article at all; the 1966 link there is Haynes MISSING the tournament, not a Fulham player winning it.
+- **Brighton & Hove Albion** — Brighton won the FA Charity Shield in 1910 as Southern League champions. It is a national trophy and the ancestor of the Community Shield. A line saying Brighton have never won a trophy is contradicted by it. Either swap Brighton out, or name the Shield on screen.
+- **Brentford** — They WON the 2021 Championship play-off final, which is how they reached the Premier League. Never say they have lost every final. A play-off final and a Football League Trophy final are not major finals. They belong in the story as near misses, never counted beside an FA Cup final.
+- **Celta Vigo** — Won the UEFA Intertoto Cup in 2000. Same wording rule as Fulham.
+- **Freiburg** — The only Freiburg ground photo we hold is Badenova-Stadion 2011, which is the stadium they LEFT in 2021. Unusable for a present day frame.
+
+---
+
 ## A. Subject and angle
 
 96 clubs are playing in the top division of England, Spain, Italy, Germany or

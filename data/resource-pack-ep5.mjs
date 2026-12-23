@@ -4,6 +4,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 
 const DOC = JSON.parse(readFileSync("data/documented/no-titles.json", "utf8"));
+const FIVE = JSON.parse(readFileSync("data/documented/no-titles-five.json", "utf8"));
 const IMG = JSON.parse(readFileSync(
   "/tmp/claude-0/-home-user-Stat/4a6eccd7-9c60-55be-8822-be48af383932/scratchpad/notitle/pickinfo.index.json", "utf8"));
 const READ = "2026-12-21";
@@ -45,6 +46,39 @@ pipeline: this is a gate. Nothing is built until the owner has approved it.
 
 Every figure below was read on **${READ}** from the source named beside it.
 The machine-readable record is \`data/documented/no-titles.json\`.
+
+---
+
+## A0. What the episode is, decided 2026-12-22
+
+**A five card countdown in the Top6-Ranks style** the owner referenced: a
+persistent numbered list over full bleed footage, cutting to each club's own
+pictures as it is named.
+
+**The numbers are positions in a countdown, not a measured ranking.** The owner
+chose the five on recognition rather than on a computed order, so nothing on
+screen may say "ranked by" or imply the order was calculated. This is the one
+place this format can quietly break the channel's rule, because a viewer reads
+a number one as "the most".
+
+**Club crests are not used.** The owner asked for logos and emblems, then ruled
+to keep the standing rule when the trademark position was put to him. Each club
+is carried by its ground, its fans, a named player and its colours.
+
+### The five
+
+| # | Club | League | Founded | Ground | Carried by |
+|---|---|---|---|---|---|
+${Object.entries(FIVE.clubs).map(([c, v], i) => `| ${i + 1} | ${c} | ${v.league} | ${v.founded} | ${v.ground} | ${v.star ? v.star.name : "the finals lost"} |`).join("\n")}
+
+### The line each card is built on
+
+${Object.entries(FIVE.clubs).map(([c, v]) => `**${c}.** ${(v.verbatim ?? v.star?.verbatim ?? v.best_beat?.verbatim ?? "").slice(0, 400)}`).join("\n\n")}
+
+### Traps carried into this format
+
+${Object.entries(FIVE.clubs).filter(([, v]) => v.trap || v.trap2 || v.do_not_say || v.image_trap || v.RULING_NEEDED)
+  .map(([c, v]) => `- **${c}** — ${[v.RULING_NEEDED, v.trap, v.trap2, v.do_not_say, v.image_trap].filter(Boolean).join(" ")}`).join("\n")}
 
 ---
 
