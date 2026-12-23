@@ -62,7 +62,13 @@
      "status": "TOO SMALL",
      "note": "341 px short edge"
     }
-   ]
+   ],
+   "top_flight": {
+    "competition": "Premier League",
+    "seasons": 20,
+    "source": "List of Premier League clubs, Total seasons column, read 2026-12-23",
+    "check": "spells 2001 to 2014, 2018/19, 2020/21 and 2022 onward sum to 20 including this season"
+   }
   },
   "Brighton & Hove Albion": {
    "league": "Premier League",
@@ -114,7 +120,13 @@
      "status": "TOO SMALL",
      "note": "556 px short edge. His larger photos are all Liverpool or Argentina, which is the false caption trap: a 2026 Liverpool shot under a Brighton line"
     }
-   ]
+   ],
+   "top_flight": {
+    "competition": "Premier League",
+    "seasons": 10,
+    "source": "List of Premier League clubs, Total seasons column, read 2026-12-23",
+    "check": "2017/18 through 2026/27 inclusive is 10"
+   }
   },
   "Brentford": {
    "league": "Premier League",
@@ -153,7 +165,13 @@
      "status": "HAVE, borderline",
      "note": "768 px short edge"
     }
-   ]
+   ],
+   "top_flight": {
+    "competition": "Premier League",
+    "seasons": 6,
+    "source": "List of Premier League clubs, Total seasons column, read 2026-12-23",
+    "check": "2021/22 through 2026/27 inclusive is 6"
+   }
   },
   "Celta Vigo": {
    "league": "La Liga",
@@ -202,7 +220,16 @@
      "status": "HAVE",
      "note": ""
     }
-   ]
+   ],
+   "top_flight": {
+    "competition": "La Liga",
+    "seasons": 61,
+    "all_time_position": 10,
+    "best_finish": "4th",
+    "debut": "1939/40",
+    "source": "List of La Liga clubs, all time table, {{updated|2026-27 season}}, read 2026-12-23",
+    "check": "titles column is a dash, so never champions"
+   }
   },
   "Freiburg": {
    "league": "Bundesliga",
@@ -226,9 +253,16 @@
      "status": "NEED",
      "note": "Category:Europa-Park Stadion returned zero members, so the category is named something else. The only Freiburg ground photo held is Badenova-Stadion 2011, the stadium they LEFT in 2021, which is a false caption for a present day frame"
     }
-   ]
+   ],
+   "top_flight": {
+    "competition": "Bundesliga",
+    "seasons": null,
+    "source": "NOT CLEARED. List of Bundesliga clubs was throttled; the club's own article gives spells, not a total.",
+    "check": "not stated on screen or aloud"
+   }
   }
  },
  "_images_read": "Commons imageinfo, 2026-12-23. Sizes and licences are as the API returned them, not retyped.",
- "_image_floor": "About 1000 px on the short edge for a full frame vertical beat; below 700 it is not worth the frame."
+ "_image_floor": "About 1000 px on the short edge for a full frame vertical beat; below 700 it is not worth the frame.",
+ "_trap_seasons": "Premier League seasons are NOT top flight seasons. Fulham played in the old First Division long before 1992, so '20 seasons in the top flight' would be false where '20 seasons in the Premier League' is true. Brighton's 1983 FA Cup final also predates the Premier League, so their 10 PL seasons must never be the frame their final sits inside."
 }

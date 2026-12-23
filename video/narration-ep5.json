@@ -1,154 +1,140 @@
 [
  {
   "id": "s-open",
-  "vo": "Ninety six clubs play in the top division in England, Spain, Italy, Germany and France.",
-  "sub": "96 clubs in the big five leagues.",
-  "screen": "96 CLUBS IN THE BIG FIVE LEAGUES",
-  "gap": 0.8
+  "vo": "Ninety six clubs are playing in the top flight in England, Spain, Italy, Germany and France. Thirty one have never won a major trophy.",
+  "sub": "96 clubs. 31 have never won a major trophy.",
+  "screen": "96 CLUBS IN THE BIG FIVE LEAGUES / 31 HAVE NEVER WON A MAJOR TROPHY",
+  "gap": 0.9
  },
  {
-  "id": "s-count",
-  "vo": "Thirty one have never won a major trophy. These five are the ones you have heard of.",
-  "sub": "31 have never won a major trophy.",
-  "screen": "31 HAVE NEVER WON A MAJOR TROPHY",
+  "id": "s-these",
+  "vo": "These are the five biggest names on that list.",
+  "sub": "The 5 biggest names on that list.",
+  "screen": "THE TOP FIVE",
   "gap": 1.3
  },
  {
   "id": "n5-name",
   "vo": "Number five. Freiburg.",
   "sub": "Number 5. Freiburg.",
-  "screen": "FREIBURG / BUNDESLIGA / FOUNDED 1904",
-  "gap": 0.7
+  "screen": "5 / FREIBURG / BUNDESLIGA",
+  "gap": 0.6
  },
  {
-  "id": "n5-beat",
-  "vo": "Last season they reached the first European final in their history, and lost it three nil in Istanbul to Aston Villa.",
-  "sub": "First European final in their history.",
-  "screen": "EUROPA LEAGUE FINAL 2026 / LOST THREE NIL / 122 YEARS FOR A FIRST FINAL",
-  "gap": 0.7
+  "id": "n5-body",
+  "vo": "Founded in nineteen oh four, and in a hundred and twenty two years they have won neither the Bundesliga nor the German Cup. Last season they reached the first European final in their history, and lost it three nil to Aston Villa in Istanbul.",
+  "sub": "Founded 1904. First European final last season.",
+  "screen": "FOUNDED 1904 / 122 YEARS / EUROPA LEAGUE FINAL 2026, LOST THREE NIL / DFB POKAL FINAL 2022, ALSO LOST",
+  "gap": 0.8
  },
  {
   "id": "n5-twist",
   "vo": "Villa had not won anything in thirty years either. One of them had to break the run. It was not Freiburg.",
   "sub": "Villa had not won in 30 years either.",
-  "screen": "DFB POKAL FINAL 2022. ALSO LOST.",
-  "gap": 1.2
+  "screen": "ASTON VILLA: FIRST MAJOR TROPHY IN 30 YEARS",
+  "gap": 1.3
  },
  {
   "id": "n4-name",
   "vo": "Number four. Celta Vigo.",
   "sub": "Number 4. Celta Vigo.",
-  "screen": "CELTA VIGO / LA LIGA / FOUNDED 1923",
-  "gap": 0.7
+  "screen": "4 / CELTA VIGO / LA LIGA",
+  "gap": 0.6
  },
  {
-  "id": "n4-beat",
-  "vo": "Three Copa del Rey finals, and they lost all three.",
-  "sub": "3 Copa del Rey finals. All lost.",
+  "id": "n4-body",
+  "vo": "Founded in nineteen twenty three. Sixty one seasons in La Liga, tenth on the all time table, and they have never won it.",
+  "sub": "61 seasons in La Liga. 10th all time. Never won it.",
+  "screen": "FOUNDED 1923 / 61 LA LIGA SEASONS / 10TH ON THE ALL TIME TABLE / BEST FINISH: 4TH",
+  "gap": 0.8
+ },
+ {
+  "id": "n4-cup",
+  "vo": "Three Copa del Rey finals, in forty eight, ninety four and two thousand and one. All lost. Iago Aspas holds every scoring record the club has, and he has never lifted a thing.",
+  "sub": "3 Copa del Rey finals, all lost.",
   "screen": "COPA DEL REY FINALS / 1948 / 1994 / 2001 / LOST ALL THREE",
-  "gap": 0.7
- },
- {
-  "id": "n4-aspas",
-  "vo": "Iago Aspas holds every scoring record the club has. He has never lifted a thing.",
-  "sub": "Iago Aspas holds every scoring record.",
-  "screen": "IAGO ASPAS / 519 LEAGUE GAMES / 203 LEAGUE GOALS / BOTH CLUB RECORDS",
-  "gap": 0.7
+  "gap": 0.8
  },
  {
   "id": "n4-cab",
-  "vo": "One thing sits in that cabinet. An Intertoto Cup, from the year two thousand.",
+  "vo": "The whole cabinet is one Intertoto Cup, from two thousand.",
   "sub": "One Intertoto Cup, 2000.",
-  "screen": "THE WHOLE CABINET: ONE INTERTOTO CUP, 2000",
-  "gap": 1.2
+  "screen": "IAGO ASPAS / 519 LEAGUE GAMES / 203 LEAGUE GOALS / BOTH CLUB RECORDS",
+  "gap": 1.3
  },
  {
   "id": "n3-name",
   "vo": "Number three. Brentford.",
   "sub": "Number 3. Brentford.",
-  "screen": "BRENTFORD / PREMIER LEAGUE / FOUNDED 1889",
-  "gap": 0.7
+  "screen": "3 / BRENTFORD / PREMIER LEAGUE",
+  "gap": 0.6
  },
  {
-  "id": "n3-beat",
-  "vo": "Three Football League Trophy finals. Four play off finals. All seven lost.",
-  "sub": "3 Trophy finals. 4 play off finals. All lost.",
-  "screen": "TROPHY FINALS LOST 1985 / 2001 / 2011 ~ PLAY OFF FINALS LOST 1997 / 2002 / 2013 / 2020",
-  "gap": 0.7
+  "id": "n3-body",
+  "vo": "Founded in eighteen eighty nine. A hundred and thirty seven years, no major trophy, three Football League Trophy finals lost, and four play off finals lost.",
+  "sub": "Founded 1889. 137 years, no major trophy.",
+  "screen": "FOUNDED 1889 / 137 YEARS / TROPHY FINALS LOST 1985, 2001, 2011 / PLAY OFF FINALS LOST 1997, 2002, 2013, 2020",
+  "gap": 0.8
  },
  {
   "id": "n3-win",
-  "vo": "Then in twenty twenty one they won one. It took them to the Premier League, and it is still not a trophy.",
-  "sub": "Then 2021. Promoted. Still not a trophy.",
-  "screen": "PROMOTED 2021",
-  "gap": 1.2
+  "vo": "They finally won one in twenty twenty one, and it took them into the Premier League. A play off final is still not a trophy.",
+  "sub": "Promoted 2021. Six seasons up. Still not a trophy.",
+  "screen": "PROMOTED 2021 / 6 PREMIER LEAGUE SEASONS",
+  "gap": 1.3
  },
  {
   "id": "n2-name",
   "vo": "Number two. Brighton.",
   "sub": "Number 2. Brighton.",
-  "screen": "BRIGHTON / PREMIER LEAGUE / FOUNDED 1901",
-  "gap": 0.7
+  "screen": "2 / BRIGHTON / PREMIER LEAGUE",
+  "gap": 0.6
  },
  {
-  "id": "n2-beat",
-  "vo": "The nineteen eighty three FA Cup final. Last kick of extra time, and Gordon Smith is through on goal.",
-  "sub": "1983 FA Cup final. Last kick of extra time.",
-  "screen": "FA CUP FINAL 1983",
-  "gap": 0.7
+  "id": "n2-body",
+  "vo": "Founded in nineteen oh one. Ten seasons in the Premier League, and one major final in their entire history. The FA Cup, nineteen eighty three.",
+  "sub": "Founded 1901. One major final, ever.",
+  "screen": "FOUNDED 1901 / 10 PREMIER LEAGUE SEASONS / ONE MAJOR FINAL EVER",
+  "gap": 0.8
  },
  {
   "id": "n2-smith",
-  "vo": "Peter Jones said the line on the BBC that people still quote. And Smith must score.",
+  "vo": "Last kick of extra time, Gordon Smith through on goal, and Peter Jones says the line on the BBC that people still quote. And Smith must score.",
   "sub": "And Smith must score.",
   "screen": "AND SMITH MUST SCORE",
   "gap": 1.1
  },
  {
   "id": "n2-after",
-  "vo": "Gary Bailey saved it. They lost the replay four nil.",
+  "vo": "Bailey saved it. They lost the replay four nil. Brighton have won one thing ever. A Charity Shield, nineteen ten.",
   "sub": "Bailey saved it. Replay lost four nil.",
-  "screen": "REPLAY LOST FOUR NIL",
-  "gap": 1
- },
- {
-  "id": "n2-cab",
-  "vo": "Brighton have won one thing in their entire history. A Charity Shield. Nineteen ten.",
-  "sub": "One trophy ever. A Charity Shield, 1910.",
-  "screen": "FA CHARITY SHIELD, 1910 / NOTHING IN THE 116 YEARS SINCE",
+  "screen": "FA CUP FINAL 1983 / REPLAY LOST FOUR NIL / ONE TROPHY EVER: FA CHARITY SHIELD, 1910",
   "gap": 1
  },
  {
   "id": "n2-mac",
   "vo": "A Brighton player won the World Cup in twenty twenty two. The club has still won nothing since.",
   "sub": "A Brighton player won the 2022 World Cup.",
-  "screen": "ALEXIS MAC ALLISTER / ARGENTINA, 2022",
-  "gap": 1.2
+  "screen": "ALEXIS MAC ALLISTER / ARGENTINA, 2022 / NOTHING IN 116 YEARS",
+  "gap": 1.3
  },
  {
   "id": "n1-name",
   "vo": "Number one. Fulham.",
   "sub": "Number 1. Fulham.",
-  "screen": "FULHAM / PREMIER LEAGUE / FOUNDED 1879",
-  "gap": 0.7
+  "screen": "1 / FULHAM / PREMIER LEAGUE",
+  "gap": 0.6
  },
  {
-  "id": "n1-years",
-  "vo": "Founded in eighteen seventy nine. A hundred and forty seven years ago.",
-  "sub": "Founded 1879. 147 years.",
-  "screen": "147 YEARS",
-  "gap": 0.7
- },
- {
-  "id": "n1-finals",
-  "vo": "An FA Cup final in nineteen seventy five. A Europa League final in twenty ten. Both lost.",
-  "sub": "FA Cup final 1975. Europa League final 2010.",
-  "screen": "FA CUP FINAL 1975 / EUROPA LEAGUE FINAL 2010 / BOTH LOST",
-  "gap": 0.7
+  "id": "n1-body",
+  "vo": "Founded in eighteen seventy nine. A hundred and forty seven years, twenty Premier League seasons, and not one trophy that matters. An FA Cup final in seventy five, a Europa League final in twenty ten, both lost.",
+  "sub": "Founded 1879. 147 years. 20 Premier League seasons.",
+  "screen": "FOUNDED 1879 / 147 YEARS / 20 PREMIER LEAGUE SEASONS / FA CUP FINAL 1975 / EUROPA LEAGUE FINAL 2010",
+  "gap": 0.8
  },
  {
   "id": "n1-haynes",
-  "vo": "Johnny Haynes signed as a schoolboy in nineteen fifty and never played for another club in Britain.",
+  "vo": "Johnny Haynes signed as a schoolboy in nineteen fifty, and never played for another club in Britain.",
   "sub": "Johnny Haynes. 657 games. One club.",
   "screen": "JOHNNY HAYNES / 657 GAMES / NEVER PLAYED FOR ANOTHER BRITISH CLUB",
   "gap": 0.7
@@ -165,7 +151,7 @@
   "vo": "One Intertoto Cup, two thousand and two. In a hundred and forty seven years, that is the lot.",
   "sub": "One Intertoto Cup, 2002. That is the lot.",
   "screen": "THE WHOLE CABINET: ONE INTERTOTO CUP, 2002",
-  "gap": 1.3
+  "gap": 1.4
  },
  {
   "id": "s-close",
