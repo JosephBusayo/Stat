@@ -15,6 +15,7 @@ import { Episode3, TOTAL as EP3_TOTAL } from "./ep3/Episode";
 import { Episode4 } from "./ep4/Episode";
 import { TOTAL as EP4_TOTAL } from "./ep4/cues";
 import { Ep3Part1, Ep3Part2, P1_FRAMES, P2_FRAMES } from "./ep3s/parts";
+import { Ep5Short, EP5_TOTAL } from "./ep5/cues";
 import { Ep3Short } from "./ep3s/Short";
 import { TOTAL as EP3S_TOTAL } from "./ep3s/short-cues";
 import { Ep1Short } from "./ep1/Short";
@@ -183,6 +184,10 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={P2_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="Ep1-Short" component={Ep1Short}
       durationInFrames={EP1S_TOTAL} fps={30} width={1080} height={1920} />
+    {/* Episode 005: a five card countdown. The rail keeps all five on screen
+        with the current one lit, which is the reference the owner picked. */}
+    <Composition id="Ep5-Short" component={Ep5Short}
+      durationInFrames={EP5_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="Ep4-Short" component={Ep4Short}
       durationInFrames={EP4S_TOTAL} fps={30} width={1080} height={1920} />
 
