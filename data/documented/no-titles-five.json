@@ -35,8 +35,8 @@
      "file": "Craven Cottage door to Johnny Haynes Stand 2024-07-20.jpg",
      "size": "7169x4782",
      "licence": "CC BY-SA 2.0, Tom Page",
-     "status": "HAVE",
-     "note": "the stand is named after him; the strongest frame on this card"
+     "status": "HAVE, CROP ONLY",
+     "note": "Looked at 2026-12-23. Uncropped it is a brick wall and a black door: the sign is a small plaque and the frame says nothing. Cropped to 1250x1700 around the plaque the words JOHNNY HAYNES STAND are crisp and it becomes a portrait frame. The usable asset is the crop, not the photograph."
     },
     {
      "frame": "Craven Cottage, match day 2009",
@@ -44,15 +44,15 @@
      "size": "3264x2448",
      "licence": "CC BY 2.0, Nick",
      "status": "HAVE",
-     "note": "crowd and ground in one"
+     "note": "Looked at 2026-12-23. A rooftop view over terraced streets onto a crowd queueing outside the ground. Atmosphere and a crowd, but the stadium bowl is not in it."
     },
     {
      "frame": "Haynes himself",
      "file": "Johnny Haynes crop.jpg",
      "size": "428x582",
      "licence": "Public domain, Eskil Malmberg",
-     "status": "TOO SMALL",
-     "note": "428 px short edge, far below the 700 floor"
+     "status": "USABLE SMALL",
+     "note": "Looked at 2026-12-23. Better than its pixel count suggested: a clean colourised head and shoulders in a white shirt. 428x582 is too small for a full frame but holds in a bounded panel."
     },
     {
      "frame": "Haynes Stand interior",
@@ -101,16 +101,16 @@
      "file": "Falmer Stadium - League debut 2.jpg",
      "size": "3648x2736",
      "licence": "CC BY 2.0, James Boyes",
-     "status": "HAVE",
-     "note": ""
+     "status": "HAVE, BEST OF THE SET",
+     "note": "Looked at 2026-12-23. Full stand, blue flags, pitch and crowd. The strongest single frame in the episode."
     },
     {
      "frame": "Amex crowd, 2011",
      "file": "American Express Community Stadium on 09-08-2011 (BHAFC v Gillingham, League Cup First Round) (1).JPG",
      "size": "2400x1800",
      "licence": "CC0, Hassocks5489",
-     "status": "HAVE",
-     "note": "full stands"
+     "status": "HAVE, BUT NOT A CROWD",
+     "note": "Looked at 2026-12-23. It is the outside of the stadium against a blue sky. My earlier note called it full stands, which was read off the filename, not the picture."
     },
     {
      "frame": "Mac Allister in Brighton kit",
@@ -154,8 +154,8 @@
      "file": "Line-up at the Brentford v Nottingham Forest football match on 21 December 2024 at Brentford Community Stadium.jpg",
      "size": "4000x3000",
      "licence": "CC BY 2.0, Jim Linwood",
-     "status": "HAVE",
-     "note": "players and crowd"
+     "status": "HAVE, BEST OF THE SET",
+     "note": "Looked at 2026-12-23. Teams lining up under floodlights with the stand behind. Carries the club far better than the exterior does."
     },
     {
      "frame": "Ground from the air",
@@ -201,8 +201,8 @@
      "file": "2014-12-06 - Estadio de Balaídos - Vigo - Spain (1).JPG",
      "size": "4928x3264",
      "licence": "CC BY-SA 4.0, Ploetzlich",
-     "status": "HAVE",
-     "note": ""
+     "status": "HAVE, WEAK",
+     "note": "Looked at 2026-12-23. The ground sits small in frame behind apartment blocks and trees. Reads as a cityscape rather than a stadium."
     },
     {
      "frame": "Aspas in Celta kit, 2017",
@@ -210,15 +210,15 @@
      "size": "5020x3373",
      "licence": "CC BY-SA 4.0, Harpagornis",
      "status": "HAVE",
-     "note": "right club, right kit"
+     "note": "Looked at 2026-12-23. A seated player with a referee standing over him. Suits a card about losing, but the shirt number is not visible so the identification rests on the Commons category, not on the picture."
     },
     {
      "frame": "Aspas, second angle",
      "file": "Iago Aspas - Celta de Vigo - WMES 01.jpg",
      "size": "4252x3025",
      "licence": "CC BY-SA 4.0, Harpagornis",
-     "status": "HAVE",
-     "note": ""
+     "status": "HAVE, USE THIS ONE",
+     "note": "Looked at 2026-12-23. Celta number 10 running, which is Aspas's number. The clearer of the two and the one to use."
     }
    ],
    "top_flight": {
@@ -264,5 +264,6 @@
  },
  "_images_read": "Commons imageinfo, 2026-12-23. Sizes and licences are as the API returned them, not retyped.",
  "_image_floor": "About 1000 px on the short edge for a full frame vertical beat; below 700 it is not worth the frame.",
- "_trap_seasons": "Premier League seasons are NOT top flight seasons. Fulham played in the old First Division long before 1992, so '20 seasons in the top flight' would be false where '20 seasons in the Premier League' is true. Brighton's 1983 FA Cup final also predates the Premier League, so their 10 PL seasons must never be the frame their final sits inside."
+ "_trap_seasons": "Premier League seasons are NOT top flight seasons. Fulham played in the old First Division long before 1992, so '20 seasons in the top flight' would be false where '20 seasons in the Premier League' is true. Brighton's 1983 FA Cup final also predates the Premier League, so their 10 PL seasons must never be the frame their final sits inside.",
+ "_images_looked_at": "2026-12-23. Every file was downloaded and VIEWED, not judged by filename and resolution. That changed four of the nine calls, including the one this episode leaned on hardest. A filename describes what a photograph is of; it does not describe what the frame looks like."
 }

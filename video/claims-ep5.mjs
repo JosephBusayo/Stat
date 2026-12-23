@@ -207,8 +207,10 @@ add("n1-haynes", () => {
   return true;
 });
 add("n1-stand", () => {
+  // Status may be qualified ("HAVE, CROP ONLY"), which is still usable. Only a
+  // status that does not begin HAVE means there is nothing to put on screen.
   const im = (C("Fulham").images ?? []).find((i) => /Haynes Stand/i.test(i.file ?? ""));
-  if (!im || im.status !== "HAVE") return "no usable Haynes Stand photograph is held";
+  if (!im || !/^HAVE/.test(im.status)) return `no usable Haynes Stand photograph is held (status: ${im?.status ?? "none"})`;
   return /stand/i.test(vo("n1-stand")) || "line does not mention the stand";
 });
 add("n1-cab", () => /Intertoto Cup in 2002/i.test(C("Fulham").trap) && /two thousand and two/i.test(vo("n1-cab")) || "Intertoto year wrong");
