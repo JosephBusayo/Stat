@@ -4,8 +4,23 @@
 // narration-ep5.json, which is the same string the claims checker proves. Two
 // copies of the on-screen wording is how a frame ends up saying something no
 // check has ever seen.
-export type Shot = { src: string; focus?: "top" | "bottom" };
-export type LineArt = { shots: Shot[]; rail?: 5 | 4 | 3 | 2 | 1; crest?: string };
+// A picture is shown in a bounded panel, not full bleed. Every source here is
+// between about 500 and 2500 pixels wide, and a landscape photograph blown up
+// to fill a 1080 by 1920 portrait frame is both cropped to its middle and
+// upscaled roughly threefold, which is what cost the first cut its sharpness.
+// `box` says which panel shape suits the source, so a portrait photograph is
+// not forced into a landscape hole or the reverse.
+export type Box = "wide" | "square" | "tall";
+export type Shot = { src: string; focus?: "top" | "bottom"; box?: Box };
+export type LineArt = {
+  shots: Shot[];
+  rail?: 5 | 4 | 3 | 2 | 1;
+  crest?: string;
+  /** Lowest position whose club name is shown on the rail. Defaults to `rail`:
+   *  the countdown runs five down to one, so every club already named has a
+   *  number at or above the current one. */
+  seen?: number;
+};
 
 const P = (s: string) => `players/ep005/${s}`;
 
@@ -16,7 +31,7 @@ export const ART: Record<string, LineArt> = {
   "n5-name":  { rail: 5, crest: P("crests/freiburg.png"),
                 shots: [{ src: P("freiburg/stadion-exterior.jpg") }] },
   "n5-body":  { rail: 5, shots: [{ src: P("freiburg/europa-park-stadion.jpg") },
-                                 { src: P("freiburg/player-celebrate.jpg"), focus: "top" }] },
+                                 { src: P("freiburg/player-celebrate.jpg"), box: "tall" as const, focus: "top" }] },
   "n5-twist": { rail: 5, shots: [{ src: P("freiburg/team-tifo.jpg") },
                                  { src: P("freiburg/celebrate-tor.jpg") }] },
 
@@ -29,9 +44,9 @@ export const ART: Record<string, LineArt> = {
   "n4-cab":   { rail: 4, shots: [{ src: P("celta/celebrate-recent.jpg") }] },
 
   "n3-name":  { rail: 3, crest: P("crests/brentford.png"),
-                shots: [{ src: P("brentford/ground-aerial-close.webp") }] },
-  "n3-body":  { rail: 3, shots: [{ src: P("brentford/ground-aerial.jpg") },
-                                 { src: P("brentford/kit-portrait.jpg"), focus: "top" }] },
+                shots: [{ src: P("brentford/ground-aerial-close.webp"), box: "square" as const }] },
+  "n3-body":  { rail: 3, shots: [{ src: P("brentford/ground-aerial.jpg"), box: "tall" as const },
+                                 { src: P("brentford/kit-portrait.jpg"), box: "tall" as const, focus: "top" }] },
   "n3-win":   { rail: 3, shots: [{ src: P("brentford/celebrate.jpg") },
                                  { src: P("brentford/fans-gobees.jpg") }] },
 
@@ -45,17 +60,17 @@ export const ART: Record<string, LineArt> = {
   "n2-smith": { rail: 2, shots: [{ src: P("brighton/amex-interior.jpg") }] },
   "n2-after": { rail: 2, shots: [{ src: P("brighton/amex-aerial.jpg") }] },
   "n2-mac":   { rail: 2, shots: [{ src: P("brighton/celebrate.jpg") },
-                                 { src: P("brighton/players.jpg") }] },
+                                 { src: P("brighton/players.jpg"), box: "square" as const }] },
 
   "n1-name":  { rail: 1, crest: P("crests/fulham.png"),
-                shots: [{ src: P("fulham/cottage-aerial-portrait.jpg") }] },
+                shots: [{ src: P("fulham/cottage-aerial-portrait.jpg"), box: "tall" as const }] },
   "n1-body":  { rail: 1, shots: [{ src: P("fulham/cottage-aerial-day.webp") },
                                  { src: P("fulham/players-white.jpg") }] },
-  "n1-haynes":{ rail: 1, shots: [{ src: P("fulham/haynes-portrait.jpg"), focus: "top" }] },
-  "n1-stand": { rail: 1, shots: [{ src: P("fulham/haynes-stand-sign.jpg"), focus: "top" }] },
+  "n1-haynes":{ rail: 1, shots: [{ src: P("fulham/haynes-portrait.jpg"), box: "tall" as const, focus: "top" }] },
+  "n1-stand": { rail: 1, shots: [{ src: P("fulham/haynes-stand-sign.jpg"), box: "tall" as const, focus: "top" }] },
   "n1-cab":   { rail: 1, shots: [{ src: P("fulham/fans-scarves.jpg") }] },
 
-  "s-close":  { shots: [{ src: P("brentford/fans-bees.jpg") }] },
+  "s-close":  { seen: 1, shots: [{ src: P("brentford/fans-bees.jpg") }] },
 };
 
 /** The five, bottom to top, as the rail prints them. */

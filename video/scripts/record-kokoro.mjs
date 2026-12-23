@@ -53,14 +53,17 @@ const blockOf = (id) => (/^y\d/.test(id) ? "years" : Number((id.match(/^s(\d+)/)
 const GAP = { within: { intro: 1.1, years: 1.8, payoff: 1.1 }, between: 1.3, last: 0.8 };
 
 // Kokoro has no pause markup, so a beat INSIDE a line has to be spliced in.
-// Where a line opens on a bare year - 'Two thousand and eight.' - the year is
-// synthesised separately from the rest and LEAD_PAUSE of silence is joined
-// between them, so the year lands before the name arrives. Lines that do not
-// open this way are left alone rather than split at an arbitrary full stop.
+// Where a line opens on a bare year - 'Two thousand and eight.' - or on a bare
+// countdown position - 'Number five.' - that opener is synthesised separately
+// from the rest and LEAD_PAUSE of silence is joined between them, so the year
+// or the number lands before the name arrives. Kokoro has no pause markup, so
+// this splice is the only way to get the beat. Lines that do not open one of
+// these two ways are left alone rather than split at an arbitrary full stop.
 const LEAD_PAUSE = 0.4;
 const leadSplit = (text) => {
   // case-insensitive: "And two thousand and twenty-six." opens lower case
-  const m = text.match(/^((?:and )?(?:two thousand|nineteen)[^.]*\.)\s+([\s\S]+)$/i);
+  const m = text.match(
+    /^((?:and )?(?:two thousand|nineteen|number (?:one|two|three|four|five))[^.]*\.)\s+([\s\S]+)$/i);
   return m ? [m[1], m[2]] : null;
 };
 const gapFor = (l, i) => {
