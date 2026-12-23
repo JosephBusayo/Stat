@@ -213,7 +213,17 @@ caption.** On screen a season is written with a slash, \`1974/75\`, or as the
 single year the final was played in. This catches the near-miss cards in B3,
 which are the frames most likely to carry a span.
 
-## D. Image plan
+## D0. Image plan for the five
+
+Crests are not used. Every file below is on Commons, with the size and licence
+read from the API rather than retyped.
+
+| Club | Frame | File | Size | Licence / credit | Status |
+|---|---|---|---|---|---|
+${Object.entries(FIVE.clubs).flatMap(([c, v]) => (v.images ?? []).map((im) =>
+  `| ${c} | ${im.frame} | ${im.file || "none"} | ${im.size || "—"} | ${im.licence || "—"} | **${im.status}**${im.note ? " — " + im.note : ""} |`)).join("\n")}
+
+## D. Image plan for the wider list
 
 Club crests are trademarks and are not used. The frame for each club is its
 ground. Everything below is on Commons and already used on the club's own

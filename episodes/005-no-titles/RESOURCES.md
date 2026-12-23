@@ -234,7 +234,29 @@ caption.** On screen a season is written with a slash, `1974/75`, or as the
 single year the final was played in. This catches the near-miss cards in B3,
 which are the frames most likely to carry a span.
 
-## D. Image plan
+## D0. Image plan for the five
+
+Crests are not used. Every file below is on Commons, with the size and licence
+read from the API rather than retyped.
+
+| Club | Frame | File | Size | Licence / credit | Status |
+|---|---|---|---|---|---|
+| Fulham | Johnny Haynes Stand door, 2024 | Craven Cottage door to Johnny Haynes Stand 2024-07-20.jpg | 7169x4782 | CC BY-SA 2.0, Tom Page | **HAVE** — the stand is named after him; the strongest frame on this card |
+| Fulham | Craven Cottage, match day 2009 | Craven Cottage 2009 Fulham v Spurs.jpg | 3264x2448 | CC BY 2.0, Nick | **HAVE** — crowd and ground in one |
+| Fulham | Haynes himself | Johnny Haynes crop.jpg | 428x582 | Public domain, Eskil Malmberg | **TOO SMALL** — 428 px short edge, far below the 700 floor |
+| Fulham | Haynes Stand interior | INTERIOR MONTAGE OF HAYNES STAND.jpg | 512x341 | CC0, Chaz1dave | **TOO SMALL** — 341 px short edge |
+| Brighton & Hove Albion | Falmer Stadium, league debut | Falmer Stadium - League debut 2.jpg | 3648x2736 | CC BY 2.0, James Boyes | **HAVE** |
+| Brighton & Hove Albion | Amex crowd, 2011 | American Express Community Stadium on 09-08-2011 (BHAFC v Gillingham, League Cup First Round) (1).JPG | 2400x1800 | CC0, Hassocks5489 | **HAVE** — full stands |
+| Brighton & Hove Albion | Mac Allister in Brighton kit | ALEXIS MAC ALLISTER - BRIGHTON vs ESPANYOL - Friendly match - 2022.07.30.jpg | 556x678 | CC BY 2.0, jamesboyes | **TOO SMALL** — 556 px short edge. His larger photos are all Liverpool or Argentina, which is the false caption trap: a 2026 Liverpool shot under a Brighton line |
+| Brentford | Brentford Community Stadium | Brentford Community Stadium 2020.jpg | 4000x2660 | CC BY-SA 4.0, AndyScott | **HAVE** |
+| Brentford | Line up v Nottingham Forest, 2024 | Line-up at the Brentford v Nottingham Forest football match on 21 December 2024 at Brentford Community Stadium.jpg | 4000x3000 | CC BY 2.0, Jim Linwood | **HAVE** — players and crowd |
+| Brentford | Ground from the air | Brentford Community Stadium from the air - geograph.org.uk - 6363263.jpg | 1024x768 | CC BY-SA 2.0, Thomas Nugent | **HAVE, borderline** — 768 px short edge |
+| Celta Vigo | Balaidos, 2014 | 2014-12-06 - Estadio de Balaídos - Vigo - Spain (1).JPG | 4928x3264 | CC BY-SA 4.0, Ploetzlich | **HAVE** |
+| Celta Vigo | Aspas in Celta kit, 2017 | Iago Aspas - Celta de Vigo - WMES 02.jpg | 5020x3373 | CC BY-SA 4.0, Harpagornis | **HAVE** — right club, right kit |
+| Celta Vigo | Aspas, second angle | Iago Aspas - Celta de Vigo - WMES 01.jpg | 4252x3025 | CC BY-SA 4.0, Harpagornis | **HAVE** |
+| Freiburg | Europa-Park Stadion | none | — | — | **NEED** — Category:Europa-Park Stadion returned zero members, so the category is named something else. The only Freiburg ground photo held is Badenova-Stadion 2011, the stadium they LEFT in 2021, which is a false caption for a present day frame |
+
+## D. Image plan for the wider list
 
 Club crests are trademarks and are not used. The frame for each club is its
 ground. Everything below is on Commons and already used on the club's own
