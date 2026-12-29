@@ -177,6 +177,18 @@ const BufRec: React.FC = () => { const a = cue("l-buf", "a"), b = cue("l-buf", "
     <Label text="STILL THE SERIE A RECORD" x={540} y={1700} at={part("l-buf", "b", 0.7)} size={46} color={C.gold} rot={-1} w={940} />
   </AbsoluteFill>; };
 
+const Pens: React.FC = () => { const o = cue("l2-pens", "o"), n = cue("l2-pens", "n");
+  return <AbsoluteFill><Bg c="chalk" /><Watermark />
+    <Label text="AND THEN THERE ARE PENALTIES" x={540} y={300} at={o} size={54} color={C.ink} ink="#fff" rot={-2} w={940} />
+    <Photo src={BUF} w={360} h={470} x={290} y={960} at={o + 6} from="left" rot={-2} />
+    <Photo src={CAS} w={360} h={470} x={790} y={960} at={o + 10} from="right" rot={2} />
+    <Num to={30} at={n} x={290} y={1200} size={250} color={C.blue} />
+    <Num to={20} at={n + 10} x={790} y={1200} size={250} color={C.red} />
+    <Label text="BUFFON" x={290} y={1390} at={n + 16} size={40} color={C.blue} ink="#fff" rot={-1} w={340} />
+    <Label text="CASILLAS" x={790} y={1390} at={n + 20} size={40} color={C.red} ink="#fff" rot={1} w={340} />
+    <Label text="PENALTIES SAVED. CAREER, AS RECORDED." x={540} y={1560} at={n + 26} size={34} color={C.ink} ink="#fff" rot={1} w={900} />
+  </AbsoluteFill>; };
+
 const SerieB: React.FC = () => { const w = cue("m-serieb", "w");
   return <AbsoluteFill><Bg c="blue" /><Watermark light />
     <Label text="JUVENTUS WERE SENT DOWN" x={540} y={300} at={2} size={48} rot={-2} w={980} />
@@ -244,7 +256,7 @@ const SCENES: [string, React.FC, string][] = [
   ["a-hook", A, "thump"], ["b-gap", B, "whoosh"], ["c-title", Title, "whoosh"], ["d-rules", Rules, "whoosh"],
   ["e-saves", Saves, "whoosh"], ["f-concede", Concede, ""], ["g-clean", Clean, "whoosh"], ["h-rate", Rate, ""],
   ["i-country", Country, "whoosh"], ["j-award", Award, "shimmer"], ["k-cas", CasRec, "whoosh"],
-  ["l-buf", BufRec, "whoosh"], ["m-serieb", SerieB, "riser"], ["n-ballon", Ballon, "shimmer"],
+  ["l-buf", BufRec, "whoosh"], ["l2-pens", Pens, "whoosh"], ["m-serieb", SerieB, "riser"], ["n-ballon", Ballon, "shimmer"],
   ["o-verdict", Verdict, "riser"], ["p-but", But, "whoosh"], ["q-last", Last, ""], ["r-close", Close, "whoosh"],
 ];
 // A Sequence with an undefined `from` renders across the WHOLE composition

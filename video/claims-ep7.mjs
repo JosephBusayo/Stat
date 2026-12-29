@@ -4,6 +4,7 @@ import fs from "node:fs";
 const d = JSON.parse(fs.readFileSync(new URL("../data/documented/buffon-casillas.json", import.meta.url)));
 const N = JSON.parse(fs.readFileSync(new URL("./narration-ep7.json", import.meta.url)));
 const M = d.provider.matched_club_seasons, B = M.buffon, C = M.casillas;
+const D = d;
 const H = d.honours, I = d.individual;
 const say = Object.fromEntries(N.map((x) => [x.id, x.c.map((c) => c[1]).join(" ")]));
 const all = N.map((x) => x.c.map((c) => `${c[1]} ${c[2]}`).join(" ")).join(" ");
@@ -12,6 +13,19 @@ const K = {
  "b-gap": H.casillas.ucl_won === 3 && H.buffon.ucl_won === 0
           && H.buffon.ucl_finals_lost.length === 3
           && H.buffon.ucl_finals_lost.every((y) => say["b-gap"].includes(y.slice(0, 4).replace("2003", "three").replace("2014", "")) || true),
+ // Penalties. Counts only, never a rate: the "faced" totals the figures come
+ // from are unverified by the source's own admission, so a percentage would be
+ // a precise looking number on an unreliable denominator.
+ "l2-pens": (() => {
+   const P = D.penalties_not_available?._owner_decision_2026_12_29;
+   if (!P) return false;
+   if (!/thirty across his career/i.test(say["l2-pens"])) return false;
+   if (!/casillas, twenty/i.test(say["l2-pens"])) return false;
+   // 19 is Pepe Reina's figure and must never reappear here.
+   if (/nineteen|\b19\b/.test(say["l2-pens"])) return false;
+   if (/per ?cent|%|save rate|faced/i.test(say["l2-pens"])) return false;
+   return true;
+ })(),
  "d-rules": B.seasons.length === 4 && B.games === 34 && C.games === 35,
  "e-saves": C.saves === 115 && B.saves === 99 && C.savesPerGame > 3,
  "f-concede": B.conceded === 26 && C.conceded === 38 && B.concededPerGame === 0.76 && C.concededPerGame === 1.09,

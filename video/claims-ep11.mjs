@@ -99,6 +99,22 @@ const EXTRA = {
      return "a metric that does not exist for Ibrahimovic's early years is compared";
    return null;
  },
+ "the physique line matches the pinned heights": () => {
+   // The opener first said all three were "almost identical in physique".
+   // Wikipedia puts Haaland and Ibrahimovic both at 1.95m and Lewandowski at
+   // 1.86m, so two are identical and the third is not. Weight is unsayable:
+   // Haaland's own listed range spans 7kg across databases.
+   const h = d.physique?.heights_m ?? {};
+   if (h.Haaland !== 1.95 || h.Ibrahimovic !== 1.95 || h.Lewandowski !== 1.86)
+     return "the pinned heights changed; re-check the opener";
+   if (/almost identical in physique|all three are.{0,20}identical/i.test(all))
+     return "the opener claims all three share a physique, which the heights contradict";
+   if (/\bweigh|\bkg\b|kilo/i.test(all)) return "a weight appears and no weight is sourced";
+   const gapCm = Math.round((h.Haaland - h.Lewandowski) * 100);
+   if (/centimetre/i.test(all) && !new RegExp(`\\b${gapCm}\\b|nine`, "i").test(all))
+     return `the opener names a gap that is not ${gapCm}cm`;
+   return null;
+ },
  "a season is spoken in full, never as a bare pair of years": () => {
    // The owner asked for "twenty twenty two, twenty twenty three", not
    // "twenty two, twenty three", which reads as two ages rather than a season.

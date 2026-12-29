@@ -38,3 +38,17 @@ passes (it throws if not).
    than the other two. Unsourced as yet. Pin it or soften the line.
 2. The verdict now answers both of the opener's questions by name. A check
    fails if either answer is cut.
+
+## Update, 2026-12-29 evening
+
+The opener's physique line was corrected. Heights are now pinned: Haaland and
+Ibrahimovic are both 1.95m, Lewandowski 1.86m. So "all three are almost
+identical in physique" was wrong, and the line now says two are the same
+height to the centimetre and the third is nine centimetres shorter, which is
+both true and a better hook. A check fails if the claim or the pinned heights
+drift apart. No weight appears anywhere: Haaland's own listed range spans 7kg
+across databases.
+
+Episode 007 also gained a penalties scene, `l2-pens`, between `l-buf` and
+`m-serieb`: Buffon 30, Casillas 20, counts only and labelled CAREER, AS
+RECORDED. It needs 85 characters and waits for the same reset.

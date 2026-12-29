@@ -454,6 +454,19 @@
     "Every total is 'recorded in a database'. Coverage of penalty events is thinner for the 1990s and 2000s, so each is a FLOOR, and a save PERCENTAGE needs a denominator the source itself says is not verified."
    ],
    "_decision": "Left out, per the owner's own instruction that if it is not possible we leave it out. Revisit only with a figure for BOTH men, from one source, measured the same way, that we are permitted to read."
+  },
+  "_owner_decision_2026_12_29": {
+   "_decision": "The owner chose 30 for Buffon and 20 for Casillas, after being shown the conflict.",
+   "_what_20_rests_on": "Sportskeeda and Sportsdunia both give Casillas 20. It is the middle of the three figures in circulation and it is NOT the 19 that could not be corroborated anywhere and which those same lists give to Pepe Reina.",
+   "_still_true_and_still_a_risk": [
+    "Several outlets give Casillas 23, citing Transfermarkt. A commenter quoting 23 would not be wrong, and the gap would be 7 rather than 10.",
+    "Both totals are what a database happens to have recorded, so each is a FLOOR."
+   ],
+   "_rules_for_the_frame": [
+    "Counts only. No save percentage: the faced totals are unverified by the source's own admission.",
+    "The screen says CAREER, AS RECORDED, so the number is never presented as a complete count.",
+    "Buffon's 30 is the only figure here that every source agrees on."
+   ]
   }
  }
 }
