@@ -10,13 +10,13 @@
    ],
    [
     "pas",
-    "Nobody has ever hit a pass like that.",
-    "Nobody has ever hit a pass like that."
+    "Nobody hits a pass like him.",
+    "Nobody hits a pass like him."
    ],
    [
     "bru",
-    "And Bruno Fernandes? Every ball goes forward.",
-    "And Bruno Fernandes? Every ball goes forward."
+    "And Bruno Fernandes, a key playmaker.",
+    "And Bruno Fernandes, a key playmaker."
    ],
    [
     "who",
@@ -68,8 +68,8 @@
   "c": [
    [
     "one",
-    "Best Premier League season each.",
-    "Best Premier League season each."
+    "Two best Premier League seasons each.",
+    "Two best Premier League seasons each."
    ],
    [
     "com",
@@ -200,27 +200,6 @@
   ]
  },
  {
-  "id": "i2-drib",
-  "gap": 0.65,
-  "c": [
-   [
-    "non",
-    "And neither of them did it by beating people.",
-    "Neither did it by beating people."
-   ],
-   [
-    "kdb",
-    "De Bruyne finished forty fifth in the league for dribbles.",
-    "De Bruyne, 45th for dribbles."
-   ],
-   [
-    "bru",
-    "Bruno did not finish in the top fifty at all.",
-    "Bruno, outside the top 50."
-   ]
-  ]
- },
- {
   "id": "j-impact",
   "gap": 0.7,
   "c": [
@@ -237,23 +216,39 @@
   ]
  },
  {
-  "id": "j2-loose",
-  "gap": 0.7,
+  "id": "k2-kdb2",
+  "gap": 0.65,
   "c": [
    [
-    "one",
-    "They share one more thing.",
-    "ONE MORE THING"
+    "yr",
+    "Second season. De Bruyne, twenty seventeen, twenty eighteen.",
+    "De Bruyne, 2017/18."
    ],
    [
-    "los",
-    "They both gave the ball away more than almost anybody. Fifth most in the league. Both of them.",
-    "Both 5th in the league for possession lost."
+    "g",
+    "Eight goals, sixteen assists. The most in the league again. And City won the title.",
+    "8 goals, 16 assists. Most in the league. Champions."
+   ]
+  ]
+ },
+ {
+  "id": "k3-bru2",
+  "gap": 0.75,
+  "c": [
+   [
+    "yr",
+    "Bruno, twenty twenty, twenty twenty one.",
+    "Bruno, 2020/21."
    ],
    [
-    "why",
-    "That is what happens when you are the only one trying those passes.",
-    "That is what trying those passes costs."
+    "g",
+    "Eighteen goals, twelve assists.",
+    "18 goals, 12 assists."
+   ],
+   [
+    "sam",
+    "Which is thirty goals and assists. Exactly what he managed in his record season.",
+    "30 involvements. The same as his record season."
    ]
   ]
  },
@@ -275,6 +270,32 @@
     "bru",
     "Bruno has done it once.",
     "Bruno, once."
+   ]
+  ]
+ },
+ {
+  "id": "n2-career",
+  "gap": 0.7,
+  "c": [
+   [
+    "now",
+    "So, the whole career.",
+    "THE WHOLE CAREER"
+   ],
+   [
+    "kdb",
+    "De Bruyne, six hundred and ninety one games. A hundred and sixty five goals.",
+    "De Bruyne, 691 games. 165 goals."
+   ],
+   [
+    "bru",
+    "Bruno, six hundred and forty games. Two hundred and two goals.",
+    "Bruno, 640 games. 202 goals."
+   ],
+   [
+    "int",
+    "And for their countries, De Bruyne has forty one. Bruno, thirty.",
+    "For their countries, 41 to 30."
    ]
   ]
  },

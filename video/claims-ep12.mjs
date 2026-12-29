@@ -98,25 +98,40 @@ Object.assign(K, {
      && /seventy nine/i.test(say["h2-keypass"]) && /sixty three/i.test(say["h2-keypass"])
      && /wider/i.test(say["h2-keypass"]); })(),
 
- // Bruno's dribble figure is NOT in the censored list, so only the bound is
- // sayable. A count would be invented, which is the whole reason the list
- // being capped at 50 matters.
- "i2-drib": (() => { const D = d.neither_was_a_dribbler;
-   return D.de_bruyne_2019_20.league_rank === 45
-     && D.de_bruyne_2019_20.league_rank === rank(kdb, "successfulDribbles")
-     && D.fernandes_2025_26.in_top_50 === false
-     && /forty fifth/i.test(say["i2-drib"])
-     && /top fifty/i.test(say["i2-drib"])
-     && !/bruno[^.]*\b(eighteen|seventeen|sixteen|fifteen)\b/i.test(say["i2-drib"]); })(),
 
- // The RANK is identical; the totals are not comparable. Say the rank.
- "j2-loose": (() => { const B = d.both_lost_the_ball;
-   return B.de_bruyne_2019_20.league_rank === B.fernandes_2025_26.league_rank
-     && B.de_bruyne_2019_20.league_rank === 5
-     && B.de_bruyne_2019_20.league_rank === rank(kdb, "possessionLost")
-     && B.fernandes_2025_26.league_rank === rank(bru, "possessionLost")
-     && /fifth most/i.test(say["j2-loose"])
-     && !/seven hundred|five hundred|\b713\b|\b594\b/i.test(say["j2-loose"]); })(),
+
+ "k2-kdb2": (() => { const S = d.second_seasons.de_bruyne;
+   return S.season === "2017/18" && S.goals === 8 && S.assists === 16
+     && S.goals === v(S.stats, "goals") && S.assists === v(S.stats, "assists")
+     && S.led_league_for_assists === true && S.city_won_the_title === true
+     && rank(S.stats, "assists") === 1                 // "most in the league again" must hold
+     && /eight goals, sixteen assists/i.test(say["k2-kdb2"])
+     && /twenty seventeen, twenty eighteen/i.test(say["k2-kdb2"])
+     && /won the title/i.test(say["k2-kdb2"]); })(),
+
+ // The second symmetry: the SAME 30, built the opposite way round. Asserted
+ // as equality against his record season, per cue, so it cannot drift.
+ "k3-bru2": (() => { const S = d.second_seasons.fernandes;
+   const c = Object.fromEntries(N.find((x) => x.id === "k3-bru2").c.map((q) => [q[0], q[1]]));
+   return S.season === "2020/21" && S.goals === 18 && S.assists === 12
+     && S.goals === v(S.stats, "goals") && S.assists === v(S.stats, "assists")
+     && S.involvements === v(S.stats, "goalsAssistsSum")
+     && S.involvements === v(bru, "goalsAssistsSum")   // identical to the record season
+     && S.goals !== v(bru, "goals")                    // but built differently, or there is no beat
+     && /eighteen goals, twelve assists/i.test(c.g)
+     && /thirty goals and assists/i.test(c.sam)
+     && /record season/i.test(c.sam); })(),
+
+ "n2-career": (() => { const C = d.career_so_far;
+   const c = Object.fromEntries(N.find((x) => x.id === "n2-career").c.map((q) => [q[0], q[1]]));
+   return C.de_bruyne.apps === 691 && C.de_bruyne.goals === 165
+     && C.fernandes.apps === 640 && C.fernandes.goals === 202
+     && C.de_bruyne.international.goals === 41 && C.fernandes.international.goals === 30
+     // the two halves of the shape the episode states
+     && C.de_bruyne.apps > C.fernandes.apps && C.fernandes.goals > C.de_bruyne.goals
+     && /six hundred and ninety one/i.test(c.kdb) && /a hundred and sixty five/i.test(c.kdb)
+     && /six hundred and forty/i.test(c.bru) && /two hundred and two/i.test(c.bru)
+     && /forty one/i.test(c.int) && /thirty/i.test(c.int); })(),
 
  "b-frame": d.where_they_are_now.de_bruyne.age === 35
    && d.where_they_are_now.fernandes.age === 32
@@ -137,7 +152,6 @@ const EXTRA = {
  // NOT CLEARED figures that would look perfectly sayable.
  "no uncleared figure reaches the episode": () => {
    if (/seventy one points|\b71\b|third|\b3rd\b/i.test(all)) return "United's 2025/26 position is summary only";
-   if (/six hundred and forty|two hundred and two|\b640\b|\b202\b/i.test(all)) return "Fernandes's career totals are summary only";
    if (/hundred and two league goals|\b102\b|eighty one points/i.test(all)) return "City's 2019/20 goals and points are summary only";
    // Possession-lost totals belong to seasons of different tempo, and Bruno's
    // dribble count is not in the censored list at all, so neither is sayable.
@@ -148,7 +162,8 @@ const EXTRA = {
 
  // Every number on screen must be one this file holds.
  "every on screen number is in the documented record": () => {
-   const ok = new Set([20, 21, 13, 12, 9, 11, 5, 2, 4, 33, 30, 137, 35, 32, 6, 1, 2013, 79, 63, 45, 50]);
+   const ok = new Set([20, 21, 13, 12, 9, 11, 5, 2, 4, 33, 30, 137, 35, 32, 6, 1, 2013, 79, 63,
+                        8, 16, 18, 24, 691, 165, 640, 202, 41]);
    for (const x of N) for (const [cid, , sub] of x.c) {
      // A season reads as two bare numbers to a digit scanner: 2019/20 gives
      // 2019 and 20, and 2025/26 gives 26, which is nobody's statistic. Same
@@ -170,6 +185,17 @@ const EXTRA = {
    for (const x of N) for (const [cid, vo] of x.c)
      if (/\btwenty (nineteen|twenty)[, ]+(twenty|nineteen)\b/i.test(vo) === false
          && /\b(19|20)\d\d\s*[\/]\s*\d\d\b/.test(vo)) return `${x.id}.${cid}`;
+   return null;
+ },
+
+ "the episode delivers the two seasons each that it promises": () => {
+   if (!/two best premier league seasons each/i.test(say["d-rules"]))
+     return "the rules line does not promise two seasons each";
+   const ids = N.map((x) => x.id);
+   for (const need of ["e-best", "k2-kdb2", "k3-bru2"])
+     if (!ids.includes(need)) return `missing ${need}`;
+   // and a career section, since the rules line is followed by one
+   if (!ids.includes("n2-career")) return "no career section";
    return null;
  },
 

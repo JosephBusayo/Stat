@@ -346,10 +346,11 @@
   "expected_assists": "Fernandes's 2025/26 row carries expectedAssists 12.32 and expectedGoals 10.83. De Bruyne's 2019/20 row carries neither, because the provider only returns those fields from about 2025/26. Comparing on them would measure the era, not the player. NEVER put them side by side.",
   "bundesliga_assists": "Never quote De Bruyne's Bundesliga assist total. Our cache says 17, the official Bundesliga site said 19, several sources say 21, and his own article footnotes the dispute.",
   "penalties": "De Bruyne 13 goals of which 2 penalties. Fernandes 9 of which 4. Open play it is 11 to 5. Say the penalties or the goals comparison misleads.",
-  "fernandes_career_totals": "640 apps and 202 goals are summary only and the per club league apps do not sum to the stated total. NOT CLEARED, keep off screen.",
+  "fernandes_career_totals": "RESOLVED 2026-12-29. 640 apps and 202 goals now come from the article's own career total row, fetched by section so the payload did not truncate, and the row reconciles internally. It is CLEARED.",
   "united_position_2025_26": "3rd with 71 points is summary only. NOT CLEARED. Say only that Arsenal were champions.",
   "match_rating": "8.00 against 7.61. Both led their league. Do not present that as a large gap.",
-  "no_win_rate_split": "The owner asked that comparisons carry match impact. The provider has no match level endpoint, probed 2026-12-29, so a with and without win rate cannot be computed. Impact in this episode is match rating with league rank, goal involvements, and what each season actually won. Never estimate a split."
+  "no_win_rate_split": "The owner asked that comparisons carry match impact. The provider has no match level endpoint, probed 2026-12-29, so a with and without win rate cannot be computed. Impact in this episode is match rating with league rank, goal involvements, and what each season actually won. Never estimate a split.",
+  "cut_for_time": "The dribbles scene and the possession lost scene were cut to make room for the two seasons each and the career section the owner asked for. Both facts stay in this file and are still true; they are simply not in the cut."
  },
  "neither_was_a_dribbler": {
   "_what": "Both created with passes, not by beating people. A real contrast with the usual picture of a creator.",
@@ -378,5 +379,178 @@
   },
   "say": "Both fifth in the league. Say the RANK, which is identical, not the totals, which are not comparable across seasons of different tempo.",
   "the_causal_line_is_opinion": "That it happens because they were the only ones trying those passes is an editorial reading, not a measured fact. It is defensible, since both led the league in key passes by a distance, and the owner has asked for opinion stated plainly. It carries no number."
+ },
+ "second_seasons": {
+  "_why_these": "Second highest Premier League goal involvement season for each man, computed across every cached season. De Bruyne's 2017/18 and 2016/17 tie on 24, and 2017/18 is taken because he led the league for assists that season and City won the title, both of which are cleared.",
+  "de_bruyne": {
+   "season": "2017/18",
+   "goals": 8,
+   "assists": 16,
+   "involvements": 24,
+   "led_league_for_assists": true,
+   "city_won_the_title": true,
+   "title_source": "en.wikipedia.org/wiki/Kevin_De_Bruyne Honours, Premier League 2017/18, verbatim",
+   "stats": {
+    "rating": {
+     "value": 7.7945945945946,
+     "league_rank": 1
+    },
+    "goals": {
+     "value": 8,
+     "league_rank": 29
+    },
+    "assists": {
+     "value": 16,
+     "league_rank": 1
+    },
+    "goalsAssistsSum": {
+     "value": 24,
+     "league_rank": 6
+    },
+    "freeKickGoal": {
+     "value": 1,
+     "league_rank": 14
+    },
+    "totalShots": {
+     "value": 94,
+     "league_rank": 9
+    },
+    "shotsOnTarget": {
+     "value": 39,
+     "league_rank": 12
+    },
+    "bigChancesCreated": {
+     "value": 19,
+     "league_rank": 1
+    },
+    "accuratePasses": {
+     "value": 2247,
+     "league_rank": 11
+    },
+    "keyPasses": {
+     "value": 111,
+     "league_rank": 2
+    },
+    "accurateLongBalls": {
+     "value": 130,
+     "league_rank": 32
+    },
+    "successfulDribbles": {
+     "value": 63,
+     "league_rank": 29
+    },
+    "penaltyWon": {
+     "value": 1,
+     "league_rank": 13
+    },
+    "possessionLost": {
+     "value": 810,
+     "league_rank": 3
+    }
+   }
+  },
+  "fernandes": {
+   "season": "2020/21",
+   "goals": 18,
+   "assists": 12,
+   "involvements": 30,
+   "stats": {
+    "rating": {
+     "value": 7.5648648648649,
+     "league_rank": 2
+    },
+    "goals": {
+     "value": 18,
+     "league_rank": 3
+    },
+    "assists": {
+     "value": 12,
+     "league_rank": 3
+    },
+    "goalsAssistsSum": {
+     "value": 30,
+     "league_rank": 2
+    },
+    "penaltyGoals": {
+     "value": 9,
+     "league_rank": 1
+    },
+    "freeKickGoal": {
+     "value": 0,
+     "league_rank": 12
+    },
+    "scoringFrequency": {
+     "value": 172.5,
+     "league_rank": 12
+    },
+    "totalShots": {
+     "value": 121,
+     "league_rank": 3
+    },
+    "shotsOnTarget": {
+     "value": 51,
+     "league_rank": 4
+    },
+    "bigChancesMissed": {
+     "value": 8,
+     "league_rank": 26
+    },
+    "bigChancesCreated": {
+     "value": 20,
+     "league_rank": 1
+    },
+    "keyPasses": {
+     "value": 97,
+     "league_rank": 3
+    },
+    "accurateLongBalls": {
+     "value": 142,
+     "league_rank": 22
+    },
+    "possessionLost": {
+     "value": 722,
+     "league_rank": 3
+    },
+    "yellowCards": {
+     "value": 6,
+     "league_rank": 31
+    }
+   },
+   "_the_symmetry": "Exactly the same 30 involvements as his record season, built the opposite way round: 18 goals and 12 assists against 9 and 21. Both figures are provider rows, not a computed result."
+  }
+ },
+ "career_so_far": {
+  "_source_rule": "Career total rows from each article's own statistics table, NOT summed from the provider's censored lists. Each row was checked to reconcile internally before being used.",
+  "de_bruyne": {
+   "apps": 691,
+   "goals": 165,
+   "status": "CLEARED, verbatim career total row",
+   "breakdown": "league 501/120, national cup 47/12, league cup 29/10, Europe 107/23, other 7/0",
+   "reconciles": "501+47+29+107+7 = 691 and 120+12+10+23+0 = 165",
+   "international": {
+    "caps": 129,
+    "goals": 41,
+    "status": "CLEARED, self verifying",
+    "check": "The stated Total row of 129 and 41 equals the sum of all 17 year rows, computed independently.",
+    "trap": "A footnote records that three caps, and the goal in the Luxembourg match, were counted by the Belgian FA but not recognised by FIFA. The article's table says 129 and 41 and that is what is quoted. Prefer the goals figure to the caps figure on screen, because the goals dispute is one and the caps dispute is three."
+   },
+   "source": "en.wikipedia.org/wiki/Kevin_De_Bruyne, read 2026-12-29"
+  },
+  "fernandes": {
+   "apps": 640,
+   "goals": 202,
+   "status": "CLEARED, verbatim career total row",
+   "breakdown": "league 469/136, national cup 48/19, league cup 28/9, Europe 91/38, other 4/0",
+   "reconciles": "469+48+28+91+4 = 640 and 136+19+9+38+0 = 202",
+   "note": "An earlier read flagged that the infobox club by club league apps sum to 471 rather than 469. The table's OWN total row reconciles exactly, and that row is what is quoted, so the figure stands. The infobox disagreement is recorded here rather than resolved.",
+   "international": {
+    "caps": 99,
+    "goals": 30,
+    "status": "CLEARED, infobox verbatim",
+    "source": "en.wikipedia.org/wiki/Bruno_Fernandes infobox, caps and goals as of 17 November 2026"
+   },
+   "source": "en.wikipedia.org/wiki/Bruno_Fernandes section 27, read 2026-12-29"
+  },
+  "_the_shape": "De Bruyne has played 51 more games. Fernandes has scored 37 more goals. Both true, and the episode says both."
  }
 }
