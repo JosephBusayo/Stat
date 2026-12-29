@@ -1,47 +1,67 @@
 {
-  "_note": "One entry per player. 'focus' is CSS object-position on a 4:5 frame, tuned by eye so the head sits in the upper third. Every entry must carry a credit; the credit is burned into the frame and belongs in the description too.",
-  "_treatment": "Head-and-shoulders, 4:5 frame, duotone. Chosen over full-body for consistency: freely-licensed full-body club-kit photos exist for some players but not all, and a mixed set would look incoherent.",
-  "de-bruyne": {
-    "name": "Kevin De Bruyne",
-    "file": "de-bruyne.jpg",
-    "focus": "56% 10%",
-    "kit": "Manchester City (away, 2016)",
-    "credit": "joshjdss / CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_(24640482031)_(cropped).jpg",
-    "licence": "CC BY 2.0",
-    "used": "Hook scene"
-  },
-  "de-bruyne-city-2016": {
-    "name": "Kevin De Bruyne",
-    "file": "de-bruyne-city-2016-crop.jpg",
-    "focus": "50% 18%",
-    "kit": "Manchester City (home, Dec 2016)",
-    "credit": "dom fellowes / CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kevin_de_Bruyne_2016-12-26.jpg",
-    "licence": "CC BY 2.0",
-    "used": "Career legacy scene",
-    "note": "Pre-cropped from the Commons original to head-and-shoulders; the source is a wide pitch shot."
-  },
-  "de-bruyne-city-2017": {
-    "name": "Kevin De Bruyne",
-    "file": "de-bruyne-city-2017-crop.jpg",
-    "focus": "50% 20%",
-    "kit": "Manchester City (home, Jul 2017)",
-    "credit": "Brad Tutterow / CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kevin_de_Bruyne_(36243870980).jpg",
-    "licence": "CC BY 2.0",
-    "used": "Awards scene",
-    "note": "Pre-cropped from the Commons original to head-and-shoulders; the source is a wide pitch shot."
-  },
-  "de-bruyne-freekick-2017": {
-    "name": "Kevin De Bruyne",
-    "file": "de-bruyne-freekick-2017.jpg",
-    "focus": "50% 50%",
-    "kit": "Manchester City (home, Jul 2017)",
-    "credit": "Brad Tutterow / CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Kevin_de_Bruyne_free_kick_(Otamendi_goal)_(35805456914).jpg",
-    "licence": "CC BY 2.0",
-    "used": "Chances-created scene, as a faded background — he is striking a free kick at a wall",
-    "note": "Wide stadium frame, not a portrait. Used behind the passing-line graphic."
-  }
+ "_note": "One entry per player. 'focus' is CSS object-position on a 4:5 frame, tuned by eye so the head sits in the upper third. Every entry must carry a credit; the credit is burned into the frame and belongs in the description too.",
+ "_treatment": "Head-and-shoulders, 4:5 frame, duotone. Chosen over full-body for consistency: freely-licensed full-body club-kit photos exist for some players but not all, and a mixed set would look incoherent.",
+ "de-bruyne": {
+  "name": "Kevin De Bruyne",
+  "file": "de-bruyne.jpg",
+  "focus": "56% 10%",
+  "kit": "Manchester City (away, 2016)",
+  "credit": "joshjdss / CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kevin_De_Bruyne_(24640482031)_(cropped).jpg",
+  "licence": "CC BY 2.0",
+  "used": "Hook scene"
+ },
+ "de-bruyne-city-2016": {
+  "name": "Kevin De Bruyne",
+  "file": "de-bruyne-city-2016-crop.jpg",
+  "focus": "50% 18%",
+  "kit": "Manchester City (home, Dec 2016)",
+  "credit": "dom fellowes / CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kevin_de_Bruyne_2016-12-26.jpg",
+  "licence": "CC BY 2.0",
+  "used": "Career legacy scene",
+  "note": "Pre-cropped from the Commons original to head-and-shoulders; the source is a wide pitch shot."
+ },
+ "de-bruyne-city-2017": {
+  "name": "Kevin De Bruyne",
+  "file": "de-bruyne-city-2017-crop.jpg",
+  "focus": "50% 20%",
+  "kit": "Manchester City (home, Jul 2017)",
+  "credit": "Brad Tutterow / CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kevin_de_Bruyne_(36243870980).jpg",
+  "licence": "CC BY 2.0",
+  "used": "Awards scene",
+  "note": "Pre-cropped from the Commons original to head-and-shoulders; the source is a wide pitch shot."
+ },
+ "de-bruyne-freekick-2017": {
+  "name": "Kevin De Bruyne",
+  "file": "de-bruyne-freekick-2017.jpg",
+  "focus": "50% 50%",
+  "kit": "Manchester City (home, Jul 2017)",
+  "credit": "Brad Tutterow / CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kevin_de_Bruyne_free_kick_(Otamendi_goal)_(35805456914).jpg",
+  "licence": "CC BY 2.0",
+  "used": "Chances-created scene, as a faded background — he is striking a free kick at a wall",
+  "note": "Wide stadium frame, not a portrait. Used behind the passing-line graphic."
+ },
+ "bruno-fernandes": {
+  "name": "Bruno Fernandes",
+  "file": "bruno-fernandes.jpg",
+  "focus": "48% 20%",
+  "kit": "Manchester United",
+  "credit": "Jahrenvisuals / CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "used": "Episode 002 entries, episode 012",
+  "note": "The credit was recorded only in video/src/ep1/data.ts and video/src/scenes/entries.ts, not here, so an image audit read the file as having no licence at all. It has one, and it has already been burned into frames."
+ },
+ "de-bruyne-2022": {
+  "name": "Kevin De Bruyne",
+  "file": "de-bruyne-2022-full.jpg",
+  "focus": "50% 18%",
+  "kit": "Manchester City 2022/23",
+  "credit": "supplied by the owner",
+  "licence": "owner's own rights",
+  "used": "Thumbnail",
+  "note": "Commit 40d1827 records it as the supplied 2022/23 Man City shot. Same registry gap as the Bruno file. Crop de-bruyne-2022-crop.jpg comes from it."
+ }
 }
