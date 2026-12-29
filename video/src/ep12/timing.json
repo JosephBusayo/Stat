@@ -1,0 +1,403 @@
+{
+ "a-hook": {
+  "dur": 10.99,
+  "cues": [
+   {
+    "id": "kdb",
+    "at": 0.0,
+    "end": 2.601,
+    "sub": "If you know ball, you know prime De Bruyne."
+   },
+   {
+    "id": "pas",
+    "at": 2.861,
+    "end": 5.136,
+    "sub": "Nobody has ever hit a pass like that."
+   },
+   {
+    "id": "bru",
+    "at": 5.396,
+    "end": 8.508,
+    "sub": "And Bruno Fernandes? Every ball goes forward."
+   },
+   {
+    "id": "who",
+    "at": 8.768,
+    "end": 10.44,
+    "sub": "But who was actually better?"
+   }
+  ]
+ },
+ "b-frame": {
+  "dur": 9.672,
+  "cues": [
+   {
+    "id": "non",
+    "at": 0.0,
+    "end": 1.625,
+    "sub": "Neither career is finished."
+   },
+   {
+    "id": "kdb",
+    "at": 1.885,
+    "end": 5.601,
+    "sub": "De Bruyne is 35, and plays in Italy now."
+   },
+   {
+    "id": "bru",
+    "at": 5.861,
+    "end": 8.972,
+    "sub": "Bruno is 32, and still at United."
+   }
+  ]
+ },
+ "c-title": {
+  "dur": 3.921,
+  "cues": [
+   {
+    "id": "for",
+    "at": 0.0,
+    "end": 1.44,
+    "sub": "So forget the careers."
+   },
+   {
+    "id": "pri",
+    "at": 1.7,
+    "end": 3.372,
+    "sub": "This is prime for prime."
+   }
+  ]
+ },
+ "d-rules": {
+  "dur": 5.597,
+  "cues": [
+   {
+    "id": "one",
+    "at": 0.0,
+    "end": 2.043,
+    "sub": "Best Premier League season each."
+   },
+   {
+    "id": "com",
+    "at": 2.303,
+    "end": 4.997,
+    "sub": "Same questions for both. Pick your man now."
+   }
+  ]
+ },
+ "e-best": {
+  "dur": 6.537,
+  "cues": [
+   {
+    "id": "yr",
+    "at": 0.0,
+    "end": 6.037,
+    "sub": "De Bruyne, 2019/20. Bruno, 2025/26."
+   }
+  ]
+ },
+ "f-assist": {
+  "dur": 8.573,
+  "cues": [
+   {
+    "id": "kdb",
+    "at": 0.0,
+    "end": 5.433,
+    "sub": "De Bruyne 20. Equalled Henry's record."
+   },
+   {
+    "id": "bru",
+    "at": 5.693,
+    "end": 7.923,
+    "sub": "Bruno 21. Broke it."
+   }
+  ]
+ },
+ "g-same": {
+  "dur": 13.121,
+  "cues": [
+   {
+    "id": "odd",
+    "at": 0.0,
+    "end": 1.393,
+    "sub": "NOW THE STRANGE PART"
+   },
+   {
+    "id": "key",
+    "at": 1.653,
+    "end": 5.043,
+    "sub": "Key passes. De Bruyne 137."
+   },
+   {
+    "id": "bru",
+    "at": 5.303,
+    "end": 7.393,
+    "sub": "Bruno 137."
+   },
+   {
+    "id": "big",
+    "at": 7.653,
+    "end": 10.393,
+    "sub": "Big chances created. 33 each."
+   },
+   {
+    "id": "app",
+    "at": 10.653,
+    "end": 12.371,
+    "sub": "In 35 games each."
+   }
+  ]
+ },
+ "h-clear": {
+  "dur": 11.205,
+  "cues": [
+   {
+    "id": "cle",
+    "at": 0.0,
+    "end": 2.879,
+    "sub": "Both were miles clear."
+   },
+   {
+    "id": "kdb",
+    "at": 3.139,
+    "end": 7.04,
+    "sub": "De Bruyne 20. Second place, 13."
+   },
+   {
+    "id": "bru",
+    "at": 7.3,
+    "end": 10.505,
+    "sub": "Bruno 21. Second place, 12."
+   }
+  ]
+ },
+ "h2-keypass": {
+  "dur": 9.44,
+  "cues": [
+   {
+    "id": "gap",
+    "at": 0.0,
+    "end": 2.322,
+    "sub": "The key pass gap was wider still."
+   },
+   {
+    "id": "kdb",
+    "at": 2.582,
+    "end": 6.158,
+    "sub": "Second best, 79."
+   },
+   {
+    "id": "bru",
+    "at": 6.418,
+    "end": 8.74,
+    "sub": "In Bruno's season, 63."
+   }
+  ]
+ },
+ "i-goals": {
+  "dur": 9.436,
+  "cues": [
+   {
+    "id": "g",
+    "at": 0.0,
+    "end": 2.368,
+    "sub": "So where do they split? Goals."
+   },
+   {
+    "id": "kdb",
+    "at": 2.628,
+    "end": 5.322,
+    "sub": "De Bruyne 13. Bruno 9."
+   },
+   {
+    "id": "pen",
+    "at": 5.582,
+    "end": 8.786,
+    "sub": "Without penalties, 11 to 5."
+   }
+  ]
+ },
+ "i2-drib": {
+  "dur": 9.483,
+  "cues": [
+   {
+    "id": "non",
+    "at": 0.0,
+    "end": 2.415,
+    "sub": "Neither did it by beating people."
+   },
+   {
+    "id": "kdb",
+    "at": 2.675,
+    "end": 5.833,
+    "sub": "De Bruyne, 45th for dribbles."
+   },
+   {
+    "id": "bru",
+    "at": 6.093,
+    "end": 8.833,
+    "sub": "Bruno, outside the top 50."
+   }
+  ]
+ },
+ "j-impact": {
+  "dur": 7.183,
+  "cues": [
+   {
+    "id": "inv",
+    "at": 0.0,
+    "end": 3.344,
+    "sub": "Involvements. 33 to 30."
+   },
+   {
+    "id": "rat",
+    "at": 3.604,
+    "end": 6.483,
+    "sub": "Both top of the league for match rating."
+   }
+  ]
+ },
+ "j2-loose": {
+  "dur": 11.623,
+  "cues": [
+   {
+    "id": "one",
+    "at": 0.0,
+    "end": 1.347,
+    "sub": "ONE MORE THING"
+   },
+   {
+    "id": "los",
+    "at": 1.607,
+    "end": 6.762,
+    "sub": "Both 5th in the league for possession lost."
+   },
+   {
+    "id": "why",
+    "at": 7.022,
+    "end": 10.923,
+    "sub": "That is what trying those passes costs."
+   }
+  ]
+ },
+ "k-twist": {
+  "dur": 7.768,
+  "cues": [
+   {
+    "id": "one",
+    "at": 0.0,
+    "end": 2.043,
+    "sub": "ONE NUMBER ENDS IT"
+   },
+   {
+    "id": "kdb",
+    "at": 2.303,
+    "end": 5.183,
+    "sub": "De Bruyne led the league 4 times."
+   },
+   {
+    "id": "bru",
+    "at": 5.443,
+    "end": 7.068,
+    "sub": "Bruno, once."
+   }
+  ]
+ },
+ "l-verdict": {
+  "dur": 4.625,
+  "cues": [
+   {
+    "id": "so",
+    "at": 0.0,
+    "end": 1.161,
+    "sub": "So, on paper?"
+   },
+   {
+    "id": "win",
+    "at": 1.421,
+    "end": 3.975,
+    "sub": "The single best season is Bruno's."
+   }
+  ]
+ },
+ "m-paper": {
+  "dur": 11.836,
+  "cues": [
+   {
+    "id": "but",
+    "at": 0.0,
+    "end": 2.229,
+    "sub": "But football is not played on paper."
+   },
+   {
+    "id": "nei",
+    "at": 2.489,
+    "end": 4.672,
+    "sub": "Neither season won the league."
+   },
+   {
+    "id": "kdb",
+    "at": 4.932,
+    "end": 8.09,
+    "sub": "City 2nd. Liverpool champions."
+   },
+   {
+    "id": "bru",
+    "at": 8.35,
+    "end": 11.136,
+    "sub": "Bruno's record season? Arsenal won it."
+   }
+  ]
+ },
+ "n-titles": {
+  "dur": 7.74,
+  "cues": [
+   {
+    "id": "exc",
+    "at": 0.0,
+    "end": 2.833,
+    "sub": "De Bruyne, 6 Premier League titles."
+   },
+   {
+    "id": "bru",
+    "at": 3.093,
+    "end": 7.04,
+    "sub": "Bruno, none. United's last was 2013."
+   }
+  ]
+ },
+ "o-last": {
+  "dur": 5.365,
+  "cues": [
+   {
+    "id": "num",
+    "at": 0.0,
+    "end": 1.718,
+    "sub": "So the record says Bruno."
+   },
+   {
+    "id": "saw",
+    "at": 1.978,
+    "end": 4.765,
+    "sub": "But if you watched De Bruyne, you know what you saw."
+   }
+  ]
+ },
+ "p-close": {
+  "dur": 4.089,
+  "cues": [
+   {
+    "id": "who",
+    "at": 0.0,
+    "end": 1.393,
+    "sub": "So, who are you picking?"
+   },
+   {
+    "id": "ask",
+    "at": 1.653,
+    "end": 3.789,
+    "sub": "And what would you like me to make next?"
+   }
+  ]
+ }
+}

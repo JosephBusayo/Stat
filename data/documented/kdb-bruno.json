@@ -199,7 +199,22 @@
     "name": "Anton Stach",
     "value": 63
    }
-  ]
+  ],
+  "_key_pass_gap": {
+   "de_bruyne_2019_20": {
+    "him": 137,
+    "second": 79,
+    "second_name": "James Maddison",
+    "gap": 58
+   },
+   "fernandes_2025_26": {
+    "him": 137,
+    "second": 63,
+    "second_name": "Anton Stach",
+    "gap": 74
+   },
+   "note": "Both led by a wider margin in key passes than in assists, which is the point: the assist depends on somebody else finishing."
+  }
  },
  "the_record": {
   "fernandes_21": {
@@ -335,5 +350,33 @@
   "united_position_2025_26": "3rd with 71 points is summary only. NOT CLEARED. Say only that Arsenal were champions.",
   "match_rating": "8.00 against 7.61. Both led their league. Do not present that as a large gap.",
   "no_win_rate_split": "The owner asked that comparisons carry match impact. The provider has no match level endpoint, probed 2026-12-29, so a with and without win rate cannot be computed. Impact in this episode is match rating with league rank, goal involvements, and what each season actually won. Never estimate a split."
+ },
+ "neither_was_a_dribbler": {
+  "_what": "Both created with passes, not by beating people. A real contrast with the usual picture of a creator.",
+  "de_bruyne_2019_20": {
+   "successful_dribbles": 48,
+   "league_rank": 45,
+   "status": "CLEARED, provider"
+  },
+  "fernandes_2025_26": {
+   "in_top_50": false,
+   "fiftieth_placed_value": 18,
+   "status": "CLEARED by bound",
+   "say": "Outside the top fifty. The category IS returned for that season and he is not in it, so the bound is real. Never state a dribble count for him: the list is censored at 50 and his figure is not in it.",
+   "do_not_say": "A number. Only 'outside the top fifty'."
+  }
+ },
+ "both_lost_the_ball": {
+  "_what": "The other near identity, and the cost of the passes they attempted.",
+  "de_bruyne_2019_20": {
+   "possession_lost": 713,
+   "league_rank": 5
+  },
+  "fernandes_2025_26": {
+   "possession_lost": 594,
+   "league_rank": 5
+  },
+  "say": "Both fifth in the league. Say the RANK, which is identical, not the totals, which are not comparable across seasons of different tempo.",
+  "the_causal_line_is_opinion": "That it happens because they were the only ones trying those passes is an editorial reading, not a measured fact. It is defensible, since both led the league in key passes by a distance, and the owner has asked for opinion stated plainly. It carries no number."
  }
 }

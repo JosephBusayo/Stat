@@ -158,6 +158,27 @@
   ]
  },
  {
+  "id": "h2-keypass",
+  "gap": 0.7,
+  "c": [
+   [
+    "gap",
+    "And the key pass gap was even wider.",
+    "The key pass gap was wider still."
+   ],
+   [
+    "kdb",
+    "Second best in De Bruyne's season managed seventy nine.",
+    "Second best, 79."
+   ],
+   [
+    "bru",
+    "In Bruno's season, sixty three.",
+    "In Bruno's season, 63."
+   ]
+  ]
+ },
+ {
   "id": "i-goals",
   "gap": 0.65,
   "c": [
@@ -179,6 +200,27 @@
   ]
  },
  {
+  "id": "i2-drib",
+  "gap": 0.65,
+  "c": [
+   [
+    "non",
+    "And neither of them did it by beating people.",
+    "Neither did it by beating people."
+   ],
+   [
+    "kdb",
+    "De Bruyne finished forty fifth in the league for dribbles.",
+    "De Bruyne, 45th for dribbles."
+   ],
+   [
+    "bru",
+    "Bruno did not finish in the top fifty at all.",
+    "Bruno, outside the top 50."
+   ]
+  ]
+ },
+ {
   "id": "j-impact",
   "gap": 0.7,
   "c": [
@@ -191,6 +233,27 @@
     "rat",
     "And both of them finished top of the league for match rating.",
     "Both top of the league for match rating."
+   ]
+  ]
+ },
+ {
+  "id": "j2-loose",
+  "gap": 0.7,
+  "c": [
+   [
+    "one",
+    "They share one more thing.",
+    "ONE MORE THING"
+   ],
+   [
+    "los",
+    "They both gave the ball away more than almost anybody. Fifth most in the league. Both of them.",
+    "Both 5th in the league for possession lost."
+   ],
+   [
+    "why",
+    "That is what happens when you are the only one trying those passes.",
+    "That is what trying those passes costs."
    ]
   ]
  },

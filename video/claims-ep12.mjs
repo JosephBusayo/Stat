@@ -88,6 +88,36 @@ Object.assign(K, {
    && /six premier league titles/i.test(say["n-titles"])
    && /none/i.test(say["n-titles"]) && /twenty thirteen/i.test(say["n-titles"]),
 
+ "h2-keypass": (() => { const G = Z._key_pass_gap;
+   return G.de_bruyne_2019_20.second === 79 && G.fernandes_2025_26.second === 63
+     && G.de_bruyne_2019_20.him === v(kdb, "keyPasses")
+     && G.fernandes_2025_26.him === v(bru, "keyPasses")
+     // the line claims this gap beats the assist gap, so prove it
+     && G.de_bruyne_2019_20.gap > (Z.assists_2019_20[0].value - Z.assists_2019_20[1].value)
+     && G.fernandes_2025_26.gap > (Z.assists_2025_26[0].value - Z.assists_2025_26[1].value)
+     && /seventy nine/i.test(say["h2-keypass"]) && /sixty three/i.test(say["h2-keypass"])
+     && /wider/i.test(say["h2-keypass"]); })(),
+
+ // Bruno's dribble figure is NOT in the censored list, so only the bound is
+ // sayable. A count would be invented, which is the whole reason the list
+ // being capped at 50 matters.
+ "i2-drib": (() => { const D = d.neither_was_a_dribbler;
+   return D.de_bruyne_2019_20.league_rank === 45
+     && D.de_bruyne_2019_20.league_rank === rank(kdb, "successfulDribbles")
+     && D.fernandes_2025_26.in_top_50 === false
+     && /forty fifth/i.test(say["i2-drib"])
+     && /top fifty/i.test(say["i2-drib"])
+     && !/bruno[^.]*\b(eighteen|seventeen|sixteen|fifteen)\b/i.test(say["i2-drib"]); })(),
+
+ // The RANK is identical; the totals are not comparable. Say the rank.
+ "j2-loose": (() => { const B = d.both_lost_the_ball;
+   return B.de_bruyne_2019_20.league_rank === B.fernandes_2025_26.league_rank
+     && B.de_bruyne_2019_20.league_rank === 5
+     && B.de_bruyne_2019_20.league_rank === rank(kdb, "possessionLost")
+     && B.fernandes_2025_26.league_rank === rank(bru, "possessionLost")
+     && /fifth most/i.test(say["j2-loose"])
+     && !/seven hundred|five hundred|\b713\b|\b594\b/i.test(say["j2-loose"]); })(),
+
  "b-frame": d.where_they_are_now.de_bruyne.age === 35
    && d.where_they_are_now.fernandes.age === 32
    && d.where_they_are_now.de_bruyne.club === "Napoli"
@@ -109,12 +139,16 @@ const EXTRA = {
    if (/seventy one points|\b71\b|third|\b3rd\b/i.test(all)) return "United's 2025/26 position is summary only";
    if (/six hundred and forty|two hundred and two|\b640\b|\b202\b/i.test(all)) return "Fernandes's career totals are summary only";
    if (/hundred and two league goals|\b102\b|eighty one points/i.test(all)) return "City's 2019/20 goals and points are summary only";
+   // Possession-lost totals belong to seasons of different tempo, and Bruno's
+   // dribble count is not in the censored list at all, so neither is sayable.
+   if (/\b713\b|\b594\b/.test(all)) return "a possession lost total is on screen; only the rank is comparable";
+   if (/\b48 dribbles|\b18 dribbles/i.test(all)) return "a dribble count is on screen";
    return null;
  },
 
  // Every number on screen must be one this file holds.
  "every on screen number is in the documented record": () => {
-   const ok = new Set([20, 21, 13, 12, 9, 11, 5, 2, 4, 33, 30, 137, 35, 32, 6, 1, 2013]);
+   const ok = new Set([20, 21, 13, 12, 9, 11, 5, 2, 4, 33, 30, 137, 35, 32, 6, 1, 2013, 79, 63, 45, 50]);
    for (const x of N) for (const [cid, , sub] of x.c) {
      // A season reads as two bare numbers to a digit scanner: 2019/20 gives
      // 2019 and 20, and 2025/26 gives 26, which is nobody's statistic. Same
