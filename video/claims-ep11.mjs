@@ -110,9 +110,10 @@ const EXTRA = {
    if (/almost identical in physique|all three are.{0,20}identical/i.test(all))
      return "the opener claims all three share a physique, which the heights contradict";
    if (/\bweigh|\bkg\b|kilo/i.test(all)) return "a weight appears and no weight is sourced";
-   const gapCm = Math.round((h.Haaland - h.Lewandowski) * 100);
-   if (/centimetre/i.test(all) && !new RegExp(`\\b${gapCm}\\b|nine`, "i").test(all))
-     return `the opener names a gap that is not ${gapCm}cm`;
+   // The owner's instruction: the heights are research, not screen content.
+   // They stay in the documented record and never reach a frame or a line.
+   if (/centimetre|\bcm\b|\bmetres?\b|\b1\.\d\d ?m\b|taller|shorter/i.test(all))
+     return "a height reached the script, and the owner asked for none";
    return null;
  },
  "a season is spoken in full, never as a bare pair of years": () => {

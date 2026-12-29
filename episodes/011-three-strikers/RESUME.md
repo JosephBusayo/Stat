@@ -53,13 +53,22 @@ Episode 007 also gained a penalties scene, `l2-pens`, between `l-buf` and
 `m-serieb`: Buffon 30, Casillas 20, counts only and labelled CAREER, AS
 RECORDED. It needs 85 characters and waits for the same reset.
 
-## Update, later the same evening
+## Update, the opener as it stands
 
-The owner removed the second opener line completely. The hook is now a single
-line naming the three men, and the episode asks no question of its own at the
-top. The verdict still answers both questions by name, which reads as a
-statement rather than a payoff; if the owner wants a hook question back, it
-goes in `a-hook` as a new cue `q` and the Hook scene needs a second `Big`
-re-anchored to it.
+Two lines, and that is the whole hook:
 
-Total to record on 3 January is now 453 characters.
+  "Haaland, Ibrahimovic and Lewandowski. Three of the best centre forwards to
+   ever play the game."
+  "With similar playing style, and similar build."
+
+On screen: THREE CENTRE FORWARDS / SAME STYLE. SAME BUILD.
+
+NO HEIGHT GOES ON SCREEN OR INTO A LINE. The owner asked for none. The pinned
+heights stay in data/documented/three-strikers.json as research only, and a
+check fails on centimetres, metres, cm, taller, shorter or any weight. All
+five of those were negative tested.
+
+"Similar build" is safe where "almost identical in physique" was not: it is a
+comparative, not a claim of sameness, and no figure is attached to it.
+
+Total to record on 3 January: 499 characters across both episodes.
