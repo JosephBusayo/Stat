@@ -263,6 +263,29 @@ is correct; relabelling alone would not be.
 
 These are process, not preference. Skipping one means redoing work.
 
+**Every player comparison carries match impact, not just output.** Owner's
+instruction, 2026-12-29: alongside goals, assists and the rest, say what the
+player did to results — the team's win rate with him and without him, whether
+the absence was injury, rotation or a bench role.
+
+*What the provider can and cannot give, probed 2026-12-29.* Six endpoint
+shapes were tried for match level data — `/players/{p}/events`,
+`/players/{p}/matches`, `/players/{p}/tournament/{t}/season/{s}/matches`,
+`/tournament/{t}/season/{s}/matches`, `/teams/{t}/events`,
+`/players/{p}/statistics/overall` — and **every one returned Not found.** The
+four working endpoints are season aggregates only, so a with and without split
+cannot be computed from this provider at all, at any quota. Do not spend calls
+rediscovering this; try again only on a paid tier or a different provider.
+
+*So until then, impact comes from two places.* First, the aggregate fields we
+do hold that measure effect rather than volume: `rating` with its league rank,
+`goalsAssistsSum`, and involvements per game. A player ranked first in his
+league for match rating is an impact claim with a source behind it. Second, a
+published with and without record where one exists, treated as any other
+documented fact, with its source and the date read. **Never estimate the
+split.** A win rate is a number, and an invented one is the thing the one rule
+exists to stop.
+
 **Cadence: two comparison episodes a week, plus one side topic.** Comparisons
 are the spine. The side topic comes from the formats in `model/formats.md`.
 
