@@ -1,0 +1,254 @@
+[
+ {
+  "id": "a-hook",
+  "gap": 0.6,
+  "c": [
+   [
+    "t",
+    "Three fights from the Bible.",
+    "Three fights from the Bible."
+   ],
+   [
+    "q",
+    "Not who wins. How hard it would be.",
+    "Not who wins. How hard it would be."
+   ]
+  ]
+ },
+ {
+  "id": "b-goliath",
+  "gap": 0.7,
+  "c": [
+   [
+    "who",
+    "First, Goliath of Gath.",
+    "First, Goliath of Gath."
+   ],
+   [
+    "h",
+    "Six cubits and a span. The text gives no height in feet.",
+    "Six cubits and a span. The text gives no height in feet."
+   ],
+   [
+    "arm",
+    "Brass helmet. Brass greaves. A coat of mail weighing five thousand shekels.",
+    "Brass helmet. Brass greaves. A coat of mail weighing 5,000 shekels."
+   ],
+   [
+    "sp",
+    "A spear head of six hundred shekels of iron, and a man in front of him just to carry the shield.",
+    "A spear head of 600 shekels of iron, and a man in front of him just to carry the shield."
+   ]
+  ]
+ },
+ {
+  "id": "c-three",
+  "gap": 0.7,
+  "c": [
+   [
+    "who",
+    "Now David's three mighty men.",
+    "Now David's three mighty men."
+   ],
+   [
+    "ad",
+    "The first lifted his spear against eight hundred men, and killed them at one time.",
+    "The first lifted his spear against 800 men, and killed them at one time."
+   ],
+   [
+    "cf",
+    "Although in Chronicles, the same man is given three hundred. Both are scripture. They disagree.",
+    "Although in Chronicles, the same man is given 300. Both are scripture. They disagree."
+   ]
+  ]
+ },
+ {
+  "id": "d-eleazar",
+  "gap": 0.7,
+  "c": [
+   [
+    "el",
+    "The second was Eleazar. He fought until his hand was weary, and his hand clave unto the sword.",
+    "The second was Eleazar. He fought until his hand was weary, and his hand clave unto the sword."
+   ],
+   [
+    "af",
+    "When it was over, the army came back. Only to collect what was left.",
+    "When it was over, the army came back. Only to collect what was left."
+   ]
+  ]
+ },
+ {
+  "id": "e-shammah",
+  "gap": 0.7,
+  "c": [
+   [
+    "sh",
+    "The third was Shammah. The Philistines came, and everyone ran.",
+    "The third was Shammah. The Philistines came, and everyone ran."
+   ],
+   [
+    "st",
+    "He stood in a field of lentils, on his own, and held it.",
+    "He stood in a field of lentils, on his own, and held it."
+   ]
+  ]
+ },
+ {
+  "id": "f-samson",
+  "gap": 0.75,
+  "c": [
+   [
+    "who",
+    "And Samson.",
+    "And Samson."
+   ],
+   [
+    "li",
+    "He tore a lion apart with nothing in his hand.",
+    "He tore a lion apart with nothing in his hand."
+   ],
+   [
+    "jw",
+    "He killed a thousand men with the jawbone of a donkey.",
+    "He killed 1,000 men with the jawbone of a donkey."
+   ],
+   [
+    "gt",
+    "He carried the gates of Gaza, posts and bar, to the top of a hill.",
+    "He carried the gates of Gaza, posts and bar, to the top of a hill."
+   ],
+   [
+    "sp",
+    "Every time, the text says the same thing first. The Spirit of the Lord came mightily upon him.",
+    "Every time, the text says the same thing first. The Spirit of the Lord came mightily upon him."
+   ]
+  ]
+ },
+ {
+  "id": "g-fight1",
+  "gap": 0.9,
+  "c": [
+   [
+    "t",
+    "Fight one. The three mighty men, against Goliath.",
+    "Fight one. The three mighty men, against Goliath."
+   ],
+   [
+    "r",
+    "Difficulty, low.",
+    "Difficulty, low."
+   ],
+   [
+    "w",
+    "He is one man. And a shepherd boy with a sling had already shown it could be done.",
+    "He is one man. And a shepherd boy with a sling had already shown it could be done."
+   ]
+  ]
+ },
+ {
+  "id": "h-fight2",
+  "gap": 0.9,
+  "c": [
+   [
+    "t",
+    "Fight two. Samson, against Goliath.",
+    "Fight two. Samson, against Goliath."
+   ],
+   [
+    "r",
+    "Difficulty, medium.",
+    "Difficulty, medium."
+   ],
+   [
+    "w",
+    "Goliath is the only one of them in armour, and the only one with reach.",
+    "Goliath is the only one of them in armour, and the only one with reach."
+   ],
+   [
+    "w2",
+    "Samson has never once fought with a weapon he brought himself.",
+    "Samson has never once fought with a weapon he brought himself."
+   ]
+  ]
+ },
+ {
+  "id": "i-fight3",
+  "gap": 1,
+  "c": [
+   [
+    "t",
+    "Fight three. The three mighty men, against Samson.",
+    "Fight three. The three mighty men, against Samson."
+   ],
+   [
+    "r",
+    "Difficulty, extreme.",
+    "Difficulty, extreme."
+   ],
+   [
+    "w",
+    "At the end, there were three thousand people on that roof. He brought the building down on all of them.",
+    "At the end, there were 3,000 people on that roof. He brought the building down on all of them."
+   ],
+   [
+    "w2",
+    "The text says he killed more in his death than in his whole life.",
+    "The text says he killed more in his death than in his whole life."
+   ]
+  ]
+ },
+ {
+  "id": "j-caveat",
+  "gap": 0.8,
+  "c": [
+   [
+    "c",
+    "And that is the honest problem with fight three.",
+    "And that is the honest problem with fight three."
+   ],
+   [
+    "c2",
+    "The three were men. Samson, the text says, was a man the Spirit came upon.",
+    "The three were men. Samson, the text says, was a man the Spirit came upon."
+   ],
+   [
+    "c3",
+    "That is not a fair fight. That is a different category.",
+    "That is not a fair fight. That is a different category."
+   ]
+  ]
+ },
+ {
+  "id": "k-note",
+  "gap": 0.7,
+  "c": [
+   [
+    "n",
+    "Every number here is the Bible's own.",
+    "Every number here is the Bible's own."
+   ],
+   [
+    "n2",
+    "The difficulty ratings are mine, and they are only an opinion.",
+    "The difficulty ratings are mine, and they are only an opinion."
+   ]
+  ]
+ },
+ {
+  "id": "l-close",
+  "gap": 0.3,
+  "c": [
+   [
+    "w",
+    "So, who are you taking?",
+    "So, who are you taking?"
+   ],
+   [
+    "a",
+    "And what would you like me to make next?",
+    "And what would you like me to make next?"
+   ]
+  ]
+ }
+]

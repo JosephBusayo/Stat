@@ -1,0 +1,278 @@
+{
+ "a-hook": {
+  "dur": 4.9,
+  "cues": [
+   {
+    "id": "t",
+    "at": 0.0,
+    "end": 1.672,
+    "sub": "Three fights from the Bible."
+   },
+   {
+    "id": "q",
+    "at": 1.932,
+    "end": 4.3,
+    "sub": "Not who wins. How hard it would be."
+   }
+  ]
+ },
+ "b-goliath": {
+  "dur": 17.502,
+  "cues": [
+   {
+    "id": "who",
+    "at": 0.0,
+    "end": 1.393,
+    "sub": "First, Goliath of Gath."
+   },
+   {
+    "id": "h",
+    "at": 1.653,
+    "end": 5.879,
+    "sub": "Six cubits and a span. The text gives no height in feet."
+   },
+   {
+    "id": "arm",
+    "at": 6.139,
+    "end": 11.062,
+    "sub": "Brass helmet. Brass greaves. A coat of mail weighing 5,000 shekels."
+   },
+   {
+    "id": "sp",
+    "at": 11.322,
+    "end": 16.802,
+    "sub": "A spear head of 600 shekels of iron, and a man in front of him just to carry the shield."
+   }
+  ]
+ },
+ "c-three": {
+  "dur": 13.805,
+  "cues": [
+   {
+    "id": "who",
+    "at": 0.0,
+    "end": 2.043,
+    "sub": "Now David's three mighty men."
+   },
+   {
+    "id": "ad",
+    "at": 2.303,
+    "end": 6.808,
+    "sub": "The first lifted his spear against 800 men, and killed them at one time."
+   },
+   {
+    "id": "cf",
+    "at": 7.068,
+    "end": 13.105,
+    "sub": "Although in Chronicles, the same man is given 300. Both are scripture. They disagree."
+   }
+  ]
+ },
+ "d-eleazar": {
+  "dur": 11.177,
+  "cues": [
+   {
+    "id": "el",
+    "at": 0.0,
+    "end": 6.316,
+    "sub": "The second was Eleazar. He fought until his hand was weary, and his hand clave unto the sword."
+   },
+   {
+    "id": "af",
+    "at": 6.576,
+    "end": 10.477,
+    "sub": "When it was over, the army came back. Only to collect what was left."
+   }
+  ]
+ },
+ "e-shammah": {
+  "dur": 8.344,
+  "cues": [
+   {
+    "id": "sh",
+    "at": 0.0,
+    "end": 4.133,
+    "sub": "The third was Shammah. The Philistines came, and everyone ran."
+   },
+   {
+    "id": "st",
+    "at": 4.393,
+    "end": 7.644,
+    "sub": "He stood in a field of lentils, on his own, and held it."
+   }
+  ]
+ },
+ "f-samson": {
+  "dur": 18.23,
+  "cues": [
+   {
+    "id": "who",
+    "at": 0.0,
+    "end": 1.068,
+    "sub": "And Samson."
+   },
+   {
+    "id": "li",
+    "at": 1.328,
+    "end": 4.115,
+    "sub": "He tore a lion apart with nothing in his hand."
+   },
+   {
+    "id": "jw",
+    "at": 4.375,
+    "end": 7.532,
+    "sub": "He killed 1,000 men with the jawbone of a donkey."
+   },
+   {
+    "id": "gt",
+    "at": 7.792,
+    "end": 11.926,
+    "sub": "He carried the gates of Gaza, posts and bar, to the top of a hill."
+   },
+   {
+    "id": "sp",
+    "at": 12.186,
+    "end": 17.48,
+    "sub": "Every time, the text says the same thing first. The Spirit of the Lord came mightily upon him."
+   }
+  ]
+ },
+ "g-fight1": {
+  "dur": 10.94,
+  "cues": [
+   {
+    "id": "t",
+    "at": 0.0,
+    "end": 3.529,
+    "sub": "Fight one. The three mighty men, against Goliath."
+   },
+   {
+    "id": "r",
+    "at": 3.789,
+    "end": 5.276,
+    "sub": "Difficulty, low."
+   },
+   {
+    "id": "w",
+    "at": 5.536,
+    "end": 10.04,
+    "sub": "He is one man. And a shepherd boy with a sling had already shown it could be done."
+   }
+  ]
+ },
+ "h-fight2": {
+  "dur": 13.197,
+  "cues": [
+   {
+    "id": "t",
+    "at": 0.0,
+    "end": 2.647,
+    "sub": "Fight two. Samson, against Goliath."
+   },
+   {
+    "id": "r",
+    "at": 2.907,
+    "end": 4.347,
+    "sub": "Difficulty, medium."
+   },
+   {
+    "id": "w",
+    "at": 4.607,
+    "end": 8.833,
+    "sub": "Goliath is the only one of them in armour, and the only one with reach."
+   },
+   {
+    "id": "w2",
+    "at": 9.093,
+    "end": 12.297,
+    "sub": "Samson has never once fought with a weapon he brought himself."
+   }
+  ]
+ },
+ "i-fight3": {
+  "dur": 15.619,
+  "cues": [
+   {
+    "id": "t",
+    "at": 0.0,
+    "end": 3.437,
+    "sub": "Fight three. The three mighty men, against Samson."
+   },
+   {
+    "id": "r",
+    "at": 3.697,
+    "end": 5.229,
+    "sub": "Difficulty, extreme."
+   },
+   {
+    "id": "w",
+    "at": 5.489,
+    "end": 10.83,
+    "sub": "At the end, there were 3,000 people on that roof. He brought the building down on all of them."
+   },
+   {
+    "id": "w2",
+    "at": 11.09,
+    "end": 14.619,
+    "sub": "The text says he killed more in his death than in his whole life."
+   }
+  ]
+ },
+ "j-caveat": {
+  "dur": 12.187,
+  "cues": [
+   {
+    "id": "c",
+    "at": 0.0,
+    "end": 2.554,
+    "sub": "And that is the honest problem with fight three."
+   },
+   {
+    "id": "c2",
+    "at": 2.814,
+    "end": 7.551,
+    "sub": "The three were men. Samson, the text says, was a man the Spirit came upon."
+   },
+   {
+    "id": "c3",
+    "at": 7.811,
+    "end": 11.387,
+    "sub": "That is not a fair fight. That is a different category."
+   }
+  ]
+ },
+ "k-note": {
+  "dur": 6.765,
+  "cues": [
+   {
+    "id": "n",
+    "at": 0.0,
+    "end": 2.368,
+    "sub": "Every number here is the Bible's own."
+   },
+   {
+    "id": "n2",
+    "at": 2.628,
+    "end": 6.065,
+    "sub": "The difficulty ratings are mine, and they are only an opinion."
+   }
+  ]
+ },
+ "l-close": {
+  "dur": 3.997,
+  "cues": [
+   {
+    "id": "w",
+    "at": 0.0,
+    "end": 1.393,
+    "sub": "So, who are you taking?"
+   },
+   {
+    "id": "a",
+    "at": 1.653,
+    "end": 3.697,
+    "sub": "And what would you like me to make next?"
+   }
+  ]
+ }
+}

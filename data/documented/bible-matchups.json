@@ -1,0 +1,109 @@
+{
+ "_what": "Episode 009. Three matchups from the Bible, rated by difficulty, not by winner.",
+ "_source": {
+  "text": "King James Version, public domain",
+  "via": "bible-api.com",
+  "read": "2026-12-29",
+  "_why_kjv": "Public domain, so it can be quoted on screen without a licence."
+ },
+ "_the_one_rule_here": "The scripture's own numbers go on screen. The difficulty ratings are OPINION and are words only: low, mid, extreme. No power score, no bar, no rating out of ten. A guess rendered in the same typeface as a sourced figure is the exact failure this channel cannot afford, and a Bible episode is where it would be easiest to commit.",
+ "goliath": {
+  "ref": "1 Samuel 17:4-7",
+  "text": "And there went out a champion out of the camp of the Philistines, named Goliath, of Gath, whose height was six cubits and a span. And he had an helmet of brass upon his head, and he was  armed with a coat of mail; and the weight of the coat was  five thousand shekels of brass. And he had greaves of brass upon his legs, and a target of brass between his shoulders. And the staff of his spear was like a weaver’s beam; and his spear’s head weighed six hundred shekels of iron: and one bearing a shield went before him.",
+  "facts": {
+   "height": "six cubits and a span",
+   "coat_of_mail": "5,000 shekels of brass",
+   "spear_head": "600 shekels of iron",
+   "shield_bearer": true,
+   "brass": [
+    "helmet",
+    "coat of mail",
+    "greaves",
+    "target between his shoulders"
+   ]
+  }
+ },
+ "three_mighty_men": {
+  "ref": "2 Samuel 23:8-12",
+  "text": "These be the names of the mighty men whom David had: The Tachmonite that sat in the seat, chief among the captains; the same was Adino the Eznite: he lift up his spear against eight hundred, whom he slew at one time. And after him was Eleazar the son of Dodo the Ahohite, one of the three mighty men with David, when they defied the Philistines that were there gathered together to battle, and the men of Israel were gone away: He arose, and smote the Philistines until his hand was weary, and his hand clave unto the sword: and the LORD wrought a great victory that day; and the people returned after him only to spoil. And after him was Shammah the son of Agee the Hararite. And the Philistines were gathered together into a troop, where was a piece of ground full of lentiles: and the people fled from the Philistines. But he stood in the midst of the ground, and defended it, and slew the Philistines: and the LORD wrought a great victory.",
+  "water": {
+   "ref": "2 Samuel 23:15-17",
+   "text": "And David longed, and said, Oh that one would give me drink of the water of the well of Bethlehem, which is by the gate! And the three mighty men brake through the host of the Philistines, and drew water out of the well of Bethlehem, that was by the gate, and took it, and brought it to David: nevertheless he would not drink thereof, but poured it out unto the LORD. And he said, Be it far from me, O LORD, that I should do this: is not this the blood of the men that went in jeopardy of their lives? therefore he would not drink it. These things did these three mighty men."
+  },
+  "men": [
+   {
+    "name": "Adino the Eznite",
+    "deed": "lifted his spear against eight hundred, slain at one time",
+    "number": 800,
+    "ref": "2 Samuel 23:8"
+   },
+   {
+    "name": "Eleazar the son of Dodo",
+    "ref": "2 Samuel 23:9-10",
+    "deed": "smote the Philistines until his hand was weary, and his hand clave unto the sword",
+    "_quote": "his hand clave unto the sword"
+   },
+   {
+    "name": "Shammah the son of Agee",
+    "ref": "2 Samuel 23:11-12",
+    "deed": "stood in the midst of a piece of ground full of lentiles and defended it when the people fled"
+   }
+  ]
+ },
+ "samson": {
+  "lion": {
+   "ref": "Judges 14:5-6",
+   "text": "Then went Samson down, and his father and his mother, to Timnath, and came to the vineyards of Timnath: and, behold, a young lion roared against him. And the Spirit of the LORD came mightily upon him, and he rent him as he would have rent a kid, and he had nothing in his hand: but he told not his father or his mother what he had done.",
+   "_quote": "he had nothing in his hand"
+  },
+  "jawbone": {
+   "ref": "Judges 15:14-16",
+   "text": "And when he came unto Lehi, the Philistines shouted against him: and the Spirit of the LORD came mightily upon him, and the cords that were upon his arms became as flax that was burnt with fire, and his bands loosed from off his hands. And he found a new jawbone of an ass, and put forth his hand, and took it, and slew a thousand men therewith. And Samson said, With the jawbone of an ass, heaps upon heaps, with the jaw of an ass have I slain a thousand men.",
+   "number": 1000
+  },
+  "gates": {
+   "ref": "Judges 16:3",
+   "text": "And Samson lay till midnight, and arose at midnight, and took the doors of the gate of the city, and the two posts, and went away with them, bar and all, and put them upon his shoulders, and carried them up to the top of an hill that is before Hebron."
+  },
+  "death": {
+   "ref": "Judges 16:27-30",
+   "text": "Now the house was full of men and women; and all the lords of the Philistines were there; and there were upon the roof about three thousand men and women, that beheld while Samson made sport. And Samson called unto the LORD, and said, O Lord GOD, remember me, I pray thee, and strengthen me, I pray thee, only this once, O God, that I may be at once avenged of the Philistines for my two eyes. And Samson took hold of the two middle pillars upon which the house stood, and on which it was borne up, of the one with his right hand, and of the other with his left. And Samson said, Let me die with the Philistines. And he bowed himself with all his might; and the house fell upon the lords, and upon all the people that were therein. So the dead which he slew at his death were more than they which he slew in his life.",
+   "number": 3000,
+   "_quote": "the dead which he slew at his death were more than they which he slew in his life"
+  }
+ },
+ "matchups": [
+  {
+   "n": 1,
+   "a": "The three mighty men",
+   "b": "Goliath",
+   "difficulty": "LOW",
+   "why": "One man. A shepherd with a sling had already proved it could be done."
+  },
+  {
+   "n": 2,
+   "a": "Samson",
+   "b": "Goliath",
+   "difficulty": "MID",
+   "why": "Goliath is the only one of them in armour, and the only one with reach. Samson always fights with whatever is to hand."
+  },
+  {
+   "n": 3,
+   "a": "The three mighty men",
+   "b": "Samson",
+   "difficulty": "EXTREME",
+   "why": "Three men who killed hundreds, against one who killed three thousand at once."
+  }
+ ],
+ "traps": {
+  "1_cubits": "Six cubits and a span is the text's figure. It gives NO height in feet, and a cubit has no single agreed length, so converting it would be putting an invented number on screen. Say the text's words and say that the text gives no figure in feet.",
+  "2_adino_conflict": "2 Samuel 23:8 says eight hundred. 1 Chronicles 11:11 says three hundred, of the same chief. Both are scripture and they disagree. Name both on screen; never pick one silently.",
+  "3_difficulty_is_opinion": "Every rating is a word and is labelled opinion out loud. Never a score.",
+  "4_source_of_strength": "The text says Samson's strength came when the Spirit of the LORD came mightily upon him. That is in the passage and it is the reason the third fight rates extreme. It is not a like for like comparison of men and the episode says so.",
+  "5_samson_total": "Three thousand is the number on the roof, Judges 16:27. The text does not say he killed all three thousand, it says the house fell upon them and that he slew more at his death than in his life. Never say he killed exactly three thousand."
+ },
+ "conflict_text": {
+  "2 Samuel 23:8": "These be the names of the mighty men whom David had: The Tachmonite that sat in the seat, chief among the captains; the same was Adino the Eznite: he lift up his spear against eight hundred, whom he s",
+  "1 Chronicles 11:11": "And this is the number of the mighty men whom David had; Jashobeam, an Hachmonite, the chief of the captains: he lifted up his spear against three hundred slain by him at one time."
+ }
+}
