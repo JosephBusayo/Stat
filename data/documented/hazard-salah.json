@@ -1,0 +1,137 @@
+{
+ "read": "2026-12-28",
+ "hazard": {
+  "1819": {
+   "apps": 37,
+   "min": 2926,
+   "goals": 16,
+   "pens": 4,
+   "assists": 15,
+   "shots": 93,
+   "touches": 2694,
+   "box": 240,
+   "dribbles": 139,
+   "chances": 98,
+   "big": 18,
+   "teamGoals": 63,
+   "awards": 0
+  },
+  "1415": {
+   "apps": 38,
+   "min": 3379,
+   "goals": 14,
+   "pens": 3,
+   "assists": 9,
+   "dribbles": 180,
+   "awards": 3,
+   "passes": 1926
+  },
+  "1516": {
+   "goals": 4,
+   "chelseaFinish": 10
+  }
+ },
+ "salah": {
+  "2425": {
+   "apps": 38,
+   "min": 3371,
+   "goals": 29,
+   "pens": 9,
+   "assists": 18,
+   "shots": 130,
+   "touches": 1856,
+   "box": 393,
+   "dribbles": 54,
+   "chances": 89,
+   "big": 27,
+   "teamGoals": 86,
+   "awards": 3
+  },
+  "1718": {
+   "apps": 36,
+   "min": 2921,
+   "goals": 32,
+   "pens": 1,
+   "assists": 10,
+   "dribbles": 77,
+   "awards": 3,
+   "passes": 726
+  },
+  "1415_chelsea": {
+   "apps": 3,
+   "min": 30
+  }
+ },
+ "sources": {
+  "Hazard 18/19 apps, minutes, goals, penalties, assists, touches, box touches": "https://www.statmuse.com/fc/ask?q=hazard+18-19+stats",
+  "Hazard 18/19 dribbles 139": "https://www.statmuse.com/fc/ask?q=ligue+1+most+dribbles+2018/19 (Squawka/Opta prints 138)",
+  "Hazard 18/19 chances 98, big chances 18": "https://www.fotmob.com/leagues/47/stats/premier-league?season=2018-2019",
+  "Chelsea 18/19 league goals 63": "https://en.wikipedia.org/wiki/2018%E2%80%9319_Chelsea_F.C._season",
+  "Hazard 14/15 goals 14, assists 9, all three awards": "https://www.goal.com/en-sg/lists/eden-hazard-receives-special-message-jose-mourinho-chelsea-icon-inducted-premier-league-hall-of-fame/bltfc14cd6e6fe3fa91 (StatMuse credits 8 assists)",
+  "Hazard 14/15 dribbles 180, second most recorded": "https://www.premierleague.com/en/news/4449947",
+  "Hazard 14/15 minutes 3379": "https://www.statmuse.com/fc/ask/eden-hazard-big-chances-created?l=eu5",
+  "Salah 24/25 totals, box touches, dribbles 54": "https://www.statmuse.com/fc/ask?q=salah+dribbles+pl+24/25",
+  "Salah 24/25 key passes 89, big chances 27": "https://first.com/blog/sports/liverpool-betting-statistics (StatMuse prints 88 chances)",
+  "Salah 47 = joint record": "https://www.premierleague.com/en/news/4298728",
+  "Liverpool 24/25 league goals 86": "https://fbref.com/en/comps/9/2024-2025/2024-2025-Premier-League-Stats",
+  "Salah 17/18 totals": "https://www.statmuse.com/fc/ask?q=salah+stats+17/18+season",
+  "Salah 17/18 dribbles 77": "https://www.statmuse.com/fc/ask?q=salah+dribbles+completed+17/18",
+  "Salah debut as 78th minute sub, Hazard hat trick": "https://www.goal.com/en/lists/mohamed-salah-premier-league-debut-chelsea-teammates/1hjtruqqk8y4q1tn1wem2chuqc",
+  "Salah 30 league minutes for Chelsea 14/15": "https://www.90min.com/posts/how-chelsea-lost-mohamed-salah-kevin-de-bruyne",
+  "Salah awards 17/18 and 24/25": "https://www.liverpoolfc.com/news/mohamed-salah-voted-2024-25-mens-pfa-players-player-year ; https://www.liverpoolfc.com/news/mohamed-salah-named-2025-fwa-footballer-year ; https://www.skysports.com/amp/football/news/11669/11717892/",
+  "18/19 awards: PFA and PL van Dijk; FWA Sterling (FWA from general knowledge, not fetched)": "https://www.skysports.com/amp/football/news/11669/11717892/",
+  "Hazard 14/15 passes completed 1926 of 2217": "https://www.statmuse.com/fc/ask/eden-hazard-passing-accuracy-carer",
+  "Salah 17/18 passes completed 726 of 946": "https://www.statmuse.com/fc/ask/salah-pass-accuracy?l=eu5",
+  "Hazard 15/16 four league goals, Chelsea 10th": "https://www.thescore.com/news/1038619",
+  "Firmino 15, Mane 10 in 17/18": "https://thisisanfield.com/?p=185759",
+  "18/19 awards: PFA and PL van Dijk; FWA Sterling": "VERIFIED 2026-12-29 from the Wikipedia award lists; replaces the earlier general knowledge note"
+ },
+ "liverpool1718": {
+  "firmino": 15,
+  "mane": 10
+ },
+ "verified_2026_12_29": {
+  "_what": "Three claims the handover flagged as unchecked or unsourced. All three now read from a primary source.",
+  "awards": {
+   "_note": "Player of the year = PFA Players' Player, FWA Footballer of the Year, Premier League Player of the Season.",
+   "2014-15": {
+    "PFA": "Eden Hazard",
+    "FWA": "Eden Hazard",
+    "PLPOTS": "Eden Hazard",
+    "hazard_won": 3
+   },
+   "2017-18": {
+    "PFA": "Mohamed Salah",
+    "FWA": "Mohamed Salah",
+    "PLPOTS": "Mohamed Salah",
+    "salah_won": 3
+   },
+   "2018-19": {
+    "PFA": "Virgil van Dijk",
+    "FWA": "Raheem Sterling",
+    "PLPOTS": "Virgil van Dijk",
+    "hazard_won": 0
+   },
+   "2024-25": {
+    "PFA": "Mohamed Salah",
+    "FWA": "Mohamed Salah",
+    "PLPOTS": "Mohamed Salah",
+    "salah_won": 3
+   },
+   "source": "Wikipedia award lists, wikitext read via the MediaWiki API 2026-12-29: FWA Footballer of the Year, PFA Players' Player of the Year, Premier League Player of the Season",
+   "_why_it_matters": "The twist beat says Hazard won none of the three in 2018/19. The handover had the FWA winner from general knowledge only. Sterling is now read off the published list."
+  },
+  "hazard_1415_dribbles_rank": {
+   "value": 180,
+   "rank": 2,
+   "quote": "in Chelsea's title-winning 2014/15 season, Hazard completed 180 dribbles, the second-highest tally ever recorded in a single campaign by Opta",
+   "source": "https://www.premierleague.com/en/news/4449947 (Eden Hazard: Portrait of a genius), read 2026-12-29",
+   "_why_it_matters": "Both the spoken line and the on screen label call it second most on record. The Premier League's own words, so it stays."
+  },
+  "salah_2425_47_joint": {
+   "value": 47,
+   "joint": true,
+   "_why_it_matters": "Joint, not outright. The script says 'the joint most ever' and must never say outright."
+  }
+ }
+}

@@ -1,0 +1,420 @@
+{
+ "a-hook": {
+  "dur": 10.2,
+  "cues": [
+   {
+    "id": "haz",
+    "at": 0.0,
+    "end": 2.276,
+    "sub": "If you know ball, you know prime Hazard."
+   },
+   {
+    "id": "men",
+    "at": 2.536,
+    "end": 3.929,
+    "sub": "The man was a menace."
+   },
+   {
+    "id": "sal",
+    "at": 4.189,
+    "end": 7.765,
+    "sub": "And prime Salah? Give him one yard, and it was already over."
+   },
+   {
+    "id": "who",
+    "at": 8.025,
+    "end": 9.65,
+    "sub": "But who was actually better?"
+   }
+  ]
+ },
+ "b-long": {
+  "dur": 10.647,
+  "cues": [
+   {
+    "id": "lon",
+    "at": 0.0,
+    "end": 2.136,
+    "sub": "Longevity is not even a debate."
+   },
+   {
+    "id": "haz",
+    "at": 2.396,
+    "end": 6.437,
+    "sub": "Injuries wrecked Hazard's last years. He retired at 32."
+   },
+   {
+    "id": "sal",
+    "at": 6.697,
+    "end": 9.947,
+    "sub": "At 32, Salah had the best season of his life."
+   }
+  ]
+ },
+ "c-title": {
+  "dur": 3.968,
+  "cues": [
+   {
+    "id": "for",
+    "at": 0.0,
+    "end": 1.533,
+    "sub": "So forget the careers."
+   },
+   {
+    "id": "pri",
+    "at": 1.793,
+    "end": 3.418,
+    "sub": "This is prime for prime."
+   }
+  ]
+ },
+ "d-rules": {
+  "dur": 5.876,
+  "cues": [
+   {
+    "id": "two",
+    "at": 0.0,
+    "end": 2.368,
+    "sub": "Two best Premier League seasons each."
+   },
+   {
+    "id": "com",
+    "at": 2.628,
+    "end": 5.276,
+    "sub": "Same questions for both. Pick your man now."
+   }
+  ]
+ },
+ "e-best": {
+  "dur": 6.955,
+  "cues": [
+   {
+    "id": "best",
+    "at": 0.0,
+    "end": 6.455,
+    "sub": "Best season first. Hazard, 2018/19. Salah, 2024/25."
+   }
+  ]
+ },
+ "f-goals": {
+  "dur": 8.21,
+  "cues": [
+   {
+    "id": "g",
+    "at": 0.0,
+    "end": 0.836,
+    "sub": "Goals."
+   },
+   {
+    "id": "haz",
+    "at": 1.096,
+    "end": 2.35,
+    "sub": "16 for Hazard."
+   },
+   {
+    "id": "sal",
+    "at": 2.61,
+    "end": 3.957,
+    "sub": "29 for Salah."
+   },
+   {
+    "id": "pen",
+    "at": 4.217,
+    "end": 7.56,
+    "sub": "Take the penalties out, and it is still 12 to 20."
+   }
+  ]
+ },
+ "g-assists": {
+  "dur": 7.737,
+  "cues": [
+   {
+    "id": "haz",
+    "at": 0.0,
+    "end": 3.669,
+    "sub": "Assists. Hazard, 15. The most in the league."
+   },
+   {
+    "id": "sal",
+    "at": 3.929,
+    "end": 7.087,
+    "sub": "Salah, 18. Also the most in the league."
+   }
+  ]
+ },
+ "h-share": {
+  "dur": 10.883,
+  "cues": [
+   {
+    "id": "haz",
+    "at": 0.0,
+    "end": 3.529,
+    "sub": "Hazard had a hand in 49% of Chelsea's goals."
+   },
+   {
+    "id": "sal",
+    "at": 3.789,
+    "end": 6.297,
+    "sub": "Salah, 55% of Liverpool's."
+   },
+   {
+    "id": "rec",
+    "at": 6.557,
+    "end": 10.133,
+    "sub": "47 goals and assists. The joint most ever."
+   }
+  ]
+ },
+ "i-drib": {
+  "dur": 9.251,
+  "cues": [
+   {
+    "id": "turn",
+    "at": 0.0,
+    "end": 3.111,
+    "sub": "So far it is all Salah. Now give them the ball."
+   },
+   {
+    "id": "sal",
+    "at": 3.371,
+    "end": 5.972,
+    "sub": "Completed dribbles. Salah, 54."
+   },
+   {
+    "id": "haz",
+    "at": 6.232,
+    "end": 8.601,
+    "sub": "Hazard, 139."
+   }
+  ]
+ },
+ "j-touch": {
+  "dur": 9.409,
+  "cues": [
+   {
+    "id": "more",
+    "at": 0.0,
+    "end": 3.111,
+    "sub": "Hazard had 800 more touches, in fewer minutes."
+   },
+   {
+    "id": "box",
+    "at": 3.371,
+    "end": 8.759,
+    "sub": "But inside the box, it flips. 240, to 393."
+   }
+  ]
+ },
+ "k-chance": {
+  "dur": 8.298,
+  "cues": [
+   {
+    "id": "all",
+    "at": 0.0,
+    "end": 3.808,
+    "sub": "Hazard created more chances. 98 to 89."
+   },
+   {
+    "id": "big",
+    "at": 4.068,
+    "end": 7.598,
+    "sub": "Salah created more big ones. 27 to 18."
+   }
+  ]
+ },
+ "l-haz2": {
+  "dur": 11.24,
+  "cues": [
+   {
+    "id": "yr",
+    "at": 0.0,
+    "end": 3.251,
+    "sub": "Second season. Hazard, 2014/15."
+   },
+   {
+    "id": "g",
+    "at": 3.511,
+    "end": 6.39,
+    "sub": "14 goals, 9 assists, and the title."
+   },
+   {
+    "id": "d",
+    "at": 6.65,
+    "end": 10.69,
+    "sub": "And 180 dribbles. Only one season on record beats it."
+   }
+  ]
+ },
+ "m-sal2": {
+  "dur": 7.137,
+  "cues": [
+   {
+    "id": "yr",
+    "at": 0.0,
+    "end": 2.601,
+    "sub": "Salah, 2017/18."
+   },
+   {
+    "id": "g",
+    "at": 2.861,
+    "end": 6.437,
+    "sub": "32 goals, 10 assists, 77 dribbles."
+   }
+  ]
+ },
+ "n-total": {
+  "dur": 7.044,
+  "cues": [
+   {
+    "id": "haz",
+    "at": 0.0,
+    "end": 3.529,
+    "sub": "Put them together. 54 goals and assists for Hazard."
+   },
+   {
+    "id": "sal",
+    "at": 3.789,
+    "end": 6.344,
+    "sub": "89 for Salah. In one game fewer."
+   }
+  ]
+ },
+ "o-twist": {
+  "dur": 13.133,
+  "cues": [
+   {
+    "id": "odd",
+    "at": 0.0,
+    "end": 1.44,
+    "sub": "Now the strange part."
+   },
+   {
+    "id": "one",
+    "at": 1.7,
+    "end": 6.483,
+    "sub": "Hazard's 23 goals and assists won him all three player of the year awards."
+   },
+   {
+    "id": "two",
+    "at": 6.743,
+    "end": 9.854,
+    "sub": "Four years later he had 31. He won none of them."
+   },
+   {
+    "id": "sal",
+    "at": 10.114,
+    "end": 12.483,
+    "sub": "Salah won all three. Both times."
+   }
+  ]
+ },
+ "p-verdict": {
+  "dur": 4.718,
+  "cues": [
+   {
+    "id": "sal",
+    "at": 0.0,
+    "end": 1.161,
+    "sub": "So, on paper?"
+   },
+   {
+    "id": "win",
+    "at": 1.421,
+    "end": 4.068,
+    "sub": "Goals, assists, awards. It is Salah."
+   }
+  ]
+ },
+ "r-watch": {
+  "dur": 14.294,
+  "cues": [
+   {
+    "id": "but",
+    "at": 0.0,
+    "end": 2.276,
+    "sub": "But football is not played on paper."
+   },
+   {
+    "id": "all",
+    "at": 2.536,
+    "end": 5.554,
+    "sub": "Anybody who watched Chelsea that title season knows."
+   },
+   {
+    "id": "haz",
+    "at": 5.814,
+    "end": 9.901,
+    "sub": "Everything went through Hazard. Over 1,900 passes completed."
+   },
+   {
+    "id": "sal",
+    "at": 10.161,
+    "end": 13.644,
+    "sub": "Salah, in his record season? Just over 700."
+   }
+  ]
+ },
+ "s-without": {
+  "dur": 14.619,
+  "cues": [
+   {
+    "id": "form",
+    "at": 0.0,
+    "end": 3.669,
+    "sub": "The next year, Hazard lost his form. 4 league goals."
+   },
+   {
+    "id": "ten",
+    "at": 3.929,
+    "end": 6.251,
+    "sub": "Chelsea went from champions, to 10th."
+   },
+   {
+    "id": "sal",
+    "at": 6.511,
+    "end": 8.833,
+    "sub": "Now take Salah out of that Liverpool team."
+   },
+   {
+    "id": "left",
+    "at": 9.093,
+    "end": 13.969,
+    "sub": "You still have Roberto Firmino, and Sadio Man\u00e9. 25 league goals."
+   }
+  ]
+ },
+ "t-last": {
+  "dur": 5.318,
+  "cues": [
+   {
+    "id": "num",
+    "at": 0.0,
+    "end": 1.625,
+    "sub": "So the numbers say Salah."
+   },
+   {
+    "id": "saw",
+    "at": 1.885,
+    "end": 4.718,
+    "sub": "But if you watched Hazard, you know what you saw."
+   }
+  ]
+ },
+ "q-close": {
+  "dur": 3.95,
+  "cues": [
+   {
+    "id": "who",
+    "at": 0.0,
+    "end": 1.393,
+    "sub": "So, who are you picking?"
+   },
+   {
+    "id": "ask",
+    "at": 1.653,
+    "end": 3.65,
+    "sub": "And what would you like me to make next?"
+   }
+  ]
+ }
+}

@@ -1,0 +1,387 @@
+[
+ {
+  "id": "a-hook",
+  "gap": 0.55,
+  "c": [
+   [
+    "haz",
+    "If you know ball, you know prime Hazard.",
+    "If you know ball, you know prime Hazard."
+   ],
+   [
+    "men",
+    "The man was a menace.",
+    "The man was a menace."
+   ],
+   [
+    "sal",
+    "And prime Salah? Give him one yard, and it was already over.",
+    "And prime Salah? Give him one yard, and it was already over."
+   ],
+   [
+    "who",
+    "But who was actually better?",
+    "But who was actually better?"
+   ]
+  ]
+ },
+ {
+  "id": "b-long",
+  "gap": 0.7,
+  "c": [
+   [
+    "lon",
+    "Longevity is not even a debate.",
+    "Longevity is not even a debate."
+   ],
+   [
+    "haz",
+    "Injuries wrecked Hazard's last years. He retired at thirty two.",
+    "Injuries wrecked Hazard's last years. He retired at 32."
+   ],
+   [
+    "sal",
+    "At thirty two, Salah had the best season of his life.",
+    "At 32, Salah had the best season of his life."
+   ]
+  ]
+ },
+ {
+  "id": "c-title",
+  "gap": 0.55,
+  "c": [
+   [
+    "for",
+    "So forget the careers.",
+    "So forget the careers."
+   ],
+   [
+    "pri",
+    "This is prime for prime.",
+    "This is prime for prime."
+   ]
+  ]
+ },
+ {
+  "id": "d-rules",
+  "gap": 0.6,
+  "c": [
+   [
+    "two",
+    "Two best Premier League seasons each.",
+    "Two best Premier League seasons each."
+   ],
+   [
+    "com",
+    "Same questions for both. Pick your man now.",
+    "Same questions for both. Pick your man now."
+   ]
+  ]
+ },
+ {
+  "id": "e-best",
+  "gap": 0.5,
+  "c": [
+   [
+    "best",
+    "Best season first. Hazard, twenty eighteen nineteen. Salah, twenty twenty four twenty five.",
+    "Best season first. Hazard, 2018/19. Salah, 2024/25."
+   ]
+  ]
+ },
+ {
+  "id": "f-goals",
+  "gap": 0.65,
+  "c": [
+   [
+    "g",
+    "Goals.",
+    "Goals."
+   ],
+   [
+    "haz",
+    "Sixteen for Hazard.",
+    "16 for Hazard."
+   ],
+   [
+    "sal",
+    "Twenty nine for Salah.",
+    "29 for Salah."
+   ],
+   [
+    "pen",
+    "Take the penalties out, and it is still twelve to twenty.",
+    "Take the penalties out, and it is still 12 to 20."
+   ]
+  ]
+ },
+ {
+  "id": "g-assists",
+  "gap": 0.65,
+  "c": [
+   [
+    "haz",
+    "Assists. Hazard, fifteen. The most in the league.",
+    "Assists. Hazard, 15. The most in the league."
+   ],
+   [
+    "sal",
+    "Salah, eighteen. Also the most in the league.",
+    "Salah, 18. Also the most in the league."
+   ]
+  ]
+ },
+ {
+  "id": "h-share",
+  "gap": 0.75,
+  "c": [
+   [
+    "haz",
+    "Hazard had a hand in forty nine percent of Chelsea's goals.",
+    "Hazard had a hand in 49% of Chelsea's goals."
+   ],
+   [
+    "sal",
+    "Salah, fifty five percent of Liverpool's.",
+    "Salah, 55% of Liverpool's."
+   ],
+   [
+    "rec",
+    "Forty seven goals and assists. The joint most ever.",
+    "47 goals and assists. The joint most ever."
+   ]
+  ]
+ },
+ {
+  "id": "i-drib",
+  "gap": 0.65,
+  "c": [
+   [
+    "turn",
+    "So far it is all Salah. Now give them the ball.",
+    "So far it is all Salah. Now give them the ball."
+   ],
+   [
+    "sal",
+    "Completed dribbles. Salah, fifty four.",
+    "Completed dribbles. Salah, 54."
+   ],
+   [
+    "haz",
+    "Hazard, a hundred and thirty nine.",
+    "Hazard, 139."
+   ]
+  ]
+ },
+ {
+  "id": "j-touch",
+  "gap": 0.65,
+  "c": [
+   [
+    "more",
+    "Hazard had eight hundred more touches, in fewer minutes.",
+    "Hazard had 800 more touches, in fewer minutes."
+   ],
+   [
+    "box",
+    "But inside the box, it flips. Two hundred and forty, to three hundred and ninety three.",
+    "But inside the box, it flips. 240, to 393."
+   ]
+  ]
+ },
+ {
+  "id": "k-chance",
+  "gap": 0.7,
+  "c": [
+   [
+    "all",
+    "Hazard created more chances. Ninety eight to eighty nine.",
+    "Hazard created more chances. 98 to 89."
+   ],
+   [
+    "big",
+    "Salah created more big ones. Twenty seven to eighteen.",
+    "Salah created more big ones. 27 to 18."
+   ]
+  ]
+ },
+ {
+  "id": "l-haz2",
+  "gap": 0.55,
+  "c": [
+   [
+    "yr",
+    "Second season. Hazard, twenty fourteen fifteen.",
+    "Second season. Hazard, 2014/15."
+   ],
+   [
+    "g",
+    "Fourteen goals, nine assists, and the title.",
+    "14 goals, 9 assists, and the title."
+   ],
+   [
+    "d",
+    "And a hundred and eighty dribbles. Only one season on record beats it.",
+    "And 180 dribbles. Only one season on record beats it."
+   ]
+  ]
+ },
+ {
+  "id": "m-sal2",
+  "gap": 0.7,
+  "c": [
+   [
+    "yr",
+    "Mo Salah, twenty seventeen eighteen.",
+    "Salah, 2017/18."
+   ],
+   [
+    "g",
+    "Thirty two goals, ten assists, seventy seven dribbles.",
+    "32 goals, 10 assists, 77 dribbles."
+   ]
+  ]
+ },
+ {
+  "id": "n-total",
+  "gap": 0.7,
+  "c": [
+   [
+    "haz",
+    "Put them together. Fifty four goals and assists for Hazard.",
+    "Put them together. 54 goals and assists for Hazard."
+   ],
+   [
+    "sal",
+    "Eighty nine for Salah. In one game fewer.",
+    "89 for Salah. In one game fewer."
+   ]
+  ]
+ },
+ {
+  "id": "o-twist",
+  "gap": 0.65,
+  "c": [
+   [
+    "odd",
+    "Now the strange part.",
+    "Now the strange part."
+   ],
+   [
+    "one",
+    "Hazard's twenty three goals and assists won him all three player of the year awards.",
+    "Hazard's 23 goals and assists won him all three player of the year awards."
+   ],
+   [
+    "two",
+    "Four years later he had thirty one. He won none of them.",
+    "Four years later he had 31. He won none of them."
+   ],
+   [
+    "sal",
+    "Salah won all three. Both times.",
+    "Salah won all three. Both times."
+   ]
+  ]
+ },
+ {
+  "id": "p-verdict",
+  "gap": 0.65,
+  "c": [
+   [
+    "sal",
+    "So, on paper?",
+    "So, on paper?"
+   ],
+   [
+    "win",
+    "Goals, assists, awards. It is Salah.",
+    "Goals, assists, awards. It is Salah."
+   ]
+  ]
+ },
+ {
+  "id": "r-watch",
+  "gap": 0.65,
+  "c": [
+   [
+    "but",
+    "But football is not played on paper.",
+    "But football is not played on paper."
+   ],
+   [
+    "all",
+    "Anybody who watched Chelsea that title season knows.",
+    "Anybody who watched Chelsea that title season knows."
+   ],
+   [
+    "haz",
+    "Everything went through Hazard. Over nineteen hundred passes completed.",
+    "Everything went through Hazard. Over 1,900 passes completed."
+   ],
+   [
+    "sal",
+    "Salah, in his record season? Just over seven hundred.",
+    "Salah, in his record season? Just over 700."
+   ]
+  ]
+ },
+ {
+  "id": "s-without",
+  "gap": 0.65,
+  "c": [
+   [
+    "form",
+    "The next year, Hazard lost his form. Four league goals.",
+    "The next year, Hazard lost his form. 4 league goals."
+   ],
+   [
+    "ten",
+    "Chelsea went from champions, to tenth.",
+    "Chelsea went from champions, to 10th."
+   ],
+   [
+    "sal",
+    "Now take Salah out of that Liverpool team.",
+    "Now take Salah out of that Liverpool team."
+   ],
+   [
+    "left",
+    "You still have Roberto Firmino, and Sadio Mane. Twenty five league goals.",
+    "You still have Roberto Firmino, and Sadio Mané. 25 league goals."
+   ]
+  ]
+ },
+ {
+  "id": "t-last",
+  "gap": 0.6,
+  "c": [
+   [
+    "num",
+    "So the numbers say Salah.",
+    "So the numbers say Salah."
+   ],
+   [
+    "saw",
+    "But if you watched Hazard, you know what you saw.",
+    "But if you watched Hazard, you know what you saw."
+   ]
+  ]
+ },
+ {
+  "id": "q-close",
+  "gap": 0.3,
+  "c": [
+   [
+    "who",
+    "So, who are you picking?",
+    "So, who are you picking?"
+   ],
+   [
+    "ask",
+    "And what would you like me to make next?",
+    "And what would you like me to make next?"
+   ]
+  ]
+ }
+]
