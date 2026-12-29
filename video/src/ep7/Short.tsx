@@ -266,7 +266,7 @@ for (const id of Object.keys(TIMING)) if (!SCENES.some(([s]) => s === id)) throw
 
 let acc = 0; const AT: Record<string, [number, number]> = {};
 for (const [id] of SCENES) { const a = Math.round(acc * 30); acc += TIMING[id].dur; AT[id] = [a, Math.round(acc * 30) - a]; }
-AT["r-close"][1] += 45;
+AT["r-close"][1] += 30;   // trimmed from 45: this episode gained the penalties scene
 export const EP7_TOTAL = AT["r-close"][0] + AT["r-close"][1];
 if (EP7_TOTAL > 5400) throw new Error("over three minutes, YouTube will not treat it as a Short");
 

@@ -1,18 +1,18 @@
 {
  "a-hook": {
-  "dur": 6.99,
+  "dur": 9.033,
   "cues": [
    {
     "id": "t",
     "at": 0.0,
-    "end": 2.647,
-    "sub": "Haaland. Ibrahimovic. Lewandowski."
+    "end": 5.526,
+    "sub": "Haaland, Ibrahimovic and Lewandowski. Three of the best centre forwards to ever play the game."
    },
    {
     "id": "q",
-    "at": 2.907,
-    "end": 6.39,
-    "sub": "Three centre forwards. Whose best season was actually the best?"
+    "at": 5.786,
+    "end": 8.433,
+    "sub": "With similar playing style, and similar build."
    }
   ]
  },
@@ -34,70 +34,70 @@
   ]
  },
  "c-haaland": {
-  "dur": 11.44,
+  "dur": 12.416,
   "cues": [
    {
     "id": "w",
     "at": 0.0,
-    "end": 3.901,
+    "end": 4.876,
     "sub": "Haaland. Manchester City, 2022/23."
    },
    {
     "id": "g",
-    "at": 4.161,
-    "end": 6.762,
+    "at": 5.136,
+    "end": 7.737,
     "sub": "36 goals in 35 games."
    },
    {
     "id": "n",
-    "at": 7.022,
-    "end": 10.69,
+    "at": 7.997,
+    "end": 11.666,
     "sub": "The most anyone has scored in a Premier League season this century."
    }
   ]
  },
  "d-zlatan": {
-  "dur": 10.14,
+  "dur": 11.487,
   "cues": [
    {
     "id": "w",
     "at": 0.0,
-    "end": 3.019,
+    "end": 4.365,
     "sub": "Ibrahimovic. Paris, 2015/16."
    },
    {
     "id": "g",
-    "at": 3.279,
-    "end": 5.74,
+    "at": 4.625,
+    "end": 7.087,
     "sub": "38 goals in 31 games."
    },
    {
     "id": "n",
-    "at": 6.0,
-    "end": 9.39,
+    "at": 7.347,
+    "end": 10.737,
     "sub": "More than he managed in any other league season, by 8."
    }
   ]
  },
  "e-lewa": {
-  "dur": 10.654,
+  "dur": 12.141,
   "cues": [
    {
     "id": "w",
     "at": 0.0,
-    "end": 3.065,
+    "end": 4.551,
     "sub": "Lewandowski. Bayern, 2020/21."
    },
    {
     "id": "g",
-    "at": 3.325,
-    "end": 5.879,
+    "at": 4.811,
+    "end": 7.365,
     "sub": "41 goals in 29 games."
    },
    {
     "id": "n",
-    "at": 6.139,
-    "end": 9.854,
+    "at": 7.625,
+    "end": 11.341,
     "sub": "The most anyone has scored in a Bundesliga season this century."
    }
   ]
@@ -224,7 +224,7 @@
   ]
  },
  "k-verdict": {
-  "dur": 7.779,
+  "dur": 9.543,
   "cues": [
    {
     "id": "v",
@@ -241,8 +241,8 @@
    {
     "id": "v3",
     "at": 3.957,
-    "end": 6.929,
-    "sub": "Did it in more places than anyone, Ibrahimovic."
+    "end": 8.693,
+    "sub": "Best career overall, Ibrahimovic. He did it in more places than anyone."
    }
   ]
  },

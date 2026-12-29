@@ -6,9 +6,15 @@ wav, the scene wav is built by joining those cues with the same gaps the timing
 records, and timing.json is written from the same numbers. One pass, one source
 of truth, so a cue and its caption cannot drift apart.
 """
-import json, os, subprocess
+import json
+import os, os, subprocess
 
-CUE_GAP = 0.26          # breath between sentences inside a scene
+# Breath between sentences inside a scene. Overridable per episode, because
+# episode 007 gained a scene and landed 3 frames under the Shorts cap, and
+# shaving 50ms off each breath buys 1.5s where trimming the scene gaps would
+# have made the read feel rushed. Changing the default would silently desync
+# every other episode the next time it was re-timed.
+CUE_GAP = float(os.environ.get("CUE_GAP", "0.26"))
 import sys, os
 EP = sys.argv[1] if len(sys.argv) > 1 else "6"
 SRC = OUT = f"public/audio-ep{EP}"

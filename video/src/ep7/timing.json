@@ -1,6 +1,6 @@
 {
  "a-hook": {
-  "dur": 9.336,
+  "dur": 9.236,
   "cues": [
    {
     "id": "buf",
@@ -10,20 +10,20 @@
    },
    {
     "id": "cas",
-    "at": 2.443,
-    "end": 5.09,
+    "at": 2.393,
+    "end": 5.04,
     "sub": "Gianluigi Buffon. Iker Casillas."
    },
    {
     "id": "q",
-    "at": 5.35,
-    "end": 8.786,
+    "at": 5.25,
+    "end": 8.686,
     "sub": "Two keepers, one era. But who was actually better?"
    }
   ]
  },
  "b-gap": {
-  "dur": 11.715,
+  "dur": 11.615,
   "cues": [
    {
     "id": "cas",
@@ -33,20 +33,20 @@
    },
    {
     "id": "buf",
-    "at": 3.093,
-    "end": 6.529,
+    "at": 3.043,
+    "end": 6.479,
     "sub": "Buffon reached the final three times, and lost all three."
    },
    {
     "id": "yrs",
-    "at": 6.789,
-    "end": 11.015,
+    "at": 6.689,
+    "end": 10.915,
     "sub": "2003. 2015. 2017."
    }
   ]
  },
  "c-title": {
-  "dur": 4.386,
+  "dur": 4.336,
   "cues": [
    {
     "id": "f",
@@ -56,14 +56,14 @@
    },
    {
     "id": "p",
-    "at": 2.21,
-    "end": 3.836,
+    "at": 2.16,
+    "end": 3.786,
     "sub": "This is prime for prime."
    }
   ]
  },
  "d-rules": {
-  "dur": 10.012,
+  "dur": 9.962,
   "cues": [
    {
     "id": "set",
@@ -73,14 +73,14 @@
    },
    {
     "id": "fair",
-    "at": 5.229,
-    "end": 9.362,
+    "at": 5.179,
+    "end": 9.312,
     "sub": "34 games each, near enough. Same questions for both."
    }
   ]
  },
  "e-saves": {
-  "dur": 9.201,
+  "dur": 9.101,
   "cues": [
    {
     "id": "c",
@@ -90,20 +90,20 @@
    },
    {
     "id": "b",
-    "at": 3.046,
-    "end": 4.672,
+    "at": 2.996,
+    "end": 4.622,
     "sub": "Buffon, 99."
    },
    {
     "id": "rate",
-    "at": 4.932,
-    "end": 8.601,
+    "at": 4.832,
+    "end": 8.501,
     "sub": "Casillas was simply busier. More than 3 saves a game."
    }
   ]
  },
  "f-concede": {
-  "dur": 9.065,
+  "dur": 8.965,
   "cues": [
    {
     "id": "b",
@@ -113,20 +113,20 @@
    },
    {
     "id": "c",
-    "at": 2.954,
-    "end": 4.579,
+    "at": 2.904,
+    "end": 4.529,
     "sub": "Casillas, 38."
    },
    {
     "id": "per",
-    "at": 4.839,
-    "end": 8.415,
+    "at": 4.739,
+    "end": 8.315,
     "sub": "0.76 a game, against 1.09."
    }
   ]
  },
  "g-clean": {
-  "dur": 9.39,
+  "dur": 9.29,
   "cues": [
    {
     "id": "b",
@@ -136,20 +136,20 @@
    },
    {
     "id": "c",
-    "at": 3.929,
-    "end": 6.344,
+    "at": 3.879,
+    "end": 6.294,
     "sub": "Casillas, closer to one in 3."
    },
    {
     "id": "n",
-    "at": 6.604,
-    "end": 8.74,
+    "at": 6.504,
+    "end": 8.64,
     "sub": "17, against 13."
    }
   ]
  },
  "h-rate": {
-  "dur": 10.991,
+  "dur": 10.941,
   "cues": [
    {
     "id": "r",
@@ -159,14 +159,14 @@
    },
    {
     "id": "fair",
-    "at": 5.786,
-    "end": 10.291,
+    "at": 5.736,
+    "end": 10.241,
     "sub": "But that gap is not all goalkeeping. One of them had a better defence in front of him."
    }
   ]
  },
  "i-country": {
-  "dur": 15.384,
+  "dur": 15.284,
   "cues": [
    {
     "id": "both",
@@ -176,20 +176,20 @@
    },
    {
     "id": "buf",
-    "at": 3.232,
-    "end": 8.666,
+    "at": 3.182,
+    "end": 8.616,
     "sub": "Buffon in 2006, with a record 5 clean sheets, and the best keeper award."
    },
    {
     "id": "cas",
-    "at": 8.926,
-    "end": 14.684,
+    "at": 8.826,
+    "end": 14.584,
     "sub": "Casillas in 2010, and the Golden Glove. Then 2 European Championships on top."
    }
   ]
  },
  "j-award": {
-  "dur": 12.926,
+  "dur": 12.826,
   "cues": [
    {
     "id": "w",
@@ -199,20 +199,20 @@
    },
    {
     "id": "tie",
-    "at": 4.068,
-    "end": 7.505,
+    "at": 4.018,
+    "end": 7.455,
     "sub": "They won it 5 times each. Nobody has ever won it more."
    },
    {
     "id": "how",
-    "at": 7.765,
-    "end": 12.176,
+    "at": 7.665,
+    "end": 12.076,
     "sub": "Casillas won 5 in a row. Buffon won his across 14 years."
    }
   ]
  },
  "k-cas": {
-  "dur": 12.873,
+  "dur": 12.773,
   "cues": [
    {
     "id": "t",
@@ -222,20 +222,20 @@
    },
    {
     "id": "a",
-    "at": 2.907,
-    "end": 6.808,
+    "at": 2.857,
+    "end": 6.758,
     "sub": "177 appearances. 57 clean sheets."
    },
    {
     "id": "b",
-    "at": 7.068,
-    "end": 12.223,
+    "at": 6.968,
+    "end": 12.123,
     "sub": "20 seasons in a row. The first keeper ever to win 100 games in the competition."
    }
   ]
  },
  "l-buf": {
-  "dur": 10.69,
+  "dur": 10.59,
   "cues": [
    {
     "id": "t",
@@ -245,20 +245,37 @@
    },
    {
     "id": "a",
-    "at": 2.164,
-    "end": 5.554,
+    "at": 2.114,
+    "end": 5.504,
     "sub": "Goalkeeper of the year in Serie A 13 times."
    },
    {
     "id": "b",
-    "at": 5.814,
-    "end": 10.04,
+    "at": 5.714,
+    "end": 9.94,
     "sub": "974 minutes without conceding. Still the record."
    }
   ]
  },
+ "l2-pens": {
+  "dur": 6.247,
+  "cues": [
+   {
+    "id": "o",
+    "at": 0.0,
+    "end": 1.625,
+    "sub": "And then there are penalties."
+   },
+   {
+    "id": "n",
+    "at": 1.835,
+    "end": 5.597,
+    "sub": "Buffon saved 30 across his career. Casillas, 20."
+   }
+  ]
+ },
  "m-serieb": {
-  "dur": 7.415,
+  "dur": 7.365,
   "cues": [
    {
     "id": "s",
@@ -268,14 +285,14 @@
    },
    {
     "id": "w",
-    "at": 4.207,
-    "end": 6.715,
+    "at": 4.157,
+    "end": 6.665,
     "sub": "World Cup winner. Playing in Serie B."
    }
   ]
  },
  "n-ballon": {
-  "dur": 7.229,
+  "dur": 7.179,
   "cues": [
    {
     "id": "b",
@@ -285,14 +302,14 @@
    },
    {
     "id": "g",
-    "at": 4.115,
-    "end": 6.529,
+    "at": 4.065,
+    "end": 6.479,
     "sub": "A goalkeeper. Second in the world."
    }
   ]
  },
  "o-verdict": {
-  "dur": 12.226,
+  "dur": 12.126,
   "cues": [
    {
     "id": "t",
@@ -302,20 +319,20 @@
    },
    {
     "id": "l",
-    "at": 3.789,
-    "end": 8.155,
+    "at": 3.739,
+    "end": 8.105,
     "sub": "Best of the decade. Best of 25 years. Best of the century."
    },
    {
     "id": "r",
-    "at": 8.415,
-    "end": 11.526,
+    "at": 8.315,
+    "end": 11.426,
     "sub": "Three times, Buffon first. Casillas second."
    }
   ]
  },
  "p-but": {
-  "dur": 10.926,
+  "dur": 10.826,
   "cues": [
    {
     "id": "b",
@@ -325,20 +342,20 @@
    },
    {
     "id": "c",
-    "at": 2.489,
-    "end": 6.297,
+    "at": 2.439,
+    "end": 6.247,
     "sub": "Casillas has 3 European Cups. Buffon has none."
    },
    {
     "id": "h",
-    "at": 6.557,
-    "end": 10.226,
+    "at": 6.457,
+    "end": 10.126,
     "sub": "And he has the one medal Buffon chased for 20 years and never got."
    }
   ]
  },
  "q-last": {
-  "dur": 4.204,
+  "dur": 4.154,
   "cues": [
    {
     "id": "n",
@@ -348,14 +365,14 @@
    },
    {
     "id": "m",
-    "at": 1.932,
-    "end": 3.604,
+    "at": 1.882,
+    "end": 3.554,
     "sub": "The medals say Casillas."
    }
   ]
  },
  "r-close": {
-  "dur": 3.997,
+  "dur": 3.947,
   "cues": [
    {
     "id": "w",
@@ -365,8 +382,8 @@
    },
    {
     "id": "a",
-    "at": 1.7,
-    "end": 3.697,
+    "at": 1.65,
+    "end": 3.647,
     "sub": "And what would you like me to make next?"
    }
   ]

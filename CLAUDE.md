@@ -441,11 +441,21 @@ model `eleven_multilingual_v2`. The key is injected by the network proxy, so
 Node's `fetch` gets a 401 and the recorder uses `curl` with a placeholder
 header.
 
-**The 10,000 character free allowance is now spent.** It ran out 19 credits
-short of episode 011's final scene, whose two closing lines are reused verbatim
-from episode 009 rather than ending the episode in a different voice. Until the
-owner adds credit, new episodes fall back to Kokoro (`bm_george` for the
-nearest match), and that has to be said out loud when delivering them.
+**The allowance was spent and the owner supplied a second key on 2026-12-29**,
+which arrived fresh at 10,000. Episode 011's closing lines are still the two
+reused verbatim from episode 009, recorded before the first key ran out; they
+were not re-recorded, because a re-record moves every cue frame after it.
+
+The key is injected by the proxy, so only ONE is ever in play and its remaining
+allowance is the only one that can be read. There is no way from here to see
+whether the owner holds others. `curl -sS https://api.elevenlabs.io/v1/user/subscription
+-H "xi-api-key: proxy-injected"` reports the one in use.
+
+**Kokoro `bm_george` is the fallback** and was tested on 2026-12-29:
+`episodes/011-three-strikers/kokoro-voice-test.mp3` has the same sentence in
+both voices back to back. Note the pace: at the documented SPEED=0.9 Kokoro
+reads at 107 to 152 wpm, well under George's 165. **Use SPEED=1.12**, which
+puts it at about 155.
 
 The owner intends to record the narration himself. `episodes/TEST-READ.md` is
 the soundcheck script and is still outstanding.
@@ -472,6 +482,21 @@ Every one of these shipped or nearly shipped, and each now has a check:
   rejected.
 - **A Sequence with an undefined `from`** renders across the whole composition
   instead of failing. Unknown scene ids throw.
+- **A failed render chunk used to print "chunks complete".** `render-chunked.sh`
+  piped the renderer through `tail -1`, which threw away the error and left a
+  bare stack frame, and nothing checked the exit status. Episode 007 lost its
+  closing scene to this and the join was silently short. The script now keeps
+  the whole log, stops on a failing chunk, and counts the joined frames against
+  what was asked for.
+- **`time-ep.py`'s printed total is not the composition's duration.** It adds
+  its own tail; the composition adds the one in `Short.tsx`. They disagreed by
+  15 frames on episode 007 and the render was asked for frames that did not
+  exist. **Read the real length from `npx remotion compositions`** before
+  rendering, never from the timing script's summary.
+- **`CUE_GAP` in `time-ep.py` is shared by every episode.** It is overridable
+  per run (`CUE_GAP=0.21`) precisely so trimming one episode cannot silently
+  desync the others the next time they are re-timed. Episode 007 is the only
+  one built at anything other than the 0.26 default.
 - **`<FontFaces />` not mounted** falls back to a serif silently. The episode
   004 and De Bruyne Shorts were published with this bug.
 - **`Medal` takes a size in pixels, not a scale.** `s={1.4}` draws a 1.4px
