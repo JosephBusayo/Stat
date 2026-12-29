@@ -1,0 +1,436 @@
+{
+ "_what": "Episode 007, Buffon against Casillas. Tier 1 is our own provider cache; tier 2 is the published record, read 2026-12-29.",
+ "_the_one_rule": "Nothing here may reach a frame unless this file holds it with a source.",
+ "provider": {
+  "_source": "SportsAPIPro Champions League top-player lists, already cached. No new requests were spent.",
+  "_censored": "These are top-50 lists per category. A keeper appears in a season only where he PLACED. So a season can carry clean sheets but no saves, and summing across all shared seasons mixes complete and incomplete rows. Only the matched set below is safe to put on screen.",
+  "matched_club_seasons": {
+   "_why": "Four Champions League seasons where BOTH men have a complete row AND both were at their peak club, Juventus against Real Madrid. 34 games against 35, so the sample sizes are almost identical.",
+   "buffon": {
+    "seasons": [
+     "03/04",
+     "04/05",
+     "09/10",
+     "14/15"
+    ],
+    "games": 34,
+    "saves": 99,
+    "cleanSheets": 17,
+    "conceded": 26,
+    "savesPerGame": 2.91,
+    "concededPerGame": 0.76,
+    "cleanSheetPct": 50,
+    "savePct": 79.2
+   },
+   "casillas": {
+    "seasons": [
+     "03/04",
+     "04/05",
+     "09/10",
+     "14/15"
+    ],
+    "games": 35,
+    "saves": 115,
+    "cleanSheets": 13,
+    "conceded": 38,
+    "savesPerGame": 3.29,
+    "concededPerGame": 1.09,
+    "cleanSheetPct": 37,
+    "savePct": 75.2
+   }
+  },
+  "per_season": {
+   "Buffon": {
+    "03/04": {
+     "appearances": 6,
+     "saves": 16,
+     "cleanSheet": 1,
+     "goalsConceded": 6
+    },
+    "04/05": {
+     "appearances": 9,
+     "saves": 25,
+     "cleanSheet": 7,
+     "goalsConceded": 3
+    },
+    "05/06": {
+     "appearances": 4,
+     "cleanSheet": 1
+    },
+    "08/09": {
+     "appearances": 3,
+     "cleanSheet": 1
+    },
+    "09/10": {
+     "appearances": 6,
+     "saves": 22,
+     "cleanSheet": 3,
+     "goalsConceded": 7
+    },
+    "12/13": {
+     "appearances": 10,
+     "saves": 40,
+     "cleanSheet": 5,
+     "goalsConceded": 8
+    },
+    "13/14": {
+     "appearances": 6,
+     "saves": 9,
+     "goalsConceded": 9
+    },
+    "14/15": {
+     "appearances": 13,
+     "saves": 36,
+     "cleanSheet": 6,
+     "goalsConceded": 10
+    },
+    "15/16": {
+     "appearances": 8,
+     "saves": 24,
+     "cleanSheet": 3,
+     "goalsConceded": 9
+    },
+    "16/17": {
+     "appearances": 12,
+     "saves": 21,
+     "cleanSheet": 8,
+     "goalsConceded": 7
+    },
+    "17/18": {
+     "appearances": 9,
+     "saves": 23,
+     "cleanSheet": 2,
+     "goalsConceded": 12
+    },
+    "18/19": {
+     "appearances": 5,
+     "cleanSheet": 1
+    },
+    "19/20": {
+     "appearances": 1,
+     "cleanSheet": 1
+    },
+    "20/21": {
+     "appearances": 1,
+     "cleanSheet": 1
+    }
+   },
+   "Casillas": {
+    "03/04": {
+     "appearances": 9,
+     "saves": 39,
+     "cleanSheet": 3,
+     "goalsConceded": 10
+    },
+    "04/05": {
+     "appearances": 8,
+     "saves": 27,
+     "cleanSheet": 3,
+     "goalsConceded": 10
+    },
+    "05/06": {
+     "appearances": 7,
+     "saves": 22,
+     "cleanSheet": 2,
+     "goalsConceded": 7
+    },
+    "06/07": {
+     "appearances": 7,
+     "saves": 30,
+     "cleanSheet": 1,
+     "goalsConceded": 10
+    },
+    "07/08": {
+     "appearances": 8,
+     "saves": 30,
+     "cleanSheet": 1,
+     "goalsConceded": 13
+    },
+    "08/09": {
+     "appearances": 7,
+     "saves": 20,
+     "cleanSheet": 2,
+     "goalsConceded": 10
+    },
+    "09/10": {
+     "appearances": 8,
+     "saves": 18,
+     "cleanSheet": 2,
+     "goalsConceded": 9
+    },
+    "10/11": {
+     "appearances": 11,
+     "saves": 24,
+     "cleanSheet": 7,
+     "goalsConceded": 6
+    },
+    "11/12": {
+     "appearances": 10,
+     "saves": 28,
+     "cleanSheet": 5,
+     "goalsConceded": 7
+    },
+    "13/14": {
+     "appearances": 13,
+     "saves": 47,
+     "cleanSheet": 5,
+     "goalsConceded": 9
+    },
+    "14/15": {
+     "appearances": 10,
+     "saves": 31,
+     "cleanSheet": 5,
+     "goalsConceded": 9
+    },
+    "15/16": {
+     "appearances": 6,
+     "saves": 18,
+     "cleanSheet": 1,
+     "goalsConceded": 8
+    },
+    "16/17": {
+     "appearances": 8,
+     "saves": 18,
+     "cleanSheet": 3,
+     "goalsConceded": 6
+    },
+    "17/18": {
+     "appearances": 3,
+     "cleanSheet": 2
+    },
+    "18/19": {
+     "appearances": 10,
+     "saves": 22,
+     "cleanSheet": 1,
+     "goalsConceded": 15
+    }
+   }
+  },
+  "clubs": {
+   "Buffon 03/04": "Juventus",
+   "Buffon 04/05": "Juventus",
+   "Buffon 05/06": "Juventus",
+   "Buffon 08/09": "Juventus",
+   "Buffon 09/10": "Juventus",
+   "Buffon 12/13": "Juventus",
+   "Buffon 13/14": "Juventus",
+   "Buffon 14/15": "Juventus",
+   "Buffon 15/16": "Juventus",
+   "Buffon 16/17": "Juventus",
+   "Buffon 17/18": "Juventus",
+   "Buffon 18/19": "Paris Saint-Germain",
+   "Buffon 19/20": "Juventus",
+   "Buffon 20/21": "Juventus",
+   "Casillas 03/04": "Real Madrid",
+   "Casillas 04/05": "Real Madrid",
+   "Casillas 05/06": "Real Madrid",
+   "Casillas 06/07": "Real Madrid",
+   "Casillas 07/08": "Real Madrid",
+   "Casillas 08/09": "Real Madrid",
+   "Casillas 09/10": "Real Madrid",
+   "Casillas 10/11": "Real Madrid",
+   "Casillas 11/12": "Real Madrid",
+   "Casillas 13/14": "Real Madrid",
+   "Casillas 14/15": "Real Madrid",
+   "Casillas 15/16": "FC Porto",
+   "Casillas 16/17": "FC Porto",
+   "Casillas 17/18": "FC Porto",
+   "Casillas 18/19": "FC Porto"
+  },
+  "buffon_missing_ucl_seasons": {
+   "years": [
+    "06/07",
+    "07/08",
+    "10/11",
+    "11/12"
+   ],
+   "_why": "Juventus were not in the Champions League. 06/07 they were in Serie B. This is history, not a hole in the data."
+  }
+ },
+ "honours": {
+  "_source": "Wikipedia article honours and individual sections, wikitext read via the MediaWiki API 2026-12-29",
+  "buffon": {
+   "club": {
+    "Serie A": 10,
+    "Serie B": 1,
+    "Coppa Italia": 5,
+    "Supercoppa Italiana": 6,
+    "UEFA Cup": 1,
+    "Ligue 1": 1,
+    "Trophee des Champions": 1
+   },
+   "ucl_won": 0,
+   "ucl_finals_lost": [
+    "2002-03",
+    "2014-15",
+    "2016-17"
+   ],
+   "country": {
+    "World Cup": [
+     "2006"
+    ],
+    "Euro": [],
+    "Euro_runner_up": [
+     "2012"
+    ]
+   },
+   "_serie_a_note": "Ten, not twelve. Juventus were stripped of 2004-05 and 2005-06 over Calciopoli and the published honours list correctly omits them. Never say twelve."
+  },
+  "casillas": {
+   "club": {
+    "La Liga": 5,
+    "Copa del Rey": 2,
+    "Supercopa de Espana": 4,
+    "UEFA Super Cup": 2,
+    "FIFA Club World Cup": 1,
+    "Intercontinental Cup": 1,
+    "Primeira Liga": 1,
+    "Supertaca": 1
+   },
+   "ucl_won": 3,
+   "ucl_won_years": [
+    "1999-2000",
+    "2001-02",
+    "2013-14"
+   ],
+   "ucl_finals_lost": [],
+   "country": {
+    "World Cup": [
+     "2010"
+    ],
+    "Euro": [
+     "2008",
+     "2012"
+    ],
+    "Euro_runner_up": []
+   }
+  }
+ },
+ "individual": {
+  "_source": "Wikipedia article honours and individual sections, wikitext read via the MediaWiki API 2026-12-29",
+  "iffhs_worlds_best_goalkeeper": {
+   "buffon": [
+    "2003",
+    "2004",
+    "2006",
+    "2007",
+    "2017"
+   ],
+   "casillas": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "_tied": "Five each. A record they share with Manuel Neuer. NEVER say one won it more than the other.",
+   "_shape": "Casillas won five in a row. Buffon won his across fourteen years."
+  },
+  "iffhs_era_rankings": {
+   "_what": "Three times the same body ranked goalkeepers across a long period. Three times, the same one two.",
+   "Decade 2001-2010": {
+    "1st": "Buffon",
+    "2nd": "Casillas"
+   },
+   "Past 25 Years 1987-2012": {
+    "1st": "Buffon",
+    "2nd": "Casillas"
+   },
+   "21st Century 2001-2020": {
+    "1st": "Buffon",
+    "2nd": "Casillas"
+   }
+  },
+  "world_cup_best_goalkeeper": {
+   "buffon": "Yashin Award 2006, plus a record five clean sheets in the tournament",
+   "casillas": "Golden Glove 2010",
+   "_both": "Each was named the best goalkeeper at the World Cup his country won."
+  },
+  "ballon_dor": {
+   "buffon": "runner up 2006, fourth 2017",
+   "casillas": "no placing listed on his article",
+   "_careful": "Say only that Buffon finished second in 2006. Do NOT claim Casillas never placed; the absence of a line on his article is not a published zero."
+  },
+  "buffon_other": {
+   "Serie A Goalkeeper of the Year": 13,
+   "serie_a_record_minutes_unbeaten": {
+    "value": 974,
+    "_quote": "he set the new all time record at 974 consecutive minutes without conceding a goal",
+    "_ended": "Andrea Belotti, penalty, 48th minute, 20 March 2016",
+    "_scope": "A Serie A record. NOT a world record."
+   },
+   "UEFA Team of the Year": [
+    "2003",
+    "2004",
+    "2006",
+    "2016",
+    "2017"
+   ],
+   "FIFA FIFPro World XI": [
+    "2006",
+    "2007",
+    "2017"
+   ]
+  },
+  "casillas_other": {
+   "ucl_appearances": {
+    "value": 177,
+    "rank": 2,
+    "_behind": "Cristiano Ronaldo",
+    "_note": "excludes 4 qualifying appearances"
+   },
+   "ucl_clean_sheets": {
+    "value": 57,
+    "rank": 2,
+    "_behind": "Manuel Neuer",
+    "_note": "excludes 2 in qualifying"
+   },
+   "ucl_wins": {
+    "value": 101,
+    "rank": 3,
+    "_behind": "Cristiano Ronaldo and Thomas Muller"
+   },
+   "ucl_consecutive_seasons": {
+    "value": 20,
+    "rank": 1
+   },
+   "ucl_firsts": [
+    "first goalkeeper to win 100 Champions League matches",
+    "youngest goalkeeper to play in a Champions League final, 19 years and 4 days",
+    "youngest goalkeeper to win one"
+   ],
+   "UEFA Team of the Year": [
+    "2007",
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "FIFA FIFPro World XI": [
+    "2008",
+    "2009",
+    "2010",
+    "2011",
+    "2012"
+   ],
+   "La Liga Zamora Trophy": [
+    "2007-08"
+   ],
+   "La Liga Best Goalkeeper": [
+    "2009",
+    "2012"
+   ]
+  }
+ },
+ "traps": {
+  "1_censored_lists": "Provider rows are top-50 placings. Only the four matched club seasons may be put on screen.",
+  "2_buffon_ucl_gaps": "06/07, 07/08, 10/11, 11/12: Juventus were not in the competition. Never show it as a gap in his record.",
+  "3_porto": "Casillas 15/16 and 16/17 were at Porto, different opposition. Excluded from the headline comparison.",
+  "4_save_rate": "A save percentage rewards the keeper with the worse defence in front of him. The honest line is that Casillas had more to do. Never say one was simply better at saving.",
+  "5_calciopoli": "Ten Serie A titles, not twelve.",
+  "6_iffhs_tie": "Five each. Tied.",
+  "7_yashin_trophy": "The Ballon d'Or Yashin Trophy began in 2019, after both. Neither could win it. It is NOT the same thing as the World Cup Yashin Award, which Buffon won in 2006.",
+  "8_colour": "Juventus black and white against Real Madrid white is two monochromes and will not carry the cut paper style. Use Italy blue for Buffon and Spain red for Casillas. Both men captained those sides to a World Cup."
+ }
+}

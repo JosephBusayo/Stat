@@ -1,0 +1,345 @@
+[
+ {
+  "id": "a-hook",
+  "gap": 0.55,
+  "c": [
+   [
+    "buf",
+    "If you know ball, you know these two.",
+    "If you know ball, you know these two."
+   ],
+   [
+    "cas",
+    "Gianluigi Buffon. Iker Casillas.",
+    "Gianluigi Buffon. Iker Casillas."
+   ],
+   [
+    "q",
+    "Two keepers, one era. But who was actually better?",
+    "Two keepers, one era. But who was actually better?"
+   ]
+  ]
+ },
+ {
+  "id": "b-gap",
+  "gap": 0.7,
+  "c": [
+   [
+    "cas",
+    "Casillas won the Champions League three times.",
+    "Casillas won the Champions League three times."
+   ],
+   [
+    "buf",
+    "Buffon reached the final three times, and lost all three.",
+    "Buffon reached the final three times, and lost all three."
+   ],
+   [
+    "yrs",
+    "Two thousand and three. Twenty fifteen. Twenty seventeen.",
+    "2003. 2015. 2017."
+   ]
+  ]
+ },
+ {
+  "id": "c-title",
+  "gap": 0.55,
+  "c": [
+   [
+    "f",
+    "So park the trophies for a minute.",
+    "So park the trophies for a minute."
+   ],
+   [
+    "p",
+    "This is prime for prime.",
+    "This is prime for prime."
+   ]
+  ]
+ },
+ {
+  "id": "d-rules",
+  "gap": 0.65,
+  "c": [
+   [
+    "set",
+    "Four Champions League seasons where both men played, Juventus against Real Madrid.",
+    "Four Champions League seasons where both men played, Juventus against Real Madrid."
+   ],
+   [
+    "fair",
+    "Thirty four games each, near enough. Same questions for both.",
+    "34 games each, near enough. Same questions for both."
+   ]
+  ]
+ },
+ {
+  "id": "e-saves",
+  "gap": 0.6,
+  "c": [
+   [
+    "c",
+    "Saves. Casillas, a hundred and fifteen.",
+    "Saves. Casillas, 115."
+   ],
+   [
+    "b",
+    "Buffon, ninety nine.",
+    "Buffon, 99."
+   ],
+   [
+    "rate",
+    "Casillas was simply busier. More than three saves a game.",
+    "Casillas was simply busier. More than 3 saves a game."
+   ]
+  ]
+ },
+ {
+  "id": "f-concede",
+  "gap": 0.65,
+  "c": [
+   [
+    "b",
+    "Goals conceded. Buffon, twenty six.",
+    "Goals conceded. Buffon, 26."
+   ],
+   [
+    "c",
+    "Casillas, thirty eight.",
+    "Casillas, 38."
+   ],
+   [
+    "per",
+    "Nought point seven six a game, against one point nought nine.",
+    "0.76 a game, against 1.09."
+   ]
+  ]
+ },
+ {
+  "id": "g-clean",
+  "gap": 0.65,
+  "c": [
+   [
+    "b",
+    "Clean sheets. Buffon kept one in every two games he played.",
+    "Clean sheets. Buffon kept one in every 2 games he played."
+   ],
+   [
+    "c",
+    "Casillas, closer to one in three.",
+    "Casillas, closer to one in 3."
+   ],
+   [
+    "n",
+    "Seventeen, against thirteen.",
+    "17, against 13."
+   ]
+  ]
+ },
+ {
+  "id": "h-rate",
+  "gap": 0.7,
+  "c": [
+   [
+    "r",
+    "Shots on target saved. Buffon, seventy nine percent. Casillas, seventy five.",
+    "Shots on target saved. Buffon, 79%. Casillas, 75%."
+   ],
+   [
+    "fair",
+    "But that gap is not all goalkeeping. One of them had a better defence in front of him.",
+    "But that gap is not all goalkeeping. One of them had a better defence in front of him."
+   ]
+  ]
+ },
+ {
+  "id": "i-country",
+  "gap": 0.7,
+  "c": [
+   [
+    "both",
+    "Now the country. Both of them won the World Cup.",
+    "Now the country. Both of them won the World Cup."
+   ],
+   [
+    "buf",
+    "Buffon in two thousand and six, with a record five clean sheets, and the best keeper award.",
+    "Buffon in 2006, with a record 5 clean sheets, and the best keeper award."
+   ],
+   [
+    "cas",
+    "Casillas in twenty ten, and the Golden Glove. Then two European Championships on top.",
+    "Casillas in 2010, and the Golden Glove. Then 2 European Championships on top."
+   ]
+  ]
+ },
+ {
+  "id": "j-award",
+  "gap": 0.75,
+  "c": [
+   [
+    "w",
+    "World's best goalkeeper. The award that only keepers can win.",
+    "World's best goalkeeper. The award that only keepers can win."
+   ],
+   [
+    "tie",
+    "They won it five times each. Nobody has ever won it more.",
+    "They won it 5 times each. Nobody has ever won it more."
+   ],
+   [
+    "how",
+    "Casillas won five in a row. Buffon won his across fourteen years.",
+    "Casillas won 5 in a row. Buffon won his across 14 years."
+   ]
+  ]
+ },
+ {
+  "id": "k-cas",
+  "gap": 0.65,
+  "c": [
+   [
+    "t",
+    "And in Europe, Casillas owns the record book.",
+    "And in Europe, Casillas owns the record book."
+   ],
+   [
+    "a",
+    "A hundred and seventy seven appearances. Fifty seven clean sheets.",
+    "177 appearances. 57 clean sheets."
+   ],
+   [
+    "b",
+    "Twenty seasons in a row. The first keeper ever to win a hundred games in the competition.",
+    "20 seasons in a row. The first keeper ever to win 100 games in the competition."
+   ]
+  ]
+ },
+ {
+  "id": "l-buf",
+  "gap": 0.65,
+  "c": [
+   [
+    "t",
+    "Buffon's records are Italian.",
+    "Buffon's records are Italian."
+   ],
+   [
+    "a",
+    "Goalkeeper of the year in Serie A thirteen times.",
+    "Goalkeeper of the year in Serie A 13 times."
+   ],
+   [
+    "b",
+    "Nine hundred and seventy four minutes without conceding. Still the record.",
+    "974 minutes without conceding. Still the record."
+   ]
+  ]
+ },
+ {
+  "id": "m-serieb",
+  "gap": 0.7,
+  "c": [
+   [
+    "s",
+    "And when Juventus were sent down to the second division, he went with them.",
+    "And when Juventus were sent down to the second division, he went with them."
+   ],
+   [
+    "w",
+    "World Cup winner. Playing in Serie B.",
+    "World Cup winner. Playing in Serie B."
+   ]
+  ]
+ },
+ {
+  "id": "n-ballon",
+  "gap": 0.7,
+  "c": [
+   [
+    "b",
+    "In two thousand and six, Buffon finished second in the Ballon d'Or.",
+    "In 2006, Buffon finished second in the Ballon d'Or."
+   ],
+   [
+    "g",
+    "A goalkeeper. Second in the world.",
+    "A goalkeeper. Second in the world."
+   ]
+  ]
+ },
+ {
+  "id": "o-verdict",
+  "gap": 0.7,
+  "c": [
+   [
+    "t",
+    "Three times, the same people ranked the goalkeepers of an era.",
+    "Three times, the same people ranked the goalkeepers of an era."
+   ],
+   [
+    "l",
+    "Best of the decade. Best of twenty five years. Best of the century.",
+    "Best of the decade. Best of 25 years. Best of the century."
+   ],
+   [
+    "r",
+    "Three times, Buffon first. Casillas second.",
+    "Three times, Buffon first. Casillas second."
+   ]
+  ]
+ },
+ {
+  "id": "p-but",
+  "gap": 0.7,
+  "c": [
+   [
+    "b",
+    "But football is not an opinion poll.",
+    "But football is not an opinion poll."
+   ],
+   [
+    "c",
+    "Casillas has three European Cups. Buffon has none.",
+    "Casillas has 3 European Cups. Buffon has none."
+   ],
+   [
+    "h",
+    "And he has the one medal Buffon chased for twenty years and never got.",
+    "And he has the one medal Buffon chased for 20 years and never got."
+   ]
+  ]
+ },
+ {
+  "id": "q-last",
+  "gap": 0.6,
+  "c": [
+   [
+    "n",
+    "So the experts say Buffon.",
+    "So the experts say Buffon."
+   ],
+   [
+    "m",
+    "The medals say Casillas.",
+    "The medals say Casillas."
+   ]
+  ]
+ },
+ {
+  "id": "r-close",
+  "gap": 0.3,
+  "c": [
+   [
+    "w",
+    "So, who are you picking?",
+    "So, who are you picking?"
+   ],
+   [
+    "a",
+    "And what would you like me to make next?",
+    "And what would you like me to make next?"
+   ]
+  ]
+ }
+]
