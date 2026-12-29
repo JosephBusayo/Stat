@@ -442,6 +442,18 @@
    "But a live request for Buffon and Casillas returns 5 fields, not 108, for Champions League 2012/13, 2013/14 and 2014/15. These are pre 2015/16 era rows and the penalty fields are simply absent."
   ],
   "_so": "Do not put a penalty figure on screen for either keeper. A career penalty save total would have to come from somewhere else entirely, and would then need the same figure for both men measured the same way, or it is not a comparison.",
-  "_do_not_probe_again": "Four requests were spent confirming this on 2026-12-29."
+  "_do_not_probe_again": "Four requests were spent confirming this on 2026-12-29.",
+  "_owner_supplied_2026_12_29": {
+   "_what_he_sent": "A Google AI Overview citing Transfermarkt: Buffon 30 saved of 117 faced (25.6%); Casillas 19 saved, 79 not saved.",
+   "_why_it_still_cannot_go_on_screen": [
+    "Transfermarkt is on the project's refusal list, so we cannot read the primary source to confirm either figure. A Google AI Overview is a summary of it, not a read of it.",
+    "Buffon's 30 is consistent across every independent source found.",
+    "Casillas is NOT. Independent sources give 23 (Sports Brief, Footballdive, Khelnow, all citing Transfermarkt), 20 (Sportskeeda, Sportsdunia), and 11 for La Liga alone.",
+    "NO independent source gives 19 for Casillas. 19 is the figure those same lists give for PEPE REINA. That is the signature of a cross contaminated summary, and it is the exact class of error this project has shipped before by matching on the wrong person.",
+    "The gap is the whole story and it is not stable: 30 against 23 is seven, against 20 is ten, against 19 is eleven.",
+    "Every total is 'recorded in a database'. Coverage of penalty events is thinner for the 1990s and 2000s, so each is a FLOOR, and a save PERCENTAGE needs a denominator the source itself says is not verified."
+   ],
+   "_decision": "Left out, per the owner's own instruction that if it is not possible we leave it out. Revisit only with a figure for BOTH men, from one source, measured the same way, that we are permitted to read."
+  }
  }
 }
