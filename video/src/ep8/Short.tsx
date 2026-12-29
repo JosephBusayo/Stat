@@ -139,8 +139,8 @@ const Stars: React.FC = () => <AbsoluteFill><Split /><Watermark />
 
 const Cups: React.FC = () => <AbsoluteFill><Bg c="blue" /><Watermark light />
   <Label text="IN THOSE YEARS" x={540} y={250} at={0} color={C.chalk} ink={C.ink} size={38} rot={-1} />
-  <Medal x={420} y={520} at={cue("j-cups", "t") + 4} won s={1.5} />
-  <Medal x={660} y={520} at={cue("j-cups", "t") + 14} won s={1.5} />
+  <Medal x={420} y={520} at={cue("j-cups", "t") + 4} won s={150} />
+  <Medal x={660} y={520} at={cue("j-cups", "t") + 14} won s={150} />
   <Big t="BARCELONA WON EUROPE TWICE" y={690} at={cue("j-cups", "t") + 20} size={72} />
   <Big t="2009: THE LEAGUE, THE CUP AND EUROPE" y={1000} at={cue("j-cups", "tre")} size={64} color={C.gold} />
   <Burst x={540} y={1400} r={280} at={cue("j-cups", "rm") + 6} color={TERRA} />

@@ -1,0 +1,277 @@
+{
+ "a-hook": {
+  "dur": 8.518,
+  "cues": [
+   {
+    "id": "t",
+    "at": 0.0,
+    "end": 1.533,
+    "sub": "3 Ballon d'Ors."
+   },
+   {
+    "id": "t2",
+    "at": 1.793,
+    "end": 4.068,
+    "sub": "The last one in 1992."
+   },
+   {
+    "id": "t3",
+    "at": 4.328,
+    "end": 7.718,
+    "sub": "He played his final match the following May, at 28."
+   }
+  ]
+ },
+ "b-more": {
+  "dur": 8.615,
+  "cues": [
+   {
+    "id": "m",
+    "at": 0.0,
+    "end": 3.019,
+    "sub": "2 European Cups. A European Championship."
+   },
+   {
+    "id": "m2",
+    "at": 3.279,
+    "end": 6.251,
+    "sub": "Top scorer in the Dutch league 4 years running."
+   },
+   {
+    "id": "q",
+    "at": 6.511,
+    "end": 7.765,
+    "sub": "Any idea yet?"
+   }
+  ]
+ },
+ "c-reveal": {
+  "dur": 5.625,
+  "cues": [
+   {
+    "id": "r",
+    "at": 0.0,
+    "end": 1.393,
+    "sub": "Marco van Basten."
+   },
+   {
+    "id": "r2",
+    "at": 1.653,
+    "end": 4.625,
+    "sub": "Ajax, then AC Milan, then nothing at all."
+   }
+  ]
+ },
+ "d-ballon": {
+  "dur": 12.369,
+  "cues": [
+   {
+    "id": "b",
+    "at": 0.0,
+    "end": 3.994,
+    "sub": "The Ballon d'Ors came in 1988, 1989 and 1992."
+   },
+   {
+    "id": "b2",
+    "at": 4.254,
+    "end": 7.69,
+    "sub": "In 1992 he was also FIFA World Player of the Year."
+   },
+   {
+    "id": "b3",
+    "at": 7.95,
+    "end": 11.619,
+    "sub": "And UEFA named him the best player in Europe 3 times as well."
+   }
+  ]
+ },
+ "e-goals": {
+  "dur": 13.855,
+  "cues": [
+   {
+    "id": "g",
+    "at": 0.0,
+    "end": 5.619,
+    "sub": "In Serie A, in 1991/92, he scored 25 goals in 31 games."
+   },
+   {
+    "id": "g2",
+    "at": 5.879,
+    "end": 9.176,
+    "sub": "A goal every 107 minutes. Top of the league."
+   },
+   {
+    "id": "g3",
+    "at": 9.436,
+    "end": 13.105,
+    "sub": "He had already won the European Golden Boot, back at Ajax."
+   }
+  ]
+ },
+ "f-stop": {
+  "dur": 11.683,
+  "cues": [
+   {
+    "id": "s",
+    "at": 0.0,
+    "end": 1.44,
+    "sub": "And then his ankle went."
+   },
+   {
+    "id": "s2",
+    "at": 1.7,
+    "end": 6.808,
+    "sub": "His last match was the 1993 European Cup final. Milan lost it."
+   },
+   {
+    "id": "s3",
+    "at": 7.068,
+    "end": 10.783,
+    "sub": "He came off in the 86th minute, and never played again."
+   }
+  ]
+ },
+ "g-two-years": {
+  "dur": 8.726,
+  "cues": [
+   {
+    "id": "t",
+    "at": 0.0,
+    "end": 2.554,
+    "sub": "He spent 2 whole years trying to come back."
+   },
+   {
+    "id": "t2",
+    "at": 2.814,
+    "end": 7.876,
+    "sub": "On 17 August 1995, he gave up. He was 30."
+   }
+  ]
+ },
+ "h-ages": {
+  "dur": 11.308,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 2.694,
+    "sub": "So you will see both numbers, and both are right."
+   },
+   {
+    "id": "a2",
+    "at": 2.954,
+    "end": 5.786,
+    "sub": "Last game at 28. Retired at 30."
+   },
+   {
+    "id": "a3",
+    "at": 6.046,
+    "end": 10.458,
+    "sub": "And he missed the whole of Milan's next title season sitting in the stand."
+   }
+  ]
+ },
+ "i-card": {
+  "dur": 8.873,
+  "cues": [
+   {
+    "id": "c",
+    "at": 0.0,
+    "end": 4.04,
+    "sub": "Now. You have probably seen a card like this going round."
+   },
+   {
+    "id": "c2",
+    "at": 4.3,
+    "end": 7.923,
+    "sub": "Around 13,000 likes. 4 of its lines are wrong."
+   }
+  ]
+ },
+ "j-wrong": {
+  "dur": 12.911,
+  "cues": [
+   {
+    "id": "w",
+    "at": 0.0,
+    "end": 2.74,
+    "sub": "It says 4 Dutch titles. It is 3."
+   },
+   {
+    "id": "w2",
+    "at": 3.0,
+    "end": 5.972,
+    "sub": "It says 5 Italian titles. It is 4."
+   },
+   {
+    "id": "w3",
+    "at": 6.232,
+    "end": 9.019,
+    "sub": "It says 3 European Cups. It is 2."
+   },
+   {
+    "id": "w4",
+    "at": 9.279,
+    "end": 12.111,
+    "sub": "The third one came the season he missed entirely."
+   }
+  ]
+ },
+ "k-numbers": {
+  "dur": 12.674,
+  "cues": [
+   {
+    "id": "n",
+    "at": 0.0,
+    "end": 4.969,
+    "sub": "And the goal and assist totals at the bottom are in no published record of his career."
+   },
+   {
+    "id": "n2",
+    "at": 5.229,
+    "end": 11.824,
+    "sub": "His own page claims one thing. Over 300 goals at the highest level. No match total. No assists."
+   }
+  ]
+ },
+ "l-point": {
+  "dur": 9.686,
+  "cues": [
+   {
+    "id": "p",
+    "at": 0.0,
+    "end": 1.533,
+    "sub": "Which is the strange part."
+   },
+   {
+    "id": "p2",
+    "at": 1.793,
+    "end": 6.994,
+    "sub": "Somebody inflated the record of a man who won 3 Ballon d'Ors and stopped at 28."
+   },
+   {
+    "id": "p3",
+    "at": 7.254,
+    "end": 8.786,
+    "sub": "It did not need the help."
+   }
+  ]
+ },
+ "m-close": {
+  "dur": 3.997,
+  "cues": [
+   {
+    "id": "w",
+    "at": 0.0,
+    "end": 1.44,
+    "sub": "So, had you guessed him?"
+   },
+   {
+    "id": "a",
+    "at": 1.7,
+    "end": 3.697,
+    "sub": "And what would you like me to make next?"
+   }
+  ]
+ }
+}
