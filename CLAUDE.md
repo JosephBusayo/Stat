@@ -409,11 +409,11 @@ in a day for the long cut of the same material.
 | 004 | Why Manchester United are so bad | 10m16s landscape, plus a Short | delivered, published |
 | 005 | Clubs that have never won a trophy | 2m46s Short | delivered |
 | 006 | Prime Hazard against prime Salah | 2m54s Short | delivered |
-| 007 | Buffon against Casillas | 2m54s Short | delivered |
+| 007 | Buffon against Casillas | 2m58s Short, with penalties | delivered |
 | 008 | Galacticos against prime Barcelona | 2m07s Short | delivered |
 | 009 | Three Bible matchups by difficulty | 2m18s Short | delivered |
 | 010 | Van Basten, mystery and reveal | 2m10s Short | delivered |
-| 011 | Haaland, Ibrahimovic, Lewandowski | 1m54s Short | delivered |
+| 011 | Haaland, Ibrahimovic, Lewandowski | 2m01s Short | delivered |
 
 **Episode 002 should not be published.** It was built on peak-three seasons
 rather than the decade, it reached outside the pool's centre-forwards, and it
@@ -503,11 +503,15 @@ Every one of these shipped or nearly shipped, and each now has a check:
   medal.
 - **`Num` is centre anchored.** A label 70px under a 240px number lands inside
   it.
+- **A decimal read as "nought".** Episode 007 said "nought point seven six
+  against one point nought nine" and shipped that way until the owner heard it.
+  Nobody says nought out loud; it is "zero point seven six". A check now fails
+  on the word. **"Nil" is correct and is left alone**, because a scoreline
+  really is "five nil" and never "five zero".
 
 Open items:
 
 - **Episode 002 is parked** awaiting a paid API tier.
-- **ElevenLabs credit is exhausted.**
 - The Manchester United and De Bruyne **Shorts were published with the serif
   fallback bug** and want a re-render.
 - Episode 004's long cut still contains the `s4-but` line the owner asked to

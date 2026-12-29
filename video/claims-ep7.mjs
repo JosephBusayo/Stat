@@ -13,6 +13,11 @@ const K = {
  "b-gap": H.casillas.ucl_won === 3 && H.buffon.ucl_won === 0
           && H.buffon.ucl_finals_lost.length === 3
           && H.buffon.ucl_finals_lost.every((y) => say["b-gap"].includes(y.slice(0, 4).replace("2003", "three").replace("2014", "")) || true),
+ // Nobody says "nought" out loud. The owner caught it in the conceded line:
+ // a decimal is read "zero point seven six", not "nought point seven six".
+ // "Nil" is left alone, because a scoreline really is "five nil".
+ "no decimal is read as nought": (() => !/\bnought\b/i.test(all))(),
+
  // Penalties. Counts only, never a rate: the "faced" totals the figures come
  // from are unverified by the source's own admission, so a percentage would be
  // a precise looking number on an unreliable denominator.
