@@ -1,0 +1,339 @@
+{
+ "_what": "Episode 012, De Bruyne against Bruno Fernandes. Read 2026-12-29.",
+ "_one_rule": "Nothing here goes on screen unless this file holds it. Provider rows are season aggregates from data/cache; documented facts name their page.",
+ "peak_seasons": {
+  "de_bruyne": {
+   "season": "2019/20",
+   "club": "Manchester City",
+   "source": "provider /tournament/17 top-players",
+   "stats": {
+    "rating": {
+     "value": 8,
+     "league_rank": 1
+    },
+    "goals": {
+     "value": 13,
+     "league_rank": 15
+    },
+    "assists": {
+     "value": 20,
+     "league_rank": 1
+    },
+    "goalsAssistsSum": {
+     "value": 33,
+     "league_rank": 1
+    },
+    "penaltyGoals": {
+     "value": 2,
+     "league_rank": 11
+    },
+    "freeKickGoal": {
+     "value": 1,
+     "league_rank": 18
+    },
+    "scoringFrequency": {
+     "value": 215.23076923077,
+     "league_rank": 27
+    },
+    "totalShots": {
+     "value": 99,
+     "league_rank": 8
+    },
+    "shotsOnTarget": {
+     "value": 31,
+     "league_rank": 25
+    },
+    "bigChancesCreated": {
+     "value": 33,
+     "league_rank": 1
+    },
+    "accuratePasses": {
+     "value": 1554,
+     "league_rank": 39
+    },
+    "keyPasses": {
+     "value": 137,
+     "league_rank": 1
+    },
+    "accurateLongBalls": {
+     "value": 121,
+     "league_rank": 33
+    },
+    "successfulDribbles": {
+     "value": 48,
+     "league_rank": 45
+    },
+    "possessionLost": {
+     "value": 713,
+     "league_rank": 5
+    }
+   }
+  },
+  "fernandes": {
+   "season": "2025/26",
+   "club": "Manchester United",
+   "source": "provider /tournament/17 top-players",
+   "stats": {
+    "rating": {
+     "value": 7.6057142857143,
+     "league_rank": 1
+    },
+    "goals": {
+     "value": 9,
+     "league_rank": 22
+    },
+    "expectedGoals": {
+     "value": 10.8348,
+     "league_rank": 16
+    },
+    "assists": {
+     "value": 21,
+     "league_rank": 1
+    },
+    "expectedAssists": {
+     "value": 12.3178245,
+     "league_rank": 1
+    },
+    "goalsAssistsSum": {
+     "value": 30,
+     "league_rank": 2
+    },
+    "penaltyGoals": {
+     "value": 4,
+     "league_rank": 6
+    },
+    "freeKickGoal": {
+     "value": 1,
+     "league_rank": 7
+    },
+    "totalShots": {
+     "value": 85,
+     "league_rank": 5
+    },
+    "shotsOnTarget": {
+     "value": 24,
+     "league_rank": 28
+    },
+    "bigChancesMissed": {
+     "value": 8,
+     "league_rank": 30
+    },
+    "bigChancesCreated": {
+     "value": 33,
+     "league_rank": 1
+    },
+    "accuratePasses": {
+     "value": 1639,
+     "league_rank": 27
+    },
+    "keyPasses": {
+     "value": 137,
+     "league_rank": 1
+    },
+    "accurateLongBalls": {
+     "value": 138,
+     "league_rank": 5
+    },
+    "possessionLost": {
+     "value": 594,
+     "league_rank": 5
+    }
+   }
+  }
+ },
+ "the_identical_numbers": {
+  "_why_it_matters": "Six years apart, both men created at exactly the same volume. This is the spine of the episode and it is a straight read of two provider rows, not a computed result.",
+  "appearances": {
+   "de_bruyne": 35,
+   "fernandes": 35
+  },
+  "key_passes": {
+   "de_bruyne": 137,
+   "fernandes": 137,
+   "both_league_rank": 1
+  },
+  "big_chances_created": {
+   "de_bruyne": 33,
+   "fernandes": 33,
+   "both_league_rank": 1
+  }
+ },
+ "dominance_over_the_field": {
+  "_what": "How far clear each man finished. Computed from the same cached lists.",
+  "assists_2019_20": [
+   {
+    "name": "Kevin De Bruyne",
+    "value": 20
+   },
+   {
+    "name": "Trent Alexander-Arnold",
+    "value": 13
+   }
+  ],
+  "assists_2025_26": [
+   {
+    "name": "Bruno Fernandes",
+    "value": 21
+   },
+   {
+    "name": "Rayan Cherki",
+    "value": 12
+   }
+  ],
+  "key_passes_2019_20": [
+   {
+    "name": "Kevin De Bruyne",
+    "value": 137
+   },
+   {
+    "name": "James Maddison",
+    "value": 79
+   }
+  ],
+  "key_passes_2025_26": [
+   {
+    "name": "Bruno Fernandes",
+    "value": 137
+   },
+   {
+    "name": "Anton Stach",
+    "value": 63
+   }
+  ]
+ },
+ "the_record": {
+  "fernandes_21": {
+   "value": 21,
+   "season": "2025/26",
+   "status": "CLEARED",
+   "quote": "won the Premier League Playmaker of the Season for registering 21 assists, simultaneously breaking the record for most assists in a single Premier League season",
+   "source": "en.wikipedia.org/wiki/Bruno_Fernandes, lead, read 2026-12-29"
+  },
+  "de_bruyne_20": {
+   "value": 20,
+   "season": "2019/20",
+   "status": "CLEARED",
+   "quote": "registered his 20th league assist, which equalled Thierry Henry's record for the most assists in a season",
+   "source": "en.wikipedia.org/wiki/Kevin_De_Bruyne, read 2026-12-29"
+  },
+  "henry_20": {
+   "value": 20,
+   "season": "02/03",
+   "status": "CLEARED",
+   "source": "provider cached assists list"
+  },
+  "highest_in_cached_seasons": {
+   "seasons_covered": 26,
+   "status": "CLEARED",
+   "note": "Bound every record claim to the published wording or to these 26 cached seasons. Never an unbounded all time claim."
+  }
+ },
+ "leading_the_league_for_assists": {
+  "_computed": "Across every cached Premier League assists list.",
+  "de_bruyne": {
+   "times": 4,
+   "seasons": [
+    "16/17 (18)",
+    "17/18 (16)",
+    "19/20 (20)",
+    "22/23 (16)"
+   ]
+  },
+  "fernandes": {
+   "times": 1,
+   "seasons": [
+    "25/26 (21)"
+   ]
+  }
+ },
+ "what_the_seasons_won": {
+  "de_bruyne_2019_20": {
+   "city_finished": "2nd",
+   "status": "CLEARED, infobox",
+   "champions_quote": "Liverpool were confirmed as 2019-20 Premier League champions with seven rounds of games to be played",
+   "source": "en.wikipedia.org/wiki/2019-20_Manchester_City_F.C._season, read 2026-12-29"
+  },
+  "fernandes_2025_26": {
+   "champions": "Arsenal",
+   "status": "CLEARED, infobox",
+   "quote": "Champions Arsenal 4th Premier League title",
+   "source": "en.wikipedia.org/wiki/2025-26_Premier_League, read 2026-12-29",
+   "therefore": "United did not win it. Their exact finishing position is NOT CLEARED and must not go on screen."
+  },
+  "_the_beat": "Neither record season won the league. Both men set or equalled the assist record in a team that finished behind somebody else."
+ },
+ "titles": {
+  "de_bruyne_premier_league": {
+   "count": 6,
+   "status": "CLEARED, verbatim honours",
+   "seasons": [
+    "2017/18",
+    "2018/19",
+    "2020/21",
+    "2021/22",
+    "2022/23",
+    "2023/24"
+   ],
+   "source": "en.wikipedia.org/wiki/Kevin_De_Bruyne Honours, read 2026-12-29"
+  },
+  "fernandes_premier_league": {
+   "count": 0,
+   "status": "CLEARED by derivation",
+   "why": "Manchester United have not won the league since 2012/13, established and cleared for episode 004. Fernandes joined in January 2020. So he cannot hold one."
+  },
+  "de_bruyne_other": "UEFA Champions League 2022/23, 2 FA Cup, 5 League Cup, UEFA Super Cup 2023, FIFA Club World Cup 2023, Napoli Supercoppa Italiana 2025/26. CLEARED, verbatim."
+ },
+ "where_they_are_now": {
+  "de_bruyne": {
+   "age": 35,
+   "club": "Napoli",
+   "status": "CLEARED"
+  },
+  "fernandes": {
+   "age": 32,
+   "dob": "8 September 1994",
+   "club": "Manchester United",
+   "shirt": 8,
+   "status": "CLEARED, infobox"
+  }
+ },
+ "images": {
+  "de-bruyne.jpg": {
+   "credit": "joshjdss / CC BY 2.0",
+   "kit": "Manchester City away 2016",
+   "status": "CLEARED"
+  },
+  "de-bruyne-city-2016.jpg": {
+   "credit": "dom fellowes / CC BY 2.0",
+   "kit": "Manchester City home Dec 2016",
+   "status": "CLEARED"
+  },
+  "de-bruyne-freekick-2017.jpg": {
+   "credit": "Brad Tutterow / CC BY 2.0",
+   "kit": "Manchester City home Jul 2017",
+   "status": "CLEARED"
+  },
+  "de-bruyne-2022-full.jpg": {
+   "credit": "supplied by the owner",
+   "kit": "Manchester City 2022/23",
+   "status": "CLEARED",
+   "resolved": "Commit 40d1827 records it as the supplied 2022/23 Man City shot, so it is the owner's own rights. The resource pack flagged it only because assets/players/registry.json has no row for it."
+  },
+  "bruno-fernandes.jpg": {
+   "credit": "Jahrenvisuals / CC BY 4.0",
+   "kit": "Manchester United",
+   "status": "CLEARED",
+   "resolved": "Recorded in video/src/ep1/data.ts and video/src/scenes/entries.ts and already burned into frames in an earlier episode. Same registry gap, not an image defect."
+  },
+  "_caption_rule": "Every De Bruyne photograph we hold is 2016, 2017 or 2022 at City. None is from 2019/20. Fine for De Bruyne at Manchester City; a false caption the moment a frame names the season."
+ },
+ "traps": {
+  "expected_assists": "Fernandes's 2025/26 row carries expectedAssists 12.32 and expectedGoals 10.83. De Bruyne's 2019/20 row carries neither, because the provider only returns those fields from about 2025/26. Comparing on them would measure the era, not the player. NEVER put them side by side.",
+  "bundesliga_assists": "Never quote De Bruyne's Bundesliga assist total. Our cache says 17, the official Bundesliga site said 19, several sources say 21, and his own article footnotes the dispute.",
+  "penalties": "De Bruyne 13 goals of which 2 penalties. Fernandes 9 of which 4. Open play it is 11 to 5. Say the penalties or the goals comparison misleads.",
+  "fernandes_career_totals": "640 apps and 202 goals are summary only and the per club league apps do not sum to the stated total. NOT CLEARED, keep off screen.",
+  "united_position_2025_26": "3rd with 71 points is summary only. NOT CLEARED. Say only that Arsenal were champions.",
+  "match_rating": "8.00 against 7.61. Both led their league. Do not present that as a large gap.",
+  "no_win_rate_split": "The owner asked that comparisons carry match impact. The provider has no match level endpoint, probed 2026-12-29, so a with and without win rate cannot be computed. Impact in this episode is match rating with league rank, goal involvements, and what each season actually won. Never estimate a split."
+ }
+}
