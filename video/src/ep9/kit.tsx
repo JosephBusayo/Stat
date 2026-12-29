@@ -64,16 +64,42 @@ export const Torn: React.FC<{ w: number; h: number; color: string; seed: string;
     </div>
   );
 };
+/** Roughly how wide one character is, as a fraction of the font size, for
+ *  Archivo at weight 800. Used to decide whether a line fits its paper. */
+const CHAR_W = 0.70;
+
+/** Split a line into two balanced ones at the word break nearest the middle. */
+const balance = (t: string): string[] => {
+  const words = t.split(" ");
+  if (words.length < 2) return [t];
+  let best: string[] | null = null, bestGap = Infinity;
+  for (let i = 1; i < words.length; i++) {
+    const a = words.slice(0, i).join(" "), b = words.slice(i).join(" ");
+    const gap = Math.abs(a.length - b.length);
+    if (gap < bestGap) { bestGap = gap; best = [a, b]; }
+  }
+  return best ?? [t];
+};
+
 export const Label: React.FC<{ text: string; at?: number; color?: string; ink?: string; size?: number; rot?: number; x: number; y: number; w?: number; out?: number }> =
 ({ text, at = 0, color = C.chalk, ink = C.ink, size = 44, rot = 0, x, y, w, out }) => {
   const p = usePop(at); const b = useBoil(text, 0.5); const f = useCurrentFrame();
-  const W = w ?? Math.round(text.length * size * 0.70 + size * 1.3), H = Math.round(size * 1.85);
+  // A forced `w` sized the paper, but the text was nowrap, so a long caption
+  // ran straight out past the torn edge on both sides. Wrap it to two
+  // balanced lines instead, and shrink only if two lines still do not fit.
+  const pad = size * 1.3;
+  const natural = Math.round(text.length * size * CHAR_W + pad);
+  const W = w ?? natural;
+  const lines = w && natural > w ? balance(text) : [text];
+  const widest = Math.max(...lines.map((l) => l.length));
+  const fs = Math.max(12, Math.min(size, Math.floor((W - pad) / (widest * CHAR_W))));
+  const H = Math.round(size * 1.85 + (lines.length - 1) * fs * 1.14);
   if (f < at) return null;
   const o = out === undefined ? 1 : interpolate(f, [out, out + 7], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <div style={{ position: "absolute", left: x - W / 2, top: y - H / 2, transform: `translate(${b.x}px,${b.y}px) rotate(${rot + b.r + (1 - p) * -14}deg) scale(${interpolate(p, [0, 1], [1.5, 1]) * o})`, opacity: Math.min(1, p * 3) }}>
       <Torn w={W} h={H} color={color} seed={text + x}>
-        <span style={{ fontFamily: BODY, fontWeight: 800, fontSize: size, letterSpacing: ".04em", color: ink, whiteSpace: "nowrap", lineHeight: 1 }}>{clean(text)}</span>
+        <span style={{ fontFamily: BODY, fontWeight: 800, fontSize: fs, letterSpacing: ".04em", color: ink, whiteSpace: "pre-line", textAlign: "center", lineHeight: 1.14 }}>{clean(lines.join("\n"))}</span>
       </Torn>
     </div>
   );

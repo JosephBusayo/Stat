@@ -17,6 +17,7 @@ import { Bg, Burst, C, Deal, Halves, Label, Medal, Num, Photo, TIMING, Torn, Wat
 const TERRA = "#C2673F";
 const RON = "ep8/ronaldo.jpg", MES = "ep8/messi.jpg", XAV = "ep8/xavi.jpg";
 const INI = "ep8/iniesta.jpg", MOD = "ep8/modric.jpg", BEN = "ep8/benzema.jpg";
+const KRO = "ep8/kroos.jpg";
 const MX = 286, BX = 794;
 
 const Split: React.FC<{ at?: number }> = ({ at = 0 }) =>
@@ -54,7 +55,7 @@ const A: React.FC = () => <AbsoluteFill><Split /><Watermark />
 const Streak: React.FC = () => <AbsoluteFill><Bg c="blue" /><Watermark light />
   <Label text="DECEMBER 2008 TO NOVEMBER 2010" x={540} y={300} at={0} color={C.chalk} ink={C.ink} size={40} rot={-1.5} />
   <Burst x={540} y={790} r={330} at={cue("b-streak", "five") + 6} color={C.gold} />
-  <Num to={5} at={cue("b-streak", "five")} x={540} y={930} size={400} color={C.ink} />
+  <Num to={5} at={cue("b-streak", "five")} x={540} y={790} size={400} color={C.ink} />
   <Big t="CLASICOS IN A ROW" y={1180} at={cue("b-streak", "five") + 14} size={76} />
   <Label text="BARCELONA'S LONGEST EVER RUN IN THE FIXTURE" x={540} y={1420} at={cue("b-streak", "own")} color={C.gold} ink={C.ink} size={38} rot={1} w={960} />
 </AbsoluteFill>;
@@ -105,7 +106,7 @@ const Row: React.FC<{ name: string; n: number; at: number; y: number; color: str
   const f = useCurrentFrame(); if (f < at) return null;
   return <>
     <Label text={name} x={side === "l" ? 330 : 330} y={y} at={at} color={color} ink="#fff" size={40} rot={-1} />
-    <Num to={n} at={at + 6} x={810} y={y + 70} size={130} color={color === C.ink ? C.ink : C.chalk} />
+    <Num to={n} at={at + 6} x={810} y={y} size={130} color={color === C.ink ? C.ink : C.chalk} />
   </>;
 };
 
@@ -150,9 +151,10 @@ const Cups: React.FC = () => <AbsoluteFill><Bg c="blue" /><Watermark light />
 const Answer: React.FC = () => <AbsoluteFill><Bg c="chalk" /><Watermark />
   <Big t="SO MADRID STOPPED TRYING TO BUY THEIR WAY PAST" y={200} at={cue("k-answer", "stop")} size={58} color={C.ink} />
   <Big t="THEY BOUGHT A MIDFIELD INSTEAD" y={490} at={cue("k-answer", "mid")} size={72} color={C.blue} />
-  <Label text="MODRIC" x={360} y={740} at={part("k-answer", "mid", 0.6)} color={C.blue} ink="#fff" size={46} rot={-2} />
-  <Label text="THEN KROOS" x={720} y={740} at={part("k-answer", "mid", 0.85)} color={C.blue} ink="#fff" size={46} rot={2} />
-  <Photo src={MOD} w={400} h={480} x={540} y={1330} at={cue("k-answer", "mid") + 10} from="bottom" rot={-1.5} />
+  <Photo src={MOD} w={360} h={440} x={300} y={1290} at={cue("k-answer", "mid") + 10} from="left" rot={-2} />
+  <Photo src={KRO} w={360} h={440} x={780} y={1290} at={cue("k-answer", "mid") + 18} from="right" rot={2} />
+  <Label text="MODRIC" x={300} y={790} at={part("k-answer", "mid", 0.6)} color={C.blue} ink="#fff" size={46} rot={-2} />
+  <Label text="THEN KROOS" x={780} y={790} at={part("k-answer", "mid", 0.85)} color={C.blue} ink="#fff" size={46} rot={2} />
   <Label text="THE EXACT THING MADRID HAD BEEN LOSING" x={540} y={1520} at={cue("k-answer", "why")} color={TERRA} ink="#fff" size={36} rot={1} w={940} />
 </AbsoluteFill>;
 

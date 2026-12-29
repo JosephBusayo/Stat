@@ -205,7 +205,7 @@ const Verdict: React.FC = () => { const l = cue("o-verdict", "l"), r = cue("o-ve
     <Label text="BUFFON" x={330} y={1180} at={r} size={84} color={C.chalk} ink={C.blue} rot={-3} />
     <Label text="1ST" x={330} y={1330} at={r + 6} size={110} color={C.gold} rot={2} />
     <Label text="CASILLAS" x={780} y={1180} at={r + 14} size={72} color={C.chalk} ink={C.red} rot={3} />
-    <Label text="2ND" x={780} y={1330} at={r + 20} size={110} color={C.ink} rot={-2} />
+    <Label text="2ND" x={780} y={1330} at={r + 20} size={110} color={C.ink} ink={C.chalk} rot={-2} />
     <Label text="ALL THREE TIMES" x={540} y={1620} at={part("o-verdict", "r", 0.78)} size={56} color={C.gold} rot={-1} w={880} />
   </AbsoluteFill>; };
 

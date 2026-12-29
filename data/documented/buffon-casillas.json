@@ -432,5 +432,16 @@
   "6_iffhs_tie": "Five each. Tied.",
   "7_yashin_trophy": "The Ballon d'Or Yashin Trophy began in 2019, after both. Neither could win it. It is NOT the same thing as the World Cup Yashin Award, which Buffon won in 2006.",
   "8_colour": "Juventus black and white against Real Madrid white is two monochromes and will not carry the cut paper style. Use Italy blue for Buffon and Spain red for Casillas. Both men captained those sides to a World Cup."
+ },
+ "penalties_not_available": {
+  "_asked": "2026-12-29. The owner asked whether we could show penalties saved by each keeper.",
+  "_answer": "No. Not from this provider, for either man, in any season.",
+  "_what_was_checked": [
+   "The pooled top-players lists carry only appearances, saves, cleanSheet, goalsConceded, rating, redCards. No penalty field of any kind.",
+   "The per-player endpoint DOES define penaltyFaced, penaltySave and penaltySavePercentage, so the field exists in the schema.",
+   "But a live request for Buffon and Casillas returns 5 fields, not 108, for Champions League 2012/13, 2013/14 and 2014/15. These are pre 2015/16 era rows and the penalty fields are simply absent."
+  ],
+  "_so": "Do not put a penalty figure on screen for either keeper. A career penalty save total would have to come from somewhere else entirely, and would then need the same figure for both men measured the same way, or it is not a comparison.",
+  "_do_not_probe_again": "Four requests were spent confirming this on 2026-12-29."
  }
 }

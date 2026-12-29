@@ -82,6 +82,22 @@ export function get(endpoint, { refresh = false, cachedOnly = false } = {}) {
   try { parsed = JSON.parse(raw); }
   catch { throw new Error(`${endpoint} -> response was not valid JSON (${raw.length} bytes). Not cached.`); }
 
+  // A 200 can carry a refusal. This provider answers "Service busy, please
+  // retry" with HTTP 200 and a success:false body, and the old code cached it
+  // because it only checked the status and that the bytes parsed. A cached
+  // refusal is worse than no cache at all: the endpoint then reads as a
+  // permanent empty result, and a probe for a field concludes the provider
+  // does not carry it. Test for an error key, and never write one to disk.
+  const refusal = parsed && typeof parsed === "object" &&
+    (parsed.success === false || parsed.error !== undefined);
+  if (refusal) {
+    fs.rmSync(file, { force: true }); // in case an earlier run cached one
+    const why = parsed.error ?? parsed.code ?? "unspecified";
+    throw new Error(
+      `${endpoint} -> HTTP 200 carrying a refusal: ${why}` +
+      `${parsed.retryable ? " (retryable)" : ""}. Not cached.`);
+  }
+
   const record = {
     endpoint, retrieved_at: new Date().toISOString(),
     source: "SportsAPIPro", data: parsed,
