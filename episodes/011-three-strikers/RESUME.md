@@ -52,3 +52,14 @@ across databases.
 Episode 007 also gained a penalties scene, `l2-pens`, between `l-buf` and
 `m-serieb`: Buffon 30, Casillas 20, counts only and labelled CAREER, AS
 RECORDED. It needs 85 characters and waits for the same reset.
+
+## Update, later the same evening
+
+The owner removed the second opener line completely. The hook is now a single
+line naming the three men, and the episode asks no question of its own at the
+top. The verdict still answers both questions by name, which reads as a
+statement rather than a payoff; if the owner wants a hook question back, it
+goes in `a-hook` as a new cue `q` and the Hook scene needs a second `Big`
+re-anchored to it.
+
+Total to record on 3 January is now 453 characters.

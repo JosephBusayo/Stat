@@ -47,7 +47,7 @@ const Trio: React.FC<{ at?: number; y?: number; h?: number }> = ({ at = 0, y = 6
 const Hook: React.FC = () => <AbsoluteFill><Bg c="ink" /><Watermark light />
   <Trio at={0} y={640} h={420} />
   <Big t="THREE CENTRE FORWARDS" y={1180} at={cue("a-hook", "t")} size={76} color={C.gold} />
-  <Big t="WHOSE BEST SEASON WAS ACTUALLY THE BEST?" y={1380} at={cue("a-hook", "q")} size={62} />
+  <Big t="AS GOOD AS THE GAME HAS SEEN" y={1380} at={part("a-hook", "t", 0.55)} size={62} />
 </AbsoluteFill>;
 
 const Rules: React.FC = () => <AbsoluteFill><Kraft /><Watermark />
