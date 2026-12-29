@@ -99,6 +99,27 @@ const EXTRA = {
      return "a metric that does not exist for Ibrahimovic's early years is compared";
    return null;
  },
+ "a season is spoken in full, never as a bare pair of years": () => {
+   // The owner asked for "twenty twenty two, twenty twenty three", not
+   // "twenty two, twenty three", which reads as two ages rather than a season.
+   const SHORT = /\b(twenty|fifteen|sixteen|seventeen|eighteen|nineteen) (one|two|three|four|five|six|seven|eight|nine)\b(?!ty)/i;
+   for (const x of N) for (const [cid, vo] of x.c) {
+     if (!/season|,/.test(vo)) continue;
+     const m = vo.match(SHORT);
+     if (m && !/twenty twenty|twenty fifteen|twenty sixteen|twenty seventeen|twenty eighteen|twenty nineteen/i.test(vo))
+       return `${x.id}.${cid} says "${m[0]}" rather than the full year`;
+   }
+   return null;
+ },
+ "the opener's two questions are both answered by name": () => {
+   const open = (say["a-hook"] ?? "").toLowerCase();
+   const end = (say["k-verdict"] ?? "").toLowerCase();
+   if (open.includes("highest peak") && !end.includes("highest peak"))
+     return "the opener asks for the highest peak and the verdict never says it";
+   if (open.includes("best career") && !end.includes("best career"))
+     return "the opener asks for the best career and the verdict never says it";
+   return null;
+ },
  "no dash of any kind reaches a caption": () => {
    for (const x of N) for (const [cid, , sub] of x.c)
      if (/[-\u2010-\u2015\u2212\u00B7]/.test(sub)) return `${x.id}.${cid}: ${sub}`;
