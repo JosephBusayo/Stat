@@ -396,35 +396,103 @@ They can be deleted.
 
 ## State
 
-Episode 001 — *Who could replace Kevin De Bruyne?* — is delivered: 6m34s, 1080p30,
-−14 LUFS, subtitles, thumbnail.
+Eleven episodes exist. The landscape long cuts came first; everything from 005
+onward is a vertical Short, because that is the format that works: the
+Manchester United Short took 167 views in its first two hours against 3 views
+in a day for the long cut of the same material.
 
-Episode 002 — *the types of striker, and the best of the decade in each* — has been
-cut once and is being rebuilt. **A full version was delivered (10m40s) and should
-not be published:** it was built on peak-three seasons rather than the decade, it
-reached outside the pool's centre-forwards, and it contains a false line (see
-findings §30). Treat the rendered output as superseded; the brand, scene
-components and render chain are all sound and are reused as they are.
+| # | Subject | Cut | Status |
+|---|---|---|---|
+| 001 | Who could replace De Bruyne | 6m34s landscape, plus a 2m31s Short | delivered |
+| 002 | Types of striker, best of the decade | 10m40s landscape | **do not publish**, see below |
+| 003 | Ballon d'Or without Messi and Ronaldo | landscape, plus two Shorts | delivered |
+| 004 | Why Manchester United are so bad | 10m16s landscape, plus a Short | delivered, published |
+| 005 | Clubs that have never won a trophy | 2m46s Short | delivered |
+| 006 | Prime Hazard against prime Salah | 2m54s Short | delivered |
+| 007 | Buffon against Casillas | 2m54s Short | delivered |
+| 008 | Galacticos against prime Barcelona | 2m07s Short | delivered |
+| 009 | Three Bible matchups by difficulty | 2m18s Short | delivered |
+| 010 | Van Basten, mystery and reveal | 2m10s Short | delivered |
+| 011 | Haaland, Ibrahimovic, Lewandowski | 1m54s Short | delivered |
 
-The rebuilt model is pre-registered in `model/methodology.md` under
-"Revision, 2026-12-04 — the decade model". Shape: four role lists of five
-centre-forwards each, then an overall five, plus three honourable mentions that
-each carry a real number and a stated reason for missing out.
+**Episode 002 should not be published.** It was built on peak-three seasons
+rather than the decade, it reached outside the pool's centre-forwards, and it
+contains a false line (findings §30). The rebuilt model is pre-registered in
+`model/methodology.md` under "Revision, 2026-12-04 — the decade model", but
+collection stalled on the free tier and the owner has parked it until a paid
+tier is available. The brand, scene components and render chain from it are
+sound and are reused.
+
+### The cut paper style, episodes 006 onward
+
+`src/ep6/` through `src/ep11/` each carry their own `kit.tsx` and `Short.tsx`,
+copied forward and then changed. The style is written up in
+`.claude/skills/statvideo/references/visual-system.md`. Each episode has:
+
+- `video/narration-epN.json` — `{id, gap, c: [[cueId, vo, sub], ...]}`
+- `video/claims-epN.mjs` — must pass BEFORE recording
+- `video/scripts/record-el.py --ep N` and `scripts/time-ep.py N`
+- `data/documented/<subject>.json` — every figure with its source
+
+### Voice
+
+**ElevenLabs George, `JBFqnCBsd6RMkjVDRZzb`**, British, mature, about 165 wpm,
+model `eleven_multilingual_v2`. The key is injected by the network proxy, so
+Node's `fetch` gets a 401 and the recorder uses `curl` with a placeholder
+header.
+
+**The 10,000 character free allowance is now spent.** It ran out 19 credits
+short of episode 011's final scene, whose two closing lines are reused verbatim
+from episode 009 rather than ending the episode in a different voice. Until the
+owner adds credit, new episodes fall back to Kokoro (`bm_george` for the
+nearest match), and that has to be said out loud when delivering them.
+
+The owner intends to record the narration himself. `episodes/TEST-READ.md` is
+the soundcheck script and is still outstanding.
+
+### What keeps going wrong, and what now stops it
+
+Every one of these shipped or nearly shipped, and each now has a check:
+
+- **A name match that is not a person.** MARIUSZ Lewandowski and ARIJON
+  Ibrahimovic were swept into episode 011's figures by surname, and Xabi
+  Alonso's Liverpool season into episode 008's by name alone. **Match on
+  player ID, and filter per club.**
+- **A career total summed from censored lists.** The provider returns top-50
+  placings per category, so a season where a man did not place is absent and a
+  sum is a FLOOR. Never present an aggregate.
+- **A check that reads the data instead of the sentence.** "Thirty more
+  passes" passed while the gap was 31, because the check tested the number and
+  not the words. Checks read the sentence.
+- **A real photograph under a false caption.** Era and club must match the
+  frame, or the picture is UNUSABLE.
+- **An HTTP 200 carrying a refusal.** SEC EDGAR returned a block page saved as
+  `.json`; Commons returns `{"error": ...}` with status 200. **Test for an
+  error key, not for a leading brace**, and delete a response you have just
+  rejected.
+- **A Sequence with an undefined `from`** renders across the whole composition
+  instead of failing. Unknown scene ids throw.
+- **`<FontFaces />` not mounted** falls back to a serif silently. The episode
+  004 and De Bruyne Shorts were published with this bug.
+- **`Medal` takes a size in pixels, not a scale.** `s={1.4}` draws a 1.4px
+  medal.
+- **`Num` is centre anchored.** A label 70px under a 240px number lands inside
+  it.
 
 Open items:
 
-- **Collection is unfinished: 215 player-seasons + 28 position profiles.** The
-  plan is `data/rows/plan-decade.json`; collection skips what is cached and
-  `player-positions` saves after each lookup, so a run stopped by the quota
-  guard loses nothing. Three days at 100/day, or one if the owner supplies the
-  second and third keys.
-- **ElevenLabs is at ~2,055 characters** against a ~9,500-character re-record.
-  The whole script changes, so no audio can be cut until a new key arrives.
-- The script rewrite still promises the 2000s cross-era segment at `s12-scope`.
-  That segment is **cut**; `plan-historic.json` and `plan-bridge.json` are gone.
-- Repository is still **public**; making it private is a settings change the owner
-  must make (the API proxy blocks repository-settings writes).
-- Google Drive delivery folder exists but the connector **caps uploads at 10 MB**, so
-  only thumbnails and subtitles can be placed there from here, not video.
-- Scheduled tasks are blocked by the permission classifier, so daily collection
-  needs a nudge from the owner rather than running unattended.
+- **Episode 002 is parked** awaiting a paid API tier.
+- **ElevenLabs credit is exhausted.**
+- The Manchester United and De Bruyne **Shorts were published with the serif
+  fallback bug** and want a re-render.
+- Episode 004's long cut still contains the `s4-but` line the owner asked to
+  reword.
+- Owner side: the published Short's title reads "to bad" for "so bad".
+- Titles and thumbnails are outstanding for episodes 005 and 007 to 011.
+- Wikimedia **rate limits this address hard**. Commons search returns
+  "too busy" as a 200 with a JSON error body; image fetches need 90s between
+  requests. Episode 009 ships with two public domain pictures rather than five.
+- Repository is still **public**; Satoshi stays gitignored until that changes.
+- Google Drive delivery folder exists but the connector **caps uploads at
+  10 MB**, so only thumbnails and subtitles can go there, not video.
+- Scheduled tasks are blocked by the permission classifier.
