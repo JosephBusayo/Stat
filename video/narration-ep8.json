@@ -1,0 +1,271 @@
+[
+ {
+  "id": "a-hook",
+  "gap": 0.55,
+  "c": [
+   [
+    "rm",
+    "Real Madrid bought the most famous players on earth.",
+    "Real Madrid bought the most famous players on earth."
+   ],
+   [
+    "bar",
+    "Barcelona kept beating them anyway.",
+    "Barcelona kept beating them anyway."
+   ],
+   [
+    "q",
+    "So what was actually going wrong?",
+    "So what was actually going wrong?"
+   ]
+  ]
+ },
+ {
+  "id": "b-streak",
+  "gap": 0.7,
+  "c": [
+   [
+    "five",
+    "Between December two thousand and eight, and November twenty ten, Barcelona won five Clasicos in a row.",
+    "Between December 2008, and November 2010, Barcelona won 5 Clasicos in a row."
+   ],
+   [
+    "own",
+    "Their longest run in the history of the fixture.",
+    "Their longest run in the history of the fixture."
+   ]
+  ]
+ },
+ {
+  "id": "c-scores",
+  "gap": 0.7,
+  "c": [
+   [
+    "bern",
+    "At the Bernabeu, it finished two six.",
+    "At the Bernabeu, it finished 2 6."
+   ],
+   [
+    "camp",
+    "At the Camp Nou, five nil.",
+    "At the Camp Nou, 5 0."
+   ],
+   [
+    "note",
+    "Not a bad night. A pattern.",
+    "Not a bad night. A pattern."
+   ]
+  ]
+ },
+ {
+  "id": "d-why",
+  "gap": 0.65,
+  "c": [
+   [
+    "not",
+    "And it was not about the forwards.",
+    "And it was not about the forwards."
+   ],
+   [
+    "ball",
+    "It was about who had the ball.",
+    "It was about who had the ball."
+   ]
+  ]
+ },
+ {
+  "id": "e-xavi",
+  "gap": 0.65,
+  "c": [
+   [
+    "who",
+    "Xavi. Four Champions League campaigns.",
+    "Xavi. 4 Champions League campaigns."
+   ],
+   [
+    "n",
+    "Four thousand three hundred and fifty nine completed passes.",
+    "4,359 completed passes."
+   ],
+   [
+    "per",
+    "Ninety nine a game, at ninety three percent.",
+    "99 a game, at 93%."
+   ]
+  ]
+ },
+ {
+  "id": "f-alonso",
+  "gap": 0.7,
+  "c": [
+   [
+    "who",
+    "The best passer Madrid had was Xabi Alonso.",
+    "The best passer Madrid had was Xabi Alonso."
+   ],
+   [
+    "n",
+    "Sixty eight a game. Just under eighty nine percent.",
+    "68 a game. Just under 89%."
+   ],
+   [
+    "gap",
+    "One Barcelona midfielder was making thirty one more passes a game than him.",
+    "One Barcelona midfielder was making 31 more passes a game than him."
+   ]
+  ]
+ },
+ {
+  "id": "g-trio",
+  "gap": 0.7,
+  "c": [
+   [
+    "bus",
+    "And Xavi was not alone. Busquets, seventy five a game.",
+    "And Xavi was not alone. Busquets, 75 a game."
+   ],
+   [
+    "ini",
+    "Iniesta, sixty three.",
+    "Iniesta, 63."
+   ],
+   [
+    "rm",
+    "Madrid's second midfielder, Khedira, was on forty five.",
+    "Madrid's second midfielder, Khedira, was on 45."
+   ]
+  ]
+ },
+ {
+  "id": "h-point",
+  "gap": 0.75,
+  "c": [
+   [
+    "p",
+    "Madrid were not being outplayed. They were being kept away from the ball.",
+    "Madrid were not being outplayed. They were being kept away from the ball."
+   ],
+   [
+    "c",
+    "You cannot score if you never get it back.",
+    "You cannot score if you never get it back."
+   ]
+  ]
+ },
+ {
+  "id": "i-stars",
+  "gap": 0.7,
+  "c": [
+   [
+    "m",
+    "In the three seasons Messi and Ronaldo shared, in Europe?",
+    "In the 3 seasons Messi and Ronaldo shared, in Europe?"
+   ],
+   [
+    "g",
+    "Messi, thirty four goals. Ronaldo, twenty three.",
+    "Messi, 34 goals. Ronaldo, 23."
+   ],
+   [
+    "w",
+    "Madrid had the galactico. Barcelona had the system, and the best player in it.",
+    "Madrid had the galactico. Barcelona had the system, and the best player in it."
+   ]
+  ]
+ },
+ {
+  "id": "j-cups",
+  "gap": 0.7,
+  "c": [
+   [
+    "t",
+    "In those years Barcelona won the Champions League twice.",
+    "In those years Barcelona won the Champions League twice."
+   ],
+   [
+    "tre",
+    "In two thousand and nine, the league, the cup and Europe. All three.",
+    "In 2009, the league, the cup and Europe. All 3."
+   ],
+   [
+    "rm",
+    "Madrid, in the same stretch, won nothing in Europe at all.",
+    "Madrid, in the same stretch, won nothing in Europe at all."
+   ]
+  ]
+ },
+ {
+  "id": "k-answer",
+  "gap": 0.7,
+  "c": [
+   [
+    "stop",
+    "So Madrid stopped trying to buy their way past Barcelona.",
+    "So Madrid stopped trying to buy their way past Barcelona."
+   ],
+   [
+    "mid",
+    "They went and bought a midfield instead. Modric. Then Kroos.",
+    "They went and bought a midfield instead. Modric. Then Kroos."
+   ],
+   [
+    "why",
+    "Two men whose whole job was the thing Madrid had been losing.",
+    "Two men whose whole job was the thing Madrid had been losing."
+   ]
+  ]
+ },
+ {
+  "id": "l-end",
+  "gap": 0.7,
+  "c": [
+   [
+    "won",
+    "And it worked.",
+    "And it worked."
+   ],
+   [
+    "ucl",
+    "Madrid went back to winning the Champions League.",
+    "Madrid went back to winning the Champions League."
+   ],
+   [
+    "md",
+    "In twenty eighteen, Luka Modric won the Ballon d'Or.",
+    "In 2018, Luka Modric won the Ballon d'Or."
+   ]
+  ]
+ },
+ {
+  "id": "m-verdict",
+  "gap": 0.7,
+  "c": [
+   [
+    "b",
+    "So Barcelona won the argument.",
+    "So Barcelona won the argument."
+   ],
+   [
+    "r",
+    "And Madrid, eventually, agreed with them.",
+    "And Madrid, eventually, agreed with them."
+   ]
+  ]
+ },
+ {
+  "id": "n-close",
+  "gap": 0.3,
+  "c": [
+   [
+    "w",
+    "So, which side are you on?",
+    "So, which side are you on?"
+   ],
+   [
+    "a",
+    "And what would you like me to make next?",
+    "And what would you like me to make next?"
+   ]
+  ]
+ }
+]

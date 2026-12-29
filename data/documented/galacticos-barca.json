@@ -1,0 +1,152 @@
+{
+ "_what": "Episode 008. Why Real Madrid could not beat prime Barcelona. Champions League data from our own cache; trophies from the episode 003 record.",
+ "_window": {
+  "seasons": [
+   "08/09",
+   "09/10",
+   "10/11",
+   "11/12"
+  ],
+  "_why": "Guardiola's four years at Barcelona. Cristiano Ronaldo joined Real Madrid in 09/10, so any Messi against Ronaldo line uses the three seasons they overlap, never the four."
+ },
+ "_censored": "Provider lists are top-50 placings per category. Only players who placed appear. Never present a squad total.",
+ "passing": {
+  "Xavi": {
+   "club": "FC Barcelona",
+   "games": 44,
+   "accuratePasses": 4359,
+   "perGame": 99,
+   "pct": 93.2,
+   "seasons": [
+    "08/09",
+    "09/10",
+    "10/11",
+    "11/12"
+   ]
+  },
+  "Sergio Busquets": {
+   "club": "FC Barcelona",
+   "games": 40,
+   "accuratePasses": 3006,
+   "perGame": 75,
+   "pct": 91.4,
+   "seasons": [
+    "08/09",
+    "09/10",
+    "10/11",
+    "11/12"
+   ]
+  },
+  "Andrés Iniesta": {
+   "club": "FC Barcelona",
+   "games": 36,
+   "accuratePasses": 2266,
+   "perGame": 63,
+   "pct": 90.5,
+   "seasons": [
+    "08/09",
+    "09/10",
+    "10/11",
+    "11/12"
+   ]
+  },
+  "Gerard Piqué": {
+   "club": "FC Barcelona",
+   "games": 35,
+   "accuratePasses": 2096,
+   "perGame": 60,
+   "pct": 89.2,
+   "seasons": [
+    "08/09",
+    "09/10",
+    "10/11"
+   ]
+  },
+  "Xabi Alonso": {
+   "club": "Real Madrid",
+   "games": 28,
+   "accuratePasses": 1898,
+   "perGame": 68,
+   "pct": 88.5,
+   "seasons": [
+    "09/10",
+    "10/11",
+    "11/12"
+   ]
+  },
+  "Sami Khedira": {
+   "club": "Real Madrid",
+   "games": 16,
+   "accuratePasses": 727,
+   "perGame": 45,
+   "pct": 87.7,
+   "seasons": [
+    "10/11",
+    "11/12"
+   ]
+  }
+ },
+ "scoring": {
+  "Lionel Messi": {
+   "goals": 34,
+   "bySeason": {
+    "09/10": 8,
+    "10/11": 12,
+    "11/12": 14
+   }
+  },
+  "Cristiano Ronaldo": {
+   "goals": 23,
+   "bySeason": {
+    "09/10": 7,
+    "10/11": 6,
+    "11/12": 10
+   }
+  },
+  "_matched": "09/10 to 11/12 only, the seasons both were at these two clubs."
+ },
+ "clasico": {
+  "_source": "Wikipedia, El Clasico, wikitext read 2026-12-29",
+  "barca_streak": {
+   "wins": 5,
+   "from": "13 December 2008",
+   "to": "29 November 2010",
+   "_quote": "5||Barcelona||13 December 2008 – 29 November 2010",
+   "_scope": "Barcelona's longest run of consecutive wins in the fixture. NOT the fixture record: Real Madrid won seven in a row between 1962 and 1965."
+  },
+  "scorelines": [
+   {
+    "result": "Real Madrid 2-6 Barcelona",
+    "date": "2 May 2009"
+   },
+   {
+    "result": "Barcelona 5-0 Real Madrid",
+    "date": "29 November 2010"
+   }
+  ]
+ },
+ "trophies": {
+  "_source": "data/documented/ballondor-seasons.json, each entry's published trophy list",
+  "barcelona_2009": [
+   "La Liga",
+   "Copa del Rey",
+   "UEFA Champions League"
+  ],
+  "barcelona_2011": [
+   "La Liga",
+   "UEFA Champions League"
+  ],
+  "real_madrid_2018": [
+   "UEFA Champions League",
+   "FIFA Club World Cup"
+  ]
+ },
+ "traps": {
+  "1_eras": "The side that could not beat prime Barcelona is Ronaldo's FIRST Madrid years, with Xabi Alonso and Khedira in midfield. Kroos arrived in 2014 and Modric in 2012. Never show Kroos in a 2010 frame.",
+  "2_streak_scope": "Five in a row is Barcelona's own best in the fixture, not the all time record. Madrid have seven.",
+  "3_matched_goals": "Messi against Ronaldo is three seasons, not four. Ronaldo was at Manchester United in 08/09.",
+  "4_no_squad_totals": "Censored lists. Compare named players who placed, never a team aggregate.",
+  "5_spending": "We have NO sourced transfer figures for this period. Never put a fee or a squad cost on screen.",
+  "6_club_filter": "Every per player total is filtered to the club. Xabi Alonso's 08/09 was at Liverpool and an unfiltered sum silently included it."
+ }
+}
