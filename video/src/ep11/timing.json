@@ -1,0 +1,266 @@
+{
+ "a-hook": {
+  "dur": 6.99,
+  "cues": [
+   {
+    "id": "t",
+    "at": 0.0,
+    "end": 2.647,
+    "sub": "Haaland. Ibrahimovic. Lewandowski."
+   },
+   {
+    "id": "q",
+    "at": 2.907,
+    "end": 6.39,
+    "sub": "Three centre forwards. Whose best season was actually the best?"
+   }
+  ]
+ },
+ "b-rules": {
+  "dur": 8.626,
+  "cues": [
+   {
+    "id": "r",
+    "at": 0.0,
+    "end": 3.622,
+    "sub": "One season each. The one where they scored most in a league."
+   },
+   {
+    "id": "r2",
+    "at": 3.882,
+    "end": 7.876,
+    "sub": "And the honest problem, up front. All three did it somewhere different."
+   }
+  ]
+ },
+ "c-haaland": {
+  "dur": 11.44,
+  "cues": [
+   {
+    "id": "w",
+    "at": 0.0,
+    "end": 3.901,
+    "sub": "Haaland. Manchester City, 2022/23."
+   },
+   {
+    "id": "g",
+    "at": 4.161,
+    "end": 6.762,
+    "sub": "36 goals in 35 games."
+   },
+   {
+    "id": "n",
+    "at": 7.022,
+    "end": 10.69,
+    "sub": "The most anyone has scored in a Premier League season this century."
+   }
+  ]
+ },
+ "d-zlatan": {
+  "dur": 10.14,
+  "cues": [
+   {
+    "id": "w",
+    "at": 0.0,
+    "end": 3.019,
+    "sub": "Ibrahimovic. Paris, 2015/16."
+   },
+   {
+    "id": "g",
+    "at": 3.279,
+    "end": 5.74,
+    "sub": "38 goals in 31 games."
+   },
+   {
+    "id": "n",
+    "at": 6.0,
+    "end": 9.39,
+    "sub": "More than he managed in any other league season, by 8."
+   }
+  ]
+ },
+ "e-lewa": {
+  "dur": 10.654,
+  "cues": [
+   {
+    "id": "w",
+    "at": 0.0,
+    "end": 3.065,
+    "sub": "Lewandowski. Bayern, 2020/21."
+   },
+   {
+    "id": "g",
+    "at": 3.325,
+    "end": 5.879,
+    "sub": "41 goals in 29 games."
+   },
+   {
+    "id": "n",
+    "at": 6.139,
+    "end": 9.854,
+    "sub": "The most anyone has scored in a Bundesliga season this century."
+   }
+  ]
+ },
+ "f-rate": {
+  "dur": 10.589,
+  "cues": [
+   {
+    "id": "r",
+    "at": 0.0,
+    "end": 3.204,
+    "sub": "But games are not the same length. So, minutes per goal."
+   },
+   {
+    "id": "r2",
+    "at": 3.464,
+    "end": 5.879,
+    "sub": "Haaland, 1 every 77 minutes."
+   },
+   {
+    "id": "r3",
+    "at": 6.139,
+    "end": 7.95,
+    "sub": "Ibrahimovic, 67."
+   },
+   {
+    "id": "r4",
+    "at": 8.21,
+    "end": 9.789,
+    "sub": "Lewandowski, 60."
+   }
+  ]
+ },
+ "g-ucl": {
+  "dur": 13.376,
+  "cues": [
+   {
+    "id": "u",
+    "at": 0.0,
+    "end": 3.111,
+    "sub": "Now the Champions League. Best single season each."
+   },
+   {
+    "id": "u2",
+    "at": 3.371,
+    "end": 6.065,
+    "sub": "Ibrahimovic, 10 goals in 8 games."
+   },
+   {
+    "id": "u3",
+    "at": 6.325,
+    "end": 8.043,
+    "sub": "Haaland, 12 in 11."
+   },
+   {
+    "id": "u4",
+    "at": 8.303,
+    "end": 12.576,
+    "sub": "Lewandowski, 15 in 10. A goal every 59 minutes."
+   }
+  ]
+ },
+ "h-lewa": {
+  "dur": 7.194,
+  "cues": [
+   {
+    "id": "p",
+    "at": 0.0,
+    "end": 2.554,
+    "sub": "So on the numbers it is not especially close."
+   },
+   {
+    "id": "p2",
+    "at": 2.814,
+    "end": 6.344,
+    "sub": "Lewandowski has the higher peak in the league, and in Europe."
+   }
+  ]
+ },
+ "i-zlatan": {
+  "dur": 11.54,
+  "cues": [
+   {
+    "id": "z",
+    "at": 0.0,
+    "end": 3.204,
+    "sub": "Except Ibrahimovic did something neither of them has."
+   },
+   {
+    "id": "z2",
+    "at": 3.464,
+    "end": 8.201,
+    "sub": "He scored in 4 of the big 5 leagues. Italy, Spain, France and England."
+   },
+   {
+    "id": "z3",
+    "at": 8.461,
+    "end": 10.69,
+    "sub": "The other two have scored in 2 each."
+   }
+  ]
+ },
+ "j-caveat": {
+  "dur": 9.776,
+  "cues": [
+   {
+    "id": "c",
+    "at": 0.0,
+    "end": 1.997,
+    "sub": "And remember what this cannot tell you."
+   },
+   {
+    "id": "c2",
+    "at": 2.257,
+    "end": 6.808,
+    "sub": "One of these was the Premier League. One was the Bundesliga. One was Ligue 1."
+   },
+   {
+    "id": "c3",
+    "at": 7.068,
+    "end": 8.926,
+    "sub": "Those are three different jobs."
+   }
+  ]
+ },
+ "k-verdict": {
+  "dur": 7.779,
+  "cues": [
+   {
+    "id": "v",
+    "at": 0.0,
+    "end": 1.858,
+    "sub": "Highest peak, Lewandowski."
+   },
+   {
+    "id": "v2",
+    "at": 2.118,
+    "end": 3.697,
+    "sub": "Hardest league, Haaland."
+   },
+   {
+    "id": "v3",
+    "at": 3.957,
+    "end": 6.929,
+    "sub": "Did it in more places than anyone, Ibrahimovic."
+   }
+  ]
+ },
+ "l-close": {
+  "dur": 3.997,
+  "cues": [
+   {
+    "id": "w",
+    "at": 0.0,
+    "end": 1.393,
+    "sub": "So, who are you taking?"
+   },
+   {
+    "id": "a",
+    "at": 1.653,
+    "end": 3.697,
+    "sub": "And what would you like me to make next?"
+   }
+  ]
+ }
+}

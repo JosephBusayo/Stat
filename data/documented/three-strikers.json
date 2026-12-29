@@ -1,0 +1,104 @@
+{
+ "_what": "Episode 011. Haaland, Ibrahimovic and Lewandowski, from our own provider cache.",
+ "_read_on": "2026-12-29",
+ "_matched_on": "Player ID, never surname. Zlatan is 2089, Robert Lewandowski 41789, Haaland 839956. A surname match pulled in MARIUSZ Lewandowski of Shakhtar Donetsk and ARIJON Ibrahimovic of Bayern, and quietly added their rows to the wrong careers.",
+ "_league_map": "Tournament 8 is La Liga and 34 is Ligue 1. An earlier query had them swapped and reported Ibrahimovic's PSG seasons as La Liga.",
+ "_no_career_totals": "These are censored top-50 placings per category, so a season where a man did not place is simply absent. Summing them produces a FLOOR, not a career total, and nothing can tell the two apart from the outside. This episode therefore presents single sourced SEASONS and never a career aggregate.",
+ "_era_warning": "Pre 2015/16 rows carry about 16 fields. Goals, appearances and minutes per goal exist across all three careers; shots, big chances missed and expected goals do not exist for Ibrahimovic's Juventus and Inter years. Comparing those measures the era.",
+ "best_league_season": {
+  "Haaland": {
+   "competition": "Premier League",
+   "season": "22/23",
+   "club": "Manchester City",
+   "goals": 36,
+   "appearances": 35,
+   "minutesPerGoal": 77
+  },
+  "Ibrahimovic": {
+   "competition": "Ligue 1",
+   "season": "15/16",
+   "club": "Paris Saint-Germain",
+   "goals": 38,
+   "appearances": 31,
+   "minutesPerGoal": 67
+  },
+  "Lewandowski": {
+   "competition": "Bundesliga",
+   "season": "20/21",
+   "club": "FC Bayern München",
+   "goals": 41,
+   "appearances": 29,
+   "minutesPerGoal": 60
+  }
+ },
+ "best_ucl_season": {
+  "Haaland": {
+   "competition": "Champions League",
+   "season": "22/23",
+   "club": "Manchester City",
+   "goals": 12,
+   "appearances": 11,
+   "minutesPerGoal": 70
+  },
+  "Ibrahimovic": {
+   "competition": "Champions League",
+   "season": "13/14",
+   "club": "Paris Saint-Germain",
+   "goals": 10,
+   "appearances": 8,
+   "minutesPerGoal": 67
+  },
+  "Lewandowski": {
+   "competition": "Champions League",
+   "season": "19/20",
+   "club": "FC Bayern München",
+   "goals": 15,
+   "appearances": 10,
+   "minutesPerGoal": 59
+  }
+ },
+ "leagues_scored_in": {
+  "Haaland": [
+   "Bundesliga",
+   "Premier League"
+  ],
+  "Ibrahimovic": [
+   "La Liga",
+   "Ligue 1",
+   "Premier League",
+   "Serie A"
+  ],
+  "Lewandowski": [
+   "Bundesliga",
+   "La Liga"
+  ]
+ },
+ "computed_from_cache": {
+  "_how": "Computed over every cached top-50 goals list for that league, so it is a claim about OUR RECORD and is phrased that way on screen: 'this century', not 'ever'. The Premier League began in 1992 and the cache starts at 2000/01.",
+  "premier_league_highest_season": {
+   "goals": 36,
+   "player": "Erling Haaland",
+   "season": "22/23",
+   "cache_covers": "27 seasons, 00/01 to 26/27"
+  },
+  "bundesliga_highest_season": {
+   "goals": 41,
+   "player": "Robert Lewandowski",
+   "season": "20/21",
+   "cache_covers": "27 seasons, 00/01 to 26/27"
+  },
+  "ibrahimovic_own_best_league_season": {
+   "goals": 38,
+   "season": "15/16",
+   "league": "Ligue 1",
+   "next_best": 30,
+   "margin": 8
+  }
+ },
+ "traps": {
+  "1_not_ever": "Never say 'a Premier League record' or 'the most ever'. We verified the highest season in 27 cached years, which is this century, not all time.",
+  "2_four_leagues": "Ibrahimovic scoring in four of the big five is computed from the cache and is a claim about seasons we hold. He also played in the Eredivisie, which is not a big five league and is not in our cache at all, so never say 'four leagues' without 'of the big five'.",
+  "3_no_career_totals": "These are censored top-50 placings per category, so a season where a man did not place is simply absent. Summing them produces a FLOOR, not a career total, and nothing can tell the two apart from the outside. This episode therefore presents single sourced SEASONS and never a career aggregate.",
+  "4_different_leagues": "The three best seasons are in three different leagues. The episode must say so out loud, because the comparison is otherwise dishonest."
+ }
+}

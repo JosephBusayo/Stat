@@ -1,0 +1,244 @@
+[
+ {
+  "id": "a-hook",
+  "gap": 0.6,
+  "c": [
+   [
+    "t",
+    "Haaland. Ibrahimovic. Lewandowski.",
+    "Haaland. Ibrahimovic. Lewandowski."
+   ],
+   [
+    "q",
+    "Three centre forwards. Whose best season was actually the best?",
+    "Three centre forwards. Whose best season was actually the best?"
+   ]
+  ]
+ },
+ {
+  "id": "b-rules",
+  "gap": 0.75,
+  "c": [
+   [
+    "r",
+    "One season each. The one where they scored most in a league.",
+    "One season each. The one where they scored most in a league."
+   ],
+   [
+    "r2",
+    "And the honest problem, up front. All three did it somewhere different.",
+    "And the honest problem, up front. All three did it somewhere different."
+   ]
+  ]
+ },
+ {
+  "id": "c-haaland",
+  "gap": 0.75,
+  "c": [
+   [
+    "w",
+    "Haaland. Manchester City, twenty two, twenty three.",
+    "Haaland. Manchester City, 2022/23."
+   ],
+   [
+    "g",
+    "Thirty six goals in thirty five games.",
+    "36 goals in 35 games."
+   ],
+   [
+    "n",
+    "The most anyone has scored in a Premier League season this century.",
+    "The most anyone has scored in a Premier League season this century."
+   ]
+  ]
+ },
+ {
+  "id": "d-zlatan",
+  "gap": 0.75,
+  "c": [
+   [
+    "w",
+    "Ibrahimovic. Paris, fifteen, sixteen.",
+    "Ibrahimovic. Paris, 2015/16."
+   ],
+   [
+    "g",
+    "Thirty eight goals in thirty one games.",
+    "38 goals in 31 games."
+   ],
+   [
+    "n",
+    "More than he managed in any other league season, by eight.",
+    "More than he managed in any other league season, by 8."
+   ]
+  ]
+ },
+ {
+  "id": "e-lewa",
+  "gap": 0.8,
+  "c": [
+   [
+    "w",
+    "Lewandowski. Bayern, twenty, twenty one.",
+    "Lewandowski. Bayern, 2020/21."
+   ],
+   [
+    "g",
+    "Forty one goals in twenty nine games.",
+    "41 goals in 29 games."
+   ],
+   [
+    "n",
+    "The most anyone has scored in a Bundesliga season this century.",
+    "The most anyone has scored in a Bundesliga season this century."
+   ]
+  ]
+ },
+ {
+  "id": "f-rate",
+  "gap": 0.8,
+  "c": [
+   [
+    "r",
+    "But games are not the same length. So, minutes per goal.",
+    "But games are not the same length. So, minutes per goal."
+   ],
+   [
+    "r2",
+    "Haaland, one every seventy seven minutes.",
+    "Haaland, 1 every 77 minutes."
+   ],
+   [
+    "r3",
+    "Ibrahimovic, sixty seven.",
+    "Ibrahimovic, 67."
+   ],
+   [
+    "r4",
+    "Lewandowski, sixty.",
+    "Lewandowski, 60."
+   ]
+  ]
+ },
+ {
+  "id": "g-ucl",
+  "gap": 0.8,
+  "c": [
+   [
+    "u",
+    "Now the Champions League. Best single season each.",
+    "Now the Champions League. Best single season each."
+   ],
+   [
+    "u2",
+    "Ibrahimovic, ten goals in eight games.",
+    "Ibrahimovic, 10 goals in 8 games."
+   ],
+   [
+    "u3",
+    "Haaland, twelve in eleven.",
+    "Haaland, 12 in 11."
+   ],
+   [
+    "u4",
+    "Lewandowski, fifteen in ten. A goal every fifty nine minutes.",
+    "Lewandowski, 15 in 10. A goal every 59 minutes."
+   ]
+  ]
+ },
+ {
+  "id": "h-lewa",
+  "gap": 0.85,
+  "c": [
+   [
+    "p",
+    "So on the numbers it is not especially close.",
+    "So on the numbers it is not especially close."
+   ],
+   [
+    "p2",
+    "Lewandowski has the higher peak in the league, and in Europe.",
+    "Lewandowski has the higher peak in the league, and in Europe."
+   ]
+  ]
+ },
+ {
+  "id": "i-zlatan",
+  "gap": 0.85,
+  "c": [
+   [
+    "z",
+    "Except Ibrahimovic did something neither of them has.",
+    "Except Ibrahimovic did something neither of them has."
+   ],
+   [
+    "z2",
+    "He scored in four of the big five leagues. Italy, Spain, France and England.",
+    "He scored in 4 of the big 5 leagues. Italy, Spain, France and England."
+   ],
+   [
+    "z3",
+    "The other two have scored in two each.",
+    "The other two have scored in 2 each."
+   ]
+  ]
+ },
+ {
+  "id": "j-caveat",
+  "gap": 0.85,
+  "c": [
+   [
+    "c",
+    "And remember what this cannot tell you.",
+    "And remember what this cannot tell you."
+   ],
+   [
+    "c2",
+    "One of these was the Premier League. One was the Bundesliga. One was Ligue One.",
+    "One of these was the Premier League. One was the Bundesliga. One was Ligue 1."
+   ],
+   [
+    "c3",
+    "Those are three different jobs.",
+    "Those are three different jobs."
+   ]
+  ]
+ },
+ {
+  "id": "k-verdict",
+  "gap": 0.85,
+  "c": [
+   [
+    "v",
+    "Highest peak, Lewandowski.",
+    "Highest peak, Lewandowski."
+   ],
+   [
+    "v2",
+    "Hardest league, Haaland.",
+    "Hardest league, Haaland."
+   ],
+   [
+    "v3",
+    "Did it in more places than anyone, Ibrahimovic.",
+    "Did it in more places than anyone, Ibrahimovic."
+   ]
+  ]
+ },
+ {
+  "id": "l-close",
+  "gap": 0.3,
+  "c": [
+   [
+    "w",
+    "So, who are you taking?",
+    "So, who are you taking?"
+   ],
+   [
+    "a",
+    "And what would you like me to make next?",
+    "And what would you like me to make next?"
+   ]
+  ]
+ }
+]
