@@ -413,7 +413,7 @@ in a day for the long cut of the same material.
 | 008 | Galacticos against prime Barcelona | 2m07s Short | delivered |
 | 009 | Three Bible matchups by difficulty | 2m18s Short | delivered |
 | 010 | Van Basten, mystery and reveal | 2m10s Short | delivered |
-| 011 | Haaland, Ibrahimovic, Lewandowski | 2m01s Short | delivered |
+| 011 | Haaland, Ibrahimovic, Lewandowski | 2m40s Short, peak and career | delivered |
 
 **Episode 002 should not be published.** It was built on peak-three seasons
 rather than the decade, it reached outside the pool's centre-forwards, and it
@@ -470,7 +470,23 @@ Every one of these shipped or nearly shipped, and each now has a check:
   player ID, and filter per club.**
 - **A career total summed from censored lists.** The provider returns top-50
   placings per category, so a season where a man did not place is absent and a
-  sum is a FLOOR. Never present an aggregate.
+  sum is a FLOOR. Never present an aggregate **from that source**. A published
+  career statistics table is a different thing and is allowed: episode 011's
+  career section is built on one. The check no longer bans aggregates, it
+  requires every career figure, spoken and on screen, to match a value held in
+  the documented record.
+- **A gate written per cue when the keyword sits in the next cue.** The career
+  figure check read "For their countries..." in one cue and "Haaland, sixty
+  eight" in the next, so the second cue failed the keyword test and its on
+  screen number went unchecked. **Gate at the scene, test at the cue.** Same
+  shape as the episode 007 fault where a check read the voice and the caption
+  together and a false line passed on a correct caption.
+- **A spoken year parsed as a sum.** "Retired in twenty twenty three" came out
+  of the number parser as 43 and failed a check that was otherwise right.
+  Normalise year phrases before scanning a line for figures.
+- **A burst widened to fit its text collides with the line above it.** `Burst`
+  is centre anchored, so its top is `y - r`. Size the text to the burst, not
+  the burst to the text, or move both apart. Caught twice in one episode.
 - **A check that reads the data instead of the sentence.** "Thirty more
   passes" passed while the gap was 31, because the check tested the number and
   not the words. Checks read the sentence.

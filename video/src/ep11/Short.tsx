@@ -115,12 +115,47 @@ const Line: React.FC<{ who: string; a: number; b: number; y: number; at: number;
   const f = useCurrentFrame(); if (f < at) return null;
   return <>
     <Label text={who} x={300} y={y} at={at} color={colour} ink="#fff" size={32} rot={-1} w={400} />
-    <Num to={a} at={at + 4} x={680} y={y - 6} size={120} color={C.gold} />
-    <Label text="GOALS" x={680} y={y + 78} at={at + 14} color={C.chalk} ink={C.ink} size={22} rot={-1} w={200} />
-    <Num to={b} at={at + 12} x={890} y={y - 6} size={120} color={C.chalk} />
-    <Label text="GAMES" x={890} y={y + 78} at={at + 22} color={C.chalk} ink={C.ink} size={22} rot={1} w={200} />
+    <Num to={a} at={at + 4} x={650} y={y - 6} size={104} color={C.gold} />
+    <Label text="GOALS" x={650} y={y + 72} at={at + 14} color={C.chalk} ink={C.ink} size={22} rot={-1} w={200} />
+    <Num to={b} at={at + 12} x={900} y={y - 6} size={104} color={C.chalk} />
+    <Label text="GAMES" x={900} y={y + 72} at={at + 22} color={C.chalk} ink={C.ink} size={22} rot={1} w={200} />
   </>;
 };
+
+const CareerOpen: React.FC = () => <AbsoluteFill><Bg c="ink" /><Watermark light />
+  <Big t="THAT IS THE PEAK" y={580} at={cue("m-career", "o")} size={86} color={C.chalk} />
+  <Burst x={540} y={1150} r={360} at={part("m-career", "o", 0.45) + 4} color={C.gold} />
+  <Big t="NOW THE WHOLE CAREER" y={1100} at={part("m-career", "o", 0.45)} size={64} color={C.ink} w={520} />
+</AbsoluteFill>;
+
+// Club career. The figures are the published career statistics tables, not a
+// sum of the provider's top fifty lists, which would be a floor.
+const Club: React.FC = () => <AbsoluteFill><Kraft /><Watermark />
+  <Big t="CLUB CAREER" y={250} at={cue("m-club", "g")} size={76} color={C.ink} />
+  <Line who="LEWANDOWSKI" a={673} b={965} y={640}  at={cue("m-club", "g")}  colour={C.green} />
+  <Line who="IBRAHIMOVIC" a={511} b={866} y={1000} at={cue("m-club", "h")}  colour={C.red} />
+  <Line who="HAALAND"     a={339} b={425} y={1360} at={part("m-club", "h", 0.5)} colour={SKY} />
+</AbsoluteFill>;
+
+// The honest part: three careers of three different lengths. A total flatters
+// whoever played longest and a rate flatters whoever has played least.
+const Games: React.FC = () => <AbsoluteFill><Bg c="red" /><Watermark light />
+  <Big t="NOT THE SAME LENGTH OF CAREER" y={420} at={cue("m-games", "a")} size={74} w={900} />
+  <Big t="IBRAHIMOVIC RETIRED IN 2023" y={760} at={cue("m-games", "b")} size={58} color={C.gold} w={880} />
+  <Num to={425} at={part("m-games", "b", 0.45)} x={320} y={1120} size={190} color={C.chalk} />
+  <Label text="HAALAND, AGE 26" x={320} y={1270} at={part("m-games", "b", 0.55)} color={SKY} ink="#fff" size={28} rot={-1} w={420} />
+  <Num to={965} at={part("m-games", "b", 0.7)} x={790} y={1120} size={190} color={C.gold} />
+  <Label text="LEWANDOWSKI, AGE 38" x={790} y={1270} at={part("m-games", "b", 0.8)} color={C.green} ink="#fff" size={28} rot={1} w={420} />
+  <Big t="GAMES PLAYED" y={1430} at={part("m-games", "b", 0.85)} size={44} color={C.chalk} />
+</AbsoluteFill>;
+
+const Intl: React.FC = () => <AbsoluteFill><Bg c="blue" /><Watermark light />
+  <Big t="FOR THEIR COUNTRIES" y={300} at={cue("m-intl", "c")} size={76} />
+  <Line who="LEWANDOWSKI" a={92} b={172} y={660}  at={cue("m-intl", "c")} colour={C.green} />
+  <Line who="IBRAHIMOVIC" a={62} b={122} y={1000} at={part("m-intl", "c", 0.55)} colour={C.red} />
+  <Line who="HAALAND"     a={68} b={61}  y={1340} at={cue("m-intl", "d")} colour={SKY} />
+  <Big t="MORE GOALS THAN GAMES" y={1540} at={part("m-intl", "d", 0.5)} size={52} color={C.gold} w={820} />
+</AbsoluteFill>;
 
 const Peak: React.FC = () => <AbsoluteFill><Bg c="green" /><Watermark light />
   <Big t="ON THE NUMBERS IT IS NOT CLOSE" y={520} at={cue("h-lewa", "p")} size={80} />
@@ -142,15 +177,17 @@ const Caveat: React.FC = () => <AbsoluteFill><Kraft /><Watermark />
   <Big t="PREMIER LEAGUE" y={560} at={cue("j-caveat", "c2")} size={74} color={SKY} />
   <Big t="BUNDESLIGA" y={720} at={part("j-caveat", "c2", 0.4)} size={74} color={C.green} />
   <Big t="LIGUE 1" y={880} at={part("j-caveat", "c2", 0.7)} size={74} color={C.red} />
-  <Burst x={540} y={1280} r={300} at={cue("j-caveat", "c3") + 4} color={TERRA} />
-  <Big t="THREE DIFFERENT JOBS" y={1200} at={cue("j-caveat", "c3")} size={86} color={C.chalk} />
+  <Burst x={540} y={1300} r={330} at={cue("j-caveat", "c3") + 4} color={TERRA} />
+  <Big t="SAME JOB. THREE DIFFERENT PLACES." y={1255} at={cue("j-caveat", "c3")} size={50} color={C.chalk} w={600} />
 </AbsoluteFill>;
 
 const Verdict: React.FC = () => <AbsoluteFill><Bg c="ink" /><Watermark light />
-  <Trio at={0} y={560} h={360} />
-  <Big t="HIGHEST PEAK: LEWANDOWSKI" y={1080} at={cue("k-verdict", "v")} size={62} color={C.green} />
-  <Big t="HARDEST LEAGUE: HAALAND" y={1240} at={cue("k-verdict", "v2")} size={62} color={SKY} />
-  <Big t="MOST PLACES: IBRAHIMOVIC" y={1400} at={cue("k-verdict", "v3")} size={62} color={C.red} />
+  <Trio at={0} y={660} h={380} />
+  <Big t="IN THE END" y={880} at={cue("k-verdict", "s")} size={80} color={C.gold} />
+  <Big t="HIGHEST PEAK: LEWANDOWSKI" y={1080} at={cue("k-verdict", "v")} size={56} color={C.green} w={960} />
+  <Big t="HARDEST LEAGUE: HAALAND" y={1210} at={cue("k-verdict", "v2")} size={56} color={SKY} w={960} />
+  <Big t="MOST GOALS: LEWANDOWSKI" y={1340} at={cue("k-verdict", "v3")} size={56} color={C.green} w={960} />
+  <Big t="MOST PLACES: IBRAHIMOVIC" y={1470} at={cue("k-verdict", "v4")} size={56} color={C.red} w={960} />
 </AbsoluteFill>;
 
 const Close: React.FC = () => <AbsoluteFill><Bg c="ink" /><Watermark light />
@@ -162,8 +199,10 @@ const Close: React.FC = () => <AbsoluteFill><Bg c="ink" /><Watermark light />
 const SCENES: [string, React.FC, string][] = [
   ["a-hook", Hook, "thump"], ["b-rules", Rules, "whoosh"], ["c-haaland", Haa, "whoosh"],
   ["d-zlatan", Ibr, "whoosh"], ["e-lewa", Lew, "whoosh"], ["f-rate", Rate, "riser"],
-  ["g-ucl", Ucl, "whoosh"], ["h-lewa", Peak, "shimmer"], ["i-zlatan", Zlatan, "riser"],
-  ["j-caveat", Caveat, "whoosh"], ["k-verdict", Verdict, "riser"], ["l-close", Close, "whoosh"],
+  ["g-ucl", Ucl, "whoosh"], ["h-lewa", Peak, "shimmer"], ["j-caveat", Caveat, "whoosh"],
+  ["m-career", CareerOpen, "riser"], ["m-club", Club, "whoosh"], ["m-games", Games, "whoosh"],
+  ["m-intl", Intl, "whoosh"], ["i-zlatan", Zlatan, "riser"],
+  ["k-verdict", Verdict, "riser"], ["l-close", Close, "whoosh"],
 ];
 // A Sequence with an undefined `from` renders across the WHOLE composition
 // instead of failing, so an unknown id has to throw rather than slip through.

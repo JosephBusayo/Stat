@@ -12,6 +12,26 @@ const all = N.map((x) => x.c.map((c) => `${c[1]} ${c[2]}`).join(" ")).join(" ");
 const L = d.best_league_season, U = d.best_ucl_season, C = d.computed_from_cache;
 
 const K = {
+ "m-club": (() => { const C = d.career_so_far.club;
+   return C.Lewandowski.goals === 673 && C.Ibrahimovic.goals === 511 && C.Haaland.goals === 339
+     && /six hundred and seventy three/i.test(say["m-club"])
+     && /five hundred and eleven/i.test(say["m-club"])
+     && /three hundred and thirty nine/i.test(say["m-club"]); })(),
+
+ "m-games": (() => { const C = d.career_so_far.club;
+   // The asymmetry is the point: three careers of three different lengths.
+   return C.Haaland.apps === 425 && C.Lewandowski.apps === 965
+     && C.Haaland.apps * 2 < C.Lewandowski.apps        // "fewer than half" holds
+     && /four hundred and twenty five/i.test(say["m-games"])
+     && /nine hundred and sixty five/i.test(say["m-games"])
+     && /retired/i.test(say["m-games"]); })(),
+
+ "m-intl": (() => { const I = d.career_so_far.international;
+   return I.Lewandowski.goals === 92 && I.Ibrahimovic.goals === 62
+     && I.Haaland.goals === 68 && I.Haaland.caps === 61
+     && I.Haaland.goals > I.Haaland.caps                // the line only works if this is true
+     && /sixty eight/i.test(say["m-intl"]) && /sixty one/i.test(say["m-intl"]); })(),
+
  "c-haaland": L.Haaland.goals === 36 && L.Haaland.appearances === 35
    && L.Haaland.competition === "Premier League" && L.Haaland.season === "22/23"
    && C.premier_league_highest_season.goals === 36
@@ -53,17 +73,72 @@ const EXTRA = {
      if (!new RegExp(n, "i").test(d._matched_on)) return `${n} is no longer named`;
    return null;
  },
- "no career total is presented from censored lists": () => {
-   // Sentence level, and in either order: the first version only looked for
-   // digits AFTER the keyword and so waved through "scored 108 Champions
-   // League goals in his career".
-   const NUMWORD = /\b(hundred|thousand|\d{2,})\b/i;
-   for (const sent of all.split(/(?<=[.?!])\s+/)) {
-     if (!/\b(career|in total|altogether|all together|lifetime|overall)\b/i.test(sent)) continue;
-     if (NUMWORD.test(sent))
-       return `a career aggregate appears and these are top fifty placings: ${sent.trim().slice(0, 70)}`;
+ "every career figure comes from the published table, not the censored lists": () => {
+   // The ban was never on aggregates as such. It was on aggregates summed from
+   // the provider's top fifty lists, where a season a man did not place in is
+   // simply absent, so the sum is a FLOOR. Figures read off a published career
+   // statistics table are a different thing and are allowed. So: collect every
+   // number that appears in a career sentence and require each to be one we
+   // actually hold in career_so_far.
+   const C = d.career_so_far;
+   if (!C) return "the career record is missing";
+   const allowed = new Set();
+   for (const who of Object.keys(C.club)) {
+     allowed.add(C.club[who].apps); allowed.add(C.club[who].goals);
+     allowed.add(C.international[who].caps); allowed.add(C.international[who].goals);
+   }
+   allowed.add(2023); allowed.add(26);   // the retirement year and Haaland's age
+   const W = {one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,
+              eleven:11,twelve:12,thirteen:13,fourteen:14,fifteen:15,sixteen:16,
+              seventeen:17,eighteen:18,nineteen:19,twenty:20,thirty:30,forty:40,
+              fifty:50,sixty:60,seventy:70,eighty:80,ninety:90};
+   const words = (t) => {            // "six hundred and seventy three" -> 673
+     const out = []; let cur = 0, any = false;
+     for (const tok of t.toLowerCase().replace(/[^a-z\s]/g, " ").split(/\s+/)) {
+       if (tok === "hundred") { cur = (cur || 1) * 100; any = true; }
+       else if (tok === "and") { /* keep going */ }
+       else if (W[tok] !== undefined) { cur += W[tok]; any = true; }
+       else { if (any) out.push(cur); cur = 0; any = false; }
+     }
+     if (any) out.push(cur);
+     return out;
+   };
+   const YEAR = /twenty (twenty|nineteen|eighteen|seventeen|sixteen|fifteen) (one|two|three|four|five|six|seven|eight|nine)/gi;
+   // Scene level, not cue level. The keyword can sit in one cue while the
+   // figure sits in the next: "For their countries..." then "Haaland, sixty
+   // eight." A per cue gate skipped the second and let an unheld on screen
+   // number through.
+   const KEY = /\bcareer|club goals|for their countries|retired|games to\b/i;
+   for (const x of N) {
+    if (!x.c.some(([, v]) => KEY.test(v))) continue;
+    for (const [cid, vo, sub] of x.c) {
+     // "retired in twenty twenty three" is the year 2023, not 20 + 20 + 3.
+     const scan = vo.replace(YEAR, " YEAR ");
+     for (const v of words(scan)) {
+       if (v >= 10 && !allowed.has(v))
+         return `${x.id}.${cid} says ${v}, which is in no career_so_far figure`;
+     }
+     for (const m of String(sub).matchAll(/\b(\d{2,})\b/g)) {
+       if (!allowed.has(Number(m[1])))
+         return `${x.id}.${cid} shows ${m[1]}, which is in no career_so_far figure`;
+     }
+    }
    }
    if (!/FLOOR, not a career total/i.test(d._no_career_totals)) return "the record dropped the warning";
+   if (!/NOT summed from the provider/i.test(C._not_from_the_provider ?? ""))
+     return "the career record dropped its provenance note";
+   return null;
+ },
+ "the career verdict names both winners the owner asked for": () => {
+   const end = (say["k-verdict"] ?? "").toLowerCase();
+   if (!/most goals,\s*lewandowski/i.test(end)) return "the goals verdict does not go to Lewandowski";
+   if (!/most places,\s*ibrahimovic/i.test(end)) return "the places verdict does not go to Ibrahimovic";
+   if (!/^\s*so,/i.test(say["k-verdict"] ?? "")) return "the conclusion is not signalled as one";
+   return null;
+ },
+ "the leagues are places, not different jobs": () => {
+   // The owner's correction: scoring goals is one job wherever you do it.
+   if (/different jobs?\b/i.test(all)) return "a line still calls the leagues different jobs";
    return null;
  },
  "a record claim is bounded to what we checked": () => {
@@ -149,7 +224,7 @@ const EXTRA = {
  },
 };
 
-const EDITORIAL = ["a-hook", "b-rules", "k-verdict", "l-close"];
+const EDITORIAL = ["m-career", "a-hook", "b-rules", "k-verdict", "l-close"];
 let bad = 0;
 for (const { id } of N) {
   if (id in K) { if (!K[id]) { bad++; console.log("FAIL", id); } }

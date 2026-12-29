@@ -177,6 +177,91 @@
    }
   ]
  },
+ "j-caveat": {
+  "dur": 10.379,
+  "cues": [
+   {
+    "id": "c",
+    "at": 0.0,
+    "end": 1.997,
+    "sub": "And remember what this cannot tell you."
+   },
+   {
+    "id": "c2",
+    "at": 2.257,
+    "end": 6.808,
+    "sub": "One of these was the Premier League. One was the Bundesliga. One was Ligue 1."
+   },
+   {
+    "id": "c3",
+    "at": 7.068,
+    "end": 9.529,
+    "sub": "Same job. Three different places to do it."
+   }
+  ]
+ },
+ "m-career": {
+  "dur": 3.694,
+  "cues": [
+   {
+    "id": "o",
+    "at": 0.0,
+    "end": 2.694,
+    "sub": "THE WHOLE CAREER"
+   }
+  ]
+ },
+ "m-club": {
+  "dur": 9.376,
+  "cues": [
+   {
+    "id": "g",
+    "at": 0.0,
+    "end": 3.576,
+    "sub": "Lewandowski 673"
+   },
+   {
+    "id": "h",
+    "at": 3.836,
+    "end": 8.526,
+    "sub": "Ibrahimovic 511 / Haaland 339"
+   }
+  ]
+ },
+ "m-games": {
+  "dur": 13.231,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 2.368,
+    "sub": "NOT THE SAME LENGTH"
+   },
+   {
+    "id": "b",
+    "at": 2.628,
+    "end": 12.381,
+    "sub": "425 games against 965"
+   }
+  ]
+ },
+ "m-intl": {
+  "dur": 9.748,
+  "cues": [
+   {
+    "id": "c",
+    "at": 0.0,
+    "end": 5.991,
+    "sub": "Lewandowski 92 / Ibrahimovic 62"
+   },
+   {
+    "id": "d",
+    "at": 6.251,
+    "end": 8.898,
+    "sub": "Haaland 68 in 61"
+   }
+  ]
+ },
  "i-zlatan": {
   "dur": 11.54,
   "cues": [
@@ -200,49 +285,38 @@
    }
   ]
  },
- "j-caveat": {
-  "dur": 9.776,
-  "cues": [
-   {
-    "id": "c",
-    "at": 0.0,
-    "end": 1.997,
-    "sub": "And remember what this cannot tell you."
-   },
-   {
-    "id": "c2",
-    "at": 2.257,
-    "end": 6.808,
-    "sub": "One of these was the Premier League. One was the Bundesliga. One was Ligue 1."
-   },
-   {
-    "id": "c3",
-    "at": 7.068,
-    "end": 8.926,
-    "sub": "Those are three different jobs."
-   }
-  ]
- },
  "k-verdict": {
-  "dur": 9.543,
+  "dur": 12.06,
   "cues": [
+   {
+    "id": "s",
+    "at": 0.0,
+    "end": 1.115,
+    "sub": "IN THE END"
+   },
    {
     "id": "v",
-    "at": 0.0,
-    "end": 1.858,
-    "sub": "Highest peak, Lewandowski."
+    "at": 1.375,
+    "end": 3.186,
+    "sub": "HIGHEST PEAK"
    },
    {
     "id": "v2",
-    "at": 2.118,
-    "end": 3.697,
-    "sub": "Hardest league, Haaland."
+    "at": 3.446,
+    "end": 5.025,
+    "sub": "HARDEST LEAGUE"
    },
    {
     "id": "v3",
-    "at": 3.957,
-    "end": 8.693,
-    "sub": "Best career overall, Ibrahimovic. He did it in more places than anyone."
+    "at": 5.285,
+    "end": 7.421,
+    "sub": "MOST GOALS"
+   },
+   {
+    "id": "v4",
+    "at": 7.681,
+    "end": 11.21,
+    "sub": "MOST PLACES"
    }
   ]
  },

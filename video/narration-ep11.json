@@ -163,6 +163,86 @@
   ]
  },
  {
+  "id": "j-caveat",
+  "gap": 0.85,
+  "c": [
+   [
+    "c",
+    "And remember what this cannot tell you.",
+    "And remember what this cannot tell you."
+   ],
+   [
+    "c2",
+    "One of these was the Premier League. One was the Bundesliga. One was Ligue One.",
+    "One of these was the Premier League. One was the Bundesliga. One was Ligue 1."
+   ],
+   [
+    "c3",
+    "Same job. Three different places to do it.",
+    "Same job. Three different places to do it."
+   ]
+  ]
+ },
+ {
+  "id": "m-career",
+  "gap": 1,
+  "c": [
+   [
+    "o",
+    "That is the peak. Now the whole career.",
+    "THE WHOLE CAREER"
+   ]
+  ]
+ },
+ {
+  "id": "m-club",
+  "gap": 0.85,
+  "c": [
+   [
+    "g",
+    "Club goals. Lewandowski, six hundred and seventy three.",
+    "Lewandowski 673"
+   ],
+   [
+    "h",
+    "Ibrahimovic, five hundred and eleven. Haaland, three hundred and thirty nine.",
+    "Ibrahimovic 511 / Haaland 339"
+   ]
+  ]
+ },
+ {
+  "id": "m-games",
+  "gap": 0.85,
+  "c": [
+   [
+    "a",
+    "But these are not the same length of career.",
+    "NOT THE SAME LENGTH"
+   ],
+   [
+    "b",
+    "Ibrahimovic retired in twenty twenty three. Haaland is twenty six, and has played four hundred and twenty five games to Lewandowski's nine hundred and sixty five.",
+    "425 games against 965"
+   ]
+  ]
+ },
+ {
+  "id": "m-intl",
+  "gap": 0.85,
+  "c": [
+   [
+    "c",
+    "For their countries. Lewandowski, ninety two goals. Ibrahimovic, sixty two.",
+    "Lewandowski 92 / Ibrahimovic 62"
+   ],
+   [
+    "d",
+    "Haaland, sixty eight. In sixty one games.",
+    "Haaland 68 in 61"
+   ]
+  ]
+ },
+ {
   "id": "i-zlatan",
   "gap": 0.85,
   "c": [
@@ -184,44 +264,33 @@
   ]
  },
  {
-  "id": "j-caveat",
-  "gap": 0.85,
-  "c": [
-   [
-    "c",
-    "And remember what this cannot tell you.",
-    "And remember what this cannot tell you."
-   ],
-   [
-    "c2",
-    "One of these was the Premier League. One was the Bundesliga. One was Ligue One.",
-    "One of these was the Premier League. One was the Bundesliga. One was Ligue 1."
-   ],
-   [
-    "c3",
-    "Those are three different jobs.",
-    "Those are three different jobs."
-   ]
-  ]
- },
- {
   "id": "k-verdict",
   "gap": 0.85,
   "c": [
    [
+    "s",
+    "So, in the end.",
+    "IN THE END"
+   ],
+   [
     "v",
     "Highest peak, Lewandowski.",
-    "Highest peak, Lewandowski."
+    "HIGHEST PEAK"
    ],
    [
     "v2",
     "Hardest league, Haaland.",
-    "Hardest league, Haaland."
+    "HARDEST LEAGUE"
    ],
    [
     "v3",
-    "Best career overall, Ibrahimovic. He did it in more places than anyone.",
-    "Best career overall, Ibrahimovic. He did it in more places than anyone."
+    "Most goals, Lewandowski again.",
+    "MOST GOALS"
+   ],
+   [
+    "v4",
+    "Most places, Ibrahimovic. Four of the big five leagues.",
+    "MOST PLACES"
    ]
   ]
  },
