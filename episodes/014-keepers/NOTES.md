@@ -96,3 +96,97 @@ Arsenal's team record for consecutive Champions League clean sheets, EIGHT full
 matches and 853 minutes are Lehmann's own. Two different subjects. The passage
 also says the 853 minutes overtook the individual record set by Edwin van der
 Sar, so two of these nine are directly linked, and that is in the episode.
+
+---
+
+# Rebuild, 2026-12-30: two rankings
+
+The first cut compared the seven on four measures and gave one verdict. The
+owner asked for something else: rank them, each man with his own screen time and
+his own accolades, peak for peak and then whole career, with the top two named as
+a debate rather than slid past.
+
+## The two lists
+
+**Peak, best single season first.** Cech 2004-05, van der Sar 2008-09, Buffon
+2015-16, Casillas 2007-08, Julio Cesar 2009-10, Dida 2003-04, Valdes 2010-11.
+
+Cech is first because his 24 clean sheets is STILL the Premier League record
+twenty years on, and it is a whole season rather than one run. Van der Sar second
+on a world record of 1311 minutes. Buffon third on a Serie A record of 974.
+
+**Career.** Casillas, Buffon, Cech, Valdes, van der Sar, Julio Cesar, Dida.
+
+Casillas first: he won the one thing Buffon never did, three times, and he was
+Spain's keeper for a World Cup and two Euros. Buffon second on ten league titles
+and three era rankings at number one, with the one hole. Cech third on records
+that still stand. Valdes fourth DESPITE three Champions Leagues, because they
+came in the best club side any of them played in and he won twenty caps.
+
+Cech is the only man who moves between the lists, peak one and career three, so
+the owner's "this time around I am going with" line belongs to him and to nobody
+else. The checker enforces that.
+
+## Peak seasons had to be researched one by one
+
+These are DOMESTIC figures and our provider has only European data for this era,
+so every one is a published record read from the player's own article:
+
+- Cech 2004-05: 24 clean sheets, 1025 minutes unbeaten, Golden Glove, the title.
+- van der Sar 2008-09: 1311 minutes, a WORLD record, 21 clean sheets, the title.
+- Buffon 2015-16: 974 minutes, a SERIE A record. Dated by the run's end, a
+  Belotti penalty on 20 March 2016.
+- Casillas 2007-08: 32 conceded in 36, the Zamora, Real Madrid's 31st title.
+- Julio Cesar 2009-10: the treble, Serie A and UEFA Club Goalkeeper of the Year.
+- Dida 2003-04: 16 clean sheets, 25 conceded in 36, Serie A.
+- Valdes 2010-11: the Zamora, La Liga and the Champions League.
+
+The 974 and the 1311 are NOT the same kind of record and the script must not say
+they are. A check fails any line that calls Buffon's a world record.
+
+## Three figures held out
+
+- **Buffon's Serie A Goalkeeper of the Year count.** Episode 007 shipped 13; the
+  page now reads "a record twelve times". Unresolved, so no count goes on screen.
+- **Casillas's 177 Champions League appearances.** Verbatim as "the most", but a
+  summary of the same page qualifies it "behind Cristiano Ronaldo". A record that
+  may already have been passed is not worth it.
+- **Julio Cesar's clean sheets.** A figure of 17 was reported for 2009-10 in a
+  summary, and the SAME 17 is verbatim for a DIFFERENT season, 2007-08. Two
+  seasons, one number, one of them unverified. No clean sheet figure for him.
+
+## My own script contained a false line
+
+It read "a World Cup and two Euros, and he started every one". Taken with the
+sentence's own opening, "Three Champions Leagues", that claims he started those
+too, and he did not: he came on as a substitute in the 2002 final for the injured
+Cesar Sanchez. It now says "and he was Spain's keeper for all three", which is
+what the argument actually rests on, and a check rejects the old wording.
+
+## Checks
+
+31 claim lines, 4 editorial, 0 problems. 23 deliberate errors, all 23 caught, 0
+broken tests.
+
+**Three holes in the checker were found by the negative tests**, and two shared
+one cause. A reveal check was written as `A && B || C`, and && binds tighter than
+||, so the whole thing collapsed to C whenever C held. C compared
+`indexOf("twenty")`, which is -1 when a season is spoken as "two thousand and",
+and -1 compares as earliest, so C was true for four of the seven reveals and
+those checks passed unconditionally. It let through both a reveal that named the
+man before the season and a reveal that spoke the wrong rank. The ordering test
+is now a named helper that discards absent markers instead of comparing -1.
+
+The third: the Reina figures live only on the card now, and the check banned them
+from the voice with `/20|19|18/`. "Twenty, nineteen, eighteen" sailed past it. It
+tests digits AND words.
+
+## A layout trap worth writing down
+
+`Photo` takes `x` as the panel's CENTRE but `y` as its BOTTOM edge: the div is
+placed at `top: y - h`. Treating y as the centre, which is what every other
+component in the kit uses, puts the photograph half its own height too high. It
+laid four portraits straight across the player's name, and in the montage it read
+as a design choice rather than a bug. Found by looking at a full size frame.
+
+`photoBottom(centre, h)` is now in the kit with the explanation above it.

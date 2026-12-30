@@ -777,7 +777,27 @@
      "2023"
     ]
    },
-   "status": "CLEARED"
+   "status": "CLEARED",
+   "all_time_records": {
+    "most_pl_clean_sheets": {
+     "value": 202,
+     "_verbatim": "the record for the most clean sheets in Premier League history (202)"
+    },
+    "most_in_a_season": {
+     "value": 24,
+     "_verbatim": "the most clean sheets in a season (24)"
+    },
+    "fewest_games_to_100": {
+     "value": 180,
+     "_verbatim": "the Premier League record for fewest appearances required to reach 100 clean sheets, having done so in 180 appearances"
+    },
+    "chelsea_record": {
+     "value": 228,
+     "_verbatim": "Cech also holds Chelsea's all-time record for clean sheets, with 228"
+    },
+    "guinness": "two Guinness World Records, for most clean sheets in Premier League history and for winning the Golden Glove with two different clubs",
+    "status": "CLEARED"
+   }
   },
   "van_der_sar": {
    "club": {
@@ -1197,5 +1217,197 @@
    "_why_not_Buffon_despite_zero": "Buffon also has no Champions League, but ten Serie A titles, a World Cup, five IFFHS awards and three era rankings at number one. Zero Champions Leagues is not the criterion; total honours and peak recognition are.",
    "_what_they_keep": "Each goes on screen with the thing he genuinely holds: Lehmann's 853 minutes, which is a Champions League record, and Reina's three Golden Gloves in a row with 20, 19 and 18 clean sheets. An honourable mention is a credit, not a dismissal."
   }
+ },
+ "peak_seasons": {
+  "_what": "The single best season for each of the seven ranked keepers. These are DOMESTIC figures in the main, which our provider cannot reach for this era, so each one is a published record read from the player's own article.",
+  "_read": "MediaWiki wikitext, 2026-12-30, except where marked.",
+  "cech": {
+   "season": "2004-05",
+   "club": "Chelsea",
+   "clean_sheets": {
+    "value": 24,
+    "_verbatim": "for keeping a record 24 clean sheets in the Premier League",
+    "_still_stands": "the most clean sheets in a season (24)"
+   },
+   "minutes_unbeaten": {
+    "value": 1025,
+    "_verbatim": "set a new Premier League record of 1,025 minutes without letting in a goal",
+    "_broken_by": "Edwin van der Sar in 2009, who is also in this episode",
+    "_what_he_broke": "Peter Schmeichel's Premier League record of 694 minutes"
+   },
+   "award": "Premier League Golden Glove 2004-05",
+   "team_won": "the Premier League",
+   "status": "CLEARED"
+  },
+  "van_der_sar": {
+   "season": "2008-09",
+   "club": "Manchester United",
+   "minutes_unbeaten": {
+    "value": 1311,
+    "_verbatim": "he set a world record by not conceding a league goal for 1,311 minutes",
+    "_scope": "A WORLD record, per the article. Buffon's 974 is a SERIE A record. Do not describe them as the same kind of thing."
+   },
+   "clean_sheets": {
+    "value": 21,
+    "_verbatim": "With a total of 21 clean sheets he also won the Premier League Golden Glove for 2008-09"
+   },
+   "award": "Premier League Golden Glove 2008-09",
+   "team_won": "the Premier League",
+   "_careful": "He LOST the Champions League final that season. He won it in 2007-08. Do not let the two run together.",
+   "status": "CLEARED"
+  },
+  "buffon": {
+   "season": "2015-16",
+   "club": "Juventus",
+   "minutes_unbeaten": {
+    "value": 974,
+    "_verbatim": "he set the new all time record at 974 consecutive minutes without conceding a goal",
+    "_ended": "Andrea Belotti, penalty, 20 March 2016, which is what dates the run to 2015-16",
+    "_scope": "A SERIE A record, NOT a world record."
+   },
+   "status": "SEASON CLEARED by the end date; clean sheets and conceded still being read"
+  },
+  "dida": {
+   "season": "2003-04",
+   "club": "AC Milan",
+   "clean_sheets": {
+    "value": 16,
+    "_verbatim": "Dida kept 16 total clean sheets and conceded 25 goals in 36 (out of 38) appearances"
+   },
+   "conceded": 25,
+   "appearances": 36,
+   "team_won": "Serie A",
+   "ucl_run": {
+    "value": 623,
+    "_verbatim": "the fourth-highest unbeaten mark (623 minutes) in Champions League history"
+   },
+   "status": "CLEARED"
+  },
+  "valdes": {
+   "season": "2010-11",
+   "club": "FC Barcelona",
+   "award": "Zamora Trophy, one of five",
+   "zamora_years": [
+    "2004-05",
+    "2008-09",
+    "2009-10",
+    "2010-11",
+    "2011-12"
+   ],
+   "team_won": "La Liga and the Champions League",
+   "_verbatim": "Valdes won the Ricardo Zamora Trophy for the league's least scored-against goalkeeper five times, four of which consecutively",
+   "_careful": "No per season clean sheet or conceded figure for him was found in the article. So his beat is the Zamora count and what the team won, never an invented number.",
+   "status": "CLEARED for the award and the trophies only"
+  },
+  "casillas": {
+   "season": "2007-08",
+   "club": "Real Madrid",
+   "conceded": 32,
+   "appearances": 36,
+   "_verbatim": "conceded only 32 goals in 36 matches to claim the Zamora Trophy",
+   "award": "Zamora Trophy",
+   "team_won": "La Liga, their 31st title",
+   "_verbatim_title": "reclaim their 31st La Liga title",
+   "status": "CLEARED, verbatim",
+   "international": {
+    "world_cup_2010": {
+     "clean_sheets": 5,
+     "award": "Yashin Award",
+     "_verbatim": "where he kept a joint-record five clean sheets, winning the Yashin Award for the best goalkeeper of the tournament"
+    },
+    "euro_2012": {
+     "minutes": 509,
+     "_verbatim": "where he set the record for most consecutive minutes without conceding a goal in the competition (509)"
+    },
+    "status": "CLEARED, verbatim"
+   }
+  },
+  "julio_cesar": {
+   "season": "2009-10",
+   "club": "Internazionale",
+   "team_won": "the treble: Serie A, the Coppa Italia and the Champions League",
+   "_verbatim": [
+    "played 54 matches in all competitions",
+    "won his fifth consecutive Scudetto",
+    "won the Coppa Italia trophy"
+   ],
+   "awards": [
+    "Serie A Goalkeeper of the Year",
+    "UEFA Club Goalkeeper of the Year"
+   ],
+   "_verbatim_awards": [
+    "He was awarded the Serie A Goalkeeper of the Year title in both 2009 and 2010",
+    "He was also named UEFA Club Goalkeeper of the Year after the 2009-10 season"
+   ],
+   "_clean_sheets_NOT_CLEARED": "A figure of 17 was reported for 2009-10 but only in a summary, and the SAME 17 is verbatim for a DIFFERENT season, 2007-08: 'By keeping 17 clean-sheets in 35 Serie A matches, Julio Cesar set a personal record'. Two seasons, one number, one of them unverified. No clean sheet figure goes on screen for him.",
+   "status": "CLEARED for the treble and the awards; NOT CLEARED for clean sheets"
+  }
+ },
+ "_rankings_method": {
+  "_what": "Two rankings, peak for peak and then whole career, as the owner asked on 2026-12-30.",
+  "peak_criterion": "The best single season, judged on what he actually did that year: clean sheets, goals conceded, any record run, and what the team won.",
+  "career_criterion": "What he won and what he was judged to be. Trophies first, then the individual recognition that outlived them.",
+  "_why_two": "They give different answers, which is the point. Cech's 2004-05 is arguably the best single season any of them had and his career is not the best of the seven.",
+  "_the_debate": "Casillas against Buffon is the one that will be argued about, so the episode names it as a debate rather than sliding past it."
+ },
+ "conflicts_open": {
+  "buffon_serie_a_gk_of_the_year": {
+   "values": {
+    "ep007_record": 13,
+    "page_text_2026_12_30": 12
+   },
+   "_page_verbatim": "named Serie A Goalkeeper of the Year a record twelve times",
+   "_resolution": "NOT RESOLVED. Episode 007 shipped 13 from an earlier read; the page now says twelve. Most likely the award was counted differently, or one read was wrong. Either way the count does NOT go on screen in episode 014. Buffon's beat is the 974 minute run and the ten league titles, both of which are solid.",
+   "status": "NOT CLEARED, held out of the episode"
+  },
+  "casillas_ucl_appearances": {
+   "_page_verbatim": "amassed the most appearances in the competition (177)",
+   "_problem": "A summary of the same page qualifies it as 'behind Cristiano Ronaldo', which contradicts 'the most'. A record that may already have been passed is not worth the risk.",
+   "status": "NOT CLEARED, held out"
+  }
+ },
+ "rankings": {
+  "peak": [
+   [
+    "cech",
+    "2004-05"
+   ],
+   [
+    "van_der_sar",
+    "2008-09"
+   ],
+   [
+    "buffon",
+    "2015-16"
+   ],
+   [
+    "casillas",
+    "2007-08"
+   ],
+   [
+    "julio_cesar",
+    "2009-10"
+   ],
+   [
+    "dida",
+    "2003-04"
+   ],
+   [
+    "valdes",
+    "2010-11"
+   ]
+  ],
+  "career": [
+   "casillas",
+   "buffon",
+   "cech",
+   "valdes",
+   "van_der_sar",
+   "julio_cesar",
+   "dida"
+  ],
+  "_peak_reasoning": "Cech first because his 24 clean sheets is STILL the Premier League record twenty years on, and it is a whole season rather than one run. Van der Sar second on a world record of 1311 minutes. Buffon third on a Serie A record of 974.",
+  "_career_reasoning": "Casillas first: he won the one thing Buffon never did, three times, and was the starting keeper for a World Cup and two Euros. Buffon second on ten league titles and three era rankings at number one, with the one hole. Cech third on records that still stand. Valdes fourth despite three Champions Leagues, because they came in the best club side any of them played in and he won twenty caps for his country.",
+  "_cech_moves": "Cech is peak number one and career number three. That is the one keeper who ranks differently in the two lists, which is where the owner's 'this time around' line belongs."
  }
 }

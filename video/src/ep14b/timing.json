@@ -1,0 +1,307 @@
+{
+ "s-hook": {
+  "dur": 9.062,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 4.226,
+    "sub": "NINE KEEPERS\nONE ERA"
+   },
+   {
+    "id": "b",
+    "at": 4.486,
+    "end": 8.062,
+    "sub": "RANKED TWICE"
+   }
+  ]
+ },
+ "s-ment": {
+  "dur": 14.737,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 1.95,
+    "sub": "TWO HONOURABLE\nMENTIONS"
+   },
+   {
+    "id": "b",
+    "at": 2.21,
+    "end": 8.898,
+    "sub": "JENS LEHMANN\n853 MINUTES"
+   },
+   {
+    "id": "c",
+    "at": 9.158,
+    "end": 11.991,
+    "sub": "PEPE REINA\n20 / 19 / 18"
+   },
+   {
+    "id": "d",
+    "at": 12.251,
+    "end": 13.737,
+    "sub": "NEITHER WON\nTHE BIG ONE"
+   }
+  ]
+ },
+ "s-peakhead": {
+  "dur": 2.811,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 1.811,
+    "sub": "PEAK FOR PEAK"
+   }
+  ]
+ },
+ "s-p7": {
+  "dur": 7.497,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 3.204,
+    "sub": "7\n2010/11 VALDES"
+   },
+   {
+    "id": "b",
+    "at": 3.464,
+    "end": 6.947,
+    "sub": "ZAMORA TROPHY\nLA LIGA AND EUROPE"
+   }
+  ]
+ },
+ "s-p6": {
+  "dur": 8.24,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 3.622,
+    "sub": "6\n2003/04 DIDA"
+   },
+   {
+    "id": "b",
+    "at": 3.882,
+    "end": 7.69,
+    "sub": "16 CLEAN SHEETS\n25 CONCEDED"
+   }
+  ]
+ },
+ "s-p5": {
+  "dur": 7.962,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 4.365,
+    "sub": "5\n2009/10 JULIO CESAR"
+   },
+   {
+    "id": "b",
+    "at": 4.625,
+    "end": 7.412,
+    "sub": "THE TREBLE\nBEST IN EUROPE"
+   }
+  ]
+ },
+ "s-p4": {
+  "dur": 9.819,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 4.737,
+    "sub": "4\n2007/08 CASILLAS"
+   },
+   {
+    "id": "b",
+    "at": 4.997,
+    "end": 9.269,
+    "sub": "32 CONCEDED IN 36\nZAMORA TROPHY"
+   }
+  ]
+ },
+ "s-p3": {
+  "dur": 8.612,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 3.669,
+    "sub": "3\n2015/16 BUFFON"
+   },
+   {
+    "id": "b",
+    "at": 3.929,
+    "end": 8.062,
+    "sub": "974 MINUTES\nA SERIE A RECORD"
+   }
+  ]
+ },
+ "s-p2": {
+  "dur": 9.912,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 5.108,
+    "sub": "2\n2008/09 VAN DER SAR"
+   },
+   {
+    "id": "b",
+    "at": 5.368,
+    "end": 9.362,
+    "sub": "1311 MINUTES\nA WORLD RECORD"
+   }
+  ]
+ },
+ "s-p1": {
+  "dur": 9.712,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 4.412,
+    "sub": "1\n2004/05 CECH"
+   },
+   {
+    "id": "b",
+    "at": 4.672,
+    "end": 8.712,
+    "sub": "24 CLEAN SHEETS\nSTILL THE RECORD"
+   }
+  ]
+ },
+ "s-carhead": {
+  "dur": 3.09,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 2.09,
+    "sub": "THE WHOLE CAREER"
+   }
+  ]
+ },
+ "s-c7": {
+  "dur": 5.751,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 5.201,
+    "sub": "7\nDIDA"
+   }
+  ]
+ },
+ "s-c6": {
+  "dur": 6.03,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 5.48,
+    "sub": "6\nJULIO CESAR"
+   }
+  ]
+ },
+ "s-c5": {
+  "dur": 6.309,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 5.759,
+    "sub": "5\nVAN DER SAR"
+   }
+  ]
+ },
+ "s-c4": {
+  "dur": 9.773,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 3.808,
+    "sub": "3 CHAMPIONS LEAGUES\n5 ZAMORAS"
+   },
+   {
+    "id": "b",
+    "at": 4.068,
+    "end": 9.223,
+    "sub": "4\nVALDES"
+   }
+  ]
+ },
+ "s-c3": {
+  "dur": 8.737,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 4.18,
+    "sub": "4 PREMIER LEAGUES\nRECORDS THAT STAND"
+   },
+   {
+    "id": "b",
+    "at": 4.44,
+    "end": 7.737,
+    "sub": "3\nCECH"
+   }
+  ]
+ },
+ "s-debate": {
+  "dur": 15.863,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 4.087,
+    "sub": "THE ONE EVERYBODY\nARGUES ABOUT"
+   },
+   {
+    "id": "b",
+    "at": 4.347,
+    "end": 9.502,
+    "sub": "BUFFON\n10 LEAGUE TITLES"
+   },
+   {
+    "id": "c",
+    "at": 9.762,
+    "end": 14.963,
+    "sub": "2\nBUFFON"
+   }
+  ]
+ },
+ "s-c1": {
+  "dur": 10.037,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 6.827,
+    "sub": "3 CHAMPIONS LEAGUES\nA WORLD CUP AND 2 EUROS"
+   },
+   {
+    "id": "b",
+    "at": 7.087,
+    "end": 9.037,
+    "sub": "1\nIKER CASILLAS"
+   }
+  ]
+ },
+ "s-close": {
+  "dur": 2.686,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 2.136,
+    "sub": "WHAT SHOULD I\nMAKE NEXT?"
+   }
+  ]
+ }
+}

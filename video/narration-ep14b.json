@@ -1,0 +1,291 @@
+[
+ {
+  "id": "s-hook",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "Nine goalkeepers. One era. Twelve Champions Leagues between them.",
+    "NINE KEEPERS\nONE ERA"
+   ],
+   [
+    "b",
+    "Two I am holding back. The other seven, ranked twice.",
+    "RANKED TWICE"
+   ]
+  ]
+ },
+ {
+  "id": "s-ment",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "First, two honourable mentions.",
+    "TWO HONOURABLE\nMENTIONS"
+   ],
+   [
+    "b",
+    "Jens Lehmann. Eight hundred and fifty three minutes without conceding in Europe, a record he took off van der Sar.",
+    "JENS LEHMANN\n853 MINUTES"
+   ],
+   [
+    "c",
+    "Pepe Reina. Three Golden Gloves in a row.",
+    "PEPE REINA\n20 / 19 / 18"
+   ],
+   [
+    "d",
+    "Neither won the big one.",
+    "NEITHER WON\nTHE BIG ONE"
+   ]
+  ]
+ },
+ {
+  "id": "s-peakhead",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "First list. Peak for peak.",
+    "PEAK FOR PEAK"
+   ]
+  ]
+ },
+ {
+  "id": "s-p7",
+  "gap": 0.55,
+  "c": [
+   [
+    "a",
+    "Number seven. Twenty ten, twenty eleven Valdes.",
+    "7\n2010/11 VALDES"
+   ],
+   [
+    "b",
+    "The Zamora Trophy, La Liga, and the Champions League.",
+    "ZAMORA TROPHY\nLA LIGA AND EUROPE"
+   ]
+  ]
+ },
+ {
+  "id": "s-p6",
+  "gap": 0.55,
+  "c": [
+   [
+    "a",
+    "Number six. Two thousand and three, two thousand and four Dida.",
+    "6\n2003/04 DIDA"
+   ],
+   [
+    "b",
+    "Sixteen clean sheets, twenty five conceded, and Serie A.",
+    "16 CLEAN SHEETS\n25 CONCEDED"
+   ]
+  ]
+ },
+ {
+  "id": "s-p5",
+  "gap": 0.55,
+  "c": [
+   [
+    "a",
+    "Number five. Two thousand and nine, two thousand and ten Julio Cesar.",
+    "5\n2009/10 JULIO CESAR"
+   ],
+   [
+    "b",
+    "The treble, and the best goalkeeper in Europe.",
+    "THE TREBLE\nBEST IN EUROPE"
+   ]
+  ]
+ },
+ {
+  "id": "s-p4",
+  "gap": 0.55,
+  "c": [
+   [
+    "a",
+    "Number four. I am taking two thousand and seven, two thousand and eight Casillas.",
+    "4\n2007/08 CASILLAS"
+   ],
+   [
+    "b",
+    "Thirty two conceded in thirty six, the Zamora, and the title.",
+    "32 CONCEDED IN 36\nZAMORA TROPHY"
+   ]
+  ]
+ },
+ {
+  "id": "s-p3",
+  "gap": 0.55,
+  "c": [
+   [
+    "a",
+    "Number three. Twenty fifteen, twenty sixteen Buffon.",
+    "3\n2015/16 BUFFON"
+   ],
+   [
+    "b",
+    "Nine hundred and seventy four minutes unbeaten. A Serie A record.",
+    "974 MINUTES\nA SERIE A RECORD"
+   ]
+  ]
+ },
+ {
+  "id": "s-p2",
+  "gap": 0.55,
+  "c": [
+   [
+    "a",
+    "Number two. Give me two thousand and eight, two thousand and nine van der Sar.",
+    "2\n2008/09 VAN DER SAR"
+   ],
+   [
+    "b",
+    "Thirteen hundred and eleven minutes unbeaten. A world record.",
+    "1311 MINUTES\nA WORLD RECORD"
+   ]
+  ]
+ },
+ {
+  "id": "s-p1",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "Number one. Two thousand and four, two thousand and five Cech.",
+    "1\n2004/05 CECH"
+   ],
+   [
+    "b",
+    "Twenty four clean sheets. Twenty years on, nobody has beaten it.",
+    "24 CLEAN SHEETS\nSTILL THE RECORD"
+   ]
+  ]
+ },
+ {
+  "id": "s-carhead",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "Second list. The whole career.",
+    "THE WHOLE CAREER"
+   ]
+  ]
+ },
+ {
+  "id": "s-c7",
+  "gap": 0.55,
+  "c": [
+   [
+    "a",
+    "Two Champions Leagues, the Libertadores, and a World Cup. Number seven, Dida.",
+    "7\nDIDA"
+   ]
+  ]
+ },
+ {
+  "id": "s-c6",
+  "gap": 0.55,
+  "c": [
+   [
+    "a",
+    "One Champions League, five Italian titles in a row, a treble. Number six, Julio Cesar.",
+    "6\nJULIO CESAR"
+   ]
+  ]
+ },
+ {
+  "id": "s-c5",
+  "gap": 0.55,
+  "c": [
+   [
+    "a",
+    "Two European Cups thirteen years apart, four Premier Leagues. Number five, van der Sar.",
+    "5\nVAN DER SAR"
+   ]
+  ]
+ },
+ {
+  "id": "s-c4",
+  "gap": 0.55,
+  "c": [
+   [
+    "a",
+    "Three Champions Leagues, six Spanish titles, five Zamoras.",
+    "3 CHAMPIONS LEAGUES\n5 ZAMORAS"
+   ],
+   [
+    "b",
+    "Number four, Valdes. More than anyone below him, but in the best side of the era.",
+    "4\nVALDES"
+   ]
+  ]
+ },
+ {
+  "id": "s-c3",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "One Champions League, four Premier Leagues, and records that still stand.",
+    "4 PREMIER LEAGUES\nRECORDS THAT STAND"
+   ],
+   [
+    "b",
+    "This time around I am going with Petr Cech, at number three.",
+    "3\nCECH"
+   ]
+  ]
+ },
+ {
+  "id": "s-debate",
+  "gap": 0.9,
+  "c": [
+   [
+    "a",
+    "Which leaves Casillas and Buffon. The one everybody argues about.",
+    "THE ONE EVERYBODY\nARGUES ABOUT"
+   ],
+   [
+    "b",
+    "Buffon has ten league titles to five, and was ranked the best in the world three times.",
+    "BUFFON\n10 LEAGUE TITLES"
+   ],
+   [
+    "c",
+    "But he never won the Champions League. Casillas won it three times. So Buffon goes second.",
+    "2\nBUFFON"
+   ]
+  ]
+ },
+ {
+  "id": "s-c1",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "Three Champions Leagues, five Spanish titles, a World Cup and two Euros, and he was Spain's keeper for all three.",
+    "3 CHAMPIONS LEAGUES\nA WORLD CUP AND 2 EUROS"
+   ],
+   [
+    "b",
+    "Number one. Iker Casillas.",
+    "1\nIKER CASILLAS"
+   ]
+  ]
+ },
+ {
+  "id": "s-close",
+  "gap": 0.55,
+  "c": [
+   [
+    "a",
+    "So, what would you like me to make next?",
+    "WHAT SHOULD I\nMAKE NEXT?"
+   ]
+  ]
+ }
+]
