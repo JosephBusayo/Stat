@@ -1,0 +1,2287 @@
+{
+ "_what": "Episode 013, the owner's 2026 team. Every candidate, every figure, and what each figure is allowed to mean. Generated from data/cache by data/team2026.mjs equivalent; do not hand edit.",
+ "_generated": "2026-12-30",
+ "window": {
+  "value": "2025/26 and 2026/27 to date, pooled",
+  "why": "The owner asked for a 2026 team. The provider returns SEASON aggregates with no month level split, so a calendar year cannot be isolated. The owner chose both seasons combined on 2026-12-30.",
+  "what_it_really_covers": "August 2025 to December 2026, about 17 months, not 12.",
+  "on_screen": "Must say 2025/26 AND 2026/27 SO FAR, never 2026 alone.",
+  "games_available": "25/26 complete, 26/27 about 11 to 15 games in as read on 2026-12-30",
+  "status": "CLEARED"
+ },
+ "formation": {
+  "value": "3-1-3-3",
+  "shape": "GK, 3 CB, 1 DM, 2 CM, 1 AM, 2 W, 1 ST, plus 5 subs",
+  "source": "owner, 2026-12-30",
+  "status": "CLEARED",
+  "note": "No full backs at all. Two strong candidates are structurally excluded by the shape rather than by their numbers: Maximilian Mittelstaedt (DL, 7.412) and Federico Dimarco (ML, 7.426)."
+ },
+ "method": {
+  "primary_rank": "pooled match rating, weighted by appearances in each league season",
+  "why_not_volume": "Raw saves, tackles and clearances select the WORST teams. The save leaders are Cagliari, Levante and Gladbach; the tackle leaders are Getafe, Everton and Leeds. Volume measures how often a man was needed, not how good he is.",
+  "position_rule": "positionsDetailed, FIRST code only. That is the shirt; later codes only say where else he can play. Same single rule as episode 002.",
+  "minutes_floor": "25 appearances pooled, about half of the games available",
+  "competitions": "Big 5 domestic leagues only. Champions League rows are excluded because qualification differs by club, so including them would measure different candidates in different competitions.",
+  "status": "CLEARED"
+ },
+ "candidates": {
+  "W": [
+   {
+    "pid": 1402912,
+    "name": "Lamine Yamal",
+    "club": "FC Barcelona",
+    "league": [
+     "La Liga"
+    ],
+    "codes": [
+     "RW"
+    ],
+    "rating": 8.093,
+    "apps": 42,
+    "stats": {
+     "goals": 27,
+     "assists": 22,
+     "goalsAssistsSum": 49,
+     "penaltyGoals": 4,
+     "totalShots": 195,
+     "bigChancesCreated": 44,
+     "keyPasses": 120,
+     "successfulDribbles": 189,
+     "possessionLost": 863,
+     "yellowCards": 3,
+     "accuratePasses": 1094
+    },
+    "placed_in": [
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "penaltyGoals",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "topSpeed",
+     "totalShots",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 978838,
+    "name": "Michael Olise",
+    "club": "FC Bayern München",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "RW"
+    ],
+    "rating": 7.905,
+    "apps": 42,
+    "stats": {
+     "goals": 21,
+     "assists": 22,
+     "goalsAssistsSum": 43,
+     "totalShots": 142,
+     "bigChancesCreated": 34,
+     "accuratePasses": 1768,
+     "keyPasses": 120,
+     "successfulDribbles": 87,
+     "possessionLost": 785,
+     "yellowCards": 8
+    },
+    "placed_in": [
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "numberOfSprintsPer90",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "topSpeed",
+     "totalShots",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 2087085,
+    "name": "Yan Diomande",
+    "club": "RB Leipzig/Real Madrid",
+    "league": [
+     "Bundesliga",
+     "La Liga"
+    ],
+    "codes": [
+     "LW",
+     "RW"
+    ],
+    "rating": 7.627,
+    "apps": 48,
+    "stats": {
+     "goals": 15,
+     "assists": 11,
+     "goalsAssistsSum": 26,
+     "bigChancesCreated": 20,
+     "keyPasses": 76,
+     "successfulDribbles": 165,
+     "totalShots": 53,
+     "possessionLost": 451
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "numberOfSprintsPer90",
+     "possessionLost",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "topSpeed",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 284361,
+    "name": "Federico Dimarco",
+    "club": "Inter",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "ML"
+    ],
+    "rating": 7.426,
+    "apps": 35,
+    "stats": {
+     "assists": 19,
+     "bigChancesCreated": 37,
+     "keyPasses": 122,
+     "accurateLongBalls": 26,
+     "possessionLost": 645,
+     "goals": 7,
+     "goalsAssistsSum": 24,
+     "totalShots": 65
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "numberOfSprintsPer90",
+     "possessionLost",
+     "rating",
+     "shotsOnTarget",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 868812,
+    "name": "Vinícius Júnior",
+    "club": "Real Madrid",
+    "league": [
+     "La Liga"
+    ],
+    "codes": [
+     "LW",
+     "ST"
+    ],
+    "rating": 7.423,
+    "apps": 47,
+    "stats": {
+     "goals": 18,
+     "assists": 8,
+     "goalsAssistsSum": 26,
+     "totalShots": 133,
+     "bigChancesCreated": 13,
+     "keyPasses": 90,
+     "successfulDribbles": 109,
+     "possessionLost": 658,
+     "penaltyGoals": 4,
+     "yellowCards": 8
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "numberOfSprintsPer90",
+     "penaltyGoals",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "redCards",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "topSpeed",
+     "totalShots",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 934386,
+    "name": "Jérémy Doku",
+    "club": "Manchester City",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "LW"
+    ],
+    "rating": 7.403,
+    "apps": 39,
+    "stats": {
+     "assists": 7,
+     "bigChancesCreated": 19,
+     "keyPasses": 77,
+     "successfulDribbles": 116,
+     "possessionLost": 525,
+     "goalsAssistsSum": 10
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "goalsAssistsSum",
+     "keyPasses",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "successfulDribbles",
+     "topSpeed"
+    ]
+   },
+   {
+    "pid": 1149011,
+    "name": "Kenan Yıldız",
+    "club": "Juventus",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "LW",
+     "AM"
+    ],
+    "rating": 7.386,
+    "apps": 36,
+    "stats": {
+     "goals": 10,
+     "assists": 6,
+     "goalsAssistsSum": 16,
+     "penaltyGoals": 1,
+     "totalShots": 97,
+     "bigChancesCreated": 15,
+     "keyPasses": 76,
+     "successfulDribbles": 78,
+     "possessionLost": 509
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "expectedGoals",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "penaltyGoals",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 942116,
+    "name": "Mason Greenwood",
+    "club": "Olympique de Marseille",
+    "league": [
+     "Ligue 1"
+    ],
+    "codes": [
+     "RW",
+     "AM"
+    ],
+    "rating": 7.372,
+    "apps": 32,
+    "stats": {
+     "goals": 16,
+     "assists": 7,
+     "goalsAssistsSum": 23,
+     "penaltyGoals": 6,
+     "totalShots": 115,
+     "bigChancesCreated": 13,
+     "keyPasses": 61,
+     "accurateLongBalls": 77,
+     "successfulDribbles": 54,
+     "possessionLost": 465
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "penaltyGoals",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "topSpeed",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 1121923,
+    "name": "Antonio Nusa",
+    "club": "RB Leipzig",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "LW",
+     "ML"
+    ],
+    "rating": 7.271,
+    "apps": 42,
+    "stats": {
+     "goals": 5,
+     "assists": 7,
+     "goalsAssistsSum": 12,
+     "penaltyGoals": 2,
+     "totalShots": 87,
+     "bigChancesCreated": 20,
+     "keyPasses": 56,
+     "successfulDribbles": 96,
+     "possessionLost": 157,
+     "yellowCards": 2
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "numberOfSprintsPer90",
+     "penaltyGoals",
+     "possessionLost",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "topSpeed",
+     "totalShots",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 934235,
+    "name": "Bukayo Saka",
+    "club": "Arsenal",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "RW"
+    ],
+    "rating": 7.268,
+    "apps": 38,
+    "stats": {
+     "goals": 10,
+     "penaltyGoals": 2,
+     "totalShots": 88,
+     "keyPasses": 73,
+     "successfulDribbles": 58,
+     "possessionLost": 505,
+     "assists": 5,
+     "goalsAssistsSum": 12,
+     "bigChancesCreated": 12
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "penaltyGoals",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 883537,
+    "name": "Luis Díaz",
+    "club": "FC Bayern München",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "LW"
+    ],
+    "rating": 7.256,
+    "apps": 32,
+    "stats": {
+     "goals": 19,
+     "goalsAssistsSum": 34,
+     "totalShots": 107,
+     "keyPasses": 81,
+     "successfulDribbles": 71,
+     "possessionLost": 504,
+     "assists": 14,
+     "bigChancesCreated": 17,
+     "yellowCards": 5
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "numberOfSprintsPer90",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "redCards",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "topSpeed",
+     "totalShots",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 996952,
+    "name": "Bradley Barcola",
+    "club": "Paris Saint-Germain",
+    "league": [
+     "Ligue 1",
+     "Premier League"
+    ],
+    "codes": [
+     "LW"
+    ],
+    "rating": 7.21,
+    "apps": 29,
+    "stats": {
+     "assists": 4,
+     "goalsAssistsSum": 17,
+     "totalShots": 87,
+     "keyPasses": 52,
+     "successfulDribbles": 51,
+     "yellowCards": 4,
+     "goals": 11,
+     "bigChancesCreated": 11
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "numberOfSprintsPer90",
+     "penaltyWon",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "topSpeed",
+     "totalShots",
+     "yellowCards"
+    ]
+   }
+  ],
+  "GK": [
+   {
+    "pid": 578166,
+    "name": "Moritz Nicolas",
+    "club": "Borussia M'gladbach",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "GK"
+    ],
+    "rating": 7.344,
+    "apps": 34,
+    "stats": {
+     "possessionLost": 90,
+     "saves": 172,
+     "cleanSheet": 13
+    },
+    "placed_in": [
+     "cleanSheet",
+     "goalsPrevented",
+     "leastConceded",
+     "mostConceded",
+     "possessionLost",
+     "rating",
+     "saves"
+    ]
+   },
+   {
+    "pid": 930267,
+    "name": "Joan García",
+    "club": "FC Barcelona",
+    "league": [
+     "La Liga"
+    ],
+    "codes": [
+     "GK"
+    ],
+    "rating": 7.34,
+    "apps": 30,
+    "stats": {
+     "saves": 101,
+     "cleanSheet": 19
+    },
+    "placed_in": [
+     "cleanSheet",
+     "goalsPrevented",
+     "leastConceded",
+     "mostConceded",
+     "rating",
+     "saves"
+    ]
+   },
+   {
+    "pid": 865646,
+    "name": "Marco Carnesecchi",
+    "club": "Atalanta",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "GK"
+    ],
+    "rating": 7.29,
+    "apps": 48,
+    "stats": {
+     "saves": 162,
+     "cleanSheet": 15,
+     "possessionLost": 410
+    },
+    "placed_in": [
+     "cleanSheet",
+     "goalsPrevented",
+     "leastConceded",
+     "mostConceded",
+     "possessionLost",
+     "rating",
+     "saves"
+    ]
+   },
+   {
+    "pid": 847494,
+    "name": "Berke Özer",
+    "club": "LOSC Lille",
+    "league": [
+     "Ligue 1"
+    ],
+    "codes": [
+     "GK"
+    ],
+    "rating": 7.244,
+    "apps": 43,
+    "stats": {
+     "possessionLost": 128,
+     "saves": 108,
+     "cleanSheet": 18
+    },
+    "placed_in": [
+     "cleanSheet",
+     "goalsPrevented",
+     "leastConceded",
+     "mostConceded",
+     "possessionLost",
+     "rating",
+     "saves"
+    ]
+   },
+   {
+    "pid": 191210,
+    "name": "Mike Maignan",
+    "club": "AC Milan",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "GK"
+    ],
+    "rating": 7.232,
+    "apps": 37,
+    "stats": {
+     "saves": 150,
+     "cleanSheet": 17
+    },
+    "placed_in": [
+     "cleanSheet",
+     "goalsPrevented",
+     "leastConceded",
+     "mostConceded",
+     "rating",
+     "saves"
+    ]
+   },
+   {
+    "pid": 994363,
+    "name": "Bart Verbruggen",
+    "club": "Brighton & Hove Albion",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "GK"
+    ],
+    "rating": 7.204,
+    "apps": 51,
+    "stats": {
+     "saves": 141,
+     "cleanSheet": 18
+    },
+    "placed_in": [
+     "cleanSheet",
+     "goalsPrevented",
+     "leastConceded",
+     "mostConceded",
+     "rating",
+     "saves"
+    ]
+   },
+   {
+    "pid": 599114,
+    "name": "Jean Butez",
+    "club": "Como",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "GK"
+    ],
+    "rating": 7.192,
+    "apps": 38,
+    "stats": {
+     "saves": 106,
+     "cleanSheet": 24
+    },
+    "placed_in": [
+     "cleanSheet",
+     "goalsPrevented",
+     "leastConceded",
+     "mostConceded",
+     "rating",
+     "saves"
+    ]
+   },
+   {
+    "pid": 556866,
+    "name": "Gregor Kobel",
+    "club": "Borussia Dortmund",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "GK"
+    ],
+    "rating": 7.187,
+    "apps": 45,
+    "stats": {
+     "saves": 122,
+     "cleanSheet": 21
+    },
+    "placed_in": [
+     "cleanSheet",
+     "goalsPrevented",
+     "leastConceded",
+     "mostConceded",
+     "rating",
+     "saves"
+    ]
+   },
+   {
+    "pid": 793986,
+    "name": "Mile Svilar",
+    "club": "AS Roma",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "GK"
+    ],
+    "rating": 7.1,
+    "apps": 45,
+    "stats": {
+     "saves": 128,
+     "cleanSheet": 22
+    },
+    "placed_in": [
+     "cleanSheet",
+     "goalsPrevented",
+     "leastConceded",
+     "mostConceded",
+     "rating",
+     "saves"
+    ]
+   },
+   {
+    "pid": 69768,
+    "name": "Jan Oblak",
+    "club": "Atlético Madrid",
+    "league": [
+     "La Liga"
+    ],
+    "codes": [
+     "GK"
+    ],
+    "rating": 7.097,
+    "apps": 30,
+    "stats": {
+     "saves": 110,
+     "cleanSheet": 18
+    },
+    "placed_in": [
+     "cleanSheet",
+     "goalsPrevented",
+     "leastConceded",
+     "mostConceded",
+     "rating",
+     "saves"
+    ]
+   },
+   {
+    "pid": 824509,
+    "name": "Gianluigi Donnarumma",
+    "club": "Manchester City",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "GK"
+    ],
+    "rating": 7.024,
+    "apps": 34,
+    "stats": {
+     "saves": 111,
+     "cleanSheet": 19,
+     "yellowCards": 8
+    },
+    "placed_in": [
+     "cleanSheet",
+     "goalsPrevented",
+     "leastConceded",
+     "mostConceded",
+     "rating",
+     "saves",
+     "yellowCards"
+    ]
+   }
+  ],
+  "AM": [
+   {
+    "pid": 991011,
+    "name": "Jude Bellingham",
+    "club": "Real Madrid",
+    "league": [
+     "La Liga"
+    ],
+    "codes": [
+     "AM",
+     "MC"
+    ],
+    "rating": 7.406,
+    "apps": 42,
+    "stats": {
+     "goals": 11,
+     "assists": 8,
+     "goalsAssistsSum": 19,
+     "totalShots": 86,
+     "bigChancesCreated": 5,
+     "keyPasses": 67,
+     "accurateLongBalls": 106,
+     "successfulDribbles": 71,
+     "tackles": 78
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "rating",
+     "redCards",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "tackles",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 1091116,
+    "name": "Arda Güler",
+    "club": "Real Madrid",
+    "league": [
+     "La Liga"
+    ],
+    "codes": [
+     "AM",
+     "MC",
+     "RW"
+    ],
+    "rating": 7.404,
+    "apps": 48,
+    "stats": {
+     "goals": 4,
+     "assists": 15,
+     "goalsAssistsSum": 23,
+     "totalShots": 30,
+     "bigChancesCreated": 30,
+     "keyPasses": 124,
+     "accurateLongBalls": 138,
+     "successfulDribbles": 22,
+     "possessionLost": 170
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "possessionLost",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 148824,
+    "name": "Florian Thauvin",
+    "club": "RC Lens",
+    "league": [
+     "Ligue 1"
+    ],
+    "codes": [
+     "AM",
+     "ST"
+    ],
+    "rating": 7.382,
+    "apps": 45,
+    "stats": {
+     "goals": 16,
+     "assists": 14,
+     "goalsAssistsSum": 30,
+     "penaltyGoals": 5,
+     "totalShots": 103,
+     "bigChancesCreated": 28,
+     "keyPasses": 123,
+     "accurateLongBalls": 30,
+     "successfulDribbles": 64,
+     "possessionLost": 877,
+     "yellowCards": 10
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "penaltyGoals",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "totalShots",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 1171451,
+    "name": "Nico Paz",
+    "club": "Como",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "AM"
+    ],
+    "rating": 7.36,
+    "apps": 47,
+    "stats": {
+     "goals": 16,
+     "assists": 10,
+     "goalsAssistsSum": 26,
+     "totalShots": 174,
+     "accuratePasses": 528,
+     "keyPasses": 71,
+     "successfulDribbles": 91,
+     "tackles": 119,
+     "possessionLost": 639,
+     "penaltyGoals": 0,
+     "bigChancesCreated": 13
+    },
+    "placed_in": [
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "penaltyGoals",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "tackles",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 979128,
+    "name": "Rayan Cherki",
+    "club": "Manchester City",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "AM",
+     "RW"
+    ],
+    "rating": 7.212,
+    "apps": 33,
+    "stats": {
+     "goals": 5,
+     "assists": 14,
+     "goalsAssistsSum": 23,
+     "totalShots": 74,
+     "bigChancesCreated": 22,
+     "accuratePasses": 408,
+     "keyPasses": 81,
+     "accurateLongBalls": 19,
+     "successfulDribbles": 60
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 1153270,
+    "name": "Fermín López",
+    "club": "FC Barcelona",
+    "league": [
+     "La Liga"
+    ],
+    "codes": [
+     "AM",
+     "MC"
+    ],
+    "rating": 7.212,
+    "apps": 42,
+    "stats": {
+     "goals": 14,
+     "assists": 14,
+     "goalsAssistsSum": 28,
+     "totalShots": 94,
+     "bigChancesCreated": 23,
+     "keyPasses": 57,
+     "successfulDribbles": 59,
+     "possessionLost": 132,
+     "yellowCards": 3
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "possessionLost",
+     "rating",
+     "redCards",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "totalShots",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 982780,
+    "name": "Cole Palmer",
+    "club": "Chelsea",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "AM",
+     "RW"
+    ],
+    "rating": 7.038,
+    "apps": 26,
+    "stats": {
+     "goals": 13,
+     "assists": 3,
+     "goalsAssistsSum": 17,
+     "penaltyGoals": 6,
+     "totalShots": 99,
+     "bigChancesCreated": 7,
+     "keyPasses": 28,
+     "successfulDribbles": 18
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "penaltyGoals",
+     "rating",
+     "redCards",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 67647,
+    "name": "Andrej Kramarić",
+    "club": "TSG Hoffenheim",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "AM"
+    ],
+    "rating": 7.029,
+    "apps": 34,
+    "stats": {
+     "penaltyGoals": 6,
+     "goals": 14,
+     "assists": 6,
+     "goalsAssistsSum": 20,
+     "totalShots": 64,
+     "bigChancesCreated": 7
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "penaltyGoals",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "topSpeed",
+     "totalShots"
+    ]
+   }
+  ],
+  "CB": [
+   {
+    "pid": 940871,
+    "name": "Nico Schlotterbeck",
+    "club": "Borussia Dortmund",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "DC",
+     "DL"
+    ],
+    "rating": 7.635,
+    "apps": 37,
+    "stats": {
+     "accuratePasses": 2345,
+     "accurateLongBalls": 224,
+     "tackles": 76,
+     "clearances": 173,
+     "possessionLost": 450,
+     "yellowCards": 8
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "clearances",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "tackles",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 962012,
+    "name": "Jan Paul van Hecke",
+    "club": "Brighton & Hove Albion/T",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "DC"
+    ],
+    "rating": 7.417,
+    "apps": 48,
+    "stats": {
+     "accuratePasses": 3214,
+     "accurateLongBalls": 181,
+     "interceptions": 61,
+     "clearances": 244,
+     "yellowCards": 9
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "bigChancesMissed",
+     "clearances",
+     "interceptions",
+     "rating",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 227672,
+    "name": "Jonathan Tah",
+    "club": "FC Bayern München",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "DC"
+    ],
+    "rating": 7.315,
+    "apps": 36,
+    "stats": {
+     "accuratePasses": 2363,
+     "clearances": 124,
+     "yellowCards": 7
+    },
+    "placed_in": [
+     "accuratePasses",
+     "bigChancesMissed",
+     "clearances",
+     "rating",
+     "topSpeed",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 877994,
+    "name": "Marc Guéhi",
+    "club": "Manchester City",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "DC",
+     "DL"
+    ],
+    "rating": 7.3,
+    "apps": 35,
+    "stats": {
+     "accuratePasses": 2887,
+     "accurateLongBalls": 77,
+     "interceptions": 50,
+     "clearances": 164
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "bigChancesMissed",
+     "clearances",
+     "interceptions",
+     "penaltyWon",
+     "rating"
+    ]
+   },
+   {
+    "pid": 1176744,
+    "name": "Dean Huijsen",
+    "club": "Real Madrid",
+    "league": [
+     "La Liga"
+    ],
+    "codes": [
+     "DC"
+    ],
+    "rating": 7.288,
+    "apps": 41,
+    "stats": {
+     "accuratePasses": 2312,
+     "accurateLongBalls": 167,
+     "interceptions": 23,
+     "clearances": 199,
+     "yellowCards": 7
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "clearances",
+     "interceptions",
+     "rating",
+     "redCards",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 151545,
+    "name": "Virgil van Dijk",
+    "club": "Liverpool FC",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "DC"
+    ],
+    "rating": 7.288,
+    "apps": 51,
+    "stats": {
+     "accuratePasses": 3270,
+     "accurateLongBalls": 190,
+     "clearances": 366,
+     "yellowCards": 3
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "bigChancesMissed",
+     "clearances",
+     "rating",
+     "topSpeed",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 826188,
+    "name": "Alessandro Bastoni",
+    "club": "Inter",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "DC",
+     "DL"
+    ],
+    "rating": 7.271,
+    "apps": 28,
+    "stats": {
+     "accuratePasses": 2384,
+     "accurateLongBalls": 150,
+     "assists": 4,
+     "bigChancesCreated": 7,
+     "tackles": 51,
+     "possessionLost": 367,
+     "yellowCards": 6
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "possessionLost",
+     "rating",
+     "tackles",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 1403348,
+    "name": "Jacobo Ramón",
+    "club": "Como",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "DC"
+    ],
+    "rating": 7.269,
+    "apps": 45,
+    "stats": {
+     "goals": 3,
+     "accuratePasses": 2903,
+     "accurateLongBalls": 95,
+     "clearances": 179,
+     "interceptions": 37,
+     "yellowCards": 11
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "bigChancesMissed",
+     "clearances",
+     "goals",
+     "interceptions",
+     "rating",
+     "redCards",
+     "topSpeed",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 1405212,
+    "name": "Luka Vušković",
+    "club": "Brighton & Hove Albion/H",
+    "league": [
+     "Bundesliga",
+     "Premier League"
+    ],
+    "codes": [
+     "DC"
+    ],
+    "rating": 7.261,
+    "apps": 41,
+    "stats": {
+     "accuratePasses": 1972,
+     "accurateLongBalls": 140,
+     "interceptions": 57,
+     "clearances": 321,
+     "goals": 6,
+     "penaltyGoals": 1,
+     "yellowCards": 6
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "bigChancesMissed",
+     "clearances",
+     "freeKickGoal",
+     "goals",
+     "interceptions",
+     "penaltyGoals",
+     "penaltyWon",
+     "rating",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 136924,
+    "name": "Willi Orbán",
+    "club": "RB Leipzig",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "DC"
+    ],
+    "rating": 7.259,
+    "apps": 44,
+    "stats": {
+     "accuratePasses": 2785,
+     "accurateLongBalls": 108,
+     "tackles": 21,
+     "clearances": 319,
+     "interceptions": 42
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "bigChancesMissed",
+     "clearances",
+     "expectedGoals",
+     "interceptions",
+     "rating",
+     "tackles",
+     "topSpeed"
+    ]
+   },
+   {
+    "pid": 798583,
+    "name": "Dayot Upamecano",
+    "club": "FC Bayern München",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "DC"
+    ],
+    "rating": 7.232,
+    "apps": 34,
+    "stats": {
+     "goals": 3,
+     "goalsAssistsSum": 3,
+     "accuratePasses": 2183,
+     "tackles": 70,
+     "interceptions": 14,
+     "clearances": 37,
+     "yellowCards": 3,
+     "accurateLongBalls": 58
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "bigChancesMissed",
+     "clearances",
+     "expectedGoals",
+     "goals",
+     "goalsAssistsSum",
+     "interceptions",
+     "rating",
+     "shotsOnTarget",
+     "tackles",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 826215,
+    "name": "Ibrahima Konaté",
+    "club": "Liverpool FC/Real Madrid",
+    "league": [
+     "La Liga",
+     "Premier League"
+    ],
+    "codes": [
+     "DC"
+    ],
+    "rating": 7.069,
+    "apps": 49,
+    "stats": {
+     "accuratePasses": 2613,
+     "accurateLongBalls": 40,
+     "yellowCards": 11,
+     "clearances": 190
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "clearances",
+     "rating",
+     "topSpeed",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 941168,
+    "name": "William Saliba",
+    "club": "Arsenal",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "DC"
+    ],
+    "rating": 7.023,
+    "apps": 31,
+    "stats": {
+     "accuratePasses": 1954,
+     "clearances": 133
+    },
+    "placed_in": [
+     "accuratePasses",
+     "clearances",
+     "rating"
+    ]
+   },
+   {
+    "pid": 282229,
+    "name": "Nico Elvedi",
+    "club": "Borussia M'gladbach",
+    "league": [
+     "Bundesliga",
+     "Premier League"
+    ],
+    "codes": [
+     "DC"
+    ],
+    "rating": 7.012,
+    "apps": 33,
+    "stats": {
+     "accuratePasses": 2122,
+     "clearances": 342,
+     "interceptions": 41,
+     "yellowCards": 5
+    },
+    "placed_in": [
+     "accuratePasses",
+     "clearances",
+     "interceptions",
+     "penaltyWon",
+     "rating",
+     "topSpeed",
+     "yellowCards"
+    ]
+   }
+  ],
+  "FB": [
+   {
+    "pid": 788949,
+    "name": "Maximilian Mittelstädt",
+    "club": "VfB Stuttgart",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "DL"
+    ],
+    "rating": 7.412,
+    "apps": 42,
+    "stats": {
+     "bigChancesCreated": 18,
+     "accuratePasses": 440,
+     "keyPasses": 63,
+     "accurateLongBalls": 29,
+     "successfulDribbles": 13,
+     "tackles": 98,
+     "interceptions": 61,
+     "clearances": 41,
+     "possessionLost": 157,
+     "yellowCards": 3,
+     "goals": 6,
+     "assists": 4,
+     "goalsAssistsSum": 10,
+     "penaltyGoals": 4
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "clearances",
+     "expectedAssists",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "interceptions",
+     "keyPasses",
+     "penaltyGoals",
+     "possessionLost",
+     "rating",
+     "successfulDribbles",
+     "tackles",
+     "yellowCards"
+    ]
+   }
+  ],
+  "ST": [
+   {
+    "pid": 108579,
+    "name": "Harry Kane",
+    "club": "FC Bayern München",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "ST"
+    ],
+    "rating": 7.727,
+    "apps": 41,
+    "stats": {
+     "goals": 40,
+     "assists": 13,
+     "goalsAssistsSum": 53,
+     "penaltyGoals": 11,
+     "totalShots": 162,
+     "bigChancesCreated": 27,
+     "keyPasses": 62,
+     "accurateLongBalls": 78,
+     "successfulDribbles": 32
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "penaltyGoals",
+     "penaltyWon",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "topSpeed",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 826643,
+    "name": "Kylian Mbappé",
+    "club": "Real Madrid",
+    "league": [
+     "La Liga"
+    ],
+    "codes": [
+     "ST"
+    ],
+    "rating": 7.696,
+    "apps": 46,
+    "stats": {
+     "goals": 39,
+     "assists": 8,
+     "goalsAssistsSum": 47,
+     "penaltyGoals": 11,
+     "totalShots": 223,
+     "bigChancesCreated": 14,
+     "keyPasses": 93,
+     "successfulDribbles": 120,
+     "possessionLost": 197,
+     "yellowCards": 3
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "penaltyGoals",
+     "penaltyWon",
+     "possessionLost",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "successfulDribbles",
+     "topSpeed",
+     "totalShots",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 839956,
+    "name": "Erling Haaland",
+    "club": "Manchester City",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "ST"
+    ],
+    "rating": 7.385,
+    "apps": 48,
+    "stats": {
+     "goals": 38,
+     "goalsAssistsSum": 46,
+     "totalShots": 173,
+     "bigChancesCreated": 12,
+     "assists": 8,
+     "penaltyGoals": 3
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedGoals",
+     "goals",
+     "goalsAssistsSum",
+     "penaltyGoals",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "topSpeed",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 791702,
+    "name": "Marcus Thuram",
+    "club": "Inter",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "ST"
+    ],
+    "rating": 7.222,
+    "apps": 41,
+    "stats": {
+     "goals": 21,
+     "assists": 9,
+     "goalsAssistsSum": 30,
+     "totalShots": 118,
+     "bigChancesCreated": 10
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedGoals",
+     "goals",
+     "goalsAssistsSum",
+     "penaltyWon",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "topSpeed",
+     "totalShots"
+    ]
+   },
+   {
+    "pid": 794298,
+    "name": "Deniz Undav",
+    "club": "VfB Stuttgart",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "ST",
+     "AM"
+    ],
+    "rating": 7.19,
+    "apps": 29,
+    "stats": {
+     "totalShots": 146,
+     "bigChancesCreated": 13,
+     "keyPasses": 61,
+     "goals": 19,
+     "assists": 6,
+     "goalsAssistsSum": 25,
+     "penaltyGoals": 0,
+     "yellowCards": 5
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedAssists",
+     "expectedGoals",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "penaltyGoals",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "totalShots",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 823984,
+    "name": "Lautaro Martínez",
+    "club": "Inter",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "ST"
+    ],
+    "rating": 7.09,
+    "apps": 30,
+    "stats": {
+     "goals": 22,
+     "goalsAssistsSum": 29,
+     "totalShots": 119,
+     "keyPasses": 47,
+     "assists": 6,
+     "bigChancesCreated": 12
+    },
+    "placed_in": [
+     "assists",
+     "bigChancesCreated",
+     "bigChancesMissed",
+     "expectedGoals",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "rating",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "totalShots"
+    ]
+   }
+  ],
+  "CM": [
+   {
+    "pid": 259117,
+    "name": "Joshua Kimmich",
+    "club": "FC Bayern München",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "MC",
+     "DM"
+    ],
+    "rating": 7.777,
+    "apps": 39,
+    "stats": {
+     "assists": 11,
+     "goalsAssistsSum": 14,
+     "bigChancesCreated": 22,
+     "accuratePasses": 3277,
+     "keyPasses": 75,
+     "accurateLongBalls": 226,
+     "possessionLost": 489
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "goalsAssistsSum",
+     "keyPasses",
+     "kilometersCoveredPer90",
+     "possessionLost",
+     "rating",
+     "redCards"
+    ]
+   },
+   {
+    "pid": 902029,
+    "name": "Vitinha",
+    "club": "Paris Saint-Germain",
+    "league": [
+     "Ligue 1"
+    ],
+    "codes": [
+     "MC"
+    ],
+    "rating": 7.626,
+    "apps": 39,
+    "stats": {
+     "totalShots": 16,
+     "bigChancesCreated": 12,
+     "accuratePasses": 3543,
+     "keyPasses": 51,
+     "accurateLongBalls": 264,
+     "yellowCards": 2,
+     "assists": 7
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "freeKickGoal",
+     "keyPasses",
+     "kilometersCoveredPer90",
+     "rating",
+     "totalShots",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 796047,
+    "name": "Aleix García",
+    "club": "Bayer 04 Leverkusen",
+    "league": [
+     "Bundesliga"
+    ],
+    "codes": [
+     "MC",
+     "DM"
+    ],
+    "rating": 7.507,
+    "apps": 44,
+    "stats": {
+     "assists": 11,
+     "goalsAssistsSum": 15,
+     "bigChancesCreated": 21,
+     "accuratePasses": 3741,
+     "keyPasses": 81,
+     "accurateLongBalls": 233,
+     "interceptions": 15,
+     "possessionLost": 144,
+     "yellowCards": 9
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "freeKickGoal",
+     "goalsAssistsSum",
+     "interceptions",
+     "keyPasses",
+     "possessionLost",
+     "rating",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 992587,
+    "name": "Pedri",
+    "club": "FC Barcelona",
+    "league": [
+     "La Liga"
+    ],
+    "codes": [
+     "MC",
+     "DM"
+    ],
+    "rating": 7.472,
+    "apps": 43,
+    "stats": {
+     "assists": 13,
+     "goalsAssistsSum": 16,
+     "accuratePasses": 2789,
+     "keyPasses": 97,
+     "accurateLongBalls": 128,
+     "bigChancesCreated": 8,
+     "successfulDribbles": 38
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "goalsAssistsSum",
+     "keyPasses",
+     "kilometersCoveredPer90",
+     "rating",
+     "redCards",
+     "successfulDribbles"
+    ]
+   },
+   {
+    "pid": 856714,
+    "name": "Declan Rice",
+    "club": "Arsenal",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "MC",
+     "DM"
+    ],
+    "rating": 7.433,
+    "apps": 48,
+    "stats": {
+     "assists": 10,
+     "goalsAssistsSum": 14,
+     "bigChancesCreated": 22,
+     "accuratePasses": 2544,
+     "keyPasses": 82,
+     "accurateLongBalls": 117,
+     "tackles": 70,
+     "interceptions": 37,
+     "possessionLost": 498
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "freeKickGoal",
+     "goalsAssistsSum",
+     "interceptions",
+     "keyPasses",
+     "possessionLost",
+     "rating",
+     "tackles"
+    ]
+   },
+   {
+    "pid": 994546,
+    "name": "Elliot Anderson",
+    "club": "Manchester City/Nottingh",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "MC",
+     "DM"
+    ],
+    "rating": 7.353,
+    "apps": 51,
+    "stats": {
+     "bigChancesCreated": 14,
+     "accuratePasses": 2891,
+     "accurateLongBalls": 150,
+     "successfulDribbles": 67,
+     "assists": 4,
+     "penaltyGoals": 1,
+     "keyPasses": 55,
+     "tackles": 104,
+     "interceptions": 41,
+     "possessionLost": 656,
+     "yellowCards": 8
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "freeKickGoal",
+     "interceptions",
+     "keyPasses",
+     "penaltyGoals",
+     "possessionLost",
+     "rating",
+     "successfulDribbles",
+     "tackles",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 869856,
+    "name": "Dominik Szoboszlai",
+    "club": "Liverpool FC",
+    "league": [
+     "Premier League"
+    ],
+    "codes": [
+     "MC",
+     "DM",
+     "AM"
+    ],
+    "rating": 7.23,
+    "apps": 47,
+    "stats": {
+     "goals": 9,
+     "goalsAssistsSum": 17,
+     "penaltyGoals": 1,
+     "totalShots": 100,
+     "bigChancesCreated": 18,
+     "accuratePasses": 2428,
+     "keyPasses": 106,
+     "accurateLongBalls": 160,
+     "possessionLost": 681,
+     "assists": 7,
+     "yellowCards": 8
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "freeKickGoal",
+     "goals",
+     "goalsAssistsSum",
+     "keyPasses",
+     "numberOfSprintsPer90",
+     "penaltyGoals",
+     "possessionLost",
+     "rating",
+     "redCards",
+     "scoringFrequency",
+     "shotsOnTarget",
+     "totalShots",
+     "yellowCards"
+    ]
+   }
+  ],
+  "DM": [
+   {
+    "pid": 363860,
+    "name": "Manuel Locatelli",
+    "club": "Juventus",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "DM",
+     "MC"
+    ],
+    "rating": 7.717,
+    "apps": 36,
+    "stats": {
+     "penaltyGoals": 0,
+     "accuratePasses": 2473,
+     "keyPasses": 47,
+     "accurateLongBalls": 191,
+     "tackles": 102,
+     "interceptions": 39,
+     "possessionLost": 403,
+     "yellowCards": 9
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "expectedAssists",
+     "freeKickGoal",
+     "interceptions",
+     "keyPasses",
+     "penaltyGoals",
+     "possessionLost",
+     "rating",
+     "tackles",
+     "yellowCards"
+    ]
+   },
+   {
+    "pid": 15466,
+    "name": "Luka Modrić",
+    "club": "AC Milan",
+    "league": [
+     "Serie A"
+    ],
+    "codes": [
+     "DM",
+     "MC"
+    ],
+    "rating": 7.446,
+    "apps": 46,
+    "stats": {
+     "assists": 2,
+     "bigChancesCreated": 10,
+     "accuratePasses": 2719,
+     "accurateLongBalls": 231,
+     "interceptions": 54,
+     "keyPasses": 53
+    },
+    "placed_in": [
+     "accurateLongBalls",
+     "accuratePasses",
+     "assists",
+     "bigChancesCreated",
+     "expectedAssists",
+     "interceptions",
+     "keyPasses",
+     "rating"
+    ]
+   }
+  ]
+ },
+ "traps": {
+  "a_zero_is_not_a_zero": {
+   "severity": "CRITICAL",
+   "what": "The provider censors every list at the top 50 per category per league season. A player absent from a list has NO value, which sums to 0.",
+   "examples": [
+    "Virgil van Dijk: clearances 366, tackles 0, interceptions 0. He obviously made tackles. He did not place in the top 50 for them.",
+    "Alessandro Bastoni: tackles 51, clearances 0. Same fault, opposite way round.",
+    "Erling Haaland: key passes 0. He did not place; he did not make zero passes."
+   ],
+   "rule": "NEVER put one of these zeros on screen, spoken or written, and never compare two players on a category where either one is absent. Every pooled total is a FLOOR."
+  },
+  "the_rating_list_is_censored_too": {
+   "severity": "HIGH",
+   "what": "David Raya kept 26 clean sheets, more than any other keeper in the five leagues across the two seasons, and has NO rating row at all, because he did not place in the top 50 for rating. The primary ranking cannot see him.",
+   "rule": "Say on screen that the keeper is picked on clean sheets as well as rating, and do not claim the rating order is a complete ranking of anyone."
+  },
+  "rating_cannot_cross_positions": {
+   "severity": "HIGH",
+   "what": "Lamine Yamal 8.093, Virgil van Dijk 7.288. Match rating rewards goals and assists, so attackers outrank defenders by construction.",
+   "rule": "Rank WITHIN a position only. Never say a number makes one man better than another in a different shirt."
+  },
+  "the_window_is_17_months": {
+   "severity": "HIGH",
+   "what": "The owner chose both seasons pooled, which runs from August 2025, not January 2026.",
+   "rule": "The screen says the two seasons by name. Never 'in 2026'."
+  },
+  "never_the_new_fields": {
+   "severity": "MEDIUM",
+   "what": "expectedGoals, expectedAssists and physical data only exist from about 2025/26, so they are present for 26/27 and patchy for 25/26.",
+   "rule": "No xG or xA anywhere in this episode. It would flatter the newer season."
+  },
+  "two_men_excluded_by_shape": {
+   "severity": "MEDIUM",
+   "what": "3-1-3-3 has no full backs. Dimarco (7.426, 19 assists, 122 key passes) and Mittelstaedt (7.412) both out-rate most of the XI.",
+   "rule": "Name them on screen as held out by the shape, with their numbers. An exclusion that is explained is a story beat; one that is hidden is a hole."
+  },
+  "the_formation_cannot_be_written_on_screen": {
+   "severity": "MEDIUM",
+   "what": "A formation is conventionally written 3-1-3-3, and the owner's standing rule bans every hyphen, en dash, em dash, minus sign and middot from on screen text and captions. A character that READS as a hyphen is the same fault, so a middot is no escape either.",
+   "rule": "On screen the shape is written with spaces, 3 1 3 3, or said in words. The claims checker's dash sweep will catch it, but at script stage, not after a render."
+  }
+ }
+}
