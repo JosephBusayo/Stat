@@ -1367,6 +1367,27 @@
   }
  },
  "rankings": {
+  "_window": {
+   "value": "2000 to 2015",
+   "_why": "Every one of the nine had his peak inside it. van der Sar retired in 2011 and Dida's last Milan season was 2009-10, so the window has to close early enough to hold them and late enough to hold Buffon's 2015-16 run and Cech's later Golden Gloves. The owner set it."
+  },
+  "_five_and_four": {
+   "top_five": [
+    "casillas",
+    "cech",
+    "buffon",
+    "van_der_sar",
+    "dida"
+   ],
+   "honourable_mentions": [
+    "lehmann",
+    "reina",
+    "julio_cesar",
+    "valdes"
+   ],
+   "_owner": "He named Reina, Lehmann and Valdes as mentions and left the fourth to me. Julio Cesar, because Dida has two Champions Leagues to his one and the higher European clean sheet floor, 24 to 21.",
+   "_valdes": "Valdes is a mention by the owner's call even though his European clean sheet floor, 43, is joint highest of all nine. The episode does not hide that: his mention names the five Zamora trophies."
+  },
   "peak": [
    [
     "cech",
@@ -1385,29 +1406,51 @@
     "2007-08"
    ],
    [
-    "julio_cesar",
-    "2009-10"
-   ],
-   [
     "dida",
     "2003-04"
-   ],
-   [
-    "valdes",
-    "2010-11"
    ]
   ],
   "career": [
    "casillas",
-   "buffon",
    "cech",
-   "valdes",
+   "buffon",
    "van_der_sar",
-   "julio_cesar",
    "dida"
   ],
-  "_peak_reasoning": "Cech first because his 24 clean sheets is STILL the Premier League record twenty years on, and it is a whole season rather than one run. Van der Sar second on a world record of 1311 minutes. Buffon third on a Serie A record of 974.",
-  "_career_reasoning": "Casillas first: he won the one thing Buffon never did, three times, and was the starting keeper for a World Cup and two Euros. Buffon second on ten league titles and three era rankings at number one, with the one hole. Cech third on records that still stand. Valdes fourth despite three Champions Leagues, because they came in the best club side any of them played in and he won twenty caps for his country.",
-  "_cech_moves": "Cech is peak number one and career number three. That is the one keeper who ranks differently in the two lists, which is where the owner's 'this time around' line belongs."
+  "_career_criterion": {
+   "rule": "What they did, not what they won. The owner's instruction, 2026-12-30: where the gap in record is large and the gap in trophies small, the record wins; where the record is level, trophies decide.",
+   "primary": "Champions League clean sheets, the one competition all five played and the only like for like figure we hold across the era.",
+   "figures": {
+    "casillas": 43,
+    "cech": 41,
+    "buffon": 40,
+    "van_der_sar": 28,
+    "dida": 24
+   },
+   "_they_are_floors": "The provider censors at the top 50 per category per season, so a season a keeper did not place in is missing and every total is a MINIMUM. The episode says so in plain words rather than using the word floor.",
+   "_cech_over_buffon": "41 to 40 is noise on a floor and would not decide anything by itself. Cech is second on the rest of the record: 202 Premier League clean sheets, which is the all time record, and 24 in one season, which is also the record. Buffon's case is trophies and recognition, which this ranking deliberately weights lower.",
+   "_what_changed": "Under the old trophies first rule Buffon was second and Cech third. Applying the owner's new rule swaps them, and the episode says why out loud rather than quietly keeping the old order."
+  }
+ },
+ "images": {
+  "held": {
+   "buffon": "video/public/ep14/buffon.jpg",
+   "casillas": "video/public/ep14/casillas.jpg",
+   "dida": "video/public/ep14/dida.jpg",
+   "juliocesar": "video/public/ep14/juliocesar.jpg",
+   "lehmann": "video/public/ep14/lehmann.jpg",
+   "reina": "video/public/ep14/reina.jpg",
+   "valdes": "video/public/ep14/valdes.jpg",
+   "vandersar": "video/public/ep14/vandersar.jpg"
+  },
+  "rejected": {
+   "cech": {
+    "file": "episodes/014-keepers/rejected/cech-dreamstime-watermark.jpg",
+    "_why": "A dreamstime.com watermark is tiled across the whole frame. It is an unlicensed stock preview. Cropping around a watermark is evading the licence, not clearing it, so the file is set aside and Cech's cards run on his figures instead.",
+    "status": "UNUSABLE"
+   }
+  },
+  "_van_der_sar_kit": "The supplied photograph is a Manchester United shirt with the AON sponsor, which dates it to 2010 or later. His peak card names 2008-09, when United wore AIG. It is a portrait of the man in the right club, not a picture of that season, and no caption claims it shows that match, but the discrepancy is recorded so nobody later writes a caption that would make it false.",
+  "status": "8 of 9 held"
  }
 }

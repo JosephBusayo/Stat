@@ -1,0 +1,237 @@
+[
+ {
+  "id": "s-hook",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "Two thousand to twenty fifteen. One of the greatest eras of goalkeeping the game has ever seen.",
+    "2000 TO 2015"
+   ],
+   [
+    "b",
+    "These are my top five. I am ranking them twice. Peak for peak, and then the whole career.",
+    "MY TOP FIVE\nRANKED TWICE"
+   ]
+  ]
+ },
+ {
+  "id": "s-ment",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "First, four honourable mentions.",
+    "FOUR HONOURABLE\nMENTIONS"
+   ],
+   [
+    "b",
+    "Jens Lehmann, eight hundred and fifty three minutes in Europe without letting a goal in. He took that record off van der Sar.",
+    "JENS LEHMANN"
+   ],
+   [
+    "c",
+    "Pepe Reina, three Golden Gloves in a row. Julio Cesar, a treble and the best goalkeeper in Europe.",
+    "PEPE REINA\nJULIO CESAR"
+   ],
+   [
+    "d",
+    "And Victor Valdes, five Zamora trophies in Spain.",
+    "VICTOR VALDES"
+   ]
+  ]
+ },
+ {
+  "id": "s-peakhead",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "First, peak for peak.",
+    "PEAK FOR PEAK"
+   ]
+  ]
+ },
+ {
+  "id": "s-p5",
+  "gap": 0.6,
+  "c": [
+   [
+    "a",
+    "Number five. Two thousand and three, two thousand and four Dida.",
+    "5\n2003/04 DIDA"
+   ],
+   [
+    "b",
+    "Sixteen clean sheets, and only twenty five goals conceded in the whole league season. Milan won it.",
+    "16 CLEAN SHEETS\nONLY 25 GOALS LET IN"
+   ]
+  ]
+ },
+ {
+  "id": "s-p4",
+  "gap": 0.6,
+  "c": [
+   [
+    "a",
+    "Number four. I am taking two thousand and seven, two thousand and eight Casillas.",
+    "4\n2007/08 CASILLAS"
+   ],
+   [
+    "b",
+    "He let in just thirty two goals in thirty six games, and Real Madrid won the league.",
+    "ONLY 32 GOALS LET IN\nIN 36 GAMES"
+   ]
+  ]
+ },
+ {
+  "id": "s-p3",
+  "gap": 0.6,
+  "c": [
+   [
+    "a",
+    "Number three. Twenty fifteen, twenty sixteen Buffon.",
+    "3\n2015/16 BUFFON"
+   ],
+   [
+    "b",
+    "Nine hundred and seventy four minutes without letting in a single goal. A Serie A record.",
+    "974 MINUTES\nWITHOUT LETTING ONE IN"
+   ]
+  ]
+ },
+ {
+  "id": "s-p2",
+  "gap": 0.6,
+  "c": [
+   [
+    "a",
+    "Number two. Give me two thousand and eight, two thousand and nine van der Sar.",
+    "2\n2008/09 VAN DER SAR"
+   ],
+   [
+    "b",
+    "Thirteen hundred and eleven minutes without letting in a league goal. A world record.",
+    "1311 MINUTES\nA WORLD RECORD"
+   ]
+  ]
+ },
+ {
+  "id": "s-p1",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "Number one. Two thousand and four, two thousand and five Petr Cech.",
+    "1\n2004/05 PETR CECH"
+   ],
+   [
+    "b",
+    "Twenty four clean sheets in one season. Twenty years on, nobody in the Premier League has beaten it.",
+    "24 CLEAN SHEETS\nSTILL THE RECORD"
+   ]
+  ]
+ },
+ {
+  "id": "s-carhead",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "So now let us compare the whole career.",
+    "NOW THE\nWHOLE CAREER"
+   ],
+   [
+    "b",
+    "I am ranking this on what they did, not on what they won. And the European numbers are at least this many.",
+    "RANKED ON WHAT THEY DID\nNOT WHAT THEY WON"
+   ]
+  ]
+ },
+ {
+  "id": "s-c5",
+  "gap": 0.6,
+  "c": [
+   [
+    "a",
+    "Twenty four clean sheets in Europe, and two Champions Leagues. Number five, Dida.",
+    "5\nDIDA"
+   ]
+  ]
+ },
+ {
+  "id": "s-c4",
+  "gap": 0.6,
+  "c": [
+   [
+    "a",
+    "Twenty eight clean sheets in Europe, two Champions Leagues, and that world record. Number four, van der Sar.",
+    "4\nVAN DER SAR"
+   ]
+  ]
+ },
+ {
+  "id": "s-c3",
+  "gap": 0.9,
+  "c": [
+   [
+    "a",
+    "Now the one everybody will argue about.",
+    "THE ONE EVERYBODY\nWILL ARGUE ABOUT"
+   ],
+   [
+    "b",
+    "Ten league titles, a World Cup, and ranked the best in the world three separate times.",
+    "10 LEAGUE TITLES\nRANKED FIRST 3 TIMES"
+   ],
+   [
+    "c",
+    "But on the record itself, forty clean sheets in Europe. Gianluigi Buffon, number three.",
+    "3\nGIANLUIGI BUFFON"
+   ]
+  ]
+ },
+ {
+  "id": "s-c2",
+  "gap": 0.8,
+  "c": [
+   [
+    "a",
+    "Forty one clean sheets in Europe, and two hundred and two in the Premier League. Still the record.",
+    "41 IN EUROPE\n202 IN THE LEAGUE"
+   ],
+   [
+    "b",
+    "Number two, Petr Cech.",
+    "2\nPETR CECH"
+   ]
+  ]
+ },
+ {
+  "id": "s-c1",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "Forty three clean sheets in Europe, more than anyone else here. A Yashin award, and records at the World Cup and the Euros.",
+    "43 IN EUROPE\nMORE THAN ANYONE HERE"
+   ],
+   [
+    "b",
+    "Number one. Iker Casillas.",
+    "1\nIKER CASILLAS"
+   ]
+  ]
+ },
+ {
+  "id": "s-close",
+  "gap": 1.0,
+  "c": [
+   [
+    "a",
+    "So, what would you like me to make next?",
+    "WHAT SHOULD I\nMAKE NEXT?"
+   ]
+  ]
+ }
+]

@@ -25,6 +25,7 @@ import { Ep11Short, EP11_TOTAL } from "./ep11/Short";
 import { Ep12Short, EP12_TOTAL } from "./ep12/Short";
 import { Ep14Short, EP14_TOTAL } from "./ep14/Short";
 import { Ep14bShort, EP14B_TOTAL } from "./ep14b/Short";
+import { Ep14cShort, EP14C_TOTAL } from "./ep14c/Short";
 import { Ep3Short } from "./ep3s/Short";
 import { TOTAL as EP3S_TOTAL } from "./ep3s/short-cues";
 import { Ep1Short } from "./ep1/Short";
@@ -216,6 +217,8 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={EP14_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="Ep14b-Short" component={Ep14bShort}
       durationInFrames={EP14B_TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="Ep14c-Short" component={Ep14cShort}
+      durationInFrames={EP14C_TOTAL} fps={30} width={1080} height={1920} />
     {/* Episode 006: Hazard against Salah, prime for prime, in cut paper.
         Built in another session and brought in; the look is kept as it was,
         the voice and the timings are this project's. */}

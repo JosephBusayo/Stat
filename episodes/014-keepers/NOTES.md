@@ -190,3 +190,103 @@ laid four portraits straight across the player's name, and in the montage it rea
 as a design choice rather than a bug. Found by looking at a full size frame.
 
 `photoBottom(centre, h)` is now in the kit with the explanation above it.
+
+---
+
+# Third cut, 2026-12-30: top five, and the career ranked on record
+
+Three changes the owner asked for, plus a licence problem in a supplied image.
+
+## 1. Stat lines now say what they mean
+
+"32 conceded in 36" told a viewer nothing, and the card did not explain it
+either. Every count names its unit now, in the voice AND on the card:
+
+- "He let in just thirty two goals in thirty six games." / ONLY 32 GOALS LET IN
+- "Sixteen clean sheets, and only twenty five goals conceded in the whole
+  league season." / 16 CLEAN SHEETS, ONLY 25 GOALS LET IN
+- "Jens Lehmann, eight hundred and fifty three minutes in Europe without
+  letting a goal in."
+
+A sweep in the checker now fails any line with a bare count and no noun.
+
+## 2. Top five, four honourable mentions
+
+Was seven ranked and two held back. Now five ranked and four held back, on one
+card, as the owner asked.
+
+**Mentions: Lehmann, Reina, Julio Cesar, Valdes.** He named the first three and
+left the fourth to me. Julio Cesar, because Dida has two Champions Leagues to his
+one and the higher European clean sheet floor, 24 to 21.
+
+**Valdes is a mention by the owner's call even though his European clean sheet
+floor, 43, is joint highest of all nine.** The episode does not hide it: his
+line is the five Zamora trophies.
+
+Window is 2000 to 2015, the owner's. Every one of the nine peaked inside it.
+
+## 3. The career list is ranked on record, not trophies
+
+Owner's rule: where the gap in record is large and the gap in trophies small, the
+record wins; where the record is level, trophies decide.
+
+Primary measure is Champions League clean sheets, the one competition all five
+played and the only like for like figure we hold for the era:
+Casillas 43, Cech 41, Buffon 40, van der Sar 28, Dida 24.
+
+**Applying the rule swaps Buffon and Cech.** Under the old trophies first order
+Buffon was second. He is third now, and the episode says why out loud rather
+than quietly keeping the old order, which makes it the best beat in the cut: the
+most decorated man here is third because this ranking is not about trophies.
+
+41 to 40 is noise on a floor and settles nothing by itself. Cech is second on the
+REST of the record: 202 Premier League clean sheets, the all time record, and 24
+in one season, also the record.
+
+**These totals are floors** and the episode now RANKS on them, so saying so
+matters more rather than less. It is said in plain words, not the word floor:
+"And the European numbers are at least this many."
+
+## 4. A supplied photograph could not be used
+
+The Petr Cech image carries a **dreamstime.com watermark tiled across the frame**.
+It is an unlicensed stock preview. Cropping around a watermark is evading the
+licence rather than clearing it, so the file is set aside in
+`episodes/014-keepers/rejected/` and both of Cech's cards run on his figures: 24
+on the peak card and 202 on the career card. It suits him. His case IS the
+records.
+
+**van der Sar and Valdes are clean** and both are in. That takes us to eight of
+nine.
+
+One thing recorded rather than fixed: van der Sar's photograph is a Manchester
+United shirt with the AON sponsor, which dates it to 2010 or later, while his
+peak card names 2008-09, when United wore AIG. It is a portrait of the man at the
+right club, not a picture of that season, and no caption claims otherwise, but it
+is written down so nobody later writes a caption that would make it false.
+
+## 5. Faces were being cropped off
+
+`objectFit: cover` crops to the CENTRE, so any source narrower than its panel
+loses the top of the head. It beheaded Lehmann. `Photo` now takes `pos` and
+defaults to "50% 18%", which biases the crop to where faces actually are.
+
+Panels are also bigger throughout, which is what the owner asked for: peak cards
+520x660, career cards 480x610, mentions 310x390.
+
+## Checks
+
+27 claim lines, 2 editorial, 0 problems. 24 deliberate errors, all 24 caught, 0
+broken tests.
+
+**Two check bugs, both found before recording.** The pooled clean sheet floors are
+keyed by full name with accents under `provider.per_player`, not by slug, so four
+checks were reading `undefined` and would have passed on anything. And I wrote the
+rank reversal AGAIN: `career[0]` is number ONE, not number five, so every career
+reveal check was matched against the wrong scene. That is the second time in two
+days, which is why the line now carries a comment saying which end the list starts.
+
+One layout collision: the rank burst at x=760 landed on a full width caption under
+the figure. Size the text to the burst, not the burst to the text.
+
+2163 characters spent, 1666 remaining.

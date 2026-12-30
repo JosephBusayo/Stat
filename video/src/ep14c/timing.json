@@ -1,0 +1,251 @@
+{
+ "s-hook": {
+  "dur": 12.266,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 5.851,
+    "sub": "2000 TO 2015"
+   },
+   {
+    "id": "b",
+    "at": 6.111,
+    "end": 11.266,
+    "sub": "MY TOP FIVE\nRANKED TWICE"
+   }
+  ]
+ },
+ "s-ment": {
+  "dur": 20.681,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 1.997,
+    "sub": "FOUR HONOURABLE\nMENTIONS"
+   },
+   {
+    "id": "b",
+    "at": 2.257,
+    "end": 9.084,
+    "sub": "JENS LEHMANN"
+   },
+   {
+    "id": "c",
+    "at": 9.344,
+    "end": 16.17,
+    "sub": "PEPE REINA\nJULIO CESAR"
+   },
+   {
+    "id": "d",
+    "at": 16.43,
+    "end": 19.681,
+    "sub": "VICTOR VALDES"
+   }
+  ]
+ },
+ "s-peakhead": {
+  "dur": 2.486,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 1.486,
+    "sub": "PEAK FOR PEAK"
+   }
+  ]
+ },
+ "s-p5": {
+  "dur": 11.123,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 4.087,
+    "sub": "5\n2003/04 DIDA"
+   },
+   {
+    "id": "b",
+    "at": 4.347,
+    "end": 10.523,
+    "sub": "16 CLEAN SHEETS\nONLY 25 GOALS LET IN"
+   }
+  ]
+ },
+ "s-p4": {
+  "dur": 10.566,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 4.737,
+    "sub": "4\n2007/08 CASILLAS"
+   },
+   {
+    "id": "b",
+    "at": 4.997,
+    "end": 9.966,
+    "sub": "ONLY 32 GOALS LET IN\nIN 36 GAMES"
+   }
+  ]
+ },
+ "s-p3": {
+  "dur": 9.916,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 3.762,
+    "sub": "3\n2015/16 BUFFON"
+   },
+   {
+    "id": "b",
+    "at": 4.022,
+    "end": 9.316,
+    "sub": "974 MINUTES\nWITHOUT LETTING ONE IN"
+   }
+  ]
+ },
+ "s-p2": {
+  "dur": 10.659,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 4.876,
+    "sub": "2\n2008/09 VAN DER SAR"
+   },
+   {
+    "id": "b",
+    "at": 5.136,
+    "end": 10.059,
+    "sub": "1311 MINUTES\nA WORLD RECORD"
+   }
+  ]
+ },
+ "s-p1": {
+  "dur": 11.848,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 4.505,
+    "sub": "1\n2004/05 PETR CECH"
+   },
+   {
+    "id": "b",
+    "at": 4.765,
+    "end": 10.848,
+    "sub": "24 CLEAN SHEETS\nSTILL THE RECORD"
+   }
+  ]
+ },
+ "s-carhead": {
+  "dur": 9.248,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 2.183,
+    "sub": "NOW THE\nWHOLE CAREER"
+   },
+   {
+    "id": "b",
+    "at": 2.443,
+    "end": 8.248,
+    "sub": "RANKED ON WHAT THEY DID\nNOT WHAT THEY WON"
+   }
+  ]
+ },
+ "s-c5": {
+  "dur": 5.708,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 5.108,
+    "sub": "5\nDIDA"
+   }
+  ]
+ },
+ "s-c4": {
+  "dur": 7.612,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 7.012,
+    "sub": "4\nVAN DER SAR"
+   }
+  ]
+ },
+ "s-c3": {
+  "dur": 14.33,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 2.229,
+    "sub": "THE ONE EVERYBODY\nWILL ARGUE ABOUT"
+   },
+   {
+    "id": "b",
+    "at": 2.489,
+    "end": 7.551,
+    "sub": "10 LEAGUE TITLES\nRANKED FIRST 3 TIMES"
+   },
+   {
+    "id": "c",
+    "at": 7.811,
+    "end": 13.43,
+    "sub": "3\nGIANLUIGI BUFFON"
+   }
+  ]
+ },
+ "s-c2": {
+  "dur": 8.676,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 5.851,
+    "sub": "41 IN EUROPE\n202 IN THE LEAGUE"
+   },
+   {
+    "id": "b",
+    "at": 6.111,
+    "end": 7.876,
+    "sub": "2\nPETR CECH"
+   }
+  ]
+ },
+ "s-c1": {
+  "dur": 11.012,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 7.616,
+    "sub": "43 IN EUROPE\nMORE THAN ANYONE HERE"
+   },
+   {
+    "id": "b",
+    "at": 7.876,
+    "end": 10.012,
+    "sub": "1\nIKER CASILLAS"
+   }
+  ]
+ },
+ "s-close": {
+  "dur": 3.043,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 2.043,
+    "sub": "WHAT SHOULD I\nMAKE NEXT?"
+   }
+  ]
+ }
+}
