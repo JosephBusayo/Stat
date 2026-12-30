@@ -1,0 +1,303 @@
+{
+ "s-hook": {
+  "dur": 7.997,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 2.043,
+    "sub": "NINE KEEPERS\nONE ERA"
+   },
+   {
+    "id": "b",
+    "at": 2.303,
+    "end": 4.672,
+    "sub": "12 CHAMPIONS LEAGUES"
+   },
+   {
+    "id": "c",
+    "at": 4.932,
+    "end": 6.697,
+    "sub": "WHO WAS BEST?"
+   }
+  ]
+ },
+ "s-ment": {
+  "dur": 18.055,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 1.997,
+    "sub": "TWO HONOURABLE\nMENTIONS"
+   },
+   {
+    "id": "b",
+    "at": 2.257,
+    "end": 6.762,
+    "sub": "JENS LEHMANN\nARSENAL"
+   },
+   {
+    "id": "c",
+    "at": 7.022,
+    "end": 13.895,
+    "sub": "8 MATCHES\n853 MINUTES\nNO GOALS"
+   },
+   {
+    "id": "d",
+    "at": 14.155,
+    "end": 16.755,
+    "sub": "TOOK IT FROM\nVAN DER SAR"
+   }
+  ]
+ },
+ "s-ment2": {
+  "dur": 17.823,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 4.69,
+    "sub": "PEPE REINA\n3 GOLDEN GLOVES"
+   },
+   {
+    "id": "b",
+    "at": 4.95,
+    "end": 8.201,
+    "sub": "20 / 19 / 18\nCLEAN SHEETS"
+   },
+   {
+    "id": "c",
+    "at": 8.461,
+    "end": 10.83,
+    "sub": "NEITHER WON\nTHE BIG ONE"
+   },
+   {
+    "id": "d",
+    "at": 11.09,
+    "end": 16.523,
+    "sub": "LEHMANN: NOTHING\nREINA: BEHIND CASILLAS"
+   }
+  ]
+ },
+ "s-seven": {
+  "dur": 2.6,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 1.3,
+    "sub": "SEVEN LEFT"
+   }
+  ]
+ },
+ "s-peak": {
+  "dur": 22.156,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 2.554,
+    "sub": "BEST SEASON\nIN EUROPE"
+   },
+   {
+    "id": "b",
+    "at": 2.814,
+    "end": 8.108,
+    "sub": "CECH 2011/12\n58 SAVES"
+   },
+   {
+    "id": "c",
+    "at": 8.368,
+    "end": 10.04,
+    "sub": "CHELSEA WON IT"
+   },
+   {
+    "id": "d",
+    "at": 10.3,
+    "end": 15.409,
+    "sub": "DIDA 2004/05\n51 SAVES, 8 CS"
+   },
+   {
+    "id": "e",
+    "at": 15.669,
+    "end": 21.056,
+    "sub": "VAN DER SAR\n2008/09, 7 CS"
+   }
+  ]
+ },
+ "s-clean": {
+  "dur": 14.326,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 3.39,
+    "sub": "CLEAN SHEETS\nIN EUROPE"
+   },
+   {
+    "id": "b",
+    "at": 3.65,
+    "end": 6.251,
+    "sub": "CASILLAS 43\nVALDES 43"
+   },
+   {
+    "id": "c",
+    "at": 6.511,
+    "end": 9.065,
+    "sub": "CECH 41\nBUFFON 40"
+   },
+   {
+    "id": "d",
+    "at": 9.325,
+    "end": 13.226,
+    "sub": "THESE ARE\nMINIMUMS"
+   }
+  ]
+ },
+ "s-ucl": {
+  "dur": 14.275,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 1.579,
+    "sub": "CHAMPIONS LEAGUES"
+   },
+   {
+    "id": "b",
+    "at": 1.839,
+    "end": 4.207,
+    "sub": "CASILLAS 3\nVALDES 3"
+   },
+   {
+    "id": "c",
+    "at": 4.467,
+    "end": 7.254,
+    "sub": "VAN DER SAR 2\nDIDA 2"
+   },
+   {
+    "id": "d",
+    "at": 7.514,
+    "end": 10.857,
+    "sub": "CECH 1\nJULIO CESAR 1"
+   },
+   {
+    "id": "e",
+    "at": 11.117,
+    "end": 12.975,
+    "sub": "BUFFON\n0"
+   }
+  ]
+ },
+ "s-buff": {
+  "dur": 18.613,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 2.043,
+    "sub": "3 FINALS\n3 DEFEATS"
+   },
+   {
+    "id": "b",
+    "at": 2.303,
+    "end": 7.458,
+    "sub": "2003 FINAL\nMILAN v JUVENTUS"
+   },
+   {
+    "id": "c",
+    "at": 7.718,
+    "end": 9.344,
+    "sub": "DIDA SAVED 3"
+   },
+   {
+    "id": "d",
+    "at": 9.604,
+    "end": 17.313,
+    "sub": "RANKED FIRST\nTHREE TIMES"
+   }
+  ]
+ },
+ "s-country": {
+  "dur": 16.091,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 1.347,
+    "sub": "FOR THEIR\nCOUNTRIES"
+   },
+   {
+    "id": "b",
+    "at": 1.607,
+    "end": 6.669,
+    "sub": "CASILLAS\nWORLD CUP + 2 EUROS"
+   },
+   {
+    "id": "c",
+    "at": 6.929,
+    "end": 10.412,
+    "sub": "BUFFON: WORLD CUP\nDIDA: WORLD CUP"
+   },
+   {
+    "id": "d",
+    "at": 10.672,
+    "end": 14.991,
+    "sub": "VALDES\n20 CAPS"
+   }
+  ]
+ },
+ "s-verdict": {
+  "dur": 17.062,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 1.161,
+    "sub": "IN THE END"
+   },
+   {
+    "id": "b",
+    "at": 1.421,
+    "end": 4.393,
+    "sub": "MOST TROPHIES\nCASILLAS / VALDES"
+   },
+   {
+    "id": "c",
+    "at": 4.653,
+    "end": 7.161,
+    "sub": "BEST SEASON\nCECH"
+   },
+   {
+    "id": "d",
+    "at": 7.421,
+    "end": 11.368,
+    "sub": "MOST CLEAN SHEETS\nLEVEL AT 43"
+   },
+   {
+    "id": "e",
+    "at": 11.628,
+    "end": 15.762,
+    "sub": "CALLED THE BEST\nNEVER WON IT"
+   }
+  ]
+ },
+ "s-close": {
+  "dur": 4.904,
+  "cues": [
+   {
+    "id": "a",
+    "at": 0.0,
+    "end": 1.347,
+    "sub": "WHO ARE YOU\nPICKING?"
+   },
+   {
+    "id": "b",
+    "at": 1.607,
+    "end": 3.604,
+    "sub": "WHAT SHOULD I\nMAKE NEXT?"
+   }
+  ]
+ }
+}

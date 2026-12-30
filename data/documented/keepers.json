@@ -1,0 +1,1201 @@
+{
+ "_what": "Episode 014, nine goalkeepers of one era. Tier 1 is our own provider cache; tier 2 is the published record. Nothing reaches a frame unless this file holds it with a source.",
+ "_generated": "2026-12-30",
+ "_the_one_rule": "Never put a number on screen that cannot be traced to a source.",
+ "name_collisions_caught": {
+  "_severity": "CRITICAL, caught at research stage",
+  "Julio Cesar of AEK Athens": "A DIFFERENT player who shares the name with Inter's Julio Cesar. He appeared in the 06/07 Champions League lists and would have been swept into the totals by a name match.",
+  "Marek Cech of Viktoria Plzen": "A DIFFERENT player who shares a surname with Petr Cech. He appeared in 11/12 and carried a clean sheet.",
+  "_rule": "Every figure here is matched on PLAYER ID and filtered by club. Same fault as Mariusz Lewandowski in episode 011 and Xabi Alonso in episode 008, caught before a figure rather than after."
+ },
+ "provider": {
+  "_source": "SportsAPIPro Champions League top-player lists, already cached. No new requests spent on this episode.",
+  "_competition": "Champions League ONLY. It is the one competition all nine played in, and the provider's deep data runs from 03/04 there against 15/16 domestically, so a domestic comparison would cover almost none of these careers.",
+  "_censored": "These are top-50 lists per category per season. A keeper appears only where he PLACED, so every total below is a FLOOR, never a career total. It must be said on screen as 'at least' or as 'in the seasons he placed'.",
+  "_no_appearances_or_conceded": "The Champions League lists carry saves and clean sheets for keepers but NOT appearances or goals conceded, which sum to zero across every one of the nine. A zero there means the category is absent, not that the value is zero. Never put it on screen.",
+  "per_player": {
+   "Iker Casillas": {
+    "pid": 4694,
+    "seasons": [
+     "03/04",
+     "04/05",
+     "05/06",
+     "06/07",
+     "07/08",
+     "08/09",
+     "09/10",
+     "10/11",
+     "11/12",
+     "13/14",
+     "14/15",
+     "15/16",
+     "16/17",
+     "17/18",
+     "18/19"
+    ],
+    "cleanSheets_floor": 43,
+    "saves_floor": 374,
+    "clubs": [
+     "FC Porto",
+     "Real Madrid"
+    ],
+    "per_season": {
+     "03/04": {
+      "rating": 7.4222222222222,
+      "_club": "Real Madrid",
+      "saves": 39,
+      "cleanSheet": 3
+     },
+     "04/05": {
+      "saves": 27,
+      "_club": "Real Madrid",
+      "cleanSheet": 3
+     },
+     "05/06": {
+      "saves": 22,
+      "_club": "Real Madrid",
+      "cleanSheet": 2
+     },
+     "06/07": {
+      "saves": 30,
+      "_club": "Real Madrid",
+      "cleanSheet": 1
+     },
+     "07/08": {
+      "saves": 30,
+      "_club": "Real Madrid",
+      "cleanSheet": 1
+     },
+     "08/09": {
+      "saves": 20,
+      "_club": "Real Madrid",
+      "cleanSheet": 2
+     },
+     "09/10": {
+      "saves": 18,
+      "_club": "Real Madrid",
+      "cleanSheet": 2
+     },
+     "10/11": {
+      "rating": 7.0272727272727,
+      "_club": "Real Madrid",
+      "saves": 24,
+      "cleanSheet": 7
+     },
+     "11/12": {
+      "rating": 7.32,
+      "_club": "Real Madrid",
+      "saves": 28,
+      "cleanSheet": 5
+     },
+     "13/14": {
+      "rating": 7.1461538461538,
+      "_club": "Real Madrid",
+      "saves": 47,
+      "cleanSheet": 5
+     },
+     "14/15": {
+      "rating": 7.09,
+      "_club": "Real Madrid",
+      "saves": 31,
+      "cleanSheet": 5
+     },
+     "15/16": {
+      "saves": 18,
+      "_club": "FC Porto",
+      "cleanSheet": 1
+     },
+     "16/17": {
+      "saves": 18,
+      "_club": "FC Porto",
+      "cleanSheet": 3
+     },
+     "17/18": {
+      "cleanSheet": 2,
+      "_club": "FC Porto"
+     },
+     "18/19": {
+      "saves": 22,
+      "_club": "FC Porto",
+      "cleanSheet": 1
+     }
+    }
+   },
+   "Víctor Valdés": {
+    "pid": 11684,
+    "seasons": [
+     "04/05",
+     "05/06",
+     "06/07",
+     "07/08",
+     "08/09",
+     "09/10",
+     "10/11",
+     "11/12",
+     "12/13",
+     "13/14"
+    ],
+    "cleanSheets_floor": 43,
+    "saves_floor": 202,
+    "clubs": [
+     "FC Barcelona"
+    ],
+    "per_season": {
+     "04/05": {
+      "saves": 22,
+      "_club": "FC Barcelona",
+      "cleanSheet": 1
+     },
+     "05/06": {
+      "rating": 7.3666666666667,
+      "_club": "FC Barcelona",
+      "saves": 34,
+      "cleanSheet": 7
+     },
+     "06/07": {
+      "rating": 7.275,
+      "_club": "FC Barcelona",
+      "saves": 25,
+      "cleanSheet": 4
+     },
+     "07/08": {
+      "rating": 7.1363636363636,
+      "_club": "FC Barcelona",
+      "saves": 22,
+      "cleanSheet": 8
+     },
+     "08/09": {
+      "saves": 18,
+      "_club": "FC Barcelona",
+      "cleanSheet": 4
+     },
+     "09/10": {
+      "saves": 14,
+      "_club": "FC Barcelona",
+      "cleanSheet": 6
+     },
+     "10/11": {
+      "saves": 15,
+      "_club": "FC Barcelona",
+      "cleanSheet": 3
+     },
+     "11/12": {
+      "saves": 10,
+      "_club": "FC Barcelona",
+      "cleanSheet": 4
+     },
+     "12/13": {
+      "saves": 25,
+      "_club": "FC Barcelona",
+      "cleanSheet": 3
+     },
+     "13/14": {
+      "saves": 17,
+      "_club": "FC Barcelona",
+      "cleanSheet": 3
+     }
+    }
+   },
+   "Petr Čech": {
+    "pid": 1185,
+    "seasons": [
+     "04/05",
+     "05/06",
+     "06/07",
+     "07/08",
+     "08/09",
+     "09/10",
+     "10/11",
+     "11/12",
+     "12/13",
+     "13/14",
+     "14/15",
+     "15/16"
+    ],
+    "cleanSheets_floor": 41,
+    "saves_floor": 304,
+    "clubs": [
+     "Arsenal",
+     "Chelsea"
+    ],
+    "per_season": {
+     "04/05": {
+      "rating": 7.2454545454545,
+      "_club": "Chelsea",
+      "possessionLost": 211,
+      "saves": 45,
+      "cleanSheet": 4
+     },
+     "05/06": {
+      "saves": 18,
+      "_club": "Chelsea",
+      "cleanSheet": 4
+     },
+     "06/07": {
+      "rating": 7.125,
+      "_club": "Chelsea",
+      "possessionLost": 117,
+      "saves": 23,
+      "cleanSheet": 2
+     },
+     "07/08": {
+      "rating": 7.1666666666667,
+      "_club": "Chelsea",
+      "saves": 24,
+      "cleanSheet": 3
+     },
+     "08/09": {
+      "saves": 28,
+      "_club": "Chelsea",
+      "cleanSheet": 5
+     },
+     "09/10": {
+      "saves": 23,
+      "_club": "Chelsea",
+      "cleanSheet": 4
+     },
+     "10/11": {
+      "rating": 7.3,
+      "_club": "Chelsea",
+      "saves": 32,
+      "cleanSheet": 4
+     },
+     "11/12": {
+      "rating": 7.7153846153846,
+      "_club": "Chelsea",
+      "saves": 58,
+      "cleanSheet": 5
+     },
+     "12/13": {
+      "saves": 29,
+      "_club": "Chelsea",
+      "cleanSheet": 1
+     },
+     "13/14": {
+      "rating": 7.06,
+      "_club": "Chelsea",
+      "saves": 24,
+      "cleanSheet": 5
+     },
+     "14/15": {
+      "cleanSheet": 1,
+      "_club": "Chelsea"
+     },
+     "15/16": {
+      "cleanSheet": 3,
+      "_club": "Arsenal"
+     }
+    }
+   },
+   "Gianluigi Buffon": {
+    "pid": 2069,
+    "seasons": [
+     "03/04",
+     "04/05",
+     "05/06",
+     "08/09",
+     "09/10",
+     "12/13",
+     "13/14",
+     "14/15",
+     "15/16",
+     "16/17",
+     "17/18",
+     "18/19",
+     "19/20",
+     "20/21"
+    ],
+    "cleanSheets_floor": 40,
+    "saves_floor": 216,
+    "clubs": [
+     "Juventus",
+     "Paris Saint-Germain"
+    ],
+    "per_season": {
+     "03/04": {
+      "saves": 16,
+      "_club": "Juventus",
+      "cleanSheet": 1
+     },
+     "04/05": {
+      "rating": 7.3555555555556,
+      "_club": "Juventus",
+      "saves": 25,
+      "cleanSheet": 7
+     },
+     "05/06": {
+      "cleanSheet": 1,
+      "_club": "Juventus"
+     },
+     "08/09": {
+      "cleanSheet": 1,
+      "_club": "Juventus"
+     },
+     "09/10": {
+      "saves": 22,
+      "_club": "Juventus",
+      "cleanSheet": 3
+     },
+     "12/13": {
+      "rating": 7.35,
+      "_club": "Juventus",
+      "saves": 40,
+      "cleanSheet": 5
+     },
+     "13/14": {
+      "saves": 9,
+      "_club": "Juventus"
+     },
+     "14/15": {
+      "rating": 7.1538461538462,
+      "_club": "Juventus",
+      "saves": 36,
+      "cleanSheet": 6
+     },
+     "15/16": {
+      "saves": 24,
+      "_club": "Juventus",
+      "cleanSheet": 3
+     },
+     "16/17": {
+      "saves": 21,
+      "_club": "Juventus",
+      "cleanSheet": 8
+     },
+     "17/18": {
+      "redCards": 1,
+      "_club": "Juventus",
+      "saves": 23,
+      "cleanSheet": 2
+     },
+     "18/19": {
+      "cleanSheet": 1,
+      "_club": "Paris Saint-Germain"
+     },
+     "19/20": {
+      "cleanSheet": 1,
+      "_club": "Juventus"
+     },
+     "20/21": {
+      "cleanSheet": 1,
+      "_club": "Juventus"
+     }
+    }
+   },
+   "Edwin van der Sar": {
+    "pid": 661,
+    "seasons": [
+     "05/06",
+     "06/07",
+     "07/08",
+     "08/09",
+     "09/10",
+     "10/11"
+    ],
+    "cleanSheets_floor": 28,
+    "saves_floor": 170,
+    "clubs": [
+     "Manchester United"
+    ],
+    "per_season": {
+     "05/06": {
+      "saves": 12,
+      "_club": "Manchester United",
+      "cleanSheet": 3
+     },
+     "06/07": {
+      "rating": 7.075,
+      "_club": "Manchester United",
+      "possessionLost": 224,
+      "saves": 40,
+      "cleanSheet": 4
+     },
+     "07/08": {
+      "rating": 7.35,
+      "_club": "Manchester United",
+      "possessionLost": 195,
+      "saves": 28,
+      "cleanSheet": 6
+     },
+     "08/09": {
+      "rating": 7.27,
+      "_club": "Manchester United",
+      "saves": 27,
+      "cleanSheet": 7
+     },
+     "09/10": {
+      "saves": 24,
+      "_club": "Manchester United",
+      "cleanSheet": 2
+     },
+     "10/11": {
+      "rating": 7.38,
+      "_club": "Manchester United",
+      "saves": 39,
+      "cleanSheet": 6
+     }
+    }
+   },
+   "Dida": {
+    "pid": 1751,
+    "seasons": [
+     "03/04",
+     "04/05",
+     "05/06",
+     "06/07",
+     "07/08"
+    ],
+    "cleanSheets_floor": 24,
+    "saves_floor": 182,
+    "clubs": [
+     "AC Milan"
+    ],
+    "per_season": {
+     "03/04": {
+      "rating": 7.3777777777778,
+      "_club": "AC Milan",
+      "saves": 34,
+      "cleanSheet": 5
+     },
+     "04/05": {
+      "rating": 7.5,
+      "_club": "AC Milan",
+      "saves": 51,
+      "cleanSheet": 8
+     },
+     "05/06": {
+      "rating": 7.35,
+      "_club": "AC Milan",
+      "saves": 48,
+      "cleanSheet": 4
+     },
+     "06/07": {
+      "rating": 7.5909090909091,
+      "_club": "AC Milan",
+      "assists": 1,
+      "saves": 49,
+      "cleanSheet": 6
+     },
+     "07/08": {
+      "cleanSheet": 1,
+      "_club": "AC Milan"
+     }
+    }
+   },
+   "Pepe Reina": {
+    "pid": 26937,
+    "seasons": [
+     "05/06",
+     "06/07",
+     "07/08",
+     "08/09",
+     "09/10",
+     "16/17",
+     "17/18",
+     "20/21"
+    ],
+    "cleanSheets_floor": 23,
+    "saves_floor": 150,
+    "clubs": [
+     "Lazio",
+     "Liverpool FC",
+     "SSC Napoli"
+    ],
+    "per_season": {
+     "05/06": {
+      "rating": 7.15,
+      "_club": "Liverpool FC",
+      "saves": 20,
+      "cleanSheet": 5
+     },
+     "06/07": {
+      "rating": 7.2666666666667,
+      "_club": "Liverpool FC",
+      "saves": 29,
+      "cleanSheet": 7
+     },
+     "07/08": {
+      "saves": 27,
+      "_club": "Liverpool FC",
+      "cleanSheet": 4
+     },
+     "08/09": {
+      "saves": 28,
+      "_club": "Liverpool FC",
+      "cleanSheet": 3
+     },
+     "09/10": {
+      "cleanSheet": 2,
+      "_club": "Liverpool FC"
+     },
+     "16/17": {
+      "saves": 11,
+      "_club": "SSC Napoli",
+      "cleanSheet": 1
+     },
+     "17/18": {
+      "saves": 18,
+      "_club": "SSC Napoli",
+      "cleanSheet": 1
+     },
+     "20/21": {
+      "saves": 17,
+      "_club": "Lazio"
+     }
+    }
+   },
+   "Júlio César": {
+    "pid": 1962,
+    "seasons": [
+     "05/06",
+     "06/07",
+     "07/08",
+     "08/09",
+     "09/10",
+     "10/11",
+     "11/12",
+     "14/15",
+     "15/16"
+    ],
+    "cleanSheets_floor": 21,
+    "saves_floor": 174,
+    "clubs": [
+     "Benfica",
+     "Inter"
+    ],
+    "per_season": {
+     "05/06": {
+      "cleanSheet": 3,
+      "_club": "Inter"
+     },
+     "06/07": {
+      "saves": 16,
+      "_club": "Inter",
+      "cleanSheet": 3
+     },
+     "07/08": {
+      "rating": 7.15,
+      "_club": "Inter",
+      "saves": 24,
+      "cleanSheet": 3
+     },
+     "08/09": {
+      "saves": 34,
+      "_club": "Inter",
+      "cleanSheet": 2
+     },
+     "09/10": {
+      "rating": 7.0846153846154,
+      "_club": "Inter",
+      "saves": 39,
+      "cleanSheet": 6
+     },
+     "10/11": {
+      "saves": 20,
+      "_club": "Inter"
+     },
+     "11/12": {
+      "saves": 20,
+      "_club": "Inter",
+      "cleanSheet": 1
+     },
+     "14/15": {
+      "cleanSheet": 1,
+      "_club": "Benfica"
+     },
+     "15/16": {
+      "saves": 21,
+      "_club": "Benfica",
+      "cleanSheet": 2
+     }
+    }
+   },
+   "Jens Lehmann": {
+    "pid": 1422013,
+    "seasons": [
+     "03/04",
+     "04/05",
+     "05/06",
+     "06/07",
+     "07/08",
+     "09/10"
+    ],
+    "cleanSheets_floor": 18,
+    "saves_floor": 99,
+    "clubs": [
+     "Arsenal",
+     "VfB Stuttgart"
+    ],
+    "per_season": {
+     "03/04": {
+      "saves": 30,
+      "_club": "Arsenal",
+      "cleanSheet": 4
+     },
+     "04/05": {
+      "saves": 11,
+      "_club": "Arsenal",
+      "cleanSheet": 2
+     },
+     "05/06": {
+      "possessionLost": 118,
+      "_club": "Arsenal",
+      "redCards": 1,
+      "saves": 26,
+      "cleanSheet": 7
+     },
+     "06/07": {
+      "saves": 15,
+      "_club": "Arsenal",
+      "cleanSheet": 3
+     },
+     "07/08": {
+      "cleanSheet": 1,
+      "_club": "Arsenal"
+     },
+     "09/10": {
+      "possessionLost": 129,
+      "_club": "VfB Stuttgart",
+      "saves": 17,
+      "cleanSheet": 1
+     }
+    }
+   }
+  }
+ },
+ "honours": {
+  "_source": "Wikipedia article honours sections, wikitext read via the MediaWiki API, 2026-12-29 for Buffon and Casillas, 2026-12-30 for the rest.",
+  "buffon": {
+   "club": {
+    "Serie A": 10,
+    "Serie B": 1,
+    "Coppa Italia": 5,
+    "Supercoppa Italiana": 6,
+    "UEFA Cup": 1,
+    "Ligue 1": 1,
+    "Trophee des Champions": 1
+   },
+   "ucl_won": 0,
+   "ucl_finals_lost": [
+    "2002-03",
+    "2014-15",
+    "2016-17"
+   ],
+   "country": {
+    "World Cup": [
+     "2006"
+    ],
+    "Euro": [],
+    "Euro_runner_up": [
+     "2012"
+    ]
+   },
+   "_serie_a_note": "Ten, not twelve. Juventus were stripped of 2004-05 and 2005-06 over Calciopoli and the published honours list correctly omits them. Never say twelve."
+  },
+  "casillas": {
+   "club": {
+    "La Liga": 5,
+    "Copa del Rey": 2,
+    "Supercopa de Espana": 4,
+    "UEFA Super Cup": 2,
+    "FIFA Club World Cup": 1,
+    "Intercontinental Cup": 1,
+    "Primeira Liga": 1,
+    "Supertaca": 1
+   },
+   "ucl_won": 3,
+   "ucl_won_years": [
+    "1999-2000",
+    "2001-02",
+    "2013-14"
+   ],
+   "ucl_finals_lost": [],
+   "country": {
+    "World Cup": [
+     "2010"
+    ],
+    "Euro": [
+     "2008",
+     "2012"
+    ],
+    "Euro_runner_up": []
+   }
+  },
+  "cech": {
+   "club": {
+    "Premier League": [
+     "2004-05",
+     "2005-06",
+     "2009-10",
+     "2014-15"
+    ],
+    "FA Cup": [
+     "2006-07",
+     "2008-09",
+     "2009-10",
+     "2011-12",
+     "2016-17"
+    ],
+    "League Cup": [
+     "2004-05",
+     "2006-07",
+     "2014-15"
+    ],
+    "UEFA Europa League": [
+     "2012-13"
+    ]
+   },
+   "ucl_won": 1,
+   "ucl_won_years": [
+    "2011-12"
+   ],
+   "ucl_finals_lost": [
+    "2007-08"
+   ],
+   "country": {
+    "World Cup": [],
+    "Euro": [],
+    "note": "Czech Republic reached the Euro 2004 semi finals; no senior tournament won"
+   },
+   "individual": {
+    "Premier League Golden Glove": [
+     "2004-05",
+     "2009-10",
+     "2013-14",
+     "2015-16"
+    ],
+    "IFFHS World's Best Goalkeeper": [
+     "2005"
+    ],
+    "Best European Goalkeeper": [
+     "2005",
+     "2007",
+     "2008",
+     "2012"
+    ],
+    "Premier League Hall of Fame": [
+     "2023"
+    ]
+   },
+   "status": "CLEARED"
+  },
+  "van_der_sar": {
+   "club": {
+    "Eredivisie": [
+     "1993-94",
+     "1994-95",
+     "1995-96",
+     "1997-98"
+    ],
+    "Premier League": [
+     "2006-07",
+     "2007-08",
+     "2008-09",
+     "2010-11"
+    ],
+    "League Cup": [
+     "2005-06",
+     "2009-10"
+    ],
+    "UEFA Cup": [
+     "1991-92"
+    ],
+    "FIFA Club World Cup": [
+     "2008"
+    ],
+    "Intercontinental Cup": [
+     "1995"
+    ]
+   },
+   "ucl_won": 2,
+   "ucl_won_years": [
+    "1994-95",
+    "2007-08"
+   ],
+   "ucl_finals_lost": [
+    "1995-96",
+    "2008-09",
+    "2010-11"
+   ],
+   "country": {
+    "World Cup": [],
+    "Euro": [],
+    "note": "Netherlands won nothing in his time"
+   },
+   "individual": {
+    "Premier League Golden Glove": [
+     "2008-09"
+    ],
+    "Most clean sheets in the Premier League": [
+     "2003-04",
+     "2008-09"
+    ],
+    "Best European Goalkeeper": [
+     "1995",
+     "2009"
+    ],
+    "UEFA Club Goalkeeper of the Year": [
+     "2009"
+    ]
+   },
+   "_the_gap": {
+    "value": 13,
+    "_how": "1994-95 with Ajax and 2007-08 with Manchester United, thirteen seasons apart. Plain arithmetic from two sourced years.",
+    "_careful": "Do NOT claim it is a record. No source here says that."
+   },
+   "status": "CLEARED"
+  },
+  "dida": {
+   "_read": "WebFetch of the article, 2026-12-30. Verbatim text ran to the 2003-04 section.",
+   "ucl_won": 2,
+   "ucl_won_years": [
+    "2002-03",
+    "2006-07"
+   ],
+   "ucl_finals_lost": [],
+   "club_verbatim": {
+    "Serie A": [
+     "2003-04"
+    ],
+    "Coppa Italia": [
+     "2002-03"
+    ],
+    "Supercoppa Italiana": [
+     "2004"
+    ],
+    "UEFA Super Cup": [
+     "2003",
+     "2007"
+    ],
+    "FIFA Club World Cup": [
+     "2000",
+     "2007"
+    ],
+    "Copa Libertadores": [
+     "1997"
+    ],
+    "Campeonato Brasileiro": [
+     "1999"
+    ]
+   },
+   "country_verbatim": {
+    "World Cup": [
+     "2002"
+    ],
+    "World Cup runner up": [
+     "1998"
+    ],
+    "Copa America": [
+     "1999"
+    ],
+    "Confederations Cup": [
+     "1997",
+     "2005"
+    ]
+   },
+   "career_verbatim": {
+    "league_appearances": 478,
+    "caps": 91,
+    "_note": "Infobox totals are LEAGUE ONLY, per the page's own footnote. A 723 all competitions figure came through the summary and conflicts; not cleared."
+   },
+   "the_line": {
+    "value": "saved three penalties in the 2003 final",
+    "_verbatim": true,
+    "_why_it_matters": "Milan beat Juventus on penalties in 2003. Buffon was the other keeper. That final is the single place these nine careers collide."
+   },
+   "status": "CLEARED, wikitext honours section read 2026-12-30",
+   "individual_verbatim": {
+    "FIFPro Goalkeeper of the Year": [
+     "2005"
+    ],
+    "FIFPro World XI": [
+     "2005"
+    ],
+    "IFFHS World's Best Goalkeeper silver ball": [
+     "2005"
+    ],
+    "IFFHS Best Brazilian Goalkeeper of the 21st Century": true
+   }
+  },
+  "julio_cesar": {
+   "_read": "WebFetch of 'Julio Cesar (football goalkeeper, born 1979)', 2026-12-30. The title you would guess redirects to a disambiguation page.",
+   "ucl_won": 1,
+   "ucl_won_years": [
+    "2009-10"
+   ],
+   "ucl_finals_lost": [],
+   "club_verbatim": {
+    "Serie A": [
+     "2005-06",
+     "2006-07",
+     "2007-08",
+     "2008-09",
+     "2009-10"
+    ],
+    "Coppa Italia": [
+     "2005-06",
+     "2009-10"
+    ],
+    "FIFA Club World Cup": [
+     "2010"
+    ]
+   },
+   "country_verbatim": {
+    "Copa America": [
+     "2004"
+    ],
+    "Confederations Cup": [
+     "2009",
+     "2013"
+    ]
+   },
+   "career_verbatim": {
+    "league_appearances": 452,
+    "caps": 87
+   },
+   "individual_verbatim": {
+    "Serie A Goalkeeper of the Year": [
+     "2009",
+     "2010"
+    ],
+    "UEFA Club Goalkeeper of the Year": [
+     "2009-10"
+    ],
+    "Confederations Cup Golden Glove": [
+     "2013"
+    ]
+   },
+   "the_line": {
+    "value": "five Serie A titles in a row, and the 2010 treble",
+    "_verbatim": "won five Scudetti; beat Bayern two nil in the final"
+   },
+   "status": "CLEARED for the items above only"
+  },
+  "valdes": {
+   "_read": "WebFetch of the article, 2026-12-30. Verbatim ran to the international section.",
+   "ucl_won_verbatim": [
+    "2005-06",
+    "2008-09"
+   ],
+   "ucl_2010_11": {
+    "status": "NOW CLEARED",
+    "_how": "The wikitext honours section lists UEFA Champions League 2005-06, 2008-09, 2010-11. The summary was right, but it is cleared because the markup says so, not because it was plausible."
+   },
+   "club_verbatim": {
+    "La Liga": [
+     "2004-05",
+     "2005-06",
+     "2008-09",
+     "2009-10",
+     "2010-11",
+     "2012-13"
+    ],
+    "Copa del Rey": [
+     "2008-09",
+     "2011-12"
+    ],
+    "FIFA Club World Cup": [
+     "2009",
+     "2011"
+    ],
+    "UEFA Super Cup": [
+     "2009",
+     "2011"
+    ]
+   },
+   "country_verbatim": {
+    "World Cup": [
+     "2010"
+    ],
+    "Euro": [
+     "2012"
+    ]
+   },
+   "career_verbatim": {
+    "league_appearances": 509,
+    "caps": 20
+   },
+   "the_line": {
+    "value": "five Zamora Trophies, four of them in a row",
+    "_verbatim": "won the Ricardo Zamora Trophy five times, four of which consecutively"
+   },
+   "the_paradox": {
+    "value": "A World Cup and a European Championship winner with twenty caps",
+    "_why": "509 league games for his club and 20 for his country, because Casillas was in front of him. Both figures are the page's own.",
+    "_careful": "Do NOT say he never played. Twenty caps is twenty caps."
+   },
+   "status": "CLEARED, wikitext honours section read 2026-12-30",
+   "ucl_won": 3,
+   "ucl_won_years": [
+    "2005-06",
+    "2008-09",
+    "2010-11"
+   ],
+   "individual_verbatim": {
+    "Zamora Trophy": [
+     "2004-05",
+     "2008-09",
+     "2009-10",
+     "2010-11",
+     "2011-12"
+    ],
+    "La Liga Best Goalkeeper": [
+     "2009-10",
+     "2010-11"
+    ]
+   }
+  },
+  "lehmann": {
+   "_read": "WebFetch of the article, 2026-12-30.",
+   "ucl_won": 0,
+   "ucl_finals_lost": [
+    "2005-06"
+   ],
+   "club_verbatim": {
+    "UEFA Cup": [
+     "1996-97"
+    ],
+    "Serie A": [
+     "1998-99"
+    ],
+    "Bundesliga": [
+     "2001-02"
+    ],
+    "Premier League": [
+     "2003-04"
+    ],
+    "FA Cup": [
+     "2004-05"
+    ]
+   },
+   "country_verbatim": {
+    "World Cup": [],
+    "Euro": [],
+    "World Cup runner up": [
+     "2002"
+    ],
+    "World Cup third": [
+     "2006"
+    ],
+    "Euro runner up": [
+     "2008"
+    ],
+    "_note": "Three major finals or near misses and nothing won."
+   },
+   "career_verbatim": {
+    "league_appearances": 621,
+    "caps": 61
+   },
+   "the_line": {
+    "value": "853 minutes without conceding in the Champions League, eight full matches",
+    "_resolved": "The apparent contradiction in the article is not one. TEN is ARSENAL'S team record for consecutive Champions League clean sheets. EIGHT full matches and 853 minutes are LEHMANN'S own. Two different subjects, both verbatim. The earlier reading had only the lead and called it a conflict.",
+    "_the_better_fact": "The page says the 853 minutes overtook 'the CL record for an individual goalkeeper set by Edwin van der Sar'. Two of these nine, and one took the record off the other.",
+    "status": "CLEARED, both the minutes and the eight matches"
+   },
+   "invincibles": {
+    "value": "played every match of the 2003-04 unbeaten season",
+    "_verbatim": true
+   },
+   "status": "CLEARED, wikitext honours section read 2026-12-30",
+   "individual_verbatim": {
+    "UEFA Goalkeeper of the Year": [
+     "1997",
+     "2006"
+    ],
+    "UEFA Club Football Awards Best Goalkeeper": [
+     "2005-06"
+    ],
+    "Most clean sheets in the Premier League": [
+     "2003-04"
+    ],
+    "FIFA World Cup All-Star Team": [
+     "2006"
+    ]
+   }
+  },
+  "reina": {
+   "_read": "WebFetch of the article, 2026-12-30. Verbatim ran to the 2008-09 section.",
+   "ucl_won": 0,
+   "ucl_finals_lost": [
+    "2006-07"
+   ],
+   "club_verbatim": {
+    "FA Cup": [
+     "2006"
+    ],
+    "UEFA Super Cup": [
+     "2005"
+    ],
+    "Coppa Italia": [
+     "2014"
+    ],
+    "UEFA Intertoto Cup": [
+     "twice, with Villarreal"
+    ],
+    "_league": "No domestic league title is stated anywhere in the read text, and none is listed for Liverpool. A Bayern 2014-15 Bundesliga came through the summary only and is NOT CLEARED."
+   },
+   "country_verbatim": {
+    "World Cup": [
+     "2010"
+    ],
+    "Euro": [
+     "2008",
+     "2012"
+    ],
+    "_role": "The page says he made ONE appearance in the winning Euro 2008 campaign. Squad member, not the starting keeper."
+   },
+   "career_verbatim": {
+    "league_appearances": 709,
+    "caps": 36
+   },
+   "the_line": {
+    "value": "three Premier League Golden Gloves in a row, with 20, 19 and 18 clean sheets",
+    "_verbatim": "20 clean sheets in the 2005-06 season; again won ... 19 clean sheets; his third consecutive Golden Glove award with 18 clean sheets",
+    "_status": "CLEARED, all three years and all three figures"
+   },
+   "status": "CLEARED for the items above only"
+  }
+ },
+ "the_shape_of_it": {
+  "ucl_won": {
+   "Casillas": 3,
+   "Valdes": 3,
+   "van der Sar": 2,
+   "Dida": 2,
+   "Cech": 1,
+   "Julio Cesar": 1,
+   "Buffon": 0,
+   "Lehmann": 0,
+   "Reina": 0
+  },
+  "ucl_finals_lost": {
+   "Buffon": 3,
+   "van der Sar": 3,
+   "Cech": 1,
+   "Lehmann": 1,
+   "Reina": 1,
+   "Casillas": 0,
+   "Valdes": 0,
+   "Dida": 0,
+   "Julio Cesar": 0
+  },
+  "the_buffon_paradox": {
+   "_what": "IFFHS ranked Buffon the best goalkeeper of the decade 2001 to 2010, of the 25 years 1987 to 2012, and of the 21st century 2001 to 2020. Three times, first. He never won the Champions League, and lost three finals.",
+   "_source": "data/documented/buffon-casillas.json, individual.iffhs_era_rankings",
+   "status": "CLEARED"
+  },
+  "the_collision": {
+   "_what": "The 2003 final was Milan against Juventus. Dida saved three penalties; Buffon was the other keeper. Two of these nine, head to head, and it is the first of Buffon's three defeats.",
+   "status": "CLEARED"
+  },
+  "honourable_mentions": {
+   "who": [
+    "Jens Lehmann",
+    "Pepe Reina"
+   ],
+   "_why_defensible": "Lehmann: one Bundesliga, one Premier League, one UEFA Cup, no Champions League and nothing won with Germany in three major finals. Reina: no domestic league title is stated anywhere on his page, no Champions League, and his World Cup and two Euros were won as the squad keeper behind Casillas, one appearance in the Euro 2008 run. They also hold the two lowest Champions League clean sheet floors of the nine, 18 and 23, and the two lowest save floors, 99 and 150.",
+   "_why_not_Buffon_despite_zero": "Buffon also has no Champions League, but ten Serie A titles, a World Cup, five IFFHS awards and three era rankings at number one. Zero Champions Leagues is not the criterion; total honours and peak recognition are.",
+   "_what_they_keep": "Each goes on screen with the thing he genuinely holds: Lehmann's 853 minutes, which is a Champions League record, and Reina's three Golden Gloves in a row with 20, 19 and 18 clean sheets. An honourable mention is a credit, not a dismissal."
+  }
+ }
+}
