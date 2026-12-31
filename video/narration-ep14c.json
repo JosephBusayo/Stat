@@ -79,8 +79,8 @@
    ],
    [
     "b",
-    "He let in just thirty two goals in thirty six games, and Real Madrid won the league.",
-    "ONLY 32 GOALS LET IN\nIN 36 GAMES"
+    "He let in just thirty two goals in thirty six games. The best record of any goalkeeper in Spain, and Real Madrid won the league.",
+    "ONLY 32 GOALS LET IN\nBEST RECORD IN SPAIN"
    ]
   ]
  },
@@ -143,8 +143,8 @@
    ],
    [
     "b",
-    "I am ranking this on what they did, not on what they won. And the European numbers are at least this many.",
-    "RANKED ON WHAT THEY DID\nNOT WHAT THEY WON"
+    "Club and country. What they won, and how they played. The European numbers are at least this many.",
+    "CLUB AND COUNTRY\nWHAT THEY WON AND HOW THEY PLAYED"
    ]
   ]
  },
@@ -154,40 +154,40 @@
   "c": [
    [
     "a",
-    "Twenty four clean sheets in Europe, and two Champions Leagues. Number five, Dida.",
+    "Two Champions Leagues, a World Cup, and no man has won more Confederations Cups. Number five, Dida.",
     "5\nDIDA"
    ]
   ]
  },
  {
   "id": "s-c4",
-  "gap": 0.6,
+  "gap": 0.8,
   "c": [
    [
     "a",
-    "Twenty eight clean sheets in Europe, two Champions Leagues, and that world record. Number four, van der Sar.",
-    "4\nVAN DER SAR"
+    "Two hundred and two clean sheets in the Premier League. Still the record.",
+    "202 IN THE PREMIER LEAGUE\nSTILL THE RECORD"
+   ],
+   [
+    "b",
+    "But he never won anything with his country. Petr Cech, number four.",
+    "4\nPETR CECH"
    ]
   ]
  },
  {
   "id": "s-c3",
-  "gap": 0.9,
+  "gap": 0.7,
   "c": [
    [
     "a",
-    "Now the one everybody will argue about.",
-    "THE ONE EVERYBODY\nWILL ARGUE ABOUT"
+    "Two European Cups, thirteen years apart. Four Premier Leagues, and a world record thirteen hundred and eleven minutes.",
+    "2 EUROPEAN CUPS\n13 YEARS APART"
    ],
    [
     "b",
-    "Ten league titles, a World Cup, and ranked the best in the world three separate times.",
-    "10 LEAGUE TITLES\nRANKED FIRST 3 TIMES"
-   ],
-   [
-    "c",
-    "But on the record itself, forty clean sheets in Europe. Gianluigi Buffon, number three.",
-    "3\nGIANLUIGI BUFFON"
+    "He even scored a penalty. Number three, Edwin van der Sar.",
+    "3\nEDWIN VAN DER SAR"
    ]
   ]
  },
@@ -197,13 +197,18 @@
   "c": [
    [
     "a",
-    "Forty one clean sheets in Europe, and two hundred and two in the Premier League. Still the record.",
-    "41 IN EUROPE\n202 IN THE LEAGUE"
+    "Ten league titles, a World Cup, and called up to a record five of them.",
+    "10 LEAGUE TITLES\n5 WORLD CUPS"
    ],
    [
     "b",
-    "Number two, Petr Cech.",
-    "2\nPETR CECH"
+    "Thirty penalties saved, not counting shoot outs. Forty clean sheets in Europe.",
+    "30 PENALTIES SAVED\n40 CLEAN SHEETS IN EUROPE"
+   ],
+   [
+    "c",
+    "Number two. Gianluigi Buffon.",
+    "2\nGIANLUIGI BUFFON"
    ]
   ]
  },
@@ -213,8 +218,8 @@
   "c": [
    [
     "a",
-    "Forty three clean sheets in Europe, more than anyone else here. A Yashin award, and records at the World Cup and the Euros.",
-    "43 IN EUROPE\nMORE THAN ANYONE HERE"
+    "Forty three clean sheets in Europe, the most clean sheets ever for Spain, and six straight years in UEFA's team of the year.",
+    "43 IN EUROPE\n6 STRAIGHT TEAMS OF THE YEAR"
    ],
    [
     "b",

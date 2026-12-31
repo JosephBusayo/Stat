@@ -290,3 +290,107 @@ One layout collision: the rank burst at x=760 landed on a full width caption und
 the figure. Size the text to the burst, not the burst to the text.
 
 2163 characters spent, 1666 remaining.
+
+---
+
+# Fourth cut, 2026-12-31: the owner's career order, and stats that read as strong
+
+Four things, and one of them exposed a check that was never running.
+
+## 1. Casillas's peak card read weaker than the cards below it
+
+Owner: "conceding 32 goals in 36 games for 2007/2008 Casillas is not a good look."
+
+He is right, and the fault was mine. The figure had no comparison attached, so a
+number that is actually the best in the division read like an ordinary one next
+to "sixteen clean sheets".
+
+It IS the Zamora Trophy. So the line now says what that means:
+
+  "He let in just thirty two goals in thirty six games. The best record of any
+   goalkeeper in Spain, and Real Madrid won the league."
+
+**"Best record", not "fewest goals."** The Zamora goes on the lowest goals to
+games RATIO among keepers past an appearance threshold, not on the raw total, so
+"fewest" would be a different award. A check enforces both halves: the line must
+say "best record" and must NOT say "fewest".
+
+**Is 2007-08 really his peak?** His article does not call any season his best; the
+verbatim text says only "The 2007-08 season was a fruitful season for Casillas".
+It is his only Zamora year, so it stands, but nothing in the record asserts it.
+
+**A clean sheet count for that season does not exist on the page.** Only the
+goals conceded figure does. So the cards are not all in the same unit, and they
+cannot be without inventing one.
+
+## 2. The career order is the owner's, and it is NOT the record order
+
+He set it: Casillas, Buffon, van der Sar, Cech, Dida, weighing "both performance
+and achievements", "club and country".
+
+The cut before ranked on European clean sheets alone and produced Casillas, Cech,
+Buffon, van der Sar, Dida. Adding country moves Buffon up to second and Cech down
+to fourth. **Cech is the only one of the five who won nothing with his country**,
+and that is said on screen rather than left as an unexplained drop:
+
+  "But he never won anything with his country. Petr Cech, number four."
+
+The card header changed with it. It used to read RANKED ON WHAT THEY DID / NOT
+WHAT THEY WON, which under the new rule contradicts the episode: it now reads
+CLUB AND COUNTRY / WHAT THEY WON / AND HOW THEY PLAYED.
+
+## 3. Every card carries a non trophy statistic now
+
+- Casillas: 43 in Europe, the record for Spain, and six straight years in UEFA's
+  Team of the Year, which no other goalkeeper has done.
+- Buffon: ten league titles, a World Cup, a record five World Cups called up,
+  **thirty penalties saved not counting shoot outs**, 40 in Europe.
+- van der Sar: two European Cups thirteen years apart, four Premier Leagues, the
+  1311 minute world record, and he once scored a penalty.
+- Cech: 202 Premier League clean sheets, still the record.
+- Dida: two Champions Leagues, a World Cup, and the most successful player in the
+  history of the Confederations Cup.
+
+**The owner asked for Buffon's penalty save PERCENTAGE and it is not in the cut.**
+The only figure found reads "his 82 percent save percentage was the highest of any
+goalkeeper playing in one of", it arrived through a model summary rather than
+verbatim page text, it is cut off mid sentence, and it never names the
+competition, the period, or even that it is about penalties. A percentage with no
+denominator is the exact shape of number this project does not show. The count is
+used instead, and a check fails the line if a percent sign or the word percent
+ever appears on it.
+
+## 4. A check that was silently not running
+
+The career reveal checks were spread into the same object literal as the content
+checks, and a later key with the same name REPLACED an earlier one. **Three of the
+five career reveals never ran.** A reveal naming the wrong man and a rank number
+out of step with its scene both walked past a suite reporting zero problems.
+
+They compose now instead of overwriting. This is the same family as the ep007
+fault where a check read the voice and the caption together, and the ep14b fault
+where four checks read `undefined`: **a check that passes on nothing looks exactly
+like a check that passes.**
+
+28 claim lines, 2 editorial, 0 problems. 20 deliberate errors, all 20 caught.
+
+## 5. Still no Petr Cech photograph
+
+The supplied one carries a dreamstime watermark. Commons does hold free Chelsea
+era files, found through the page images API: `Petr Cech - Chelsea vs Bolton
+Wanderers (1).jpg` is the right club and the right era. **Every attempt to
+download it returned 429.** `Petr Cech.jpg` did come through at 183x327, which is
+far too small for a frame.
+
+So his two cards still run on his figures, 24 and 202. The infobox photo is an
+ARSENAL shirt and was not used: his cards name Chelsea seasons, and that is the
+wrong club rather than merely the wrong year.
+
+## 6. The chunk guard earned its keep
+
+The first render of this cut reused chunks from the 4503 frame cut and reported
+"chunks complete". The joined frame count check caught it: 4503 on disk against
+4784 asked for. **Clear out/chunks when the composition length changes.**
+
+2m39.6s, 1080x1920, CFR 30, BT.709, minus 14.1 LUFS, 30 captions.
+943 characters spent, 914 remaining.

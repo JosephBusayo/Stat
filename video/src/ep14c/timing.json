@@ -74,7 +74,7 @@
   ]
  },
  "s-p4": {
-  "dur": 10.566,
+  "dur": 13.956,
   "cues": [
    {
     "id": "a",
@@ -85,8 +85,8 @@
    {
     "id": "b",
     "at": 4.997,
-    "end": 9.966,
-    "sub": "ONLY 32 GOALS LET IN\nIN 36 GAMES"
+    "end": 13.356,
+    "sub": "ONLY 32 GOALS LET IN\nBEST RECORD IN SPAIN"
    }
   ]
  },
@@ -142,7 +142,7 @@
   ]
  },
  "s-carhead": {
-  "dur": 9.248,
+  "dur": 9.712,
   "cues": [
    {
     "id": "a",
@@ -153,86 +153,92 @@
    {
     "id": "b",
     "at": 2.443,
-    "end": 8.248,
-    "sub": "RANKED ON WHAT THEY DID\nNOT WHAT THEY WON"
+    "end": 8.712,
+    "sub": "CLUB AND COUNTRY\nWHAT THEY WON AND HOW THEY PLAYED"
    }
   ]
  },
  "s-c5": {
-  "dur": 5.708,
+  "dur": 7.287,
   "cues": [
    {
     "id": "a",
     "at": 0.0,
-    "end": 5.108,
+    "end": 6.687,
     "sub": "5\nDIDA"
    }
   ]
  },
  "s-c4": {
-  "dur": 7.612,
+  "dur": 9.976,
   "cues": [
    {
     "id": "a",
     "at": 0.0,
-    "end": 7.012,
-    "sub": "4\nVAN DER SAR"
+    "end": 4.458,
+    "sub": "202 IN THE PREMIER LEAGUE\nSTILL THE RECORD"
+   },
+   {
+    "id": "b",
+    "at": 4.718,
+    "end": 9.176,
+    "sub": "4\nPETR CECH"
    }
   ]
  },
  "s-c3": {
-  "dur": 14.33,
+  "dur": 12.059,
   "cues": [
    {
     "id": "a",
     "at": 0.0,
-    "end": 2.229,
-    "sub": "THE ONE EVERYBODY\nWILL ARGUE ABOUT"
+    "end": 7.059,
+    "sub": "2 EUROPEAN CUPS\n13 YEARS APART"
    },
    {
     "id": "b",
-    "at": 2.489,
-    "end": 7.551,
-    "sub": "10 LEAGUE TITLES\nRANKED FIRST 3 TIMES"
-   },
-   {
-    "id": "c",
-    "at": 7.811,
-    "end": 13.43,
-    "sub": "3\nGIANLUIGI BUFFON"
+    "at": 7.319,
+    "end": 11.359,
+    "sub": "3\nEDWIN VAN DER SAR"
    }
   ]
  },
  "s-c2": {
-  "dur": 8.676,
+  "dur": 12.698,
   "cues": [
    {
     "id": "a",
     "at": 0.0,
-    "end": 5.851,
-    "sub": "41 IN EUROPE\n202 IN THE LEAGUE"
+    "end": 4.319,
+    "sub": "10 LEAGUE TITLES\n5 WORLD CUPS"
    },
    {
     "id": "b",
-    "at": 6.111,
-    "end": 7.876,
-    "sub": "2\nPETR CECH"
+    "at": 4.579,
+    "end": 9.409,
+    "sub": "30 PENALTIES SAVED\n40 CLEAN SHEETS IN EUROPE"
+   },
+   {
+    "id": "c",
+    "at": 9.669,
+    "end": 11.898,
+    "sub": "2\nGIANLUIGI BUFFON"
    }
   ]
  },
  "s-c1": {
-  "dur": 11.012,
+  "dur": 10.78,
   "cues": [
    {
     "id": "a",
     "at": 0.0,
-    "end": 7.616,
-    "sub": "43 IN EUROPE\nMORE THAN ANYONE HERE"
+    "end": 7.384,
+    "sub": "43 IN EUROPE\n6 STRAIGHT TEAMS OF THE YEAR"
    },
    {
     "id": "b",
-    "at": 7.876,
-    "end": 10.012,
+    "at": 7.644,
+    "end": 9.78,
     "sub": "1\nIKER CASILLAS"
    }
   ]

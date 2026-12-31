@@ -35,7 +35,8 @@ const seasonFirst = (vo, name) => {
   const who = f.indexOf(flat(name));
   return marks.length > 0 && who >= 0 && Math.min(...marks) < who;
 };
-const CS = R._career_criterion.figures;          // European clean sheets, the ranking's basis
+const CS = R._career_criterion.european_clean_sheet_floors;   // minimums, not totals
+const X = D.career_extras;
 const FIVE = R._five_and_four.top_five;
 const LAST = { cech: "Cech", van_der_sar: "van der Sar", buffon: "Buffon",
                casillas: "Casillas", dida: "Dida" };
@@ -95,8 +96,13 @@ const CHECKS = {
  },
  "s-p4.b": () => {
    const v = cue("s-p4","b");
+   // The owner: 32 in 36 read as a weak number because it carried no comparison.
+   // It IS the Zamora Trophy, which is the best goals to games record in Spain, so
+   // the line may say that and may NOT say "fewest goals", a different award.
    return PK.casillas.conceded === 32 && PK.casillas.appearances === 36
-          && says(v.vo, "thirty two goals", "thirty six games")
+          && /Zamora/i.test(PK.casillas.award)
+          && says(v.vo, "thirty two goals", "thirty six games", "best record")
+          && /in spain/i.test(v.vo) && !/fewest/i.test(v.vo)
           && /let in/i.test(v.vo) && /GOALS LET IN/i.test(v.sub);
  },
  "s-p3.b": () => {
@@ -120,71 +126,110 @@ const CHECKS = {
           && says(v.vo, "twenty four clean sheets", "nobody") && says(v.vo, "premier league");
  },
 
- // --- the career list, ranked on record ----------------------------------
+ // --- the career list: performance AND achievements, club AND country ----
+ // The owner set this order on 2026-12-31. It is not the pure record order, and
+ // the episode says on screen why Cech drops: he is the only one of the five who
+ // won nothing with his country.
  "s-carhead.a": () => says(cue("s-carhead","a").vo, "whole career"),
  "s-carhead.b": () => {
    const v = cue("s-carhead","b");
    // Ranking ON a censored total obliges the episode to say it is a minimum.
-   return /what they did, not on what they won/i.test(v.vo)
-          && /at least this many/i.test(v.vo)
-          && /MINIMUM|floor/i.test(R._career_criterion._they_are_floors);
+   return /club and country/i.test(v.vo) && /what they won/i.test(v.vo)
+          && /how they played/i.test(v.vo) && /at least this many/i.test(v.vo)
+          && /minimum/i.test(R._career_criterion._floors);
  },
- ...Object.fromEntries(R.career.map((who, i) => {
-   const rank = i + 1;                          // career[0] IS number one
-   const sid = `s-c${rank}`;
-   const num = ["one","two","three","four","five"][rank - 1];
-   const revealCue = { 5: "a", 4: "a", 3: "c", 2: "b", 1: "b" }[rank];
-   return [`${sid}.${revealCue}`, () => {
-     const v = cue(sid, revealCue);
-     return says(v.vo, `number ${num}`) && says(v.vo, LAST[who])
-            && new RegExp(`^${rank}\\b`).test(v.sub);
-   }];
- })),
- "s-c5.a": () => {
+ "s-c5.a": () => {                               // Dida
    const v = cue("s-c5","a");
-   return CS.dida === 24 && U.dida?.cleanSheets_floor === 24 && H.dida.ucl_won === 2
-          && says(v.vo, "twenty four clean sheets in europe", "two champions leagues");
+   return H.dida.ucl_won === 2 && /World Cup/i.test(JSON.stringify(H.dida.country_verbatim))
+          && /most successful player/i.test(X.dida.confederations_cup._verbatim)
+          && says(v.vo, "two champions leagues", "world cup", "confederations cup");
  },
- "s-c4.a": () => {
+
+ "s-c4.a": () => {                               // Cech, on the record
    const v = cue("s-c4","a");
-   return CS.van_der_sar === 28 && U.van_der_sar?.cleanSheets_floor === 28
-          && H.van_der_sar.ucl_won === 2
-          && says(v.vo, "twenty eight clean sheets in europe", "two champions leagues", "world record");
- },
- "s-c3.a": () => /argue/i.test(cue("s-c3","a").vo),
- "s-c3.b": () => {
-   const v = cue("s-c3","b");
-   const eras = BC.individual.iffhs_era_rankings;
-   const first = Object.entries(eras).filter(([k, x]) => !k.startsWith("_") && x["1st"] === "Buffon").length;
-   return H.buffon.club["Serie A"] === 10 && H.buffon.country["World Cup"].length === 1
-          && first === 3 && says(v.vo, "ten league titles", "world cup", "three separate times");
- },
- "s-c3.c": () => {
-   const v = cue("s-c3","c");
-   // He is third, and the reason given must be the record, not the trophies.
-   return CS.buffon === 40 && U.buffon?.cleanSheets_floor === 40
-          && R.career[2] === "buffon" && says(v.vo, "forty clean sheets in europe")
-          && /on the record/i.test(v.vo);
- },
- "s-c2.a": () => {
-   const v = cue("s-c2","a");
-   return CS.cech === 41 && U.cech?.cleanSheets_floor === 41
+   return X.cech.pl_clean_sheets.value === 202
           && H.cech.all_time_records.most_pl_clean_sheets.value === 202
-          && says(v.vo, "forty one clean sheets in europe", "two hundred and two", "premier league")
+          && says(v.vo, "two hundred and two clean sheets", "premier league")
           && /still the record/i.test(v.vo);
  },
- "s-c1.a": () => {
+ "s-c4.b": () => {                               // and the honest reason he is fourth
+   const v = cue("s-c4","b");
+   const czech = H.cech.country;
+   return czech["World Cup"].length === 0 && czech["Euro"].length === 0
+          && says(v.vo, "never won anything with his country");
+ },
+
+ "s-c3.a": () => {                               // van der Sar
+   const v = cue("s-c3","a");
+   const yrs = H.van_der_sar.ucl_won_years.map((y) => +y.slice(0, 4));
+   const apart = Math.max(...yrs) - Math.min(...yrs);
+   return H.van_der_sar.ucl_won === 2 && apart === 13
+          && H.van_der_sar.club["Premier League"].length === 4
+          && X.van_der_sar.world_record.value === 1311
+          && says(v.vo, "two european cups", "thirteen years apart", "four premier leagues",
+                  "thirteen hundred and eleven");
+ },
+ "s-c3.b": () => {                               // the oddity
+   const v = cue("s-c3","b");
+   return /scored a penalty/i.test(X.van_der_sar.scored_a_penalty._verbatim)
+          && says(v.vo, "scored a penalty");
+ },
+
+ "s-c2.a": () => {                               // Buffon, achievements
+   const v = cue("s-c2","a");
+   return H.buffon.club["Serie A"] === 10 && H.buffon.country["World Cup"].length === 1
+          && X.buffon.world_cups.value === 5
+          && /record of five FIFA World Cup/i.test(X.buffon.world_cups._verbatim)
+          && says(v.vo, "ten league titles", "world cup", "record five");
+ },
+ "s-c2.b": () => {                               // Buffon, performance
+   const v = cue("s-c2","b");
+   // The owner asked for a save PERCENTAGE. There isn't a sourced one, so the
+   // count is used and the percentage stays out. This check enforces both halves.
+   return X.buffon.penalties_saved.value === 30 && CS.buffon === 40
+          && U.buffon?.cleanSheets_floor === 40
+          && X.buffon.penalty_save_percentage.value === null
+          && says(v.vo, "thirty penalties saved", "not counting shoot outs",
+                  "forty clean sheets in europe")
+          && !/per ?cent|%/i.test(v.vo) && !/per ?cent|%/i.test(v.sub);
+ },
+
+ "s-c1.a": () => {                               // Casillas
    const v = cue("s-c1","a");
-   // "more than anyone else here" is scoped to the FIVE. Valdes also has 43 and is
-   // a mention, so the claim would be false if it were scoped to all nine.
+   // "the most ever for Spain" is a record the page states WITHOUT a figure, so the
+   // line must not carry one. And 43 is the highest of the FIVE, not of all nine:
+   // Valdes also has 43 and is a mention.
    const maxOfFive = Math.max(...FIVE.map((k) => CS[k]));
-   const leaders = FIVE.filter((k) => CS[k] === maxOfFive);
-   return CS.casillas === 43 && maxOfFive === 43 && leaders.length === 1 && leaders[0] === "casillas"
-          && says(v.vo, "forty three clean sheets in europe", "more than anyone else here")
-          && /Yashin/i.test(JSON.stringify(PK.casillas.international))
-          && says(v.vo, "yashin");
+   const spain = X.casillas.spain_clean_sheets;
+   return CS.casillas === 43 && maxOfFive === 43
+          && /record for the most clean sheets for the Spain/i.test(spain._verbatim)
+          && /six consecutive times from 2007 to 2012/i.test(X.casillas.uefa_team_of_the_year._verbatim)
+          && says(v.vo, "forty three clean sheets in europe", "most clean sheets ever for spain",
+                  "six straight years", "team of the year");
  },
 };
+
+/* The reveal check for a rank and the content check for the same cue are two
+ * different claims that can land on the SAME key. Spread into the object literal,
+ * the later one silently REPLACED the earlier, and three of the five career
+ * reveals never ran at all: a wrong name and a wrong rank number both walked past
+ * a suite that reported zero problems. Compose instead, and refuse to start if a
+ * key is ever defined twice by accident. */
+const addCheck = (k, f) => {
+  const prev = CHECKS[k];
+  CHECKS[k] = prev ? () => prev() && f() : f;
+};
+R.career.forEach((who, i) => {
+  const rank = i + 1;                            // career[0] IS number one
+  const sid = `s-c${rank}`;
+  const num = ["one","two","three","four","five"][rank - 1];
+  const revealCue = { 5: "a", 4: "b", 3: "b", 2: "c", 1: "b" }[rank];
+  addCheck(`${sid}.${revealCue}`, () => {
+    const v = cue(sid, revealCue);
+    return says(v.vo, `number ${num}`) && says(v.vo, LAST[who])
+           && new RegExp(`^${rank}\\b`).test(v.sub);
+  });
+});
 
 const EDITORIAL = ["s-peakhead.a", "s-close.a"];
 

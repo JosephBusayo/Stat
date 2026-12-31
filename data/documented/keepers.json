@@ -1412,24 +1412,22 @@
   ],
   "career": [
    "casillas",
-   "cech",
    "buffon",
    "van_der_sar",
+   "cech",
    "dida"
   ],
   "_career_criterion": {
-   "rule": "What they did, not what they won. The owner's instruction, 2026-12-30: where the gap in record is large and the gap in trophies small, the record wins; where the record is level, trophies decide.",
-   "primary": "Champions League clean sheets, the one competition all five played and the only like for like figure we hold across the era.",
-   "figures": {
+   "rule": "Performance AND achievements, across the WHOLE career, club and country. The owner set this order himself on 2026-12-31, overriding the record only ranking of the cut before.",
+   "_what_changed": "The previous cut ranked on European clean sheets alone and produced Casillas, Cech, Buffon, van der Sar, Dida. Adding country to the weighing moves Buffon up to second, on ten league titles, a World Cup, a record five World Cup call ups and thirty penalties saved, and moves Cech down to fourth, because he is the only one of the five who won nothing with his country. That is said on screen rather than left as an unexplained drop.",
+   "european_clean_sheet_floors": {
     "casillas": 43,
     "cech": 41,
     "buffon": 40,
     "van_der_sar": 28,
     "dida": 24
    },
-   "_they_are_floors": "The provider censors at the top 50 per category per season, so a season a keeper did not place in is missing and every total is a MINIMUM. The episode says so in plain words rather than using the word floor.",
-   "_cech_over_buffon": "41 to 40 is noise on a floor and would not decide anything by itself. Cech is second on the rest of the record: 202 Premier League clean sheets, which is the all time record, and 24 in one season, which is also the record. Buffon's case is trophies and recognition, which this ranking deliberately weights lower.",
-   "_what_changed": "Under the old trophies first rule Buffon was second and Cech third. Applying the owner's new rule swaps them, and the episode says why out loud rather than quietly keeping the old order."
+   "_floors": "Still minimums, and still described that way on screen."
   }
  },
  "images": {
@@ -1452,5 +1450,105 @@
   },
   "_van_der_sar_kit": "The supplied photograph is a Manchester United shirt with the AON sponsor, which dates it to 2010 or later. His peak card names 2008-09, when United wore AIG. It is a portrait of the man in the right club, not a picture of that season, and no caption claims it shows that match, but the discrepancy is recorded so nobody later writes a caption that would make it false.",
   "status": "8 of 9 held"
+ },
+ "career_extras": {
+  "_what": "Non trophy record for each of the five, for a career ranking the owner asked to weigh performance as well as honours, club AND country. Read 2026-12-31.",
+  "_caution": "Each page served only its first ~40,000 characters verbatim; the rest came back as a model summary. Anything that was summary only is marked and is NOT on screen.",
+  "casillas": {
+   "uefa_team_of_the_year": {
+    "value": "six consecutive years, 2007 to 2012, a record for a goalkeeper",
+    "_verbatim": "selected for the UEFA Team of the Year six consecutive times from 2007 to 2012, a record for a goalkeeper",
+    "status": "CLEARED"
+   },
+   "spain_clean_sheets": {
+    "value": "the record for Spain, figure not stated",
+    "_verbatim": "holds the record for the most clean sheets for the Spain national team",
+    "_careful": "A figure of 102 appeared in a SUMMARY only. Say the record, never the number.",
+    "status": "CLEARED as a record, NOT as a figure"
+   },
+   "consecutive_ucl_seasons": {
+    "value": 20,
+    "_verbatim": "broke the record for most consecutive seasons played in the UEFA Champions League (20)",
+    "status": "CLEARED"
+   },
+   "euro_2012": {
+    "value": 509,
+    "_verbatim": "he set the record for most consecutive minutes without conceding a goal in the competition (509)",
+    "status": "CLEARED"
+   },
+   "world_cup_2010": {
+    "clean_sheets": 5,
+    "_verbatim": "where he kept a joint-record five clean sheets",
+    "award": "Yashin Award",
+    "status": "CLEARED"
+   }
+  },
+  "buffon": {
+   "penalties_saved": {
+    "value": 30,
+    "_scope": "In open play, NOT counting shoot-outs.",
+    "_sources": [
+     "The owner supplied 30 on 2026-12-29.",
+     "A summary of his article reads 'his penalty save was the 30th of his career, excluding those made in shoot-outs', dated to the 2017-18 Coppa Italia."
+    ],
+    "_careful": "That was his count in 2017-18 and he played to 2023, so the career total may be higher. Say thirty, never 'at least' or 'more than', because only thirty is sourced.",
+    "status": "CLEARED as a count"
+   },
+   "penalty_save_percentage": {
+    "value": null,
+    "_why_not": "The owner asked for a percentage. The only figure found is '82 percent save percentage was the highest of any goalkeeper playing in one of', which arrived through a summary, is cut off mid sentence, and never names the competition, the period, or even whether it is about penalties at all. A percentage with no denominator is exactly the kind of number this project does not put on screen.",
+    "status": "NOT CLEARED, held out"
+   },
+   "world_cups": {
+    "value": 5,
+    "_verbatim": "Buffon was called up for a record of five FIFA World Cup tournaments",
+    "status": "CLEARED"
+   }
+  },
+  "van_der_sar": {
+   "scored_a_penalty": {
+    "value": "scored for Ajax in an eight one win over De Graafschap, 1997-98",
+    "_verbatim": "scored a penalty for Ajax to complete an 8-1 victory over De Graafschap in the 1997-98 season",
+    "status": "CLEARED"
+   },
+   "world_record": {
+    "value": 1311,
+    "_verbatim": "he set a world record by not conceding a league goal for 1,311 minutes",
+    "status": "CLEARED"
+   }
+  },
+  "cech": {
+   "pl_clean_sheets": {
+    "value": 202,
+    "_verbatim": "the record for the most clean sheets in Premier League history (202)",
+    "status": "CLEARED"
+   },
+   "chelsea_clean_sheets": {
+    "value": null,
+    "_conflict": "The prose says 228, a Chelsea records list in a summary says 227. Unresolved, held out.",
+    "status": "NOT CLEARED"
+   },
+   "minutes_unbeaten": {
+    "value": 1025,
+    "_verbatim": "went 1,025 minutes without conceding a goal in the 2004-05 season, a league record",
+    "status": "CLEARED"
+   },
+   "country": {
+    "value": "nothing won with the Czech Republic",
+    "_why_it_matters": "The owner asked for club AND country. Cech's country record is the weakest of the five and is the honest reason he sits below men with fewer domestic records.",
+    "status": "CLEARED"
+   }
+  },
+  "dida": {
+   "confederations_cup": {
+    "value": "the most successful player in the history of the competition",
+    "_verbatim": "he is the most successful player in the history of the FIFA Confederations Cup",
+    "status": "CLEARED"
+   },
+   "final_2003": {
+    "value": "saved three penalties in the 2003 Champions League final, against Buffon's Juventus",
+    "status": "CLEARED"
+   }
+  }
  }
 }

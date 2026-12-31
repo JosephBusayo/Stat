@@ -51,23 +51,34 @@ const Peak: React.FC<{
 /** A career card: the record lands first, then the rank and the name. */
 const Career: React.FC<{
   scene: string; n: number; name: string; lines: string[]; revealAt: number;
-  photo?: string; big?: { n: number; label: string };
-}> = ({ scene, n, name, lines, revealAt, photo, big }) => {
+  photo?: string; big?: { n: number; label: string }; coda?: { at: number; lines: string[] };
+}> = ({ scene, n, name, lines, revealAt, photo, big, coda }) => {
   const a = cue(scene, "a");
+  // A coda needs room between the picture and the rank burst. Burst is centre
+  // anchored at r=112, so its top is revealY - 112: size the picture to that gap,
+  // never the other way round.
+  const photoH = coda ? 540 : 610;
+  const photoY = coda ? 1230 : 1290;
+  const rankY = photo ? (coda ? 1530 : 1520) : 1420;
+  const nameY = photo ? (coda ? 1750 : 1740) : 1650;
   return (
     <>
       <Bg c="ink" />
       {lines.map((t, i) => (
-        <Label key={i} text={t} x={540} y={360 + i * 120} at={a + 6 + i * 12} size={42}
+        <Label key={i} text={t} x={540} y={330 + i * 112} at={a + 6 + i * 12} size={40}
                color={i === 0 ? C.gold : C.chalk} ink={C.ink} w={980} />
       ))}
-      {photo && <Photo src={P(photo)} w={480} h={610} x={540} y={1290} at={a + 14} from="bottom" />}
+      {photo && <Photo src={P(photo)} w={480} h={photoH} x={540} y={photoY} at={a + 14} from="bottom" />}
       {big && !photo && <>
-        <Num to={big.n} at={a + 16} x={540} y={1000} size={230} color={C.gold} />
-        <Label text={big.label} x={540} y={1000 + below(230, 30)} at={a + 26} size={30} color={C.chalk} ink={C.ink} w={980} />
+        <Num to={big.n} at={a + 16} x={540} y={900} size={220} color={C.gold} />
+        <Label text={big.label} x={540} y={900 + below(220, 30)} at={a + 26} size={30} color={C.chalk} ink={C.ink} w={980} />
       </>}
-      <Rank n={n} at={revealAt} y={photo ? 1520 : 1420} r={112} size={135} color={C.terra} />
-      <Label text={name} x={540} y={photo ? 1740 : 1650} at={revealAt + 10} size={54} color={C.chalk} ink={C.ink} w={980} />
+      {coda && coda.lines.map((t, i) => (
+        <Label key={`k${i}`} text={t} x={540} y={(photo ? 1340 : 1230) + i * 92} at={coda.at + i * 10}
+               size={34} color={i === 0 ? C.terra : C.chalk} ink={i === 0 ? "#fff" : C.ink} w={980} />
+      ))}
+      <Rank n={n} at={revealAt} y={rankY} r={112} size={135} color={C.terra} />
+      <Label text={name} x={540} y={nameY} at={revealAt + 10} size={54} color={C.chalk} ink={C.ink} w={980} />
       <Watermark light />
     </>
   );
@@ -117,30 +128,13 @@ const Head: React.FC<{ scene: string; top: string; bottom?: string; second?: str
   <Label text={top} x={540} y={760} at={cue(scene,"a")} size={58} color={C.chalk} ink={C.ink} w={980} />
   {bottom && <Label text={bottom} x={540} y={890} at={cue(scene,"a") + 12} size={58} color={C.gold} ink={C.ink} w={980} />}
   {second && <>
-    <Label text="RANKED ON WHAT THEY DID" x={540} y={1200} at={cue(scene,"b")} size={40} color={C.chalk} ink={C.ink} w={980} />
-    <Label text="NOT WHAT THEY WON" x={540} y={1310} at={cue(scene,"b") + 12} size={40} color={C.terra} ink="#fff" w={980} />
+    <Label text="CLUB AND COUNTRY" x={540} y={1180} at={cue(scene,"b")} size={44} color={C.gold} ink={C.ink} w={980} />
+    <Label text="WHAT THEY WON" x={540} y={1300} at={cue(scene,"b") + 10} size={40} color={C.chalk} ink={C.ink} w={980} />
+    <Label text="AND HOW THEY PLAYED" x={540} y={1410} at={cue(scene,"b") + 18} size={40} color={C.terra} ink="#fff" w={980} />
   </>}
   <Watermark light />
 </>);
 
-/** Buffon at three is the controversial call, so it gets the room to explain itself. */
-const Buffon: React.FC = () => {
-  const a = cue("s-c3","a"), b = cue("s-c3","b"), c = cue("s-c3","c");
-  return (<>
-    <Bg c="ink" />
-    <Label text="THE ONE EVERYBODY" x={540} y={330} at={a} size={44} color={C.chalk} ink={C.ink} w={980} />
-    <Label text="WILL ARGUE ABOUT" x={540} y={440} at={a + 10} size={44} color={C.terra} ink="#fff" w={980} />
-    <Label text="10 LEAGUE TITLES" x={540} y={620} at={b} size={40} color={C.gold} ink={C.ink} w={980} />
-    <Label text="RANKED FIRST 3 TIMES" x={540} y={730} at={b + 12} size={40} color={C.gold} ink={C.ink} w={980} />
-    <Photo src={P("buffon")} w={440} h={560} x={540} y={1360} at={b + 20} from="bottom" />
-    <Num to={40} at={c} x={330} y={1520} size={112} color={C.chalk} />
-    <Label text="CLEAN SHEETS IN EUROPE" x={330} y={1520 + below(112, 24)} at={c + 8} size={24}
-           color={C.chalk} ink={C.ink} w={470} />
-    <Rank n={3} at={c + 14} x={820} y={1545} r={100} size={120} color={C.terra} />
-    <Label text="GIANLUIGI BUFFON" x={540} y={1800} at={c + 22} size={48} color={C.chalk} ink={C.ink} w={980} />
-    <Watermark light />
-  </>);
-};
 
 const Close: React.FC = () => (<>
   <Bg c="green" />
@@ -156,7 +150,7 @@ const SCENES: [string, React.FC][] = [
   ["s-p5", () => <Peak scene="s-p5" n={5} season="2003/04" name="DIDA" photo="dida"
                        top="16 CLEAN SHEETS" bottom="ONLY 25 GOALS LET IN" />],
   ["s-p4", () => <Peak scene="s-p4" n={4} season="2007/08" name="IKER CASILLAS" photo="casillas"
-                       top="ONLY 32 GOALS LET IN" bottom="IN 36 GAMES" />],
+                       top="ONLY 32 GOALS LET IN" bottom="BEST RECORD IN SPAIN" />],
   ["s-p3", () => <Peak scene="s-p3" n={3} season="2015/16" name="GIANLUIGI BUFFON" photo="buffon"
                        top="974 MINUTES" bottom="WITHOUT LETTING ONE IN" />],
   ["s-p2", () => <Peak scene="s-p2" n={2} season="2008/09" name="EDWIN VAN DER SAR" photo="vandersar"
@@ -165,16 +159,20 @@ const SCENES: [string, React.FC][] = [
                        big={{ n: 24, label: "CLEAN SHEETS IN ONE SEASON" }}
                        top="TWENTY YEARS ON" bottom="STILL THE RECORD" />],
   ["s-carhead", () => <Head scene="s-carhead" top="NOW THE" bottom="WHOLE CAREER" second="y" />],
-  ["s-c5", () => <Career scene="s-c5" n={5} name="DIDA" photo="dida" revealAt={part("s-c5","a",0.66)}
-                         lines={["24 CLEAN SHEETS IN EUROPE", "2 CHAMPIONS LEAGUES"]} />],
-  ["s-c4", () => <Career scene="s-c4" n={4} name="EDWIN VAN DER SAR" photo="vandersar" revealAt={part("s-c4","a",0.66)}
-                         lines={["28 CLEAN SHEETS IN EUROPE", "2 CHAMPIONS LEAGUES"]} />],
-  ["s-c3", Buffon],
-  ["s-c2", () => <Career scene="s-c2" n={2} name="PETR CECH" revealAt={cue("s-c2","b")}
+  ["s-c5", () => <Career scene="s-c5" n={5} name="DIDA" photo="dida" revealAt={part("s-c5","a",0.74)}
+                         lines={["2 CHAMPIONS LEAGUES", "A WORLD CUP", "NO MAN HAS WON MORE CONFEDERATIONS CUPS"]} />],
+  ["s-c4", () => <Career scene="s-c4" n={4} name="PETR CECH" revealAt={part("s-c4","b",0.55)}
                          big={{ n: 202, label: "PREMIER LEAGUE CLEAN SHEETS" }}
-                         lines={["41 CLEAN SHEETS IN EUROPE", "STILL THE RECORD AT HOME"]} />],
+                         lines={["STILL THE RECORD"]}
+                         coda={{ at: cue("s-c4","b"), lines: ["BUT NOTHING WITH HIS COUNTRY"] }} />],
+  ["s-c3", () => <Career scene="s-c3" n={3} name="EDWIN VAN DER SAR" photo="vandersar" revealAt={part("s-c3","b",0.5)}
+                         lines={["2 EUROPEAN CUPS, 13 YEARS APART", "4 PREMIER LEAGUES", "1311 MINUTES, A WORLD RECORD"]}
+                         coda={{ at: cue("s-c3","b"), lines: ["HE EVEN SCORED A PENALTY"] }} />],
+  ["s-c2", () => <Career scene="s-c2" n={2} name="GIANLUIGI BUFFON" photo="buffon" revealAt={cue("s-c2","c")}
+                         lines={["10 LEAGUE TITLES", "A WORLD CUP", "A RECORD 5 WORLD CUPS CALLED UP"]}
+                         coda={{ at: cue("s-c2","b"), lines: ["30 PENALTIES SAVED", "40 CLEAN SHEETS IN EUROPE"] }} />],
   ["s-c1", () => <Career scene="s-c1" n={1} name="IKER CASILLAS" photo="casillas" revealAt={cue("s-c1","b")}
-                         lines={["43 CLEAN SHEETS IN EUROPE", "MORE THAN ANYONE HERE"]} />],
+                         lines={["43 CLEAN SHEETS IN EUROPE", "THE MOST EVER FOR SPAIN", "6 STRAIGHT TEAMS OF THE YEAR"]} />],
   ["s-close", Close],
 ];
 
