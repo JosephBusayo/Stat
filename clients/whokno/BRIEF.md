@@ -89,3 +89,74 @@ Listed in the order they change the work.
 
 The palette stays whokno's: cream, deep green, pale green. The reference's orange
 does not appear anywhere. We are taking the construction, not the skin.
+
+---
+
+# Build notes, v1, 2027-01-02
+
+Portrait 1080x1920, 20.0s, 600 frames at 30fps, BT.709, minus 14.4 LUFS, 1.6 MB.
+Built in Remotion at `video/src/whokno/`, composition `Whokno-Promo`.
+
+## The copy is theirs, with one change that is not a preference
+
+Their cut ends on a **Coming soon** button. whokno.com is live. The closing card
+now reads **whokno.com**, with "Free to ask. Free to help." under it, which is the
+site's own line. Everything else is word for word from their video, including
+"Looking for a reliable photographer in Manchester."
+
+"No fees. No subscriptions." was added under the create button, because it is on
+the site's hero directly under the same button and the card looked unfinished
+without it.
+
+## What was taken from the reference, and what was not
+
+**Taken:** the scene rearranging instead of cutting, a single accent on a flat
+field, a heavy display weight, and full bleed colour as a chapter break.
+
+**Not taken:** the orange, the serif, the hand drawn arrows and the pill
+highlights on key words. The orange is Stride's. The serif would have fought the
+product, which is Figtree throughout. The arrows are a hand drawn signature and
+would have read as a copy rather than an influence.
+
+## The rearrange, concretely
+
+It is a primitive in the kit (`Settle`) rather than a one off, because it is the
+whole difference between the two videos:
+
+- **Beat 1.** "Need something?" opens centred at 118px, then lifts and shrinks to
+  86 percent as the three chips arrive underneath. The headline makes room.
+- **Beat 3.** The link card holds centre, then lifts and shrinks to 90 percent
+  while the branch draws beneath it and three bubbles land.
+
+Nothing cuts inside a beat. The only cuts are the two full bleed wipes, deep
+green up into beat 2 and cream up into beat 3.
+
+## Type and colour
+
+Figtree, self hosted from Google Fonts under the OFL, at weight 800 with the
+site's own minus 0.025em tracking. The video's type is now literally the
+product's type. Colours are the computed values from the rendered site, not
+samples from the 720p video: see BRAND.md.
+
+The wordmark is built from the site's own inline SVG path, so the speech bubble
+"o" is correct at 160px rather than traced.
+
+## Music
+
+**Their own bed, lifted from their cut.** It is 15s and this is 20s, so it is
+crossfaded into itself over 1.2s rather than hard looped, which would have
+clicked at the seam. Half second fade in, 1.8s fade out.
+
+This is their asset and their choice of track, so it is the safe default, but it
+was never confirmed. If they want it replaced, say so.
+
+## Still open
+
+1. **Music** as above.
+2. **A voiceover.** There is none, in theirs or in this. Twenty seconds is enough
+   for about 45 words if they want one.
+3. **The Explore feed.** Real requests from real named people. Staging one would
+   be strong social proof and is a consent question for the client, not a design
+   one.
+4. **Their logo as a supplied file.** Not needed any more: the mark is rebuilt
+   from the site's own SVG. Noted in case they would rather supply the original.

@@ -1,3 +1,4 @@
+import { WhoknoPromo, WHOKNO_TOTAL } from "./whokno/Promo";
 import React from "react";
 import { AbsoluteFill, Audio, Composition, Sequence, staticFile } from "remotion";
 import durations from "./durations.json";
@@ -237,5 +238,9 @@ export const RemotionRoot: React.FC = () => (
         fps={30} width={1920} height={1080}
         component={() => (<><Comp /><Audio src={staticFile("demo/s4.wav")} /></>)} />
     ))}
+    {/* CLIENT WORK, not a channel episode. whokno launch promo, portrait 20s.
+        Its own palette, its own typeface, no Stat for Stat watermark. */}
+    <Composition id="Whokno-Promo" component={WhoknoPromo}
+      durationInFrames={WHOKNO_TOTAL} fps={30} width={1080} height={1920} />
 </>
 );

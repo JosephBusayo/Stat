@@ -14,6 +14,14 @@ const FACES: [string, string, number][] = [
   ["Archivo", "Archivo-600.ttf", 600],
   ["Archivo", "Archivo-700.ttf", 700],
   ["Archivo", "Archivo-800.ttf", 800],
+  // Figtree (OFL) is not a Stat for Stat face. It is the whokno product's own
+  // family, self hosted here so the client video's type IS the product's type.
+  ["Figtree", "Figtree-400.ttf", 400],
+  ["Figtree", "Figtree-500.ttf", 500],
+  ["Figtree", "Figtree-600.ttf", 600],
+  ["Figtree", "Figtree-700.ttf", 700],
+  ["Figtree", "Figtree-800.ttf", 800],
+  ["Figtree", "Figtree-900.ttf", 900],
 ];
 
 export const FontFaces: React.FC = () => (
