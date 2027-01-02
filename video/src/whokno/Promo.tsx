@@ -15,13 +15,15 @@ import { C, FONT, display, ease, Rise, Settle, Typed, Draw, Mark, Card, Button, 
 /** The beat table. One place, so a change to one beat cannot silently overlap
  *  its neighbour: the guard at the bottom checks they tile the whole 600. */
 export const BEATS: [string, number, number][] = [
-  ["ask",    0,   115],
-  ["create", 115, 255],
-  ["share",  255, 385],
-  ["travel", 385, 510],
-  ["close",  510, 600],
+  ["ask",     0,   135],
+  ["create",  135, 285],
+  ["detail",  285, 445],
+  ["share",   445, 580],
+  ["travel",  580, 730],
+  ["explore", 730, 880],
+  ["close",   880, 975],
 ];
-export const WHOKNO_TOTAL = 600;
+export const WHOKNO_TOTAL = 975;
 
 const Head: React.FC<{ text: string; at: number; top: number; size?: number; colour?: string }> =
 ({ text, at, top, size = 104, colour = C.green }) => (
@@ -138,6 +140,10 @@ const Share: React.FC = () => {
             </div>
             <div style={{ marginTop: 28 }}>
               <Button label="Share with your contacts" at={34} pale />
+              <div style={{ ...display(30, C.green), opacity: 0.55, fontWeight: 600,
+                            textAlign: "center", marginTop: 20 }}>
+                No account. No app. No sign up.
+              </div>
             </div>
           </Card>
         </Settle>
@@ -237,7 +243,108 @@ const Close: React.FC = () => (
   </Page>
 );
 
-const SCENES: Record<string, React.FC> = { ask: Ask, create: Create, share: Share, travel: Travel, close: Close };
+
+/* 3. Add the details. ----------------------------------------------------- */
+// The real create flow, step by step: category, where you are, a photo. Chips
+// and labels are the site's own, read off /create on 2027-01-02.
+const CATS = ["Products", "Services", "Property & spaces", "Jobs & opportunities",
+              "Connections", "Information", "Other"];
+const Detail: React.FC = () => {
+  const f = useCurrentFrame(), { fps } = useVideoConfig();
+  const wipe = ease(f, 0, fps, 30);
+  const pick = ease(f, 40, fps, 16);              // "Services" fills in
+  return (
+    <AbsoluteFill style={{ fontFamily: FONT }}>
+      <AbsoluteFill style={{ background: C.green }} />
+      <AbsoluteFill style={{ background: C.cream, transform: `translateY(${interpolate(wipe, [0, 1], [1920, 0])}px)` }}>
+        <Arcs at={0} />
+      </AbsoluteFill>
+      <AbsoluteFill>
+        <div style={{ position: "absolute", top: 120, left: 0, right: 0, textAlign: "center" }}>
+          <Rise at={8} dy={14}><Mark size={52} /></Rise>
+        </div>
+        <Head text="Add the details." at={14} top={330} size={100} />
+        <div style={{ position: "absolute", top: 560, left: 0, right: 0 }}>
+          <Rise at={24} dy={60}>
+            <Card>
+              <div style={{ ...display(30, C.green), opacity: 0.55, fontWeight: 700, marginBottom: 18 }}>CATEGORY</div>
+              <div style={{ display: "flex", flexWrap: "wrap", gap: 14 }}>
+                {CATS.map((c) => {
+                  const on = c === "Services";
+                  return (
+                    <span key={c} style={{
+                      borderRadius: 999, padding: "16px 28px", ...display(30, on ? C.white : C.green),
+                      fontWeight: 600, letterSpacing: "-0.2px", border: `1px solid ${C.line}`,
+                      background: on ? `rgba(27,67,50,${pick})` : C.white,
+                      color: on && pick > 0.5 ? C.white : C.green,
+                    }}>{c}</span>
+                  );
+                })}
+              </div>
+              <div style={{ ...display(30, C.green), opacity: 0.55, fontWeight: 700, margin: "34px 0 16px" }}>LOCATION</div>
+              <div style={{ border: `1px solid ${C.line}`, borderRadius: 16, padding: "24px 26px",
+                            ...display(36, C.green), fontWeight: 600, letterSpacing: "-0.3px" }}>
+                <Typed text="Manchester, United Kingdom" at={62} cps={20} />
+              </div>
+              <div style={{ ...display(30, C.green), opacity: 0.55, fontWeight: 700, margin: "34px 0 16px" }}>PHOTOS</div>
+              <Rise at={98} dy={26}>
+                <div style={{ border: `2px dashed ${C.line}`, borderRadius: 16, padding: "30px 0",
+                              textAlign: "center", ...display(34, C.green), fontWeight: 600 }}>
+                  Add photos
+                  <div style={{ ...display(26, C.green), opacity: 0.5, fontWeight: 600, marginTop: 10 }}>
+                    Optional, up to 2.
+                  </div>
+                </div>
+              </Rise>
+            </Card>
+          </Rise>
+        </div>
+      </AbsoluteFill>
+    </AbsoluteFill>
+  );
+};
+
+/* 6. Or see what others need. --------------------------------------------- */
+// Real, public requests from whokno.com/explore, read on 2027-01-02. They are
+// other people's words, so they are quoted exactly and not paraphrased.
+const REQUESTS: [string, string, string, string][] = [
+  ["Products", "Book", "Manchester, United Kingdom", "Where can I buy this book in the UK"],
+  ["Services", "Who knows a good make up artiste in Lugbe", "Abuja, Nigeria", "I need a good make up artiste in Lugbe, that is also affordable."],
+];
+const Explore: React.FC = () => (
+  <Page>
+    <Arcs at={0} flip />
+    <div style={{ position: "absolute", top: 120, left: 0, right: 0, textAlign: "center" }}>
+      <Rise at={0} dy={14}><Mark size={52} /></Rise>
+    </div>
+    <Head text="Or see what others need." at={4} top={330} size={86} />
+    {REQUESTS.map(([cat, title, place, body], i) => (
+      <div key={title} style={{ position: "absolute", top: 600 + i * 370, left: 0, right: 0 }}>
+        <Rise at={24 + i * 22} dy={56}>
+          <Card pad={34}>
+            <div style={{ display: "flex", alignItems: "center", marginBottom: 20 }}>
+              <span style={{ background: C.pale, borderRadius: 999, padding: "12px 24px",
+                             ...display(26, C.green), fontWeight: 700 }}>{cat}</span>
+              <span style={{ marginLeft: "auto", display: "flex", alignItems: "center", gap: 12,
+                             ...display(26, C.green), opacity: 0.6, fontWeight: 600 }}>
+                <span style={{ width: 14, height: 14, borderRadius: 7, background: C.lime }} />
+                Open
+              </span>
+            </div>
+            <div style={{ ...display(40), fontWeight: 800, lineHeight: 1.15 }}>{title}</div>
+            <div style={{ ...display(28, C.green), opacity: 0.55, fontWeight: 600, marginTop: 12 }}>{place}</div>
+            <div style={{ ...display(30, C.green), opacity: 0.8, fontWeight: 500, marginTop: 18, lineHeight: 1.35 }}>
+              {body}
+            </div>
+          </Card>
+        </Rise>
+      </div>
+    ))}
+  </Page>
+);
+
+const SCENES: Record<string, React.FC> = { ask: Ask, create: Create, detail: Detail, share: Share,
+                                                travel: Travel, explore: Explore, close: Close };
 
 // The beats must tile the whole film with no gap and no overlap. A Sequence with
 // a wrong length renders over its neighbour instead of failing, so check here.

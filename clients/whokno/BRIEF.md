@@ -230,3 +230,80 @@ their own recording is wrong and a correct read was needed to show the cut
 working. **If the original voice is the founder's, it has brand value this does
 not**, and the right end state is their own re read with the K silent, dropped
 into the same five slots. The slots are in `video/narration-epwhokno.json`.
+
+
+---
+
+# v3, 2027-01-02. The question reads as a question, and the cut explains the product
+
+## The opening line
+
+The owner: the first line does not sound like a question, and the stress belongs
+on "ask".
+
+That is measurable, so it was measured rather than guessed. The median pitch of
+the last voiced word, against the body of the sentence:
+
+| Read | Body | Final word | |
+|---|---|---|---|
+| v2, "Need something, but don't know who to ask?" | 145.5 Hz | 121.2 Hz | **falls 24 Hz** |
+| "Need something? But don't know who to ask?" | 145.5 Hz | 126.5 Hz | falls 19 Hz |
+| **"Need something... but not sure who to ask?"** | 153.8 Hz | 175.8 Hz | **rises 22 Hz** |
+
+A falling final word is a statement, whatever punctuation is written. Only the
+third read rises, so that is the one in v3. Punctuation alone did not fix it:
+the question mark was already there in v2 and the voice still fell. **The
+ellipsis and the reworded tail are what moved the pitch.**
+
+It also happens to be the client's own wording. Their video's on screen text for
+this beat reads "Not sure who to ask?", so the spoken line and their card now
+match.
+
+`scripts/f0.py` holds the measurement if a later read needs checking.
+
+## Two new beats, from the product itself
+
+Read off whokno.com/create and whokno.com/explore on 2027-01-02, not from memory.
+
+**Add the details.** The real step 2 of the create flow: the seven category chips
+exactly as the site lists them (Products, Services, Property and spaces, Jobs and
+opportunities, Connections, Information, Other) with Services filling in, a
+location field typing out "Manchester, United Kingdom", and the photos box with
+the site's own "Optional, up to 2."
+
+**Or see what others need.** Two real, public requests from the Explore feed,
+quoted exactly:
+
+| Products | Book | Manchester, United Kingdom | Where can I buy this book in the UK |
+| Services | Who knows a good make up artiste in Lugbe | Abuja, Nigeria | I need a good make up artiste in Lugbe, that is also affordable. |
+
+Two countries on purpose: the location field is a selling point, so the feed
+should show it doing something.
+
+**These are other people's words and other people's requests.** They are public
+on the client's own site and the owner asked for them, so they are in. They are
+quoted verbatim rather than paraphrased, and nothing about the people is shown
+beyond what the feed itself shows. If the client would rather not put named
+users' requests in marketing, both cards swap for invented ones in a line of
+code.
+
+**Share** also picked up the site's own line, "No account. No app. No sign up.",
+which is the reason a shared link works at all and was missing from v1 and v2.
+
+## Pace
+
+Two lines came back over 200 wpm and were redone rather than shipped. The detail
+line was split in two so each half can land, and the explore line was slowed with
+an ellipsis. Everything now sits between 117 and 215 wpm.
+
+## The cut
+
+32.5s, 975 frames, seven beats. Over the three minute Shorts cap is irrelevant
+here, this is a client promo and not a channel episode.
+
+| | |
+|---|---|
+| Runtime | 32.5s, 1080x1920, CFR 30, BT.709 |
+| Loudness | minus 13.9 LUFS, peak minus 1.3 dBFS |
+| Bed | their instrumental stem, three copies crossfaded |
+| Voice | still the synthesised stand in, see v2 above |
