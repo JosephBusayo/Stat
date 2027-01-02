@@ -1,0 +1,12 @@
+[
+ {"id": "ask", "gap": 0.0, "c": [
+   ["a", "Need something, but don't know who to ask?", "Need something?"]]},
+ {"id": "create", "gap": 0.0, "c": [
+   ["a", "Create a request on Who-Know.", "Create a request."]]},
+ {"id": "share", "gap": 0.0, "c": [
+   ["a", "Share your link.", "Share your link."]]},
+ {"id": "travel", "gap": 0.0, "c": [
+   ["a", "People can help, recommend someone, or pass it on.", "Your request travels."]]},
+ {"id": "close", "gap": 0.0, "c": [
+   ["a", "Who-Know. Someone knows someone.", "Someone knows someone."]]}
+]

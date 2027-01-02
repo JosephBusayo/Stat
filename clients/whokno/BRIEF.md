@@ -160,3 +160,73 @@ was never confirmed. If they want it replaced, say so.
    one.
 4. **Their logo as a supplied file.** Not needed any more: the mark is rebuilt
    from the site's own SVG. Noted in case they would rather supply the original.
+
+
+---
+
+# v2, 2027-01-02. A correction, and the voice rebuilt
+
+## I was wrong about the audio, and it shipped in v1
+
+The brief above says the client's cut has **no voiceover**, on the strength of an
+LRA of 2.9 LU and a flat RMS. **That was the wrong instrument and the conclusion
+was wrong.** A voiceover that is compressed and sitting under a bed has a narrow
+loudness range by construction, so the measurement that looked like proof of
+music was consistent with speech all along.
+
+A spectrogram settles it in one look: evenly spaced harmonics over a fundamental
+around 150 Hz, in discrete bursts with gaps between them. That is speech, and
+nothing else looks like it. **Look at the spectrogram, not the loudness range.**
+
+The cost was real. v1 took the whole audio track as "the bed" and crossfaded it
+into itself to reach 20 seconds, so from about 13.8s **their voiceover was
+playing over itself**. That is what "sluggish" was.
+
+## Their script, transcribed
+
+Two models, base.en and small.en, agree:
+
+| | |
+|---|---|
+| 0.00 to 3.30 | Need something, but don't know who to ask? |
+| 3.30 to 6.24 | Create a request on Whokno. |
+| 6.24 to 7.68 | Share your link. |
+| 7.68 to 12.48 | People can help, recommend someone, or pass it on. |
+| 12.48 to 14.92 | Whokno. Someone knows someone. |
+
+Five lines against five beats, which is why the video's structure fits it without
+being rebuilt.
+
+## The pronunciation
+
+The owner's note: whokno is **/huː noʊ/**, the K silent.
+
+**Their existing recording does not say that.** base.en heard "Wukno" and
+small.en heard "Wucno" from the isolated voice stem. Two models independently
+hearing a hard K is as close to proof as transcription gets. So the line could
+not simply be reused, it had to be re read.
+
+In the new recording the word is written **"Who-Know"** in the spoken text and
+**"whokno"** everywhere on screen. Transcribing the result back gives "who know"
+and "Create a request on who know", which is the pronunciation asked for,
+verified rather than assumed.
+
+## How the audio is built now
+
+1. **The music is theirs and is now actually the music.** The track was separated
+   into stems, so the bed is the instrumental alone. Looping it can no longer
+   loop a voice, which is the fault that caused v1.
+2. The bed is crossfaded into itself over 1.2s to reach 20s, as before.
+3. The five lines are placed at the starts of their own beats: 0.8s, 4.3s, 9.0s,
+   13.2s, 17.4s. 10.8s of speech across 20s, so the lines breathe instead of
+   running together.
+4. The bed is side chain ducked under the voice, then the whole thing is taken to
+   minus 14.5 LUFS with a true peak of minus 1.2 dBFS.
+
+## The voice itself is a stand in
+
+It is synthesised, not the client's. It is here because the pronunciation in
+their own recording is wrong and a correct read was needed to show the cut
+working. **If the original voice is the founder's, it has brand value this does
+not**, and the right end state is their own re read with the K silent, dropped
+into the same five slots. The slots are in `video/narration-epwhokno.json`.
